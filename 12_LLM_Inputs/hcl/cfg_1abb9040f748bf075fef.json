@@ -1,0 +1,12 @@
+{
+  "files": [
+    {
+      "filename": "file_01.tf",
+      "hcl": "\r\nterraform {\r\n  required_version = \">= 1.9.0\"\r\n  required_providers {\r\n    aws = {\r\n      source  = \"hashicorp/aws\"\r\n      version = \"~> 5.0\"\r\n    }\r\n  }\r\n}\r\n\r\nlocals {\r\n  bucket_name = \"${var.name_prefix}-sto-public-${var.environment}\"\r\n}\r\n\r\nresource \"aws_s3_bucket\" \"target\" {\r\n  bucket = local.bucket_name\r\n}\r\n\r\nresource \"aws_s3_bucket_public_access_block\" \"target\" {\r\n  bucket                  = aws_s3_bucket.target.id\r\n  block_public_acls       = var.research_mr_0\r\n  block_public_policy     = var.research_mr_1\r\n  ignore_public_acls      = var.research_mr_2\r\n  restrict_public_buckets = var.research_mr_3\r\n}\r\n\r\n\r\nvariable \"research_mr_0\" {\r\n  type = bool\r\n  default = true\r\n}\r\n\r\nvariable \"research_mr_1\" {\r\n  type = bool\r\n  default = true\r\n}\r\n\r\nvariable \"research_mr_2\" {\r\n  type = bool\r\n  default = true\r\n}\r\n\r\nvariable \"research_mr_3\" {\r\n  type = bool\r\n  default = true\r\n}\r\n"
+    },
+    {
+      "filename": "file_02.tf",
+      "hcl": "variable \"name_prefix\" {\r\n  type        = string\r\n  default     = \"iacsecbench\"\r\n  description = \"Prefix applied to generated resource names.\"\r\n\r\n  validation {\r\n    condition     = can(regex(\"^[a-z0-9-]+$\", var.name_prefix))\r\n    error_message = \"name_prefix must contain only lowercase letters, digits and hyphens.\"\r\n  }\r\n}\r\n\r\nvariable \"environment\" {\r\n  type        = string\r\n  default     = \"benchmark\"\r\n  description = \"Deployment environment label.\"\r\n}\r\n"
+    }
+  ]
+}

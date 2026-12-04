@@ -1,0 +1,69 @@
+{
+  "resources": [
+    {
+      "address": "aws_ebs_volume.target",
+      "after_sensitive": {
+        "tags_all": {}
+      },
+      "after_unknown": {
+        "arn": true,
+        "create_time": true,
+        "id": true,
+        "iops": true,
+        "kms_key_id": true,
+        "snapshot_id": true,
+        "tags_all": true,
+        "throughput": true,
+        "type": true
+      },
+      "planned_sensitive": {
+        "tags_all": {}
+      },
+      "resource_references": [],
+      "type": "aws_ebs_volume",
+      "values": {
+        "availability_zone": "eu-west-2a",
+        "encrypted": false,
+        "final_snapshot": false,
+        "multi_attach_enabled": null,
+        "outpost_arn": null,
+        "size": 8,
+        "tags": null,
+        "timeouts": null
+      }
+    },
+    {
+      "address": "aws_kms_key.target",
+      "after_sensitive": {
+        "tags_all": {}
+      },
+      "after_unknown": {
+        "arn": true,
+        "id": true,
+        "key_id": true,
+        "multi_region": true,
+        "policy": true,
+        "rotation_period_in_days": true,
+        "tags_all": true
+      },
+      "planned_sensitive": {
+        "tags_all": {}
+      },
+      "resource_references": [],
+      "type": "aws_kms_key",
+      "values": {
+        "bypass_policy_lockout_safety_check": false,
+        "custom_key_store_id": null,
+        "customer_master_key_spec": "SYMMETRIC_DEFAULT",
+        "deletion_window_in_days": 7,
+        "description": "Benchmark volume key",
+        "enable_key_rotation": true,
+        "is_enabled": true,
+        "key_usage": "ENCRYPT_DECRYPT",
+        "tags": null,
+        "timeouts": null,
+        "xks_key_id": null
+      }
+    }
+  ]
+}

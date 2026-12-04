@@ -1,0 +1,12 @@
+{
+  "files": [
+    {
+      "filename": "file_01.tf",
+      "hcl": "\r\nterraform {\r\n  required_version = \">= 1.9.0\"\r\n  required_providers {\r\n    aws = {\r\n      source  = \"hashicorp/aws\"\r\n      version = \"~> 5.0\"\r\n    }\r\n  }\r\n}\r\n\r\nresource \"aws_kms_key\" \"target\" {\r\n  description             = \"Benchmark database key\"\r\n  enable_key_rotation     = true\r\n  deletion_window_in_days = 7\r\n}\r\n\r\nresource \"aws_db_instance\" \"target\" {\r\n  identifier              = \"${var.name_prefix}-enc-db\"\r\n  allocated_storage       = 20\r\n  engine                  = \"postgres\"\r\n  instance_class          = \"db.t3.micro\"\r\n  username                = \"benchmark\"\r\n  manage_master_user_password = true\r\n  skip_final_snapshot     = true\r\n  publicly_accessible     = false\r\n  storage_encrypted       = local.research_mr_0\r\n}\r\n\r\n\r\nlocals {\r\n  research_mr_0 = false\r\n}\r\n"
+    },
+    {
+      "filename": "file_02.tf",
+      "hcl": "variable \"name_prefix\" {\r\n  type        = string\r\n  default     = \"iacsecbench\"\r\n  description = \"Prefix applied to generated resource names.\"\r\n\r\n  validation {\r\n    condition     = can(regex(\"^[a-z0-9-]+$\", var.name_prefix))\r\n    error_message = \"name_prefix must contain only lowercase letters, digits and hyphens.\"\r\n  }\r\n}\r\n\r\nvariable \"environment\" {\r\n  type        = string\r\n  default     = \"benchmark\"\r\n  description = \"Deployment environment label.\"\r\n}\r\n"
+    }
+  ]
+}

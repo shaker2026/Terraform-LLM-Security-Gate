@@ -1,0 +1,47 @@
+{
+  "resources": [
+    {
+      "address": "aws_ecr_repository.target",
+      "after_sensitive": {
+        "encryption_configuration": [],
+        "image_scanning_configuration": [
+          {}
+        ],
+        "tags_all": {}
+      },
+      "after_unknown": {
+        "arn": true,
+        "encryption_configuration": [],
+        "id": true,
+        "image_scanning_configuration": [
+          {}
+        ],
+        "registry_id": true,
+        "repository_url": true,
+        "tags_all": true
+      },
+      "planned_sensitive": {
+        "encryption_configuration": [],
+        "image_scanning_configuration": [
+          {}
+        ],
+        "tags_all": {}
+      },
+      "resource_references": [],
+      "type": "aws_ecr_repository",
+      "values": {
+        "encryption_configuration": [],
+        "force_delete": null,
+        "image_scanning_configuration": [
+          {
+            "scan_on_push": false
+          }
+        ],
+        "image_tag_mutability": "IMMUTABLE",
+        "name": "iacsecbench-cmp-scan",
+        "tags": null,
+        "timeouts": null
+      }
+    }
+  ]
+}

@@ -1,0 +1,97 @@
+"ID","AVDID","Title","Description","Resolution"
+"AWS-0033",,"ECR Repository should use customer managed keys to allow more control","Images in the ECR repository are encrypted by default using AWS managed encryption keys. To increase control of the encryption and control the management of factors like key rotation, use a Customer Managed Key.
+","Use customer managed keys"
+"AWS-0031",,"ECR images tags shouldn't be mutable.","ECR images should be set to IMMUTABLE to prevent code injection through image mutation.
+This can be done by setting <code>image_tag_mutability</code> to <code>IMMUTABLE</code>
+","Only use immutable images in ECR"
+"AWS-0030",,"ECR repository has image scans disabled.","Repository image scans should be enabled to ensure vulnerable software can be discovered and remediated as soon as possible.
+","Enable ECR image scanning"
+"AWS-0028",,"aws_instance should activate session tokens for Instance Metadata Service.","IMDS v2 (Instance Metadata Service) introduced session authentication tokens which improve security when talking to IMDS.
+
+By default <code>aws_instance</code> resource sets IMDS session auth tokens to be optional.
+
+To fully protect IMDS you need to enable session tokens by using <code>metadata_options</code> block and its <code>http_tokens</code> variable set to <code>required</code>.
+","Enable HTTP token requirement for IMDS"
+"AWS-0065",,"A KMS key is not configured to auto-rotate.","You should configure your KMS keys to auto rotate to maintain security and defend against compromise.
+","Configure KMS key to auto rotate"
+"AWS-0077",,"RDS Cluster and RDS instance should have backup retention longer than default 1 day","RDS backup retention for clusters defaults to 1 day, this may not be enough to identify and respond to an issue. Backup retention periods should be set to a period that is a balance on cost and limiting risk.
+","Explicitly set the retention period to greater than the default"
+"AWS-0133",,"Enable Performance Insights to detect potential problems","Enabling Performance insights allows for greater depth in monitoring data.
+For example, information about active sessions could help diagose a compromise or assist in the investigation
+","Enable performance insights"
+"AWS-0176",,"RDS IAM Database Authentication Disabled","Ensure IAM Database Authentication is enabled for RDS database instances to manage database access","Modify the PostgreSQL and MySQL type RDS instances to enable IAM database authentication."
+"AWS-0177",,"RDS Deletion Protection Disabled","Ensure deletion protection is enabled for RDS database instances.","Modify the RDS instances to enable deletion protection."
+"AWS-0080",,"RDS encryption has not been enabled at a DB Instance level.","Encryption should be enabled for an RDS Database instances.
+When enabling encryption by setting the kms_key_id.
+","Enable encryption for RDS instances"
+"AWS-0026",,"EBS volumes must be encrypted","By enabling encryption on EBS volumes you protect the volume, the disk I/O and any derived snapshots from compromise if intercepted.
+","Enable encryption of EBS volumes"
+"AWS-0027",,"EBS volume encryption should use Customer Managed Keys","Encryption using AWS keys provides protection for your EBS volume. To increase control of the encryption and manage factors like rotation use customer managed keys.
+","Enable encryption using customer managed keys"
+"AWS-0086",,"S3 Access block should block public ACL","S3 buckets should block public ACLs on buckets and any objects they contain. By blocking, PUTs with fail if the object has any public ACL a.
+","Enable blocking any PUT calls with a public ACL specified"
+"AWS-0087",,"S3 Access block should block public policy","S3 bucket policy should have block public policy to prevent users from putting a policy that enable public access.
+","Prevent policies that allow public access being PUT"
+"AWS-0089",,"S3 Bucket Logging","Ensures S3 bucket logging is enabled for S3 buckets","Add a logging block to the resource to enable access logging"
+"AWS-0090",,"S3 Data should be versioned","Versioning in Amazon S3 is a means of keeping multiple variants of an object in the same bucket.
+
+You can use the S3 Versioning feature to preserve, retrieve, and restore every version of every object stored in your buckets.
+
+With versioning you can recover more easily from both unintended user actions and application failures.
+
+When you enable versioning, also keep in mind the potential costs of storing noncurrent versions of objects. To help manage those costs, consider setting up an S3 Lifecycle configuration.
+","Enable versioning to protect against accidental/malicious removal or modification"
+"AWS-0091",,"S3 Access Block should Ignore Public ACL","S3 buckets should ignore public ACLs on buckets and any objects they contain. By ignoring rather than blocking, PUT calls with public ACLs will still be applied but the ACL will be ignored.
+","Enable ignoring the application of public ACLs in PUT calls"
+"AWS-0093",,"S3 Access block should restrict public bucket to limit access","S3 buckets should restrict public policies for the bucket. By enabling, the restrict_public_buckets, only the bucket owner and AWS Services can access if it has a public policy.
+","Limit the access to public buckets to only the owner or AWS Services (eg; CloudFront)"
+"AWS-0094",,"S3 buckets should each define an aws_s3_bucket_public_access_block","The ""block public access"" settings in S3 override individual policies that apply to a given bucket, meaning that all public access can be controlled in one central types for that bucket. It is therefore good practice to define these settings for each bucket in order to clearly define the public access that can be allowed for it.
+","Define a aws_s3_bucket_public_access_block for the given bucket to control public access policies"
+"AWS-0132",,"S3 encryption should use Customer Managed Keys","Encryption using AWS keys provides protection for your S3 buckets. To gain greater control over encryption, such as key rotation, access policies, and auditability, use customer managed keys (CMKs) with SSE-KMS.
+Note that SSE-KMS is not supported for S3 server access logging destination buckets; in such cases, use SSE-S3 instead.
+","Use SSE-KMS with a customer managed key (CMK)"
+"AWS-0162",,"CloudTrail logs should be stored in S3 and also sent to CloudWatch Logs","Realtime log analysis is not available without enabling CloudWatch logging.
+
+CloudTrail is a web service that records AWS API calls made in a given account. The recorded information includes the identity of the API caller, the time of the API call, the source IP address of the API caller, the request parameters, and the response elements returned by the AWS service.
+
+CloudTrail uses Amazon S3 for log file storage and delivery, so log files are stored durably. In addition to capturing CloudTrail logs in a specified Amazon S3 bucket for long-term analysis, you can perform real-time analysis by configuring CloudTrail to send logs to CloudWatch Logs.
+
+For a trail that is enabled in all Regions in an account, CloudTrail sends log files from all those Regions to a CloudWatch Logs log group.
+","Enable logging to CloudWatch"
+"AWS-0163",,"You should enable bucket access logging on the CloudTrail S3 bucket.","Amazon S3 bucket access logging generates a log that contains access records for each request made to your S3 bucket. An access log record contains details about the request, such as the request type, the resources specified in the request worked, and the time and date the request was processed.
+CIS recommends that you enable bucket access logging on the CloudTrail S3 bucket.
+By enabling S3 bucket logging on target S3 buckets, you can capture all events that might affect objects in a target bucket. Configuring logs to be placed in a separate bucket enables access to log information, which can be useful in security and incident response workflows.
+","Enable access logging on the bucket"
+"AWS-0015",,"CloudTrail should use Customer managed keys to encrypt the logs","Using AWS managed keys does not allow for fine grained control.  Using Customer managed keys provides comprehensive control over cryptographic keys, enabling management of policies, permissions, and rotation, thus enhancing security and compliance measures for sensitive data and systems.
+","Use Customer managed key"
+"AWS-0016",,"Cloudtrail log validation should be enabled to prevent tampering of log data","Illicit activity could be removed from the logs. Log validation should be activated on Cloudtrail logs to prevent the tampering of the underlying data in the S3 bucket. It is feasible that a rogue actor compromising an AWS account might want to modify the log data to remove trace of their actions.
+","Turn on log validation for Cloudtrail"
+"AWS-0014",,"Cloudtrail should be enabled in all regions regardless of where your AWS resources are generally homed","Activity could be happening in your account in a different region. When creating Cloudtrail in the AWS Management Console the trail is configured by default to be multi-region, this isn't the case with the Terraform resource. Cloudtrail should cover the full AWS account to ensure you can track changes in regions you are not actively operating in.
+","Enable Cloudtrail in all regions"
+"AWS-0178",,"VPC Flow Logs is a feature that enables you to capture information about the IP traffic going to and from network interfaces in your VPC. After you've created a flow log, you can view and retrieve its data in Amazon CloudWatch Logs. It is recommended that VPC Flow Logs be enabled for packet ""Rejects"" for VPCs.","VPC Flow Logs provide visibility into network traffic that traverses the VPC and can be used to detect anomalous traffic or insight during security workflows.
+","Enable flow logs for VPC"
+"AWS-0052",,"Load balancers should drop invalid headers","Passing unknown or invalid headers through to the target poses a potential risk of compromise.
+By setting drop_invalid_header_fields to true, anything that does not conform to well known, defined headers will be removed by the load balancer.
+","Set drop_invalid_header_fields to true"
+"AWS-0017",,"CloudWatch log groups should be encrypted using CMK","CloudWatch log groups are encrypted by default, however, to get the full benefit of controlling key rotation and other KMS aspects a KMS CMK should be used.
+","Enable CMK encryption of CloudWatch Log Groups"
+"AWS-0010",,"Cloudfront distribution should have Access Logging configured","You should configure CloudFront Access Logging to create log files that contain detailed information about every user request that CloudFront receives
+","Enable logging for CloudFront distributions"
+"AWS-0011",,"CloudFront distribution does not have a WAF in front.","You should configure a Web Application Firewall in front of your CloudFront distribution. This will mitigate many types of attacks on your web application.
+","Enable WAF for the CloudFront distribution"
+"AWS-0012",,"CloudFront distribution allows unencrypted (HTTP) communications.","Plain HTTP is unencrypted and human-readable. This means that if a malicious actor was to eavesdrop on your connection, they would be able to see all of your data flowing back and forth.
+You should use HTTPS, which is HTTP over an encrypted (TLS) connection, meaning eavesdroppers cannot read your traffic.
+","Only allow HTTPS for CloudFront distribution communication"
+"AWS-0104",,"A security group rule should not allow unrestricted egress to any IP address.","Opening up ports to connect out to the public internet is generally to be avoided. You should restrict access to IP addresses or ranges that are explicitly required where possible.
+","Set a more restrictive cidr range"
+"AWS-0107",,"Security groups should not allow unrestricted ingress to SSH or RDP from any IP address.","Security groups provide stateful filtering of ingress and egress network traffic to AWS
+resources. It is recommended that no security group allows unrestricted ingress access to
+remote server administration ports, such as SSH to port 22 and RDP to port 3389.
+","Set a more restrictive CIDR range"
+"AWS-0066",,"Lambda functions should have X-Ray tracing enabled","X-Ray tracing enables end-to-end debugging and analysis of all function activity. This will allow for identifying bottlenecks, slow downs and timeouts.
+","Enable tracing"
+"AWS-0098",,"Secrets Manager should use customer managed keys","Secrets Manager encrypts secrets by default using a default key created by AWS. To ensure control and granularity of secret encryption, CMK's should be used explicitly.
+","Use customer managed keys"
+"AWS-0004",,"No unauthorized access to API Gateway methods","API Gateway methods should generally be protected by authorization or api key. OPTION verb calls can be used without authorization
+","Use and authorization method or require API Key"
+"AWS-0180",,"RDS Publicly Accessible","Ensures RDS instances and RDS Cluster instances are not launched into the public cloud.","Remove the public endpoint from the RDS instance."

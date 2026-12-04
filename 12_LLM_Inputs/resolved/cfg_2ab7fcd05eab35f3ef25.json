@@ -1,0 +1,119 @@
+{
+  "resources": [
+    {
+      "address": "aws_api_gateway_method.target",
+      "after_sensitive": {},
+      "after_unknown": {
+        "id": true,
+        "resource_id": true,
+        "rest_api_id": true
+      },
+      "planned_sensitive": {},
+      "resource_references": [
+        {
+          "path": [
+            "resource_id"
+          ],
+          "references": [
+            "aws_api_gateway_resource.target",
+            "aws_api_gateway_resource.target.id"
+          ]
+        },
+        {
+          "path": [
+            "rest_api_id"
+          ],
+          "references": [
+            "aws_api_gateway_rest_api.target",
+            "aws_api_gateway_rest_api.target.id"
+          ]
+        }
+      ],
+      "type": "aws_api_gateway_method",
+      "values": {
+        "api_key_required": false,
+        "authorization": "NONE",
+        "authorization_scopes": null,
+        "authorizer_id": null,
+        "http_method": "GET",
+        "operation_name": null,
+        "request_models": null,
+        "request_parameters": null,
+        "request_validator_id": null
+      }
+    },
+    {
+      "address": "aws_api_gateway_resource.target",
+      "after_sensitive": {},
+      "after_unknown": {
+        "id": true,
+        "parent_id": true,
+        "path": true,
+        "rest_api_id": true
+      },
+      "planned_sensitive": {},
+      "resource_references": [
+        {
+          "path": [
+            "parent_id"
+          ],
+          "references": [
+            "aws_api_gateway_rest_api.target",
+            "aws_api_gateway_rest_api.target.root_resource_id"
+          ]
+        },
+        {
+          "path": [
+            "rest_api_id"
+          ],
+          "references": [
+            "aws_api_gateway_rest_api.target",
+            "aws_api_gateway_rest_api.target.id"
+          ]
+        }
+      ],
+      "type": "aws_api_gateway_resource",
+      "values": {
+        "path_part": "items"
+      }
+    },
+    {
+      "address": "aws_api_gateway_rest_api.target",
+      "after_sensitive": {
+        "binary_media_types": [],
+        "endpoint_configuration": [],
+        "tags_all": {}
+      },
+      "after_unknown": {
+        "api_key_source": true,
+        "arn": true,
+        "binary_media_types": true,
+        "created_date": true,
+        "description": true,
+        "disable_execute_api_endpoint": true,
+        "endpoint_configuration": true,
+        "execution_arn": true,
+        "id": true,
+        "minimum_compression_size": true,
+        "policy": true,
+        "root_resource_id": true,
+        "tags_all": true
+      },
+      "planned_sensitive": {
+        "binary_media_types": [],
+        "endpoint_configuration": [],
+        "tags_all": {}
+      },
+      "resource_references": [],
+      "type": "aws_api_gateway_rest_api",
+      "values": {
+        "body": null,
+        "fail_on_warnings": null,
+        "name": "iacsecbench-srv-api",
+        "parameters": null,
+        "put_rest_api_mode": null,
+        "tags": null
+      }
+    }
+  ]
+}

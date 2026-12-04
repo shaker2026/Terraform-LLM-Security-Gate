@@ -1,0 +1,12 @@
+{
+  "files": [
+    {
+      "filename": "file_01.tf",
+      "hcl": "\r\nterraform {\r\n  required_version = \">= 1.9.0\"\r\n  required_providers {\r\n    aws = {\r\n      source  = \"hashicorp/aws\"\r\n      version = \"~> 5.0\"\r\n    }\r\n  }\r\n}\r\n\r\nresource \"aws_cloudfront_distribution\" \"target\" {\r\n  enabled = true\r\n\r\n  origin {\r\n    domain_name = \"origin.example.com\"\r\n    origin_id   = \"primary\"\r\n\r\n    custom_origin_config {\r\n      http_port              = 80\r\n      https_port             = 443\r\n      origin_protocol_policy = \"https-only\"\r\n      origin_ssl_protocols   = [\"TLSv1.2\"]\r\n    }\r\n  }\r\n\r\n  default_cache_behavior {\r\n    allowed_methods        = [\"GET\", \"HEAD\"]\r\n    cached_methods         = [\"GET\", \"HEAD\"]\r\n    target_origin_id       = \"primary\"\r\n    viewer_protocol_policy = true ? \"redirect-to-https\" : \"research_alternate\"\r\n\r\n    forwarded_values {\r\n      query_string = false\r\n      cookies {\r\n        forward = \"none\"\r\n      }\r\n    }\r\n  }\r\n\r\n  restrictions {\r\n    geo_restriction {\r\n      restriction_type = \"none\"\r\n    }\r\n  }\r\n\r\n  viewer_certificate {\r\n    cloudfront_default_certificate = true\r\n  }\r\n}\r\n"
+    },
+    {
+      "filename": "file_02.tf",
+      "hcl": "variable \"name_prefix\" {\r\n  type        = string\r\n  default     = \"iacsecbench\"\r\n  description = \"Prefix applied to generated resource names.\"\r\n\r\n  validation {\r\n    condition     = can(regex(\"^[a-z0-9-]+$\", var.name_prefix))\r\n    error_message = \"name_prefix must contain only lowercase letters, digits and hyphens.\"\r\n  }\r\n}\r\n\r\nvariable \"environment\" {\r\n  type        = string\r\n  default     = \"benchmark\"\r\n  description = \"Deployment environment label.\"\r\n}\r\n"
+    }
+  ]
+}

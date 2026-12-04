@@ -1,0 +1,12 @@
+{
+  "files": [
+    {
+      "filename": "file_01.tf",
+      "hcl": "\r\nterraform {\r\n  required_version = \">= 1.9.0\"\r\n  required_providers {\r\n    aws = {\r\n      source  = \"hashicorp/aws\"\r\n      version = \"~> 5.0\"\r\n    }\r\n  }\r\n}\r\n\r\nresource \"aws_vpc\" \"target\" {\r\n  cidr_block           = \"10.1.0.0/16\"\r\n  enable_dns_hostnames = true\r\n}\r\n\r\nresource \"aws_cloudwatch_log_group\" \"flow\" {\r\n  name              = \"/${var.name_prefix}/vpc/flow\"\r\n  retention_in_days = 365\r\n}\r\n\r\nresource \"aws_iam_role\" \"flow\" {\r\n  name = \"${var.name_prefix}-flow-role\"\r\n\r\n  assume_role_policy = jsonencode({\r\n    Version = \"2012-10-17\"\r\n    Statement = [{\r\n      Effect    = \"Allow\"\r\n      Action    = \"sts:AssumeRole\"\r\n      Principal = { Service = \"vpc-flow-logs.amazonaws.com\" }\r\n    }]\r\n  })\r\n}\r\n\r\nresource \"aws_flow_log\" \"target\" {\r\n  iam_role_arn    = aws_iam_role.flow.arn\r\n  log_destination = aws_cloudwatch_log_group.flow.arn\r\n  traffic_type    = true ? \"ALL\" : \"research_alternate\"\r\n  vpc_id          = aws_vpc.target.id\r\n}\r\n"
+    },
+    {
+      "filename": "file_02.tf",
+      "hcl": "variable \"name_prefix\" {\r\n  type        = string\r\n  default     = \"iacsecbench\"\r\n  description = \"Prefix applied to generated resource names.\"\r\n\r\n  validation {\r\n    condition     = can(regex(\"^[a-z0-9-]+$\", var.name_prefix))\r\n    error_message = \"name_prefix must contain only lowercase letters, digits and hyphens.\"\r\n  }\r\n}\r\n\r\nvariable \"environment\" {\r\n  type        = string\r\n  default     = \"benchmark\"\r\n  description = \"Deployment environment label.\"\r\n}\r\n"
+    }
+  ]
+}

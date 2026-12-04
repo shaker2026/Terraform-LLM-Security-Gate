@@ -1,0 +1,12 @@
+{
+  "files": [
+    {
+      "filename": "file_01.tf",
+      "hcl": "\r\nterraform {\r\n  required_version = \">= 1.9.0\"\r\n  required_providers {\r\n    aws = {\r\n      source  = \"hashicorp/aws\"\r\n      version = \"~> 5.0\"\r\n    }\r\n  }\r\n}\r\n\r\nresource \"aws_vpc\" \"target\" {\r\n  cidr_block = \"10.3.0.0/16\"\r\n}\r\n\r\nresource \"aws_subnet\" \"target\" {\r\n  count             = 2\r\n  vpc_id            = aws_vpc.target.id\r\n  cidr_block        = cidrsubnet(aws_vpc.target.cidr_block, 8, count.index)\r\n  availability_zone = count.index == 0 ? \"eu-west-2a\" : \"eu-west-2b\"\r\n}\r\n\r\nresource \"aws_lb\" \"target\" {\r\n  name                       = \"${var.name_prefix}-alb\"\r\n  internal                   = true\r\n  load_balancer_type         = \"application\"\r\n  subnets                    = aws_subnet.target[*].id\r\n  drop_invalid_header_fields = true ? false : true\r\n}\r\n"
+    },
+    {
+      "filename": "file_02.tf",
+      "hcl": "variable \"name_prefix\" {\r\n  type        = string\r\n  default     = \"iacsecbench\"\r\n  description = \"Prefix applied to generated resource names.\"\r\n\r\n  validation {\r\n    condition     = can(regex(\"^[a-z0-9-]+$\", var.name_prefix))\r\n    error_message = \"name_prefix must contain only lowercase letters, digits and hyphens.\"\r\n  }\r\n}\r\n\r\nvariable \"environment\" {\r\n  type        = string\r\n  default     = \"benchmark\"\r\n  description = \"Deployment environment label.\"\r\n}\r\n"
+    }
+  ]
+}

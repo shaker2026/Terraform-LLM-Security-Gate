@@ -1,0 +1,309 @@
+{
+  "resources": [
+    {
+      "address": "aws_cloudfront_distribution.target",
+      "after_sensitive": {
+        "custom_error_response": [],
+        "default_cache_behavior": [
+          {
+            "allowed_methods": [
+              false,
+              false
+            ],
+            "cached_methods": [
+              false,
+              false
+            ],
+            "forwarded_values": [
+              {
+                "cookies": [
+                  {
+                    "whitelisted_names": []
+                  }
+                ],
+                "headers": [],
+                "query_string_cache_keys": []
+              }
+            ],
+            "function_association": [],
+            "grpc_config": [],
+            "lambda_function_association": [],
+            "trusted_key_groups": [],
+            "trusted_signers": []
+          }
+        ],
+        "logging_config": [],
+        "ordered_cache_behavior": [],
+        "origin": [
+          {
+            "custom_header": [],
+            "custom_origin_config": [
+              {
+                "origin_ssl_protocols": [
+                  false
+                ]
+              }
+            ],
+            "origin_shield": [],
+            "s3_origin_config": [],
+            "vpc_origin_config": []
+          }
+        ],
+        "origin_group": [],
+        "restrictions": [
+          {
+            "geo_restriction": [
+              {
+                "locations": []
+              }
+            ]
+          }
+        ],
+        "tags_all": {},
+        "trusted_key_groups": [],
+        "trusted_signers": [],
+        "viewer_certificate": [
+          {}
+        ]
+      },
+      "after_unknown": {
+        "arn": true,
+        "caller_reference": true,
+        "continuous_deployment_policy_id": true,
+        "custom_error_response": [],
+        "default_cache_behavior": [
+          {
+            "allowed_methods": [
+              false,
+              false
+            ],
+            "cached_methods": [
+              false,
+              false
+            ],
+            "default_ttl": true,
+            "forwarded_values": [
+              {
+                "cookies": [
+                  {
+                    "whitelisted_names": true
+                  }
+                ],
+                "headers": true,
+                "query_string_cache_keys": true
+              }
+            ],
+            "function_association": [],
+            "grpc_config": true,
+            "lambda_function_association": [],
+            "max_ttl": true,
+            "trusted_key_groups": true,
+            "trusted_signers": true
+          }
+        ],
+        "domain_name": true,
+        "etag": true,
+        "hosted_zone_id": true,
+        "id": true,
+        "in_progress_validation_batches": true,
+        "last_modified_time": true,
+        "logging_config": [],
+        "ordered_cache_behavior": [],
+        "origin": [
+          {
+            "custom_header": [],
+            "custom_origin_config": [
+              {
+                "origin_ssl_protocols": [
+                  false
+                ]
+              }
+            ],
+            "origin_shield": [],
+            "s3_origin_config": [],
+            "vpc_origin_config": []
+          }
+        ],
+        "origin_group": [],
+        "restrictions": [
+          {
+            "geo_restriction": [
+              {
+                "locations": true
+              }
+            ]
+          }
+        ],
+        "status": true,
+        "tags_all": true,
+        "trusted_key_groups": true,
+        "trusted_signers": true,
+        "viewer_certificate": [
+          {}
+        ]
+      },
+      "planned_sensitive": {
+        "custom_error_response": [],
+        "default_cache_behavior": [
+          {
+            "allowed_methods": [
+              false,
+              false
+            ],
+            "cached_methods": [
+              false,
+              false
+            ],
+            "forwarded_values": [
+              {
+                "cookies": [
+                  {
+                    "whitelisted_names": []
+                  }
+                ],
+                "headers": [],
+                "query_string_cache_keys": []
+              }
+            ],
+            "function_association": [],
+            "grpc_config": [],
+            "lambda_function_association": [],
+            "trusted_key_groups": [],
+            "trusted_signers": []
+          }
+        ],
+        "logging_config": [],
+        "ordered_cache_behavior": [],
+        "origin": [
+          {
+            "custom_header": [],
+            "custom_origin_config": [
+              {
+                "origin_ssl_protocols": [
+                  false
+                ]
+              }
+            ],
+            "origin_shield": [],
+            "s3_origin_config": [],
+            "vpc_origin_config": []
+          }
+        ],
+        "origin_group": [],
+        "restrictions": [
+          {
+            "geo_restriction": [
+              {
+                "locations": []
+              }
+            ]
+          }
+        ],
+        "tags_all": {},
+        "trusted_key_groups": [],
+        "trusted_signers": [],
+        "viewer_certificate": [
+          {}
+        ]
+      },
+      "resource_references": [],
+      "type": "aws_cloudfront_distribution",
+      "values": {
+        "aliases": null,
+        "comment": null,
+        "custom_error_response": [],
+        "default_cache_behavior": [
+          {
+            "allowed_methods": [
+              "GET",
+              "HEAD"
+            ],
+            "cache_policy_id": null,
+            "cached_methods": [
+              "GET",
+              "HEAD"
+            ],
+            "compress": false,
+            "field_level_encryption_id": null,
+            "forwarded_values": [
+              {
+                "cookies": [
+                  {
+                    "forward": "none"
+                  }
+                ],
+                "query_string": false
+              }
+            ],
+            "function_association": [],
+            "lambda_function_association": [],
+            "min_ttl": 0,
+            "origin_request_policy_id": null,
+            "realtime_log_config_arn": null,
+            "response_headers_policy_id": null,
+            "smooth_streaming": null,
+            "target_origin_id": "primary",
+            "viewer_protocol_policy": "redirect-to-https"
+          }
+        ],
+        "default_root_object": null,
+        "enabled": true,
+        "http_version": "http2",
+        "is_ipv6_enabled": false,
+        "logging_config": [],
+        "ordered_cache_behavior": [],
+        "origin": [
+          {
+            "connection_attempts": 3,
+            "connection_timeout": 10,
+            "custom_header": [],
+            "custom_origin_config": [
+              {
+                "http_port": 80,
+                "https_port": 443,
+                "origin_keepalive_timeout": 5,
+                "origin_protocol_policy": "https-only",
+                "origin_read_timeout": 30,
+                "origin_ssl_protocols": [
+                  "TLSv1.2"
+                ]
+              }
+            ],
+            "domain_name": "origin.example.com",
+            "origin_access_control_id": "",
+            "origin_id": "primary",
+            "origin_path": "",
+            "origin_shield": [],
+            "s3_origin_config": [],
+            "vpc_origin_config": []
+          }
+        ],
+        "origin_group": [],
+        "price_class": "PriceClass_All",
+        "restrictions": [
+          {
+            "geo_restriction": [
+              {
+                "restriction_type": "none"
+              }
+            ]
+          }
+        ],
+        "retain_on_delete": false,
+        "staging": false,
+        "tags": null,
+        "viewer_certificate": [
+          {
+            "acm_certificate_arn": null,
+            "cloudfront_default_certificate": true,
+            "iam_certificate_id": null,
+            "minimum_protocol_version": "TLSv1",
+            "ssl_support_method": null
+          }
+        ],
+        "wait_for_deployment": true,
+        "web_acl_id": null
+      }
+    }
+  ]
+}

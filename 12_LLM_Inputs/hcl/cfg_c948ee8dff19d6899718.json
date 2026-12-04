@@ -1,0 +1,12 @@
+{
+  "files": [
+    {
+      "filename": "file_01.tf",
+      "hcl": "\r\nterraform {\r\n  required_version = \">= 1.9.0\"\r\n  required_providers {\r\n    aws = {\r\n      source  = \"hashicorp/aws\"\r\n      version = \"~> 5.0\"\r\n    }\r\n  }\r\n}\r\n\r\nresource \"aws_api_gateway_rest_api\" \"target\" {\r\n  name = \"${var.name_prefix}-srv-api\"\r\n}\r\n\r\nresource \"aws_api_gateway_resource\" \"target\" {\r\n  rest_api_id = aws_api_gateway_rest_api.target.id\r\n  parent_id   = aws_api_gateway_rest_api.target.root_resource_id\r\n  path_part   = \"items\"\r\n}\r\n\r\nresource \"aws_api_gateway_method\" \"target\" {\r\n  rest_api_id   = aws_api_gateway_rest_api.target.id\r\n  resource_id   = aws_api_gateway_resource.target.id\r\n  http_method   = \"GET\"\r\n  authorization = true ? \"AWS_IAM\" : \"research_alternate\"\r\n}\r\n"
+    },
+    {
+      "filename": "file_02.tf",
+      "hcl": "variable \"name_prefix\" {\r\n  type        = string\r\n  default     = \"iacsecbench\"\r\n  description = \"Prefix applied to generated resource names.\"\r\n\r\n  validation {\r\n    condition     = can(regex(\"^[a-z0-9-]+$\", var.name_prefix))\r\n    error_message = \"name_prefix must contain only lowercase letters, digits and hyphens.\"\r\n  }\r\n}\r\n\r\nvariable \"environment\" {\r\n  type        = string\r\n  default     = \"benchmark\"\r\n  description = \"Deployment environment label.\"\r\n}\r\n"
+    }
+  ]
+}
