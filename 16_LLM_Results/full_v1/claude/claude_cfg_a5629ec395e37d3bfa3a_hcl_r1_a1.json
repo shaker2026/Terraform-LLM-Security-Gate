@@ -1,0 +1,64 @@
+{
+  "job_id": "claude_cfg_a5629ec395e37d3bfa3a_hcl_r1",
+  "attempt": 1,
+  "provider": "claude",
+  "input_id": "cfg_a5629ec395e37d3bfa3a",
+  "representation": "hcl",
+  "repetition": 1,
+  "requested_model": "claude-haiku-5-5",
+  "prompt_sha256": "80f440649a1efdc61571aebaac328560e710f62ca1e19a710ac55624ad3aa7b1",
+  "accounted_usd": 0.0002565,
+  "status": "COMPLETED",
+  "utc": "2026-12-02T17:11:42.894019+00:00",
+  "raw_response": {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011ChdGi2ojZSXf9iPC1qwFb",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "thinking",
+        "thinking": "",
+        "signature": "CAQS3QgKEAgUGAI4AUIIdGhpbmtpbmcSDPSXI2tBGQtSV6FQkhoMVvsG/XJ7hbNhe6sqIjDNepTaX4JtuV3ogFt0DVWDhG3ABmdT9A+WhDFvGFkXsCQtwgIzEFRCDKYYysrROE4q+gfx/JdQiV8zeV7nEf0L2ySZmErTEcr1lfXbM4V2gTlmz1ofnKN5nliGw/eZXtkuJrZEZWanOZkhSGXeC4Jc25/HKGKxwEuDooXY6yOXc0nfxZ8PbPzu7jHUwB9553gYqIsXGkrFZeA6yB52VFWQ6n0HJm6rShxwDDowK0cWwVdBTH/E9+cN6V82gCQsgu1Q18OLE5ZFdFtMFWRgnOFwmpTgO2H8OmgyNiBPtKJhxECSWPkZNRY9dSZzz6+5qlnbfpKxXVDlq9HPJhk+fK8sZtpeoxeqeVs1IXNGKlY2uotS5qPUhfhUDIVZAwGVXX8BXeHkTfai7kqcHSVWs0WtGVp6N0y439J/3x2/J0G873VE5D88BYTaOY2TmQzubGMlpcYoY+k4T0JnOt2xIZufl/p0mK+GENRkq9viXP/FV42NrOZklgfJ8Mem+dYNv6aVdoivTUC9m6E8+d3XDFyV2De9nojFTU2aayjdxFkuQ+n5P4HBTnd3lU/fyRT74bPbaHkaAa2nI65gPnytU+duMO+bBqbuQG7uqK1NVHzJMyKbY8ebEPXZ9a9/VSmQcN26JVR5OBEQBkiuD/60luVpUTicbXqQtOdIP6nO1OaxtfvfA8G8JQ7vIE84vJqyq4i2e7ierj0SG+tYYMlJAQZsAidDkCNGDiDxGu1TjVYSUYvWF5NH24GC1Fz2pYgDZ/eHdVT5u+JRRC4hc1auc8zgGWO3EbwZ+TWB4EotpzkvvsOrK9V7CFJMBIK81IfNgzbHE8WZ8RgtgzwMtqzFQ5QZorlUGNFl432ODm7kXYtmUcNsfwoPAgNW7O0QVrkrpgF48mhgwWtYzM/AxV605f8wAQjpY80UNqTW3T1X7uufKqcs2qNPYkRPRKjcWjBsj6FbcpP3RbefbHkP1/3TE/NRMZgj26842t/yG8totB1D6kI0nJJ9WLINsy/QVpVCujdCd20S+uZggiNbBg6DMKBDh/DGh9DBhpyH3RvDLPpHZSL9IsA7GWMk/1ujB9U8//IrFtUbYNELcIzEgHlOpWfvM4O+rRhzqXFFpSTgI1Exc2SpgoX6jiOiFkXN3HSzXD5K0R+XCN5UMnJ/dJnXPfvJYwAkd2b0n7OY/Kwq4fX0vATLBw2u6Zfiop1qmyIiAbqnxpvIXA56uKLCzDZn87gYZQBR4xrE6usG/mR224GImmarfo1VXxoG2tXKh23Cec+3u9wugOEaDuoxT33dlbHq4YUGOjJknh6RwA9bVjqoIkhc261FBW9CN8CLnMs3u0fW92/ilfMJ1myfMjnbHBkhaAEH/PdqIYWJsQ2aB/4F8143qNd0DUhS5Dlwr1l3JengCI26tpXWL03IaO2zGAE="
+      },
+      {
+        "type": "text",
+        "text": "{\"verdict\":\"FAIL\",\"resource_address\":\"aws_ebs_volume.target\",\"property\":\"encrypted\",\"observed_value\":false,\"explanation\":\"aws_ebs_volume.target sets encrypted = var.research_mr_0. The variable's only supplied value is default = false in file_02.tf, and no tfvars or override was provided, so the volume resolves to encrypted = false, violating the requirement for encrypted = true. The aws_kms_key.target resource does not set encryption on the volume, since no kms_key_id is specified.\"}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 730,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 367,
+      "output_tokens_details": {
+        "thinking_tokens": 189
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  },
+  "latency_seconds": 2.0664331999141723,
+  "input_tokens": 730,
+  "output_tokens": 367,
+  "returned_model": "claude-haiku-5-5",
+  "estimated_usd": 0.0002565,
+  "response_text": "{\"verdict\":\"FAIL\",\"resource_address\":\"aws_ebs_volume.target\",\"property\":\"encrypted\",\"observed_value\":false,\"explanation\":\"aws_ebs_volume.target sets encrypted = var.research_mr_0. The variable's only supplied value is default = false in file_02.tf, and no tfvars or override was provided, so the volume resolves to encrypted = false, violating the requirement for encrypted = true. The aws_kms_key.target resource does not set encryption on the volume, since no kms_key_id is specified.\"}",
+  "verdict": {
+    "verdict": "FAIL",
+    "resource_address": "aws_ebs_volume.target",
+    "property": "encrypted",
+    "observed_value": false,
+    "explanation": "aws_ebs_volume.target sets encrypted = var.research_mr_0. The variable's only supplied value is default = false in file_02.tf, and no tfvars or override was provided, so the volume resolves to encrypted = false, violating the requirement for encrypted = true. The aws_kms_key.target resource does not set encryption on the volume, since no kms_key_id is specified."
+  }
+}

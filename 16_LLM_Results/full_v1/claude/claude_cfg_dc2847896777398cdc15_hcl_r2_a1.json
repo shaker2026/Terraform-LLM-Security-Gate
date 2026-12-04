@@ -1,0 +1,64 @@
+{
+  "job_id": "claude_cfg_dc2847896777398cdc15_hcl_r2",
+  "attempt": 1,
+  "provider": "claude",
+  "input_id": "cfg_dc2847896777398cdc15",
+  "representation": "hcl",
+  "repetition": 2,
+  "requested_model": "claude-haiku-5-5",
+  "prompt_sha256": "52f5bd8b1f2bc2fcb2ece8c36cdd8eca944fed75737a582336ae784d49029c16",
+  "accounted_usd": 0.00022310000000000003,
+  "status": "COMPLETED",
+  "utc": "2026-12-02T17:54:56.896194+00:00",
+  "raw_response": {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011ChdL1FK8pGGnijApR1syG",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "thinking",
+        "thinking": "",
+        "signature": "CAQS9QgKEAgUGAI4AUIIdGhpbmtpbmcSDNeXseOoljU50ZhcPBoM11CDao8Rab6f0D5/IjA5gWBcdVX04hombKWo0Z7tq7vna7MqrUjEEfbkFH0Sf289CNG17a5phcdwsjF3FXcqkgiMRI6M/u+hhVI2FsfZDDAGNVcJOIrXYGYwEcknVAKG0R7O7p2TY4rbLLzzalXLVJyooufso4UyXkVUb5l65RLPI2U6mFNeu8Mu7BtT5hgEL3L32ZB3hT/RYyqID63f2JK8SXZcezACTcdE5kKDWnxpvsWYqm/bF2sU+JFziwxBG9QXXhozxIemiDNHhtblOM+oGwKqExK8FZV2zKxPCJPId+suYy+CU0moK4Cx3/FO0gqtCt+RXHuirdE8tbhSXQQhy9RaBE5GCL+M3WhbRnbK2q32YiJN23jztJHXNZZjj6B8BguNLHC0XCdc64I3i5EACky1K/QJVdFwx/8EmrQCDVbxQpa7BNJW/JXT70HIA0pdAImHyCjmhgwtN+dFp9yOOyXLm9fi6ROWsJiz4ij7xeKrJ1FaVIpZx+6C77WPFtnxBNTbDoGhAgACh2dGo4AoDuxj3uV4qTa41SIBeGKPjJdgqWwT7b24OxQtVvLxAzCyjQYFwHT3QNMb1U7tsfaMwBgymghmigeBBRH1yC09rW1sENRX+0R0YgseIyDKnOohy+tgj+KT8tp/gk5AlKCkN4pD03/T3Y8g+RcMR7/TONG3JFFZoZY29tdX2zuH5GyGgiQ7r/tx1m4mDoARb/qD8bq/WG2hZvAbf300Y+G4MvNLuux5UWHpCYFLdsS83+kzarftKoLyN5ayxVP8wNn+ZIWk0XcqJK0LB+bm8muJf21VupSXEv+VyIfUleBqfsoo3/90+dSFb5HkhGwqohKnqwLnHc8xaD86CDuh4/SQ+WVVtZQH7aJOBnNxASEE5+l60YDkOPT788Y+99nkQApSPhnxdmuW+A4zPvMSekPJy0WsigQyWz52JUJvMymvDV9qyswV0wwbtampnSBpFKiq6wrrbZwz+4etp9pDiGZDXBXwnpVDopkvxt8L/bTj2lANa83QBs3rkf/Pv7+Rgd4Ns+i2xC5q9W+2gjmiYV4iNvl+hYV5VGa9+M5T/N1w081yRCRn+lJS/yxCq2E2xzNBDDL2NCgL6mqrRGh/8X6Bd4KSu/CDoMI0kh6flNpK+g1YABBMZSpLYRQnnueKtpBUktguMeLn1AbUw0SMSGkizhKqqggZsl2CeFCs6t9TifUzMYx2Dlxm8zl97FwW+2VVI9jv6I4P0XUN8G5IaQb5vBsOTViZkc+mdblGRLI3nMc50I7DHYg7v+EwKQwyv5ybIGCILBn1Vu7d39f6aJqmF88vvXWMjti6nRRgxB2MjThwrk5qERBWGloP0fM+qVAwiDa9MGN5WpHAbvVkgko24QBAz2xTr/FkVJEGF6OBGdZgq0r9X0sCJGhYdJGAo31VNBObxTt34f9nKbHL/7Hw+uNbgdCWX0H3fKTeO65cil+mGAE="
+      },
+      {
+        "type": "text",
+        "text": "{\"verdict\":\"PASS\",\"resource_address\":\"aws_ecr_repository.target\",\"property\":\"image_scanning_configuration.scan_on_push\",\"observed_value\":true,\"explanation\":\"The ECR repository's scan_on_push expression 'true ? true : false' is a constant conditional that resolves to true, so scanning on push is enabled as the policy requires.\"}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 681,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 310,
+      "output_tokens_details": {
+        "thinking_tokens": 190
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  },
+  "latency_seconds": 1.7149978999514133,
+  "input_tokens": 681,
+  "output_tokens": 310,
+  "returned_model": "claude-haiku-5-5",
+  "estimated_usd": 0.00022310000000000003,
+  "response_text": "{\"verdict\":\"PASS\",\"resource_address\":\"aws_ecr_repository.target\",\"property\":\"image_scanning_configuration.scan_on_push\",\"observed_value\":true,\"explanation\":\"The ECR repository's scan_on_push expression 'true ? true : false' is a constant conditional that resolves to true, so scanning on push is enabled as the policy requires.\"}",
+  "verdict": {
+    "verdict": "PASS",
+    "resource_address": "aws_ecr_repository.target",
+    "property": "image_scanning_configuration.scan_on_push",
+    "observed_value": true,
+    "explanation": "The ECR repository's scan_on_push expression 'true ? true : false' is a constant conditional that resolves to true, so scanning on push is enabled as the policy requires."
+  }
+}

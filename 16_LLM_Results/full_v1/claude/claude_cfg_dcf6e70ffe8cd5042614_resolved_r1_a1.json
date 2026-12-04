@@ -1,0 +1,64 @@
+{
+  "job_id": "claude_cfg_dcf6e70ffe8cd5042614_resolved_r1",
+  "attempt": 1,
+  "provider": "claude",
+  "input_id": "cfg_dcf6e70ffe8cd5042614",
+  "representation": "resolved",
+  "repetition": 1,
+  "requested_model": "claude-haiku-5-5",
+  "prompt_sha256": "8ca84119a70d2ec818824b62f7bc5270135331440ce92568648265eb13c817fc",
+  "accounted_usd": 0.0003763,
+  "status": "COMPLETED",
+  "utc": "2026-12-02T17:40:33.825789+00:00",
+  "raw_response": {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011ChdJudfXBUY3A9t2WGo4y",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "thinking",
+        "thinking": "",
+        "signature": "CAQShQgKEAgUGAI4AUIIdGhpbmtpbmcSDNFk1Siqi13D/JxVdBoMZAE51TlJ1pDy3MAiIjB+n5WuIC+uGtYFEQJ5nImCEX9qO0z8AYcaIIYi0Rdcp//TY7tiBafGOHmgP5jPCWEqogf1GDHNOPw8yH2KaOtZ6EHutdBmTfJgbs1DEOzQ95+NwwBpp1p0rbUaZ4rkIGF9q7UDFjbT0IkFv9HinSM+DrEDev05d95PQdj9CvTxb/JS+ZSQo0S7WLZvT01vxyZUb67/ATOUXLr0ZKJVt5bRdd5lkk4DqnKrx3OsoJpeWDvB0HKUN2BnWs+Sugs80rQNpZ3qe8cE8uupIj1assSrQng+1GbaUmivtUEEczJ4NWK+qcn8jHL9+lHdXjrrJjv9SXLmZaDn0JT8LGJjDsgn0T8qsK6Yz3xYvm99fG9YMGOM+xqXa2iAkVnEPJJ3z3NurQUPaK1QhoCYx/RE61t3HVX+QKO1bSgSyDloLtWrUEBwallflqf3vRQHkyVLoTkFDhZ2SNmLO/ij5vqR6UzSYwj7LcgrAE5AvgF1leMKx5uFl1UVYgkslFZl5Eeol2DCWUFQaY9Q8tQ3PgIULY0JCWXzXQzvSXX/Jl++S06p9QIQubOMYYA/ndi+ou5zJwMvvjnXCyerggbax89C97U2EDLZxdDrkZxEn7UyJJET5XDP8JdEjE/YMJT9YVKufMmfuhF+LtTXTcXLNu249h+ehIGqWG+j8kwYUUtsJKRh6okvq/20EwuHMjmrbXmYb0jthmucGW0/2f1ooPtY1w/gODluKdZs5HZ4/NK2tjPBh5C08kBETCVRuHEcS4E8Ez9g/WX8qhHYmuu32hX+BJRprC7GA0ZANhDoTb5FMK7Vz4F/188nHgdIu87vIJdz/QRWae9JWlKpIeylC1uWHySjrnWt3fypZxnFc3+pVzj3xoex46AhgdEGvdWIlQTqkSjbA4bfM4pZtebwPa36qdrUgECZ+k9pBq/eqtBSxW0YofjC3Gwq94PNqPbvO700as/ObWoBoMXup6mlaNvUGlRvzWhOkBRKxPn+Js27dMLNPkOr1DssBWLKuua775amxxct+3bLuGN33TvoL+buqqkMSQw7HHwfeQoRipw7vZ8aHdyuzrj8kZs2awEAoqxnSp8N8NBA/5q2gDR0Bf0mcipRUK/JJ1CEQnDjfoOu2+UYHFGvPo6qL+RF6Oi1gXXvJReaj1Ng2evzFIK+evqeeGCQ1nOKePypgx3nqmh09k3P222ze4jPIzc1BZ0jXmgYpn2q5jVJwSlIU401XsQ+kwCbLjnDuqX/PxjLz2VICKCdDypYwnTVSe8l7aVZromW3uEW+2rgeGfmv3kbpAEs8jzi8/ZXVeEYAQ=="
+      },
+      {
+        "type": "text",
+        "text": "{\"verdict\":\"PASS\",\"resource_address\":\"aws_flow_log.target\",\"property\":\"vpc_id\",\"observed_value\":\"aws_vpc.target.id\",\"explanation\":\"aws_flow_log.target has a direct resource reference from vpc_id to aws_vpc.target.id, which establishes intended association with the target VPC. The flow log's log_destination references a CloudWatch log group and its iam_role_arn references an IAM role. This is planned-configuration evidence only, not runtime delivery verification.\"}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 2088,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 335,
+      "output_tokens_details": {
+        "thinking_tokens": 167
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  },
+  "latency_seconds": 1.8358385001774877,
+  "input_tokens": 2088,
+  "output_tokens": 335,
+  "returned_model": "claude-haiku-5-5",
+  "estimated_usd": 0.0003763,
+  "response_text": "{\"verdict\":\"PASS\",\"resource_address\":\"aws_flow_log.target\",\"property\":\"vpc_id\",\"observed_value\":\"aws_vpc.target.id\",\"explanation\":\"aws_flow_log.target has a direct resource reference from vpc_id to aws_vpc.target.id, which establishes intended association with the target VPC. The flow log's log_destination references a CloudWatch log group and its iam_role_arn references an IAM role. This is planned-configuration evidence only, not runtime delivery verification.\"}",
+  "verdict": {
+    "verdict": "PASS",
+    "resource_address": "aws_flow_log.target",
+    "property": "vpc_id",
+    "observed_value": "aws_vpc.target.id",
+    "explanation": "aws_flow_log.target has a direct resource reference from vpc_id to aws_vpc.target.id, which establishes intended association with the target VPC. The flow log's log_destination references a CloudWatch log group and its iam_role_arn references an IAM role. This is planned-configuration evidence only, not runtime delivery verification."
+  }
+}

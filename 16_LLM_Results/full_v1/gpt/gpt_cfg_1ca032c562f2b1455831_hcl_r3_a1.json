@@ -1,0 +1,141 @@
+{
+  "job_id": "gpt_cfg_1ca032c562f2b1455831_hcl_r3",
+  "attempt": 1,
+  "provider": "gpt",
+  "input_id": "cfg_1ca032c562f2b1455831",
+  "representation": "hcl",
+  "repetition": 3,
+  "requested_model": "gpt-5.4-mini-2026-03-17",
+  "prompt_sha256": "fb21c1b8a0286b22269d78495dc9c0d4770de257f3304a6c36a530a0f334a6dc",
+  "accounted_usd": 0.001203,
+  "status": "COMPLETED",
+  "utc": "2026-12-02T16:51:32.313756+00:00",
+  "raw_response": {
+    "access_programs": null,
+    "background": false,
+    "billing": {
+      "payer": "developer"
+    },
+    "completed_at": 1796230293,
+    "created_at": 1796230292,
+    "error": null,
+    "frequency_penalty": 0.0,
+    "id": "resp_09b1a3404820ebdc016b104c946a9487d180dfc1ddd9b85624",
+    "image": {
+      "context_compression": "disabled"
+    },
+    "incomplete_details": null,
+    "input_transformations": [],
+    "instructions": null,
+    "max_output_tokens": 1024,
+    "max_tool_calls": null,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "moderation": null,
+    "object": "response",
+    "output": [
+      {
+        "content": [],
+        "encrypted_content": "gAAAAABrEEyVXAJE8EMCu_FGg1MWHrp4_ec6qnIC8jnkv765RD5tvDYw3V5nRQXeRmKSXvGH9TLnifZKirNbGUCpxRtatwavd961YNAJYzqw1yq49kWdxG3AXiOGsEezTDbZV9zjlUJvpdED48rhfVKJVc0-1bvR4LudD7ZY3Po9JjTsZdTN716IQBNKIW3RDw8n_0KuxDFcrQgbBuPeEVkugARS83tM9KWC2ikulkq1FUQmsjVXN2LSCs4hhmmK2ey4Og4B8PkN_pWcwV_HD7vplEKVN9v6_88jRIwshah2suedv9SwgrElEh_cNqEhdGZ777icApiL97Q7NNUCY4juh62k3Om9pQ7Z-E3AxcVuvImJY3Z6OwO0xydtTRzgz-_OQnp0GtheFJ7l3urEXBVs9t7IMk9P0F2LkPcz7c4tJdpnjT3V0YT8HOzUx30-dCzwv3-lyAjgi8G3d77_fkOrRkWHah72G_j4lWEcpWv17SMwYCfzoUqI_OiuckBqBjRnFjYDFn-zpC7ADlZumXPAanT2Mi4Yp0gRESkqvu6EhpNQe8Ny9XsDl91PPSeegWpQC_-Fdc0woWDTO7MqrYqdlY2huDIgyQ3Vq22rYnBWBCosFEtssbQH0tkds_u9VFxgtfy9gE4T-FrxXJfOcrF_WNT8ZQLfpyylX06rH95Vccjyz4FocVnrj_MejNYlnCWvQvPhgYiQlZdDDLAJAjH2rd7nS4mlHvqg8e50oKM3Ii3leBDgLlEkBItq16ooRr2DWalHlllNrLu_TUkK_X58dx9SgO7jfSJZSFIYgouu97RO1Ty3MFSFjr3L7X-D3q1QDCs2c-iniQ1C6AT5D7hp-D0u3xWh3BjbKtcfOEsV_D9AzGtjp5DmdT6E5TtZPv-Vfxzt9vAjEYL8eP5BbYNvJe1g_WArDqZtmFqVQ-M2bx77akl5IEUgC1CDSp0tRCp-LWv3AXsucxUd75C_397rKKJHmQJDn93zp-IGheaJWbw1TXaD_9wYqkAQ9EMyQy47VTiPoiKlnnBVHNf2I2U9mQ96rvR6x5kvNPE0wG2H1AT4AqM3u1l7e7BOuH-83jRrNc5GkJazmv52Hnb-2mq_2kvaKyh47WmLxu32VPgU-y8cATO7yWQ4mQievXr_tbZj9E0YJU2jGS2ep7VC0jum2_oKXXamnWUzoa8lGzdNiQpe7QdZFNGCr4KGq9WQMN-5xlHbMcrQvGO-T2Ahy_wMK-a-fL4BdCIz0qUc9mB0WMpvQv0BDh-TVsu2LiSW9YEBF5fy-9WDqr1m1CzFlVdZIryijLOcBgSXnSuYDRoipXleps48Ihh0ls3Lh9Cqc-k06odFz0_fOob5OuhNSYHye1daAQGrsvNqbQeTwUc9tMvhBsWfgnnujlQP_3Kkr7IVRvdr9BT4UaPhy_v47j2kkY_5t8YzeZnBUOsK3dpIW3FW6cGVflfr4pWLHC5fl36wuXrFPC2_HUvH0Zc_LV5edG4dtNMIrvV1ZQ_5LDojjf2GkiAfdkKYDpgsKHBDsCES282bfG4FQCa1YdVycgXe_Ka4jBWBAvoODMEjv2g45vxqb0UbN0VJ-VXI0RZ8AJ5Vw3_B1-Afg0q1rQJstSkBBtz4hGSwMuFc8oOMgrCaj-BUWBpMPbZfo5un1FIDGb6fFAzEmBO3m_YHUQTWPkQZCz7KiH0RGbgWdgaTw5jM6rpDqlZSp7kLQX2gOOmW_NzJsQOZyEDfQTPuUWmzMYfIoSrRh0qNEB6-GrdZBx-h2tV2eekvmKpYSIXXshX4a2Eda9OkPBd-3nh_volUZ5EG4NuQQ8DyG2IjoTngVrmiojXMFc79V1TzakgealDuzKLdJ0xlzQCNWj3D6O3QFbW6qkbh7IE1YwImF6Ar1JII7nFQjHdNaY5B38nflGfKEgaEpUI02uTkJt4CiqQpcmhxuA3ifX2bQBYOftFo-pj-mi282h6cFyM8AdkniuQ5sRh30etgg0ZznPuOpX_SdieGQMjdnihShsnH08jBWXP2IHc9q6MTBAXesE1e_C93sZSurTHZItZfIxX_SVb9Px_XWL4CgpNY2cCtDXbl1opjKQIGIGzcAcV0S8BvsWm-D4GwWoJ3vmlyhPWdghne4jFvlxWt0Gg_Vpa62lFGSRsO48QKc8_V5oxK7KBqGAhSDAkf5PQ3xxQQYrvq_ydPtvTN68ynAiExFsjT-a9HzskP3neaEi1RekzQAqI8zUZY_traybNbnJlUPICuBmX--5fh6gp9yp5ucjscGsOhf2FR_j9lp0XxuaOanXV0MAUJK1tqxMqN5LAnAxCIYv7RrExEiplhhID0hl8r0XHNZ_YnSCCnRVAk3ajOkZ_GD28iQ0kMEC4ATS2j__BAGDgdLvZURwaye-vvOcz3xWWKGcapRFe5MGSriBBwtOqRRd507zdbxnj_l_vpw6jY_eDRIpNZtCHcE50vBQs10rBmg8y8sTdMaZfk5JF4ybc_e3EpreYrv1rSejbDz4A0-cr67dqVCy74kAYJW93FikSyMsBhP_ZwIREjPlw3-Ya5GjDUmVJgJbvf8WMlsBou_0oA-S-_lTfPaomfTufyZRpCsNJoQOW98dwbqLZlz-FcnwNAgXYTNpp3lLV8eTUMTwd2QFrG3BcMYgC0fXbMmq9NoxdblBkt6DYz0WubQgyTmVie_qLwfAly75bLGvVOeDeg7PAHdsKxYKjCdu8emtlZloqsAk4fIiMr9ZGEkhLJi__EQ5VnEYHaue-kvf7OfI7rvtkcJK-qK4sHlMKyN6OUIPcj6AfEsSrtdPylMKVUkwSaFcsytx_DhIbc-yzSIzFLKOSCn6-p0H6DKuefrx9HqCXUYZLyHBbQtAfLHdKV63nLXPKuk2B_VZ2UDduObPtWdhEq6vgRKclN7ZbQ754EptjeWudEXK--s9rYYEqb8aOsRupH6vWbSzbxzqa7byl0qywRQTNQRu-lwA2u5vLa6zD5H7N82JX-HNtRkjGQm3E5WNUAjbs0Nj8Cxhlu83sGQ4HgSwxbBFKqnmUkUdivVg_Hj3kBz1gOlAeZgSHcyMbXGYt9PNX02Jwrp3BTzcI8te_kcolor8Z4WUsAEm6pm2ZmzIin94Ds5Mk2JynTeJfXcEzWE1XhWzenkNLZDirzrfRaYJ2htaLQFA1vvhR4AN0ymqrdGTKfRO52D9Gmb9M8hEatzLypEOeN83Pq_5dBEw-IHq6j9ou_2iFlt18HSzwVu1MNQHuwfLJ64ybrdT_ps6g15fZ-inC91ID4f3Q3AWI9I62i7ueLLgCfz_3IBYW3wTxER7z3U53CGEEBdr_vaitLkiJeJotpTtZ-6s25BkIFDC-zUXRsUCjpJRN86hkAf1K7xlfRj7hnCanIqHWTwJHGD_vEFPU-NUFiZW34c7vrOno2A6Mj__hdu88O_5B9Y5ocsi0kEyCkLEpLilD2CFNXab2Cs2Gchs7sW8Ppwbvz_Ne15tEL6SY6PFL_eB8VO47z2i_s6HWI1yqwbXiQWm9LosLoaCp6TUXCG2YWchshsZDBE27j2yVMJSiLV_q3wnRPsBdh1RhdERJZnsSBVM5wSeUoJ6_dZgWV--N2g1LCBKKTnKrQwPtriMr4-IU2iKLLlSy8siwyMGvQ0yH241WXRrsXGnQY",
+        "id": "rs_09b1a3404820ebdc016b104c95213087d19607431c5ef66695",
+        "summary": [],
+        "type": "reasoning"
+      },
+      {
+        "content": [
+          {
+            "annotations": [],
+            "logprobs": [],
+            "text": "{\"verdict\":\"PASS\",\"resource_address\":\"aws_s3_bucket_public_access_block.target\",\"property\":\"block_public_acls, block_public_policy, ignore_public_acls, restrict_public_buckets\",\"observed_value\":{\"block_public_acls\":true,\"block_public_policy\":true,\"ignore_public_acls\":true,\"restrict_public_buckets\":true},\"explanation\":\"All four S3 public access block flags are explicitly set to true.\"}",
+            "type": "output_text"
+          }
+        ],
+        "id": "msg_09b1a3404820ebdc016b104c952de087d19d0d738807a00716",
+        "phase": "final_answer",
+        "role": "assistant",
+        "status": "completed",
+        "type": "message"
+      }
+    ],
+    "parallel_tool_calls": true,
+    "presence_penalty": 0.0,
+    "previous_response_id": null,
+    "prompt_cache_key": null,
+    "prompt_cache_retention": "24h",
+    "reasoning": {
+      "context": "current_turn",
+      "effort": "low",
+      "mode": "standard",
+      "summary": null
+    },
+    "safety_identifier": null,
+    "service_tier": "default",
+    "status": "completed",
+    "store": false,
+    "temperature": 1.0,
+    "text": {
+      "format": {
+        "type": "json_object"
+      },
+      "verbosity": "medium"
+    },
+    "tool_choice": "auto",
+    "tool_usage": {
+      "image_gen": {
+        "input_tokens": 0,
+        "input_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 0
+        },
+        "output_tokens": 0,
+        "output_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 0
+        },
+        "total_tokens": 0
+      },
+      "web_search": {
+        "num_requests": 0
+      }
+    },
+    "tools": [],
+    "top_logprobs": 0,
+    "top_p": 0.98,
+    "truncation": "disabled",
+    "usage": {
+      "input_tokens": 470,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        },
+        "cached_tokens": 0
+      },
+      "output_tokens": 189,
+      "output_tokens_details": {
+        "reasoning_tokens": 92
+      },
+      "total_tokens": 659
+    },
+    "user": null,
+    "metadata": {}
+  },
+  "latency_seconds": 1.4356384999118745,
+  "input_tokens": 470,
+  "output_tokens": 189,
+  "returned_model": "gpt-5.4-mini-2026-03-17",
+  "estimated_usd": 0.001203,
+  "response_text": "{\"verdict\":\"PASS\",\"resource_address\":\"aws_s3_bucket_public_access_block.target\",\"property\":\"block_public_acls, block_public_policy, ignore_public_acls, restrict_public_buckets\",\"observed_value\":{\"block_public_acls\":true,\"block_public_policy\":true,\"ignore_public_acls\":true,\"restrict_public_buckets\":true},\"explanation\":\"All four S3 public access block flags are explicitly set to true.\"}",
+  "verdict": {
+    "verdict": "PASS",
+    "resource_address": "aws_s3_bucket_public_access_block.target",
+    "property": "block_public_acls, block_public_policy, ignore_public_acls, restrict_public_buckets",
+    "observed_value": {
+      "block_public_acls": true,
+      "block_public_policy": true,
+      "ignore_public_acls": true,
+      "restrict_public_buckets": true
+    },
+    "explanation": "All four S3 public access block flags are explicitly set to true."
+  }
+}

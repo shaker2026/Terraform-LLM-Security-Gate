@@ -1,0 +1,64 @@
+{
+  "job_id": "claude_cfg_363b40103e22a077f26b_hcl_r3",
+  "attempt": 1,
+  "provider": "claude",
+  "input_id": "cfg_363b40103e22a077f26b",
+  "representation": "hcl",
+  "repetition": 3,
+  "requested_model": "claude-haiku-5-5",
+  "prompt_sha256": "7ecec1b1d5e137d3a7c64e699619987021d560bbc268e55675cf3ae551795f4a",
+  "accounted_usd": 0.0003272,
+  "status": "COMPLETED",
+  "utc": "2026-12-02T17:50:57.477312+00:00",
+  "raw_response": {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011ChdKhbiDkGsXWEHHZziF7",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "thinking",
+        "thinking": "",
+        "signature": "CAQSzwkKEAgUGAI4AUIIdGhpbmtpbmcSDORjw3OV94s3UkaBZRoMBHAW9L0Ottdr1byLIjD3yimKvxvQydhB+WDAcT/iNrI4GWVHcEx8Pmb+8L06Hy4mQYnTxPGTTAcxofH5EvQq7AhLxKw2uUlqCb5hZTa395aj9u68k7omPJS32h8uD56U25yQ3zIr588mibCPSehcqGDg1qfX9Zx9EO0/bAaAen+6wcmzLPnkW/CJCke1Exvh+rP2YN4670SHBfbkvACGhtQQcTxqQMIBaVvZlO6AIMh3ZkyhKQ1D/gy2bksBsUouGFGklQWw7UBdkuvmqEffs58Lu+b4DToGF9G4L6dtJssHWesAIn0YfO52pJpXkoYZXtp8jPsZjNLj2TarYIRO05kmTQYcbULtv1oN47yDdeZtLn+B/lXVhBb+zUrTMxdra+lt7CUvtG7nodVSUydIe3TTvomXKrqENkWHKshk55KVwH0sryuJyMbHkbhckfj9txGOEJrjh3lVnY+Ao6TaTULkRiP/CKUB5itYMDjr5v5/NrDasTnMnMM6pL072TQLesdJe5LqBQ3vjj4Au3V1ufQZPRwgYPxpaNDQPLjAqn2e9qy82U2sUBLyj1Ay28TREkjAxt7q28A8I7vZRlV5gE1E3rGYnINdzHXQ2IxmG71/X7fkRbFiOcYytTa01lBnWpk7XdlOpY53e+UaT5cseoSwV17gQxr06h5vBKUg6GHA1GQWD4yOs0Ost57ls5+Nfyyu3yPSFBrmb6W3YpYj6IzeWVz3DKFrlvGICvQf65mPxffr7YpI4dp3ZotRwq7GPGWUMJ3/KAFWfa2tx3yMb0JlJ1fVk2WdtgtEK57qzIJSvyEe+EdX9nMfOqRDQzRp2EN+EWCl4wMxQrlvt5WnNbATRTR6DvDDjfrufFL2BAOPEmLLXwuETOibznsl+nazIaMrDf8Mff4yqqMPEj3ossdJzp0fYAcgIS+UNYM2clbd2MfKiG9kUKhs48fsTKbxKFVfKzbGBOwCvF4LmeTKdAuJ8tDcbm5rJY2/zLqix8Ts34oZrpzqFMoNg/J8KR2FVHOcIuzsb5zgcw45E6XHm/fQbYq1GoWQGNHkXns5ygDhkn6YZyog+JXRz0qzVRwOQ3dX0415ekbptuzI22lQUuXIMyfRZ75R0oM1dmRXBBIC+X0zJ6aD+YvkibSqI8kmO/1/JfCJPgHpdkGG1O7lyRm2J02WazaKFnyc8ue6AlT2Iddh9zfP9hQhaVs/WYacrTq7Y6UTfiVCp6SneaWjS1DrYC5zi1trBiwCPNKwRNzGP40uQEd/GBfG4VY2eMOjyrbwEpgclzEehix0Qmm7VHswGO6hEJ6e0FzC1vUa7tjJWY0LAOPqiTjCM0fgyWCD5kdk1qO+eZrtagkN5ol4g5NApawdbbr6oXHWQLrqvCB3juWasLeAwlSpIssHI7ulczqXErS6FcHb6SrK2NjM5RRWsN5VqIpZkyJN43VAWyi8bmd4BOwsff9oy3nv+gdxTBhnP4z4sqV1PohW5ElpVGyDcmCaM6AZcaZYB/6yH+8NEgxpIaQWiM4ptyl2ECN7JIiwdjcGEgsSsf2A+YjvKfa15U2tFPhuoqk6S7LVDhnadtB1jbcImwxCpHqGGAE="
+      },
+      {
+        "type": "text",
+        "text": "{\"verdict\":\"PASS\",\"resource_address\":\"aws_cloudtrail.target\",\"property\":\"kms_key_id\",\"observed_value\":\"aws_kms_key.trail.arn\",\"explanation\":\"CloudTrail kms_key_id is set by direct reference to aws_kms_key.trail.arn. That key omits key_usage, so it takes the provider default of ENCRYPT_DECRYPT, which satisfies the planned-key evidence requirement. This is configuration evidence only, not runtime verification.\"}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 922,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 470,
+      "output_tokens_details": {
+        "thinking_tokens": 302
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  },
+  "latency_seconds": 2.2912350001279265,
+  "input_tokens": 922,
+  "output_tokens": 470,
+  "returned_model": "claude-haiku-5-5",
+  "estimated_usd": 0.0003272,
+  "response_text": "{\"verdict\":\"PASS\",\"resource_address\":\"aws_cloudtrail.target\",\"property\":\"kms_key_id\",\"observed_value\":\"aws_kms_key.trail.arn\",\"explanation\":\"CloudTrail kms_key_id is set by direct reference to aws_kms_key.trail.arn. That key omits key_usage, so it takes the provider default of ENCRYPT_DECRYPT, which satisfies the planned-key evidence requirement. This is configuration evidence only, not runtime verification.\"}",
+  "verdict": {
+    "verdict": "PASS",
+    "resource_address": "aws_cloudtrail.target",
+    "property": "kms_key_id",
+    "observed_value": "aws_kms_key.trail.arn",
+    "explanation": "CloudTrail kms_key_id is set by direct reference to aws_kms_key.trail.arn. That key omits key_usage, so it takes the provider default of ENCRYPT_DECRYPT, which satisfies the planned-key evidence requirement. This is configuration evidence only, not runtime verification."
+  }
+}

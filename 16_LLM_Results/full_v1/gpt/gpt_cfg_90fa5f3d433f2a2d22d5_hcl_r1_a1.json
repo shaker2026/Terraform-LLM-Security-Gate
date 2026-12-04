@@ -1,0 +1,136 @@
+{
+  "job_id": "gpt_cfg_90fa5f3d433f2a2d22d5_hcl_r1",
+  "attempt": 1,
+  "provider": "gpt",
+  "input_id": "cfg_90fa5f3d433f2a2d22d5",
+  "representation": "hcl",
+  "repetition": 1,
+  "requested_model": "gpt-5.4-mini-2026-03-17",
+  "prompt_sha256": "47e35456f9c49344b78ade946a2019c271facc75e809d1efa3e42b25e1c14b9a",
+  "accounted_usd": 0.000987,
+  "status": "COMPLETED",
+  "utc": "2026-12-02T16:41:44.854382+00:00",
+  "raw_response": {
+    "access_programs": null,
+    "background": false,
+    "billing": {
+      "payer": "developer"
+    },
+    "completed_at": 1796229706,
+    "created_at": 1796229705,
+    "error": null,
+    "frequency_penalty": 0.0,
+    "id": "resp_02954a6bd4e8636e016b104a48eef887d19abd0f2156462426",
+    "image": {
+      "context_compression": "disabled"
+    },
+    "incomplete_details": null,
+    "input_transformations": [],
+    "instructions": null,
+    "max_output_tokens": 1024,
+    "max_tool_calls": null,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "moderation": null,
+    "object": "response",
+    "output": [
+      {
+        "content": [],
+        "encrypted_content": "gAAAAABrEEpKTlhJyDsuqIpacqAkzTFYq9d95071X-U5WOTtzUG9nf0qSLgua4wV-vm2Vr-glN2ysvQ5zwRVhUivF_1cmLmIq6UZWDRU_zzUIr4-0no7Hi3sZRJCpNP-zvWRqVE1dFcTkRQaKs9CaUkVSb1qUQymMlbcoc0p1HMwk5gma66uROLO7gbHX4tObrq0kKzxHm--C0MU-2jaAsbHrctTGgss9y6IU6Fd9KaHCvIi8cK4BoA98SxKg7aQN6h07zED5f8wHjmE4xiNojc8v5viuvfriPSH0keqdijiMMFEaGm55BhOwuGplTb8UoZf3S3Tdjc9gpUS5-58GwUJgw4I53iVFuoDzt1JRX1zkbNhmY4ah7mJb3KvAeRrg8fYVcq9jmFuRE2C9WXP8L4AWW95nWVzLNf5RMBlFXB8EzRlA9eivIS0SpxaWiA_4xWjPxA7L19PNIs9XFXA9lzUrwsesa0JD2oj2nWigEOuRkIS3EyubNQ7oKL1gsEQAuhiPOXOvrCYa2hAfJAmHikfyZVA3MQDiLSIzlw_uTl1Q6TTN1OiDu3QS2JQ-WO9vKv9lyGOIKcxFYicgMw6mi-EvJ2JFdP939q7lP2BjAwFkLmfXn8Z9azGczsx3wMegKcGO48JBlkaYniXchU9HeI84PrMuVnCxoBjmEYcBDBvHlojhfiHQenPMsEKVWY91zbnbExXqr9RRpcixQ3Blw-PQDs06iCrzX59cPDyI43VFiyJIHiv-IAGmoztEI6i5u4fOdR3E406I_QvTHNj_2SP-PZKOJXteCBmFMZlsT6M3JjERn-7-tAfTYkeNLEjb901tTtGpDNhsI721T6744QQezU1d2WkaAnOhmWKsMaGWx1UNE0lPa-zc7fv_ebF2JLk1wjr5JQMJR7nVHp9s6-mDMtjiMLnkyzeo6RBDicbCzZ3MHU06DsLmGFMvjA-0IQ9UB3elWxl4JGup5vAFpFQs3oT1LiYCUEnQdfLuTdJRUGACiFaIMTBpNDIXn_gnum7IgsowsK7a_lmLYxxE6Xu0HUyMf0_0pHxb4s1qebWCjrGc-ek1yQQJYYMmS-vEDEOj6bqsiKuML7t6ykodv4itaez9OzTN0-s4YBTgu2VACkBWtcm2-hBMtIRGP8oSxRF4BlMujbaQX3vtf7nfGU9vTelWlgARgwvyJWu5-Nxxbd2ed1FhlKwfOpybdq13vYXqBlFDs5KUMrMLoqAt377yuIOYqasg1KKjeR1jTIKuQ3Zkb11O4jeTBBMUSJdqE0RCMm2zOvd2wYPa61R2ik_HyAGh9l4LnF-rwLngC8Wnx1AZ1owRab-oa5lBGEC1CkVz9e1nWOg2OYQiqNvcY14jU-alDokBkdCqTFeTlzc-4E3RU6z6bec7n5djm3HBR2MjVDZbyQPLCZwI7YUUDdWyLuDwiVWvP9hPLmUOp92F6Kw84Af7z53mZqOPOu2XibtxlAAQW6hSuYSgotVgZWnR2Z18SKKyAHvrwKQh5FRuwv0MRqv5g2fL3FJmiwh5Y6BiMjhR-V9H23H32fNhIs6dCtPt0OUNKs8y_7WxONwH77Cf1QeFxI5DBwmVkYqZ11sBOov05gxRecMtBSOeOQ58TSdu45xuXFViEFXo6Ra3INmSBCDlbdLmNqOXHBmT9PfsRb0OFiWe2nuU1g7GjBvztoxepcrQnfyEj5KKy5kPEz1lh0fE-WmaAol7ip3uynb8ej0HyRma8-k1ihzxdWJWnx5a6bjKI6qByCgzku4zY1qyEcc1-6ahA8ZAYVOSRPFYTj1LvBbb4xjvCSxsjYCs2XPWsS4CPW6VcoJ2IxP3CPPWFS3RIklyIHGApk1bIGlEn98Ge6HTyOam9Kh8XtTjlfGcnOWo3mzHxPQtPmJ4UsrifLSdy4AnPKuTxELDobEEEc1S1vIhtNi7JLRBmnAGK8ZY7d_BioBF99YCSG8WukSULmFDWDAw0JAmRMrG4f06zqqDEnzo_4CKkHc5hu6PacDdOAyiRuwMcDjIiTaAKJABtwPn2Fipm8MAeEwrelJ8_cQwkI_vksB6IRUA6PSCKy23Yx9yOn263lXa5gGCZQHyBEDn6nlJqR13oGYmgib5tkHZ3uiN1ANaNsAr9MBUR8ICR2cPQDxTOu6xBKDYXsUkbGdkVbvwopV8B2S0XH99hpbeYk42lovFjCVl5s_jXk0nazYbw3VVwBAMZ_Sy_tedCjP7Jlg8DPC1R1NuHgpAPYgB-ewbJsYlCLQ8Fo5cRKeV10AzYNRe-mH6xoY7YRuWQEUwc04HhL57RRz4nA-MwnQIuATSqq_3l51tnv3jm5UMbTi5zRlPg6LHDE1sOOyxp_v8eg0_dn0R-806IqWX9HeLIyxg3Dhjhe6KPie9acCqq77F2KZaEtn13FwapxwnjwKULFq34g6BXOfPpz63xufHvCiczXPRMxf_CZdKrzTlU_kgrqmA-XFV76IeAXdjwwYAEjeajILO05hV9U9GMJx-LTYjrKKR1XPobznpmCn6LqTEMqYsTzdj-Pdx_gPl5ZarFRHEDXd0or-DVr3jrqMHFqDBgrEozhM_w-T1WqCQqdNMeaH4w0uy9kRKKrIVDRBG5JmBx9hAQBf8989QVAms-K-kyMrqK_uxRyR-N14brqmVdhyifFhwKdnSDo6LQ9sQ4sfpzMKyalnj94qDXKg1XB3ji_c2j3oeM-W1L4lHHwPY6c9MglEzCdpvV0-aTRv19X5ZQz5rlFPoYGPKJZGXCEfCxLgsM1avFcSHevJsAoWzO0yPP-J6-4UTLO46yt5oUpSoU_uw6qIwqJPBfz5SSvWLZ433m8Pe0dktF7mncgFrpW_IQ0wMP8F0cVwMfKIVZ-vBLMcQtacK1lpUlgPod6HxQDHLobBZ7PZX9Pf9cYEevJALeE5VhToiF7Te8B8nmfSD7SI9VkiQZJPIGHg9UEBMRRm53-P6NBaulOxOtC454TKljo2vvEE_YL7y1aAIwfC_Fbuiqv0CAsO2ltlkIImYCeQ6TbFrYWTn-8M0ateji_GNJsPuWfB_ugJXm4KGyVHV40FBxJ0CPRDSl-jkmsHh-Ef3bP9tt91L9uIBA3OmTZiWUubWaYtyO0bOGFdoP5YWNIGrXqjkCcaf1mWryTA7Z8kumDyZzcv4A8pzJd4-tZZnwpHYDp24nMDQmRxMJNHJNRq3wfALNFQfLOHeKT7jGHqoojhiQiC5CZrucYpEl1lod1rH_frOn7Ghb0vRsO1yPvApNA_860u-prxD97VAXTr2KYoUM_C6XtTtf-xkQsb55d0-G4C-RosXiU_hTsyu9wxbKnCDS_FNQ1vMTCnEpXSBXlOyxTmL3tcIy1zbVCojkdeApMJ8UEFadhJ960=",
+        "id": "rs_02954a6bd4e8636e016b104a4a12cc87d1bc7dbf90ad0e8790",
+        "summary": [],
+        "type": "reasoning"
+      },
+      {
+        "content": [
+          {
+            "annotations": [],
+            "logprobs": [],
+            "text": "{\"verdict\":\"FAIL\",\"resource_address\":\"aws_vpc.target\",\"property\":\"flow_log\",\"observed_value\":null,\"explanation\":\"The supplied Terraform defines the target VPC but contains no aws_flow_log resource or direct planned flow-log reference associated with it, so the required planned flow log is absent.\"}",
+            "type": "output_text"
+          }
+        ],
+        "id": "msg_02954a6bd4e8636e016b104a4a267487d18a64c588062b1a45",
+        "phase": "final_answer",
+        "role": "assistant",
+        "status": "completed",
+        "type": "message"
+      }
+    ],
+    "parallel_tool_calls": true,
+    "presence_penalty": 0.0,
+    "previous_response_id": null,
+    "prompt_cache_key": null,
+    "prompt_cache_retention": "24h",
+    "reasoning": {
+      "context": "current_turn",
+      "effort": "low",
+      "mode": "standard",
+      "summary": null
+    },
+    "safety_identifier": null,
+    "service_tier": "default",
+    "status": "completed",
+    "store": false,
+    "temperature": 1.0,
+    "text": {
+      "format": {
+        "type": "json_object"
+      },
+      "verbosity": "medium"
+    },
+    "tool_choice": "auto",
+    "tool_usage": {
+      "image_gen": {
+        "input_tokens": 0,
+        "input_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 0
+        },
+        "output_tokens": 0,
+        "output_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 0
+        },
+        "total_tokens": 0
+      },
+      "web_search": {
+        "num_requests": 0
+      }
+    },
+    "tools": [],
+    "top_logprobs": 0,
+    "top_p": 0.98,
+    "truncation": "disabled",
+    "usage": {
+      "input_tokens": 452,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        },
+        "cached_tokens": 0
+      },
+      "output_tokens": 144,
+      "output_tokens_details": {
+        "reasoning_tokens": 72
+      },
+      "total_tokens": 596
+    },
+    "user": null,
+    "metadata": {}
+  },
+  "latency_seconds": 1.9893135998863727,
+  "input_tokens": 452,
+  "output_tokens": 144,
+  "returned_model": "gpt-5.4-mini-2026-03-17",
+  "estimated_usd": 0.000987,
+  "response_text": "{\"verdict\":\"FAIL\",\"resource_address\":\"aws_vpc.target\",\"property\":\"flow_log\",\"observed_value\":null,\"explanation\":\"The supplied Terraform defines the target VPC but contains no aws_flow_log resource or direct planned flow-log reference associated with it, so the required planned flow log is absent.\"}",
+  "verdict": {
+    "verdict": "FAIL",
+    "resource_address": "aws_vpc.target",
+    "property": "flow_log",
+    "observed_value": null,
+    "explanation": "The supplied Terraform defines the target VPC but contains no aws_flow_log resource or direct planned flow-log reference associated with it, so the required planned flow log is absent."
+  }
+}

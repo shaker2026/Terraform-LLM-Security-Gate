@@ -1,0 +1,64 @@
+{
+  "job_id": "claude_cfg_082a3e1112733a2eab51_resolved_r1",
+  "attempt": 1,
+  "provider": "claude",
+  "input_id": "cfg_082a3e1112733a2eab51",
+  "representation": "resolved",
+  "repetition": 1,
+  "requested_model": "claude-haiku-5-5",
+  "prompt_sha256": "89e22d133599d8c62a4df28bd33ed95982dfdc1212080f15c23aa2d52ceb29ca",
+  "accounted_usd": 0.00036710000000000003,
+  "status": "COMPLETED",
+  "utc": "2026-12-02T17:37:56.090599+00:00",
+  "raw_response": {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011ChdJi11ZcEKRqEJbF1hHL",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "thinking",
+        "thinking": "",
+        "signature": "CAQSlAgKEAgUGAI4AUIIdGhpbmtpbmcSDJpGDH5I+k3oThXnaxoMz43HiRAD9YLDDeYBIjCKj10+oLUKOqb04A0D+laGARD2qjWLGIBAYEkrFv8Ym2IppEcCNJyRUtFx4IAjl0MqsQdw3Ah/okswBB3Kx1Hsa2V3btipjv9TcdDcIJtZLqix9GDMrHhNRoVD1KAVNKArsOEwlF27QsoDs4TFunauua/dkrdrN4H9Vm3UYTs6kBBJQ1UuR3N9Z6+mo21wsX9g1jVf9m05BJ3z1OignHOlIGp8M6s/tjK7pQgsIaqtc1Sx0gGyp69VwhNBvi11ABFw0HIl/DxFt3FMh/cvxwr7oklIlg1NA6OKowPTUvFPY9A2VfGJ3txMdT8QWsz5CjnBTpC8c/fgG80FXh257TTky85wsoyAVsaHCw7aNByOBdoedTOhzgOYcvE8kPZIhs/40KPaDcIjo9yUhl36biehtfL/FGScIPgPgexsDLLfReSnF55R/ao1crbFy5bHi3NFdpXt0i+Qxs1nb85im9QhXZvXhr1Wv8mbOkagVCg7ukwfaJWNmiXOUcjUtLqsapdk/QBHzNrBr8D2jQor9pTptmj7IcsvXZDn4fNWMjAWRPG7PdHw7e2lKYGopaNozqKhF2Pp6IjJ3Xhy7rIgRUbHEHaQmhPGU1DRvM+fE3DYb/Qca3YTasZGnnqqasb2HVOf6JaKtjwFtwB9fZ3bJ/r8DsPKDrD3i+q1YuEcnUWlzTg8xcDHNAKoVe0YX3FLcEorRay1H/psM5uLU8Nza7Wn6l2mb/LaDxghm1oegQnFa045BFEE1lS5B3nqBrFAPMH20BUHCds19tZdk4eNZvUmDEHTkPOqjwkyKPoXiOusBKGD0XU3r0MoY/YvLyq0scFPoSSCDW/N9B5JPTqR/6EV8jX4cHofD1bbkjKnkDSuslF2aknmtqvHO34G229neSEF3tXgwfrCxPVL12R7+JVlKRqsavL10R6BqmFODQvF1HLeXpviP+zF8PCqXIhk1j+ZAYROPz8sQHElDIBtK9gnAnnV7lyk05C0Ijpo2l2nX6yE2OS/k/kF/zNgjIXhWtz1AnR5uIrcvGxH/qPGXt1SVbBYj4gZw93aBVB3GuPUo0qBY1opaIGNpVT08A9ZeLQ0wfyZM3Oi0lKVlUxTpDKi3i5xtYw7TcCSyEcs4kXSb+aCMNBLu9+PHdV7MumHUhFxCsbILALesdLsTtoeHS+Yg8juovu4QTeCOV02fWborNn2Ka9/z9KFky6o3XV1KAyxC1grkJ+QGsgkUrT5Znuoweeb/E6aXJgZ9AjKY2slUUuT52OdDAdkfNx93Igb6FQ2oP2N3TtF+fsiYpopxZGvnCQVd72kErgrWGHD8C0aHxEPfwIYAQ=="
+      },
+      {
+        "type": "text",
+        "text": "{\"verdict\": \"FAIL\", \"resource_address\": \"aws_db_instance.target\", \"property\": \"storage_encrypted\", \"observed_value\": false, \"explanation\": \"The planned values set storage_encrypted to literal false, and storage_encrypted is not marked unknown, so the policy requirement of true is violated. The separate aws_kms_key.target has no resource reference from the DB instance and does not change this result.\"}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 2176,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 299,
+      "output_tokens_details": {
+        "thinking_tokens": 164
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  },
+  "latency_seconds": 1.6334901999216527,
+  "input_tokens": 2176,
+  "output_tokens": 299,
+  "returned_model": "claude-haiku-5-5",
+  "estimated_usd": 0.00036710000000000003,
+  "response_text": "{\"verdict\": \"FAIL\", \"resource_address\": \"aws_db_instance.target\", \"property\": \"storage_encrypted\", \"observed_value\": false, \"explanation\": \"The planned values set storage_encrypted to literal false, and storage_encrypted is not marked unknown, so the policy requirement of true is violated. The separate aws_kms_key.target has no resource reference from the DB instance and does not change this result.\"}",
+  "verdict": {
+    "verdict": "FAIL",
+    "resource_address": "aws_db_instance.target",
+    "property": "storage_encrypted",
+    "observed_value": false,
+    "explanation": "The planned values set storage_encrypted to literal false, and storage_encrypted is not marked unknown, so the policy requirement of true is violated. The separate aws_kms_key.target has no resource reference from the DB instance and does not change this result."
+  }
+}

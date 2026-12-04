@@ -1,0 +1,1691 @@
+{
+  "ArtifactName": "/input/plan.json",
+  "ArtifactType": "filesystem",
+  "CreatedAt": "2026-12-02T01:19:02.069491246Z",
+  "ReportID": "01a23455-67b5-7777-9e14-3021d8c5f92f",
+  "Results": [
+    {
+      "Class": "config",
+      "MisconfSummary": {
+        "Failures": 0,
+        "Successes": 57
+      },
+      "Misconfigurations": [
+        {
+          "CauseMetadata": {
+            "Provider": "AWS",
+            "Service": "config"
+          },
+          "Description": "Sources that aren't covered by the aggregator are not include in the configuration. The configuration aggregator should be configured with all_regions for the source.\nThis will help limit the risk of any unmonitored configuration in regions that are thought to be unused.\n",
+          "ID": "AWS-0019",
+          "Message": "No issues found",
+          "Namespace": "builtin.aws.config.aws0019",
+          "PrimaryURL": "https://avd.aquasec.com/misconfig/aws-0019",
+          "Query": "data.builtin.aws.config.aws0019.deny",
+          "References": [
+            "https://docs.aws.amazon.com/config/latest/developerguide/aggregate-data.html",
+            "https://avd.aquasec.com/misconfig/aws-0019"
+          ],
+          "Resolution": "Set the aggregator to cover all regions",
+          "Severity": "HIGH",
+          "Status": "PASS",
+          "Title": "Config configuration aggregator should be using all regions for source",
+          "Type": "Terraform Plan JSON Security Check"
+        },
+        {
+          "CauseMetadata": {
+            "Provider": "AWS",
+            "Service": "iam"
+          },
+          "Description": "IAM account password policies should prevent the reuse of passwords.\n\nThe account password policy should be set to prevent using any of the last five used passwords.\n",
+          "ID": "AWS-0056",
+          "Message": "No issues found",
+          "Namespace": "builtin.aws.iam.aws0056",
+          "PrimaryURL": "https://avd.aquasec.com/misconfig/aws-0056",
+          "Query": "data.builtin.aws.iam.aws0056.deny",
+          "References": [
+            "https://docs.aws.amazon.com/IAM/latest/UserGuide/id_credentials_passwords_account-policy.html#password-policy-details",
+            "https://avd.aquasec.com/misconfig/aws-0056"
+          ],
+          "Resolution": "Prevent password reuse in the policy",
+          "Severity": "MEDIUM",
+          "Status": "PASS",
+          "Title": "IAM Password policy should prevent password reuse.",
+          "Type": "Terraform Plan JSON Security Check"
+        },
+        {
+          "CauseMetadata": {
+            "Provider": "AWS",
+            "Service": "iam"
+          },
+          "Description": "IAM account password policies should ensure that passwords content including at least one lowercase character.\n",
+          "ID": "AWS-0058",
+          "Message": "No issues found",
+          "Namespace": "builtin.aws.iam.aws0058",
+          "PrimaryURL": "https://avd.aquasec.com/misconfig/aws-0058",
+          "Query": "data.builtin.aws.iam.aws0058.deny",
+          "References": [
+            "https://docs.aws.amazon.com/IAM/latest/UserGuide/id_credentials_passwords_account-policy.html#password-policy-details",
+            "https://avd.aquasec.com/misconfig/aws-0058"
+          ],
+          "Resolution": "Enforce longer, more complex passwords in the policy",
+          "Severity": "MEDIUM",
+          "Status": "PASS",
+          "Title": "IAM Password policy should have requirement for at least one lowercase character.",
+          "Type": "Terraform Plan JSON Security Check"
+        },
+        {
+          "CauseMetadata": {
+            "Provider": "AWS",
+            "Service": "iam"
+          },
+          "Description": "IAM account password policies should ensure that passwords content including at least one number.\n",
+          "ID": "AWS-0059",
+          "Message": "No issues found",
+          "Namespace": "builtin.aws.iam.aws0059",
+          "PrimaryURL": "https://avd.aquasec.com/misconfig/aws-0059",
+          "Query": "data.builtin.aws.iam.aws0059.deny",
+          "References": [
+            "https://docs.aws.amazon.com/IAM/latest/UserGuide/id_credentials_passwords_account-policy.html#password-policy-details",
+            "https://avd.aquasec.com/misconfig/aws-0059"
+          ],
+          "Resolution": "Enforce longer, more complex passwords in the policy",
+          "Severity": "MEDIUM",
+          "Status": "PASS",
+          "Title": "IAM Password policy should have requirement for at least one number in the password.",
+          "Type": "Terraform Plan JSON Security Check"
+        },
+        {
+          "CauseMetadata": {
+            "Provider": "AWS",
+            "Service": "iam"
+          },
+          "Description": "IAM account password policies should ensure that passwords content including a symbol.\n",
+          "ID": "AWS-0060",
+          "Message": "No issues found",
+          "Namespace": "builtin.aws.iam.aws0060",
+          "PrimaryURL": "https://avd.aquasec.com/misconfig/aws-0060",
+          "Query": "data.builtin.aws.iam.aws0060.deny",
+          "References": [
+            "https://docs.aws.amazon.com/IAM/latest/UserGuide/id_credentials_passwords_account-policy.html#password-policy-details",
+            "https://avd.aquasec.com/misconfig/aws-0060"
+          ],
+          "Resolution": "Enforce longer, more complex passwords in the policy",
+          "Severity": "MEDIUM",
+          "Status": "PASS",
+          "Title": "IAM Password policy should have requirement for at least one symbol in the password.",
+          "Type": "Terraform Plan JSON Security Check"
+        },
+        {
+          "CauseMetadata": {
+            "Provider": "AWS",
+            "Service": "iam"
+          },
+          "Description": ",\n\nIAM account password policies should ensure that passwords content including at least one uppercase character.\n",
+          "ID": "AWS-0061",
+          "Message": "No issues found",
+          "Namespace": "builtin.aws.iam.aws0061",
+          "PrimaryURL": "https://avd.aquasec.com/misconfig/aws-0061",
+          "Query": "data.builtin.aws.iam.aws0061.deny",
+          "References": [
+            "https://docs.aws.amazon.com/IAM/latest/UserGuide/id_credentials_passwords_account-policy.html#password-policy-details",
+            "https://avd.aquasec.com/misconfig/aws-0061"
+          ],
+          "Resolution": "Enforce longer, more complex passwords in the policy",
+          "Severity": "MEDIUM",
+          "Status": "PASS",
+          "Title": "IAM Password policy should have requirement for at least one uppercase character.",
+          "Type": "Terraform Plan JSON Security Check"
+        },
+        {
+          "CauseMetadata": {
+            "Provider": "AWS",
+            "Service": "iam"
+          },
+          "Description": "IAM account password policies should have a maximum age specified.\n\nThe account password policy should be set to expire passwords after 90 days or less.\n",
+          "ID": "AWS-0062",
+          "Message": "No issues found",
+          "Namespace": "builtin.aws.iam.aws0062",
+          "PrimaryURL": "https://avd.aquasec.com/misconfig/aws-0062",
+          "Query": "data.builtin.aws.iam.aws0062.deny",
+          "References": [
+            "https://docs.aws.amazon.com/IAM/latest/UserGuide/id_credentials_passwords_account-policy.html#password-policy-details",
+            "https://avd.aquasec.com/misconfig/aws-0062"
+          ],
+          "Resolution": "Limit the password duration with an expiry in the policy",
+          "Severity": "MEDIUM",
+          "Status": "PASS",
+          "Title": "IAM Password policy should have expiry less than or equal to 90 days.",
+          "Type": "Terraform Plan JSON Security Check"
+        },
+        {
+          "CauseMetadata": {
+            "Provider": "AWS",
+            "Service": "iam"
+          },
+          "Description": "IAM account password policies should ensure that passwords have a minimum length.\n\nThe account password policy should be set to enforce minimum password length of at least 14 characters.\n",
+          "ID": "AWS-0063",
+          "Message": "No issues found",
+          "Namespace": "builtin.aws.iam.aws0063",
+          "PrimaryURL": "https://avd.aquasec.com/misconfig/aws-0063",
+          "Query": "data.builtin.aws.iam.aws0063.deny",
+          "References": [
+            "https://docs.aws.amazon.com/IAM/latest/UserGuide/id_credentials_passwords_account-policy.html#password-policy-details",
+            "https://avd.aquasec.com/misconfig/aws-0063"
+          ],
+          "Resolution": "Enforce longer, more complex passwords in the policy",
+          "Severity": "MEDIUM",
+          "Status": "PASS",
+          "Title": "IAM Password policy should have minimum password length of 14 or more characters.",
+          "Type": "Terraform Plan JSON Security Check"
+        },
+        {
+          "CauseMetadata": {
+            "Provider": "AWS",
+            "Service": "kms"
+          },
+          "Description": "You should configure your KMS keys to auto rotate to maintain security and defend against compromise.\n",
+          "ID": "AWS-0065",
+          "Message": "No issues found",
+          "Namespace": "builtin.aws.kms.aws0065",
+          "PrimaryURL": "https://avd.aquasec.com/misconfig/aws-0065",
+          "Query": "data.builtin.aws.kms.aws0065.deny",
+          "References": [
+            "https://docs.aws.amazon.com/kms/latest/developerguide/rotate-keys.html",
+            "https://avd.aquasec.com/misconfig/aws-0065"
+          ],
+          "Resolution": "Configure KMS key to auto rotate",
+          "Severity": "MEDIUM",
+          "Status": "PASS",
+          "Title": "A KMS key is not configured to auto-rotate.",
+          "Type": "Terraform Plan JSON Security Check"
+        },
+        {
+          "CauseMetadata": {
+            "Provider": "AWS",
+            "Service": "rds"
+          },
+          "Description": "Amazon RDS uses the AWS managed key for your new DB instance. For complete control over KMS keys, including establishing and maintaining their key policies, IAM policies, and grants, enabling and disabling them, and rotating their cryptographic material, use a customer managed keys.\nThe encryption key specified in `performance_insights_kms_key_id` references a KMS ARN\n",
+          "ID": "AWS-0078",
+          "Message": "No issues found",
+          "Namespace": "builtin.aws.rds.aws0078",
+          "PrimaryURL": "https://avd.aquasec.com/misconfig/aws-0078",
+          "Query": "data.builtin.aws.rds.aws0078.deny",
+          "References": [
+            "https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/USER_PerfInsights.access-control.html#USER_PerfInsights.access-control.cmk-policy",
+            "https://docs.aws.amazon.com/kms/latest/developerguide/concepts.html#key-mgmt",
+            "https://avd.aquasec.com/misconfig/aws-0078"
+          ],
+          "Resolution": "Use Customer Managed Keys to encrypt Performance Insights data",
+          "Severity": "LOW",
+          "Status": "PASS",
+          "Title": "Performance Insights encryption should use Customer Managed Keys",
+          "Type": "Terraform Plan JSON Security Check"
+        },
+        {
+          "CauseMetadata": {
+            "Provider": "AWS",
+            "Service": "rds"
+          },
+          "Description": "Encryption should be enabled for an RDS Aurora cluster.\nWhen enabling encryption by setting the kms_key_id, the storage_encrypted must also be set to true.\n",
+          "ID": "AWS-0079",
+          "Message": "No issues found",
+          "Namespace": "builtin.aws.rds.aws0079",
+          "PrimaryURL": "https://avd.aquasec.com/misconfig/aws-0079",
+          "Query": "data.builtin.aws.rds.aws0079.deny",
+          "References": [
+            "https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/Overview.Encryption.html",
+            "https://avd.aquasec.com/misconfig/aws-0079"
+          ],
+          "Resolution": "Enable encryption for RDS clusters",
+          "Severity": "HIGH",
+          "Status": "PASS",
+          "Title": "There is no encryption specified or encryption is disabled on the RDS Cluster.",
+          "Type": "Terraform Plan JSON Security Check"
+        },
+        {
+          "CauseMetadata": {
+            "Provider": "AWS",
+            "Service": "rds"
+          },
+          "Description": "Encryption should be enabled for an RDS Database instances.\nWhen enabling encryption by setting the kms_key_id.\n",
+          "ID": "AWS-0080",
+          "Message": "No issues found",
+          "Namespace": "builtin.aws.rds.aws0080",
+          "PrimaryURL": "https://avd.aquasec.com/misconfig/aws-0080",
+          "Query": "data.builtin.aws.rds.aws0080.deny",
+          "References": [
+            "https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/Overview.Encryption.html",
+            "https://avd.aquasec.com/misconfig/aws-0080"
+          ],
+          "Resolution": "Enable encryption for RDS instances",
+          "Severity": "HIGH",
+          "Status": "PASS",
+          "Title": "RDS encryption has not been enabled at a DB Instance level.",
+          "Type": "Terraform Plan JSON Security Check"
+        },
+        {
+          "CauseMetadata": {
+            "Provider": "AWS",
+            "Service": "iam"
+          },
+          "Description": "IAM groups should be protected with multi factor authentication to add safe guards to password compromise.\n",
+          "ID": "AWS-0123",
+          "Message": "No issues found",
+          "Namespace": "builtin.aws.iam.aws0123",
+          "PrimaryURL": "https://avd.aquasec.com/misconfig/aws-0123",
+          "Query": "data.builtin.aws.iam.aws0123.deny",
+          "References": [
+            "https://docs.aws.amazon.com/IAM/latest/UserGuide/id_credentials_passwords_account-policy.html#password-policy-details",
+            "https://avd.aquasec.com/misconfig/aws-0123"
+          ],
+          "Resolution": "Use terraform-module/enforce-mfa/aws to ensure that MFA is enforced",
+          "Severity": "MEDIUM",
+          "Status": "PASS",
+          "Title": "IAM groups should have MFA enforcement activated.",
+          "Type": "Terraform Plan JSON Security Check"
+        },
+        {
+          "CauseMetadata": {
+            "Provider": "AWS",
+            "Service": "iam"
+          },
+          "Description": "The root user has unrestricted access to all services and resources in an AWS account. We highly recommend that you avoid using the root user for daily tasks. Minimizing the use of the root user and adopting the principle of least privilege for access management reduce the risk of accidental changes and unintended disclosure of highly privileged credentials.\n",
+          "ID": "AWS-0140",
+          "Message": "No issues found",
+          "Namespace": "builtin.aws.iam.aws0140",
+          "PrimaryURL": "https://avd.aquasec.com/misconfig/aws-0140",
+          "Query": "data.builtin.aws.iam.aws0140.deny",
+          "References": [
+            "https://docs.aws.amazon.com/IAM/latest/UserGuide/best-practices.html",
+            "https://avd.aquasec.com/misconfig/aws-0140"
+          ],
+          "Resolution": "Use lower privileged accounts instead, so only required privileges are available.",
+          "Severity": "LOW",
+          "Status": "PASS",
+          "Title": "The \"root\" account has unrestricted access to all resources in the AWS account. It is highly recommended that the use of this account be avoided.",
+          "Type": "Terraform Plan JSON Security Check"
+        },
+        {
+          "CauseMetadata": {
+            "Provider": "AWS",
+            "Service": "iam"
+          },
+          "Description": "CIS recommends that all access keys be associated with the root user be removed. Removing access keys associated with the root user limits vectors that the account can be compromised by. Removing the root user access keys also encourages the creation and use of role-based accounts that are least privileged.\n",
+          "ID": "AWS-0141",
+          "Message": "No issues found",
+          "Namespace": "builtin.aws.iam.aws0141",
+          "PrimaryURL": "https://avd.aquasec.com/misconfig/aws-0141",
+          "Query": "data.builtin.aws.iam.aws0141.deny",
+          "References": [
+            "https://docs.aws.amazon.com/IAM/latest/UserGuide/best-practices.html",
+            "https://avd.aquasec.com/misconfig/aws-0141"
+          ],
+          "Resolution": "Use lower privileged accounts instead, so only required privileges are available.",
+          "Severity": "CRITICAL",
+          "Status": "PASS",
+          "Title": "The root user has complete access to all services and resources in an AWS account. AWS Access Keys provide programmatic access to a given account.",
+          "Type": "Terraform Plan JSON Security Check"
+        },
+        {
+          "CauseMetadata": {
+            "Provider": "AWS",
+            "Service": "iam"
+          },
+          "Description": "CIS recommends that you apply IAM policies directly to groups and roles but not users. Assigning privileges at the group or role level reduces the complexity of access management as the number of users grow. Reducing access management complexity might in turn reduce opportunity for a principal to inadvertently receive or retain excessive privileges.\n",
+          "ID": "AWS-0143",
+          "Message": "No issues found",
+          "Namespace": "builtin.aws.iam.aws0143",
+          "PrimaryURL": "https://avd.aquasec.com/misconfig/aws-0143",
+          "Query": "data.builtin.aws.iam.aws0143.deny",
+          "References": [
+            "https://console.aws.amazon.com/iam/",
+            "https://avd.aquasec.com/misconfig/aws-0143"
+          ],
+          "Resolution": "Grant policies at the group level instead.",
+          "Severity": "LOW",
+          "Status": "PASS",
+          "Title": "IAM policies should not be granted directly to users.",
+          "Type": "Terraform Plan JSON Security Check"
+        },
+        {
+          "CauseMetadata": {
+            "Provider": "AWS",
+            "Service": "rds"
+          },
+          "Description": "Ensures RDS instances and RDS Cluster instances are not launched into the public cloud.",
+          "ID": "AWS-0180",
+          "Message": "No issues found",
+          "Namespace": "builtin.aws.rds.aws0180",
+          "PrimaryURL": "https://avd.aquasec.com/misconfig/aws-0180",
+          "Query": "data.builtin.aws.rds.aws0180.deny",
+          "References": [
+            "http://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/USER_VPC.html",
+            "https://avd.aquasec.com/misconfig/aws-0180"
+          ],
+          "Resolution": "Remove the public endpoint from the RDS instance.",
+          "Severity": "HIGH",
+          "Status": "PASS",
+          "Title": "RDS Publicly Accessible",
+          "Type": "Terraform Plan JSON Security Check"
+        },
+        {
+          "CauseMetadata": {
+            "Provider": "AWS",
+            "Service": "iam"
+          },
+          "Description": "Ensures any IAM pass role attached to roles are flagged and warned.",
+          "ID": "AWS-0342",
+          "Message": "No issues found",
+          "Namespace": "builtin.aws.iam.aws0342",
+          "PrimaryURL": "https://avd.aquasec.com/misconfig/aws-0342",
+          "Query": "data.builtin.aws.iam.aws0342.deny",
+          "References": [
+            "https://docs.aws.amazon.com/IAM/latest/UserGuide/id_roles_use_passrole.html",
+            "https://avd.aquasec.com/misconfig/aws-0342"
+          ],
+          "Resolution": "Resolve permission escalations by denying pass role'",
+          "Severity": "MEDIUM",
+          "Status": "PASS",
+          "Title": "IAM Pass Role Filtering",
+          "Type": "Terraform Plan JSON Security Check"
+        },
+        {
+          "CauseMetadata": {
+            "Provider": "AWS",
+            "Service": "rds"
+          },
+          "Description": "Ensure deletion protection is enabled for RDS clusters.",
+          "ID": "AWS-0343",
+          "Message": "No issues found",
+          "Namespace": "builtin.aws.rds.aws0343",
+          "PrimaryURL": "https://avd.aquasec.com/misconfig/aws-0343",
+          "Query": "data.builtin.aws.rds.aws0343.deny",
+          "References": [
+            "https://docs.aws.amazon.com/config/latest/developerguide/rds-cluster-deletion-protection-enabled.html",
+            "https://avd.aquasec.com/misconfig/aws-0343"
+          ],
+          "Resolution": "Modify the RDS clusters to enable deletion protection.",
+          "Severity": "MEDIUM",
+          "Status": "PASS",
+          "Title": "RDS Cluster Deletion Protection Disabled",
+          "Type": "Terraform Plan JSON Security Check"
+        },
+        {
+          "CauseMetadata": {
+            "Provider": "AWS",
+            "Service": "iam"
+          },
+          "Description": "Ensure that the creation of the unrestricted S3 IAM policies is disallowed.",
+          "ID": "AWS-0345",
+          "Message": "No issues found",
+          "Namespace": "builtin.aws.iam.aws0345",
+          "PrimaryURL": "https://avd.aquasec.com/misconfig/aws-0345",
+          "Query": "data.builtin.aws.iam.aws0345.deny",
+          "References": [
+            "https://avd.aquasec.com/misconfig/aws-0345"
+          ],
+          "Resolution": "Create more restrictive S3 policies",
+          "Severity": "HIGH",
+          "Status": "PASS",
+          "Title": "Disallow unrestricted S3 IAM Policies",
+          "Type": "Terraform Plan JSON Security Check"
+        },
+        {
+          "CauseMetadata": {
+            "Provider": "AWS",
+            "Service": "iam"
+          },
+          "Description": "Unnecessary access to S3 buckets can lead to unauthorized access or information disclosure.",
+          "ID": "AWS-0346",
+          "Message": "No issues found",
+          "Namespace": "builtin.aws.iam.aws0346",
+          "PrimaryURL": "https://avd.aquasec.com/misconfig/aws-0346",
+          "Query": "data.builtin.aws.iam.aws0346.deny",
+          "References": [
+            "https://www.aquasec.com/blog/shadow-roles-aws-defaults-lead-to-service-takeover/",
+            "https://avd.aquasec.com/misconfig/aws-0346"
+          ],
+          "Resolution": "Allowing Get* along with Put* on all Resources can potentially allow unauthorized access and/or information disclosure from sensitive buckets.",
+          "Severity": "HIGH",
+          "Status": "PASS",
+          "Title": "Reduce unnecessary unauthorized access or information disclosure of S3 buckets.",
+          "Type": "Terraform Plan JSON Security Check"
+        },
+        {
+          "CauseMetadata": {
+            "Provider": "Azure",
+            "Service": "storage"
+          },
+          "Description": "Storage container public access should be off. It can be configured for blobs only, containers and blobs or off entirely. The default is off, with no public access.\nExplicitly overriding publicAccess to anything other than off should be avoided.\n",
+          "ID": "AZU-0007",
+          "Message": "No issues found",
+          "Namespace": "builtin.azure.storage.azure0007",
+          "PrimaryURL": "https://avd.aquasec.com/misconfig/azu-0007",
+          "Query": "data.builtin.azure.storage.azure0007.deny",
+          "References": [
+            "https://docs.microsoft.com/en-us/azure/storage/blobs/anonymous-read-access-configure?tabs=portal#set-the-public-access-level-for-a-container",
+            "https://avd.aquasec.com/misconfig/azu-0007"
+          ],
+          "Resolution": "Disable public access to storage containers",
+          "Severity": "HIGH",
+          "Status": "PASS",
+          "Title": "Storage containers in blob storage mode should not have public access",
+          "Type": "Terraform Plan JSON Security Check"
+        },
+        {
+          "CauseMetadata": {
+            "Provider": "Azure",
+            "Service": "storage"
+          },
+          "Description": "You can configure your storage account to accept requests from secure connections only by setting the Secure transfer required property for the storage account.\nWhen you require secure transfer, any requests originating from an insecure connection are rejected.\nMicrosoft recommends that you always require secure transfer for all of your storage accounts.\n",
+          "ID": "AZU-0008",
+          "Message": "No issues found",
+          "Namespace": "builtin.azure.storage.azure0008",
+          "PrimaryURL": "https://avd.aquasec.com/misconfig/azu-0008",
+          "Query": "data.builtin.azure.storage.azure0008.deny",
+          "References": [
+            "https://docs.microsoft.com/en-us/azure/storage/common/storage-require-secure-transfer",
+            "https://avd.aquasec.com/misconfig/azu-0008"
+          ],
+          "Resolution": "Only allow secure connection for transferring data into storage accounts",
+          "Severity": "HIGH",
+          "Status": "PASS",
+          "Title": "Storage accounts should be configured to only accept transfers that are over secure connections",
+          "Type": "Terraform Plan JSON Security Check"
+        },
+        {
+          "CauseMetadata": {
+            "Provider": "Azure",
+            "Service": "storage"
+          },
+          "Description": "Storage Analytics logs detailed information about successful and failed requests to a storage service.\nThis information can be used to monitor individual requests and to diagnose issues with a storage service.\nRequests are logged on a best-effort basis.\n",
+          "ID": "AZU-0009",
+          "Message": "No issues found",
+          "Namespace": "builtin.azure.storage.azure0009",
+          "PrimaryURL": "https://avd.aquasec.com/misconfig/azu-0009",
+          "Query": "data.builtin.azure.storage.azure0009.deny",
+          "References": [
+            "https://docs.microsoft.com/en-us/azure/storage/common/storage-analytics-logging?tabs=dotnet",
+            "https://avd.aquasec.com/misconfig/azu-0009"
+          ],
+          "Resolution": "Enable logging for Queue Services",
+          "Severity": "MEDIUM",
+          "Status": "PASS",
+          "Title": "When using Queue Services for a storage account, logging should be enabled.",
+          "Type": "Terraform Plan JSON Security Check"
+        },
+        {
+          "CauseMetadata": {
+            "Provider": "Azure",
+            "Service": "storage"
+          },
+          "Description": "Some Microsoft services that interact with storage accounts operate from networks that can't be granted access through network rules.\nTo help this type of service work as intended, allow the set of trusted Microsoft services to bypass the network rules\n",
+          "ID": "AZU-0010",
+          "Message": "No issues found",
+          "Namespace": "builtin.azure.storage.azure0010",
+          "PrimaryURL": "https://avd.aquasec.com/misconfig/azu-0010",
+          "Query": "data.builtin.azure.storage.azure0010.deny",
+          "References": [
+            "https://docs.microsoft.com/en-us/azure/storage/common/storage-network-security#trusted-microsoft-services",
+            "https://avd.aquasec.com/misconfig/azu-0010"
+          ],
+          "Resolution": "Allow Trusted Microsoft Services to bypass",
+          "Severity": "HIGH",
+          "Status": "PASS",
+          "Title": "Trusted Microsoft Services should have bypass access to Storage accounts",
+          "Type": "Terraform Plan JSON Security Check"
+        },
+        {
+          "CauseMetadata": {
+            "Provider": "Azure",
+            "Service": "storage"
+          },
+          "Description": "Azure Storage supports four versions of the TLS protocol: 1.0, 1.1, 1.2, and 1.3.\nAzure Storage uses TLS 1.2 or TLS 1.3 on public HTTPS endpoints, while TLS 1.0 and TLS 1.1 are still supported for backward compatibility.\nThis check will warn if the minimum TLS version is set lower than TLS1_2. TLS1_2 and TLS1_3 are both allowed.\n",
+          "ID": "AZU-0011",
+          "Message": "No issues found",
+          "Namespace": "builtin.azure.storage.azure0011",
+          "PrimaryURL": "https://avd.aquasec.com/misconfig/azu-0011",
+          "Query": "data.builtin.azure.storage.azure0011.deny",
+          "References": [
+            "https://docs.microsoft.com/en-us/azure/storage/common/transport-layer-security-configure-minimum-version",
+            "https://avd.aquasec.com/misconfig/azu-0011"
+          ],
+          "Resolution": "Use a more recent TLS version for the storage account",
+          "Severity": "CRITICAL",
+          "Status": "PASS",
+          "Title": "The minimum TLS version for Storage Accounts should be TLS1_2 or higher",
+          "Type": "Terraform Plan JSON Security Check"
+        },
+        {
+          "CauseMetadata": {
+            "Provider": "Azure",
+            "Service": "storage"
+          },
+          "Description": "The default_action for network rules should come into effect when no other rules are matched.\nThe default action should be set to Deny.\n",
+          "ID": "AZU-0012",
+          "Message": "No issues found",
+          "Namespace": "builtin.azure.storage.azure0012",
+          "PrimaryURL": "https://avd.aquasec.com/misconfig/azu-0012",
+          "Query": "data.builtin.azure.storage.azure0012.deny",
+          "References": [
+            "https://docs.microsoft.com/en-us/azure/firewall/rule-processing",
+            "https://avd.aquasec.com/misconfig/azu-0012"
+          ],
+          "Resolution": "Set network rules to deny",
+          "Severity": "CRITICAL",
+          "Status": "PASS",
+          "Title": "The default action on Storage account network rules should be set to deny",
+          "Type": "Terraform Plan JSON Security Check"
+        },
+        {
+          "CauseMetadata": {
+            "Provider": "Azure",
+            "Service": "storage"
+          },
+          "Description": "Blob soft delete protects blob data from being accidentally or erroneously modified or deleted.\nWhen blob soft delete is enabled, deleted blobs are retained in the system for a specified retention period.\nDuring the retention period, you can restore a soft-deleted blob to its state at the time it was deleted.\n",
+          "ID": "AZU-0056",
+          "Message": "No issues found",
+          "Namespace": "builtin.azure.storage.azure0056",
+          "PrimaryURL": "https://avd.aquasec.com/misconfig/azu-0056",
+          "Query": "data.builtin.azure.storage.azure0056.deny",
+          "References": [
+            "https://docs.microsoft.com/en-us/azure/storage/blobs/soft-delete-blob-overview",
+            "https://avd.aquasec.com/misconfig/azu-0056"
+          ],
+          "Resolution": "Enable soft delete for blobs with an appropriate retention period",
+          "Severity": "MEDIUM",
+          "Status": "PASS",
+          "Title": "Storage account should have blob soft delete enabled",
+          "Type": "Terraform Plan JSON Security Check"
+        },
+        {
+          "CauseMetadata": {
+            "Provider": "Azure",
+            "Service": "storage"
+          },
+          "Description": "Storage Analytics logs detailed information about successful and failed requests to a storage service.\nThis information can be used to monitor individual requests and to diagnose issues with a storage service.\nLogging should be enabled for at least one storage service type.\n",
+          "ID": "AZU-0057",
+          "Message": "No issues found",
+          "Namespace": "builtin.azure.storage.azure0057",
+          "PrimaryURL": "https://avd.aquasec.com/misconfig/azu-0057",
+          "Query": "data.builtin.azure.storage.azure0057.deny",
+          "References": [
+            "https://docs.microsoft.com/en-us/azure/storage/common/storage-analytics-logging",
+            "https://avd.aquasec.com/misconfig/azu-0057"
+          ],
+          "Resolution": "Enable logging for at least one storage service (Queue, Table, or Blob)",
+          "Severity": "MEDIUM",
+          "Status": "PASS",
+          "Title": "Storage account should have logging enabled",
+          "Type": "Terraform Plan JSON Security Check"
+        },
+        {
+          "CauseMetadata": {
+            "Provider": "Azure",
+            "Service": "storage"
+          },
+          "Description": "Geo-redundant storage (GRS) replicates your data to a secondary region that is hundreds of miles away from the primary region.\nThis provides an additional level of durability for your data in the event of a complete regional outage or a disaster.\nOptions include GRS, RAGRS, GZRS, and RAGZRS for geo-redundancy.\n",
+          "ID": "AZU-0058",
+          "Message": "No issues found",
+          "Namespace": "builtin.azure.storage.azure0058",
+          "PrimaryURL": "https://avd.aquasec.com/misconfig/azu-0058",
+          "Query": "data.builtin.azure.storage.azure0058.deny",
+          "References": [
+            "https://docs.microsoft.com/en-us/azure/storage/common/storage-redundancy",
+            "https://avd.aquasec.com/misconfig/azu-0058"
+          ],
+          "Resolution": "Configure storage account to use geo-redundant replication (GRS, RAGRS, GZRS, or RAGZRS)",
+          "Severity": "LOW",
+          "Status": "PASS",
+          "Title": "Storage account should use geo-redundant replication",
+          "Type": "Terraform Plan JSON Security Check"
+        },
+        {
+          "CauseMetadata": {
+            "Provider": "Azure",
+            "Service": "storage"
+          },
+          "Description": "Storage accounts should enforce HTTPS for secure data transfer and use a minimum TLS version of 1.2 or higher.\nThis ensures that logs and data stored in the storage account are encrypted in transit.\nAzure Storage encrypts all data at rest by default, but transport encryption is also critical.\n",
+          "ID": "AZU-0059",
+          "Message": "No issues found",
+          "Namespace": "builtin.azure.storage.azure0059",
+          "PrimaryURL": "https://avd.aquasec.com/misconfig/azu-0059",
+          "Query": "data.builtin.azure.storage.azure0059.deny",
+          "References": [
+            "https://docs.microsoft.com/en-us/azure/storage/common/storage-require-secure-transfer",
+            "https://avd.aquasec.com/misconfig/azu-0059"
+          ],
+          "Resolution": "Enable secure transfer and set minimum TLS version to TLS1_2 or higher",
+          "Severity": "HIGH",
+          "Status": "PASS",
+          "Title": "Storage account should have secure transfer and minimum TLS version configured",
+          "Type": "Terraform Plan JSON Security Check"
+        },
+        {
+          "CauseMetadata": {
+            "Provider": "Azure",
+            "Service": "storage"
+          },
+          "Description": "Storage accounts should use customer-managed keys (CMK) for encryption to provide additional control over the encryption keys.\nCustomer-managed keys allow you to create, rotate, disable, and revoke access controls.\nThey also provide greater flexibility to audit the encryption keys that are used to protect your data.\n",
+          "ID": "AZU-0060",
+          "Message": "No issues found",
+          "Namespace": "builtin.azure.storage.azure0060",
+          "PrimaryURL": "https://avd.aquasec.com/misconfig/azu-0060",
+          "Query": "data.builtin.azure.storage.azure0060.deny",
+          "References": [
+            "https://docs.microsoft.com/en-us/azure/storage/common/customer-managed-keys-overview",
+            "https://avd.aquasec.com/misconfig/azu-0060"
+          ],
+          "Resolution": "Configure customer-managed keys for storage account encryption",
+          "Severity": "MEDIUM",
+          "Status": "PASS",
+          "Title": "Storage account should use customer-managed keys for encryption",
+          "Type": "Terraform Plan JSON Security Check"
+        },
+        {
+          "CauseMetadata": {
+            "Provider": "Azure",
+            "Service": "storage"
+          },
+          "Description": "Infrastructure encryption provides an additional layer of encryption at the infrastructure level.\nWhen infrastructure encryption is enabled, data in the storage account is encrypted twice -\nonce at the service level and once at the infrastructure level with two different encryption algorithms.\nThis provides double encryption for enhanced security.\n",
+          "ID": "AZU-0061",
+          "Message": "No issues found",
+          "Namespace": "builtin.azure.storage.azure0061",
+          "PrimaryURL": "https://avd.aquasec.com/misconfig/azu-0061",
+          "Query": "data.builtin.azure.storage.azure0061.deny",
+          "References": [
+            "https://docs.microsoft.com/en-us/azure/storage/common/infrastructure-encryption-enable",
+            "https://avd.aquasec.com/misconfig/azu-0061"
+          ],
+          "Resolution": "Enable infrastructure encryption for storage account",
+          "Severity": "MEDIUM",
+          "Status": "PASS",
+          "Title": "Storage account should have infrastructure encryption enabled",
+          "Type": "Terraform Plan JSON Security Check"
+        },
+        {
+          "CauseMetadata": {
+            "Provider": "Google",
+            "Service": "compute"
+          },
+          "Description": "Opening up ports to allow connections from the public internet is generally to be avoided. You should restrict access to IP addresses or ranges that are explicitly required where possible.\n",
+          "ID": "GCP-0027",
+          "Message": "No issues found",
+          "Namespace": "builtin.google.compute.google0027",
+          "PrimaryURL": "https://avd.aquasec.com/misconfig/gcp-0027",
+          "Query": "data.builtin.google.compute.google0027.deny",
+          "References": [
+            "https://cloud.google.com/vpc/docs/using-firewalls",
+            "https://avd.aquasec.com/misconfig/gcp-0027"
+          ],
+          "Resolution": "Set a more restrictive cidr range",
+          "Severity": "CRITICAL",
+          "Status": "PASS",
+          "Title": "A firewall rule should not allow unrestricted ingress from any IP address.",
+          "Type": "Terraform Plan JSON Security Check"
+        },
+        {
+          "CauseMetadata": {
+            "Provider": "Google",
+            "Service": "compute"
+          },
+          "Description": "VPC flow logs record information about all traffic, which is a vital tool in reviewing anomalous traffic.\n",
+          "ID": "GCP-0029",
+          "Message": "No issues found",
+          "Namespace": "builtin.google.compute.google0029",
+          "PrimaryURL": "https://avd.aquasec.com/misconfig/gcp-0029",
+          "Query": "data.builtin.google.compute.google0029.deny",
+          "References": [
+            "https://avd.aquasec.com/misconfig/gcp-0029"
+          ],
+          "Resolution": "Enable VPC flow logs",
+          "Severity": "LOW",
+          "Status": "PASS",
+          "Title": "VPC flow logs should be enabled for all subnetworks",
+          "Type": "Terraform Plan JSON Security Check"
+        },
+        {
+          "CauseMetadata": {
+            "Provider": "Google",
+            "Service": "compute"
+          },
+          "Description": "Use of project-wide SSH keys means that a compromise of any one of these key pairs can result in all instances being compromised. It is recommended to use instance-level keys.\n",
+          "ID": "GCP-0030",
+          "Message": "No issues found",
+          "Namespace": "builtin.google.compute.google0030",
+          "PrimaryURL": "https://avd.aquasec.com/misconfig/gcp-0030",
+          "Query": "data.builtin.google.compute.google0030.deny",
+          "References": [
+            "https://avd.aquasec.com/misconfig/gcp-0030"
+          ],
+          "Resolution": "Disable project-wide SSH keys",
+          "Severity": "MEDIUM",
+          "Status": "PASS",
+          "Title": "Disable project-wide SSH keys for all instances",
+          "Type": "Terraform Plan JSON Security Check"
+        },
+        {
+          "CauseMetadata": {
+            "Provider": "Google",
+            "Service": "compute"
+          },
+          "Description": "Instances should not be publicly exposed to the internet\n",
+          "ID": "GCP-0031",
+          "Message": "No issues found",
+          "Namespace": "builtin.google.compute.google0031",
+          "PrimaryURL": "https://avd.aquasec.com/misconfig/gcp-0031",
+          "Query": "data.builtin.google.compute.google0031.deny",
+          "References": [
+            "https://cloud.google.com/compute/docs/ip-addresses#externaladdresses",
+            "https://avd.aquasec.com/misconfig/gcp-0031"
+          ],
+          "Resolution": "Remove public IP",
+          "Severity": "HIGH",
+          "Status": "PASS",
+          "Title": "Instances should not have public IP addresses",
+          "Type": "Terraform Plan JSON Security Check"
+        },
+        {
+          "CauseMetadata": {
+            "Provider": "Google",
+            "Service": "compute"
+          },
+          "Description": "When serial port access is enabled, the access is not governed by network security rules meaning the port can be exposed publicly.\n",
+          "ID": "GCP-0032",
+          "Message": "No issues found",
+          "Namespace": "builtin.google.compute.google0032",
+          "PrimaryURL": "https://avd.aquasec.com/misconfig/gcp-0032",
+          "Query": "data.builtin.google.compute.google0032.deny",
+          "References": [
+            "https://avd.aquasec.com/misconfig/gcp-0032"
+          ],
+          "Resolution": "Disable serial port access",
+          "Severity": "MEDIUM",
+          "Status": "PASS",
+          "Title": "Disable serial port connectivity for all instances",
+          "Type": "Terraform Plan JSON Security Check"
+        },
+        {
+          "CauseMetadata": {
+            "Provider": "Google",
+            "Service": "compute"
+          },
+          "Description": "Using unmanaged keys makes rotation and general management difficult.\n",
+          "ID": "GCP-0033",
+          "Message": "No issues found",
+          "Namespace": "builtin.google.compute.google0033",
+          "PrimaryURL": "https://avd.aquasec.com/misconfig/gcp-0033",
+          "Query": "data.builtin.google.compute.google0033.deny",
+          "References": [
+            "https://avd.aquasec.com/misconfig/gcp-0033"
+          ],
+          "Resolution": "Use managed keys",
+          "Severity": "LOW",
+          "Status": "PASS",
+          "Title": "VM disks should be encrypted with Customer Supplied Encryption Keys",
+          "Type": "Terraform Plan JSON Security Check"
+        },
+        {
+          "CauseMetadata": {
+            "Provider": "Google",
+            "Service": "compute"
+          },
+          "Description": "Using unmanaged keys makes rotation and general management difficult.\n",
+          "ID": "GCP-0034",
+          "Message": "No issues found",
+          "Namespace": "builtin.google.compute.google0034",
+          "PrimaryURL": "https://avd.aquasec.com/misconfig/gcp-0034",
+          "Query": "data.builtin.google.compute.google0034.deny",
+          "References": [
+            "https://avd.aquasec.com/misconfig/gcp-0034"
+          ],
+          "Resolution": "Use managed keys to encrypt disks.",
+          "Severity": "LOW",
+          "Status": "PASS",
+          "Title": "Disks should be encrypted with customer managed encryption keys",
+          "Type": "Terraform Plan JSON Security Check"
+        },
+        {
+          "CauseMetadata": {
+            "Provider": "Google",
+            "Service": "compute"
+          },
+          "Description": "Opening up ports to connect out to the public internet is generally to be avoided. You should restrict access to IP addresses or ranges that are explicitly required where possible.\n",
+          "ID": "GCP-0035",
+          "Message": "No issues found",
+          "Namespace": "builtin.google.compute.google0035",
+          "PrimaryURL": "https://avd.aquasec.com/misconfig/gcp-0035",
+          "Query": "data.builtin.google.compute.google0035.deny",
+          "References": [
+            "https://cloud.google.com/vpc/docs/using-firewalls",
+            "https://avd.aquasec.com/misconfig/gcp-0035"
+          ],
+          "Resolution": "Set a more restrictive cidr range",
+          "Severity": "CRITICAL",
+          "Status": "PASS",
+          "Title": "A firewall rule should not allow unrestricted egress to any IP address.",
+          "Type": "Terraform Plan JSON Security Check"
+        },
+        {
+          "CauseMetadata": {
+            "Provider": "Google",
+            "Service": "compute"
+          },
+          "Description": "OS Login automatically revokes the relevant SSH keys when an IAM user has their access revoked.\n",
+          "ID": "GCP-0036",
+          "Message": "No issues found",
+          "Namespace": "builtin.google.compute.google0036",
+          "PrimaryURL": "https://avd.aquasec.com/misconfig/gcp-0036",
+          "Query": "data.builtin.google.compute.google0036.deny",
+          "References": [
+            "https://avd.aquasec.com/misconfig/gcp-0036"
+          ],
+          "Resolution": "Enable OS Login at project level and remove instance-level overrides",
+          "Severity": "MEDIUM",
+          "Status": "PASS",
+          "Title": "Instances should not override the project setting for OS Login",
+          "Type": "Terraform Plan JSON Security Check"
+        },
+        {
+          "CauseMetadata": {
+            "Provider": "Google",
+            "Service": "compute"
+          },
+          "Description": "Sensitive values such as raw encryption keys should not be included in your Terraform code, and should be stored securely by a secrets manager.\n",
+          "ID": "GCP-0037",
+          "Message": "No issues found",
+          "Namespace": "builtin.google.compute.google0037",
+          "PrimaryURL": "https://avd.aquasec.com/misconfig/gcp-0037",
+          "Query": "data.builtin.google.compute.google0037.deny",
+          "References": [
+            "https://cloud.google.com/compute/docs/disks/customer-supplied-encryption",
+            "https://avd.aquasec.com/misconfig/gcp-0037"
+          ],
+          "Resolution": "Reference a managed key rather than include the key in raw format.",
+          "Severity": "CRITICAL",
+          "Status": "PASS",
+          "Title": "The encryption key used to encrypt a compute disk has been specified in plaintext.",
+          "Type": "Terraform Plan JSON Security Check"
+        },
+        {
+          "CauseMetadata": {
+            "Provider": "Google",
+            "Service": "compute"
+          },
+          "Description": "TLS versions prior to 1.2 are outdated and insecure. You should use 1.2 as aminimum version.\n",
+          "ID": "GCP-0039",
+          "Message": "No issues found",
+          "Namespace": "builtin.google.compute.google0039",
+          "PrimaryURL": "https://avd.aquasec.com/misconfig/gcp-0039",
+          "Query": "data.builtin.google.compute.google0039.deny",
+          "References": [
+            "https://avd.aquasec.com/misconfig/gcp-0039"
+          ],
+          "Resolution": "Enforce a minimum TLS version of 1.2",
+          "Severity": "CRITICAL",
+          "Status": "PASS",
+          "Title": "SSL policies should enforce secure versions of TLS",
+          "Type": "Terraform Plan JSON Security Check"
+        },
+        {
+          "CauseMetadata": {
+            "Provider": "Google",
+            "Service": "compute"
+          },
+          "Description": "The virtual TPM provides numerous security measures to your VM.\n",
+          "ID": "GCP-0041",
+          "Message": "No issues found",
+          "Namespace": "builtin.google.compute.google0041",
+          "PrimaryURL": "https://avd.aquasec.com/misconfig/gcp-0041",
+          "Query": "data.builtin.google.compute.google0041.deny",
+          "References": [
+            "https://cloud.google.com/blog/products/identity-security/virtual-trusted-platform-module-for-shielded-vms-security-in-plaintext",
+            "https://avd.aquasec.com/misconfig/gcp-0041"
+          ],
+          "Resolution": "Enable Shielded VM VTPM",
+          "Severity": "MEDIUM",
+          "Status": "PASS",
+          "Title": "Instances should have Shielded VM VTPM enabled",
+          "Type": "Terraform Plan JSON Security Check"
+        },
+        {
+          "CauseMetadata": {
+            "Provider": "Google",
+            "Service": "compute"
+          },
+          "Description": "OS Login automatically revokes the relevant SSH keys when an IAM user has their access revoked.\n",
+          "ID": "GCP-0042",
+          "Message": "No issues found",
+          "Namespace": "builtin.google.compute.google0042",
+          "PrimaryURL": "https://avd.aquasec.com/misconfig/gcp-0042",
+          "Query": "data.builtin.google.compute.google0042.deny",
+          "References": [
+            "https://avd.aquasec.com/misconfig/gcp-0042"
+          ],
+          "Resolution": "Enable OS Login at project level",
+          "Severity": "MEDIUM",
+          "Status": "PASS",
+          "Title": "OS Login should be enabled at project level",
+          "Type": "Terraform Plan JSON Security Check"
+        },
+        {
+          "CauseMetadata": {
+            "Provider": "Google",
+            "Service": "compute"
+          },
+          "Description": "Disabling IP forwarding ensures the instance can only receive packets addressed to the instance and can only send packets with a source address of the instance.\n",
+          "ID": "GCP-0043",
+          "Message": "No issues found",
+          "Namespace": "builtin.google.compute.google0043",
+          "PrimaryURL": "https://avd.aquasec.com/misconfig/gcp-0043",
+          "Query": "data.builtin.google.compute.google0043.deny",
+          "References": [
+            "https://avd.aquasec.com/misconfig/gcp-0043"
+          ],
+          "Resolution": "Disable IP forwarding",
+          "Severity": "HIGH",
+          "Status": "PASS",
+          "Title": "Instances should not have IP forwarding enabled",
+          "Type": "Terraform Plan JSON Security Check"
+        },
+        {
+          "CauseMetadata": {
+            "Provider": "Google",
+            "Service": "compute"
+          },
+          "Description": "The default service account has full project access. Instances should instead be assigned the minimal access they need.\n",
+          "ID": "GCP-0044",
+          "Message": "No issues found",
+          "Namespace": "builtin.google.compute.google0044",
+          "PrimaryURL": "https://avd.aquasec.com/misconfig/gcp-0044",
+          "Query": "data.builtin.google.compute.google0044.deny",
+          "References": [
+            "https://avd.aquasec.com/misconfig/gcp-0044"
+          ],
+          "Resolution": "Remove use of default service account",
+          "Severity": "CRITICAL",
+          "Status": "PASS",
+          "Title": "Instances should not use the default service account",
+          "Type": "Terraform Plan JSON Security Check"
+        },
+        {
+          "CauseMetadata": {
+            "Provider": "Google",
+            "Service": "compute"
+          },
+          "Description": "Integrity monitoring helps you understand and make decisions about the state of your VM instances.\n",
+          "ID": "GCP-0045",
+          "Message": "No issues found",
+          "Namespace": "builtin.google.compute.google0045",
+          "PrimaryURL": "https://avd.aquasec.com/misconfig/gcp-0045",
+          "Query": "data.builtin.google.compute.google0045.deny",
+          "References": [
+            "https://cloud.google.com/security/shielded-cloud/shielded-vm#integrity-monitoring",
+            "https://avd.aquasec.com/misconfig/gcp-0045"
+          ],
+          "Resolution": "Enable Shielded VM Integrity Monitoring",
+          "Severity": "MEDIUM",
+          "Status": "PASS",
+          "Title": "Instances should have Shielded VM integrity monitoring enabled",
+          "Type": "Terraform Plan JSON Security Check"
+        },
+        {
+          "CauseMetadata": {
+            "Provider": "Google",
+            "Service": "compute"
+          },
+          "Description": "Secure boot helps ensure that the system only runs authentic software.\n",
+          "ID": "GCP-0067",
+          "Message": "No issues found",
+          "Namespace": "builtin.google.compute.google0067",
+          "PrimaryURL": "https://avd.aquasec.com/misconfig/gcp-0067",
+          "Query": "data.builtin.google.compute.google0067.deny",
+          "References": [
+            "https://cloud.google.com/security/shielded-cloud/shielded-vm#secure-boot",
+            "https://avd.aquasec.com/misconfig/gcp-0067"
+          ],
+          "Resolution": "Enable Shielded VM secure boot",
+          "Severity": "MEDIUM",
+          "Status": "PASS",
+          "Title": "Instances should have Shielded VM secure boot enabled",
+          "Type": "Terraform Plan JSON Security Check"
+        },
+        {
+          "CauseMetadata": {
+            "Provider": "Google",
+            "Service": "compute"
+          },
+          "Description": "Firewall rules should restrict RDP (TCP/3389) access to specific IP ranges. Open RDP access can be a security risk.\n",
+          "ID": "GCP-0070",
+          "Message": "No issues found",
+          "Namespace": "builtin.google.compute.google0070",
+          "PrimaryURL": "https://avd.aquasec.com/misconfig/gcp-0070",
+          "Query": "data.builtin.google.compute.google0070.deny",
+          "References": [
+            "https://registry.terraform.io/providers/hashicorp/google/latest/docs/resources/compute_firewall",
+            "https://avd.aquasec.com/misconfig/gcp-0070"
+          ],
+          "Resolution": "Restrict RDP (TCP port 3389) ingress in firewall rules. Only allow trusted IP ranges or use Identity-Aware Proxy for RDP access.\n",
+          "Severity": "HIGH",
+          "Status": "PASS",
+          "Title": "RDP Access Is Not Restricted",
+          "Type": "Terraform Plan JSON Security Check"
+        },
+        {
+          "CauseMetadata": {
+            "Provider": "Google",
+            "Service": "compute"
+          },
+          "Description": "Firewall rules should restrict SSH (TCP/22) access to specific IPs. Open SSH can be a security risk.\n",
+          "ID": "GCP-0071",
+          "Message": "No issues found",
+          "Namespace": "builtin.google.compute.google0071",
+          "PrimaryURL": "https://avd.aquasec.com/misconfig/gcp-0071",
+          "Query": "data.builtin.google.compute.google0071.deny",
+          "References": [
+            "https://registry.terraform.io/providers/hashicorp/google/latest/docs/resources/compute_firewall",
+            "https://avd.aquasec.com/misconfig/gcp-0071"
+          ],
+          "Resolution": "Restrict SSH (TCP port 22) access in firewall rules to known IP addresses or ranges. Avoid open 0.0.0.0/0 access for SSH.\n",
+          "Severity": "MEDIUM",
+          "Status": "PASS",
+          "Title": "SSH Access Is Not Restricted",
+          "Type": "Terraform Plan JSON Security Check"
+        },
+        {
+          "CauseMetadata": {
+            "Provider": "Google",
+            "Service": "compute"
+          },
+          "Description": "Firewall rules should not be wide open to all ports. Lock down rules to only required ports.\n",
+          "ID": "GCP-0072",
+          "Message": "No issues found",
+          "Namespace": "builtin.google.compute.google0072",
+          "PrimaryURL": "https://avd.aquasec.com/misconfig/gcp-0072",
+          "Query": "data.builtin.google.compute.google0072.deny",
+          "References": [
+            "https://registry.terraform.io/providers/hashicorp/google/latest/docs/resources/compute_firewall#allow",
+            "https://avd.aquasec.com/misconfig/gcp-0072"
+          ],
+          "Resolution": "Modify firewall rules that allow all ports to restrict to only required ports. Use separate rules for specific port ranges as needed, instead of a single overly broad rule.\n",
+          "Severity": "MEDIUM",
+          "Status": "PASS",
+          "Title": "Google Compute Network Using Firewall Rule that Allows All Ports",
+          "Type": "Terraform Plan JSON Security Check"
+        },
+        {
+          "CauseMetadata": {
+            "Provider": "Google",
+            "Service": "compute"
+          },
+          "Description": "Ensures that Google Cloud's default firewall rules are disabled, as they may be overly permissive and pose security risks.\nThe default network comes with pre-populated firewall rules that allow broad access and should be replaced with more restrictive custom rules.\n",
+          "ID": "GCP-0073",
+          "Message": "No issues found",
+          "Namespace": "builtin.google.compute.google0073",
+          "PrimaryURL": "https://avd.aquasec.com/misconfig/gcp-0073",
+          "Query": "data.builtin.google.compute.google0073.deny",
+          "References": [
+            "https://registry.terraform.io/providers/hashicorp/google/latest/docs/resources/compute_firewall",
+            "https://cloud.google.com/firewall/docs/firewalls#more_rules_default_vpc",
+            "https://avd.aquasec.com/misconfig/gcp-0073"
+          ],
+          "Resolution": "Replace default firewall rules with custom, more restrictive rules appropriate for your security requirements",
+          "Severity": "MEDIUM",
+          "Status": "PASS",
+          "Title": "Disable Default Firewall Rules",
+          "Type": "Terraform Plan JSON Security Check"
+        },
+        {
+          "CauseMetadata": {
+            "Provider": "Google",
+            "Service": "compute"
+          },
+          "Description": "Firewall rules allowing broad port ranges can be risky. Ensure rules are as specific as possible.\n",
+          "ID": "GCP-0074",
+          "Message": "No issues found",
+          "Namespace": "builtin.google.compute.google0074",
+          "PrimaryURL": "https://avd.aquasec.com/misconfig/gcp-0074",
+          "Query": "data.builtin.google.compute.google0074.deny",
+          "References": [
+            "https://registry.terraform.io/providers/hashicorp/google/latest/docs/resources/compute_firewall#allow",
+            "https://avd.aquasec.com/misconfig/gcp-0074"
+          ],
+          "Resolution": "Limit firewall rules to necessary port ranges only. If a wide range is specified, consider splitting into smaller ranges or specific ports needed for your application.\n",
+          "Severity": "LOW",
+          "Status": "PASS",
+          "Title": "Google Compute Network Using Firewall Rule that Allows Large Port Range",
+          "Type": "Terraform Plan JSON Security Check"
+        },
+        {
+          "CauseMetadata": {
+            "Provider": "Google",
+            "Service": "compute"
+          },
+          "Description": "Private Google Access allows instances in a subnet to reach Google APIs and services via internal IP, which should be enabled for private networks.\n",
+          "ID": "GCP-0075",
+          "Message": "No issues found",
+          "Namespace": "builtin.google.compute.google0075",
+          "PrimaryURL": "https://avd.aquasec.com/misconfig/gcp-0075",
+          "Query": "data.builtin.google.compute.google0075.deny",
+          "References": [
+            "https://registry.terraform.io/providers/hashicorp/google/latest/docs/resources/compute_subnetwork#private_ip_google_access",
+            "https://cloud.google.com/architecture/best-practices-vpc-design#limit-access",
+            "https://avd.aquasec.com/misconfig/gcp-0075"
+          ],
+          "Resolution": "Enable Private Google Access on subnets. In Terraform, set `private_ip_google_access = true` in the `google_compute_subnetwork` resource.\n",
+          "Severity": "LOW",
+          "Status": "PASS",
+          "Title": "Google Compute Subnetwork with Private Google Access Disabled",
+          "Type": "Terraform Plan JSON Security Check"
+        },
+        {
+          "CauseMetadata": {
+            "Provider": "Google",
+            "Service": "compute"
+          },
+          "Description": "Flow logs for subnets should be enabled to capture network traffic details for security analysis.\n",
+          "ID": "GCP-0076",
+          "Message": "No issues found",
+          "Namespace": "builtin.google.compute.google0076",
+          "PrimaryURL": "https://avd.aquasec.com/misconfig/gcp-0076",
+          "Query": "data.builtin.google.compute.google0076.deny",
+          "References": [
+            "https://registry.terraform.io/providers/hashicorp/google/latest/docs/resources/compute_subnetwork",
+            "https://cloud.google.com/architecture/best-practices-vpc-design#tailor-logging",
+            "https://avd.aquasec.com/misconfig/gcp-0076"
+          ],
+          "Resolution": "Enable VPC Flow Logs for subnets.",
+          "Severity": "MEDIUM",
+          "Status": "PASS",
+          "Title": "Google Compute Subnetwork Logging Disabled",
+          "Type": "Terraform Plan JSON Security Check"
+        }
+      ],
+      "Target": ".",
+      "Type": "terraformplan"
+    },
+    {
+      "Class": "config",
+      "MisconfSummary": {
+        "Failures": 4,
+        "Successes": 0
+      },
+      "Misconfigurations": [
+        {
+          "CauseMetadata": {
+            "Code": {
+              "Lines": [
+                {
+                  "Annotation": "",
+                  "Content": "resource \"aws_db_instance\" \"target\" {",
+                  "FirstCause": true,
+                  "Highlighted": "\u001b[38;5;33mresource\u001b[0m \u001b[38;5;37m\"aws_db_instance\"\u001b[0m \u001b[38;5;37m\"target\"\u001b[0m {",
+                  "IsCause": true,
+                  "LastCause": false,
+                  "Number": 1,
+                  "Truncated": false
+                },
+                {
+                  "Annotation": "",
+                  "Content": "  allocated_storage = 20",
+                  "FirstCause": false,
+                  "Highlighted": "  \u001b[38;5;245mallocated_storage\u001b[0m = \u001b[38;5;37m20",
+                  "IsCause": true,
+                  "LastCause": false,
+                  "Number": 2,
+                  "Truncated": false
+                },
+                {
+                  "Annotation": "",
+                  "Content": "  apply_immediately = false",
+                  "FirstCause": false,
+                  "Highlighted": "\u001b[0m  \u001b[38;5;245mapply_immediately\u001b[0m = \u001b[38;5;166mfalse",
+                  "IsCause": true,
+                  "LastCause": false,
+                  "Number": 3,
+                  "Truncated": false
+                },
+                {
+                  "Annotation": "",
+                  "Content": "  auto_minor_version_upgrade = true",
+                  "FirstCause": false,
+                  "Highlighted": "\u001b[0m  \u001b[38;5;245mauto_minor_version_upgrade\u001b[0m = \u001b[38;5;166mtrue",
+                  "IsCause": true,
+                  "LastCause": false,
+                  "Number": 4,
+                  "Truncated": false
+                },
+                {
+                  "Annotation": "",
+                  "Content": "  blue_green_update = []",
+                  "FirstCause": false,
+                  "Highlighted": "\u001b[0m  \u001b[38;5;245mblue_green_update\u001b[0m = []",
+                  "IsCause": true,
+                  "LastCause": false,
+                  "Number": 5,
+                  "Truncated": false
+                },
+                {
+                  "Annotation": "",
+                  "Content": "  copy_tags_to_snapshot = false",
+                  "FirstCause": false,
+                  "Highlighted": "  \u001b[38;5;245mcopy_tags_to_snapshot\u001b[0m = \u001b[38;5;166mfalse",
+                  "IsCause": true,
+                  "LastCause": false,
+                  "Number": 6,
+                  "Truncated": false
+                },
+                {
+                  "Annotation": "",
+                  "Content": "  dedicated_log_volume = false",
+                  "FirstCause": false,
+                  "Highlighted": "\u001b[0m  \u001b[38;5;245mdedicated_log_volume\u001b[0m = \u001b[38;5;166mfalse",
+                  "IsCause": true,
+                  "LastCause": false,
+                  "Number": 7,
+                  "Truncated": false
+                },
+                {
+                  "Annotation": "",
+                  "Content": "  delete_automated_backups = true",
+                  "FirstCause": false,
+                  "Highlighted": "\u001b[0m  \u001b[38;5;245mdelete_automated_backups\u001b[0m = \u001b[38;5;166mtrue",
+                  "IsCause": true,
+                  "LastCause": false,
+                  "Number": 8,
+                  "Truncated": false
+                },
+                {
+                  "Annotation": "",
+                  "Content": "  engine = \"postgres\"",
+                  "FirstCause": false,
+                  "Highlighted": "\u001b[0m  \u001b[38;5;245mengine\u001b[0m = \u001b[38;5;37m\"postgres\"",
+                  "IsCause": true,
+                  "LastCause": true,
+                  "Number": 9,
+                  "Truncated": false
+                },
+                {
+                  "Annotation": "",
+                  "Content": "",
+                  "FirstCause": false,
+                  "IsCause": false,
+                  "LastCause": false,
+                  "Number": 10,
+                  "Truncated": true
+                }
+              ]
+            },
+            "EndLine": 22,
+            "Provider": "AWS",
+            "Resource": "aws_db_instance.target",
+            "Service": "rds",
+            "StartLine": 1
+          },
+          "Description": "RDS backup retention for clusters defaults to 1 day, this may not be enough to identify and respond to an issue. Backup retention periods should be set to a period that is a balance on cost and limiting risk.\n",
+          "ID": "AWS-0077",
+          "Message": "Instance has very low backup retention period.",
+          "Namespace": "builtin.aws.rds.aws0077",
+          "PrimaryURL": "https://avd.aquasec.com/misconfig/aws-0077",
+          "Query": "data.builtin.aws.rds.aws0077.deny",
+          "References": [
+            "https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/USER_WorkingWithAutomatedBackups.html#USER_WorkingWithAutomatedBackups.BackupRetention",
+            "https://avd.aquasec.com/misconfig/aws-0077"
+          ],
+          "Resolution": "Explicitly set the retention period to greater than the default",
+          "Severity": "MEDIUM",
+          "Status": "FAIL",
+          "Title": "RDS Cluster and RDS instance should have backup retention longer than default 1 day",
+          "Type": "Terraform Plan JSON Security Check"
+        },
+        {
+          "CauseMetadata": {
+            "Code": {
+              "Lines": [
+                {
+                  "Annotation": "",
+                  "Content": "resource \"aws_db_instance\" \"target\" {",
+                  "FirstCause": false,
+                  "Highlighted": "\u001b[38;5;33mresource\u001b[0m \u001b[38;5;37m\"aws_db_instance\"\u001b[0m \u001b[38;5;37m\"target\"\u001b[0m {",
+                  "IsCause": false,
+                  "LastCause": false,
+                  "Number": 1,
+                  "Truncated": false
+                },
+                {
+                  "Annotation": "",
+                  "Content": "",
+                  "FirstCause": false,
+                  "IsCause": false,
+                  "LastCause": false,
+                  "Number": 2,
+                  "Truncated": true
+                },
+                {
+                  "Annotation": "",
+                  "Content": "  performance_insights_enabled = false",
+                  "FirstCause": true,
+                  "Highlighted": "\u001b[0m  \u001b[38;5;245mperformance_insights_enabled\u001b[0m = \u001b[38;5;166mfalse",
+                  "IsCause": true,
+                  "LastCause": true,
+                  "Number": 15,
+                  "Truncated": false
+                },
+                {
+                  "Annotation": "",
+                  "Content": "",
+                  "FirstCause": false,
+                  "IsCause": false,
+                  "LastCause": false,
+                  "Number": 21,
+                  "Truncated": true
+                },
+                {
+                  "Annotation": "",
+                  "Content": "}",
+                  "FirstCause": false,
+                  "Highlighted": "\u001b[0m}",
+                  "IsCause": false,
+                  "LastCause": false,
+                  "Number": 22,
+                  "Truncated": false
+                }
+              ]
+            },
+            "EndLine": 15,
+            "Occurrences": [
+              {
+                "Filename": "main.tf",
+                "Location": {
+                  "EndLine": 22,
+                  "StartLine": 1
+                },
+                "Resource": "aws_db_instance.target"
+              }
+            ],
+            "Provider": "AWS",
+            "Resource": "aws_db_instance.target",
+            "Service": "rds",
+            "StartLine": 15
+          },
+          "Description": "Enabling Performance insights allows for greater depth in monitoring data.\nFor example, information about active sessions could help diagose a compromise or assist in the investigation\n",
+          "ID": "AWS-0133",
+          "Message": "Instance does not have performance insights enabled.",
+          "Namespace": "builtin.aws.rds.aws0133",
+          "PrimaryURL": "https://avd.aquasec.com/misconfig/aws-0133",
+          "Query": "data.builtin.aws.rds.aws0133.deny",
+          "References": [
+            "https://aws.amazon.com/rds/performance-insights/",
+            "https://avd.aquasec.com/misconfig/aws-0133"
+          ],
+          "Resolution": "Enable performance insights",
+          "Severity": "LOW",
+          "Status": "FAIL",
+          "Title": "Enable Performance Insights to detect potential problems",
+          "Type": "Terraform Plan JSON Security Check"
+        },
+        {
+          "CauseMetadata": {
+            "Code": {
+              "Lines": [
+                {
+                  "Annotation": "",
+                  "Content": "resource \"aws_db_instance\" \"target\" {",
+                  "FirstCause": true,
+                  "Highlighted": "\u001b[38;5;33mresource\u001b[0m \u001b[38;5;37m\"aws_db_instance\"\u001b[0m \u001b[38;5;37m\"target\"\u001b[0m {",
+                  "IsCause": true,
+                  "LastCause": false,
+                  "Number": 1,
+                  "Truncated": false
+                },
+                {
+                  "Annotation": "",
+                  "Content": "  allocated_storage = 20",
+                  "FirstCause": false,
+                  "Highlighted": "  \u001b[38;5;245mallocated_storage\u001b[0m = \u001b[38;5;37m20",
+                  "IsCause": true,
+                  "LastCause": false,
+                  "Number": 2,
+                  "Truncated": false
+                },
+                {
+                  "Annotation": "",
+                  "Content": "  apply_immediately = false",
+                  "FirstCause": false,
+                  "Highlighted": "\u001b[0m  \u001b[38;5;245mapply_immediately\u001b[0m = \u001b[38;5;166mfalse",
+                  "IsCause": true,
+                  "LastCause": false,
+                  "Number": 3,
+                  "Truncated": false
+                },
+                {
+                  "Annotation": "",
+                  "Content": "  auto_minor_version_upgrade = true",
+                  "FirstCause": false,
+                  "Highlighted": "\u001b[0m  \u001b[38;5;245mauto_minor_version_upgrade\u001b[0m = \u001b[38;5;166mtrue",
+                  "IsCause": true,
+                  "LastCause": false,
+                  "Number": 4,
+                  "Truncated": false
+                },
+                {
+                  "Annotation": "",
+                  "Content": "  blue_green_update = []",
+                  "FirstCause": false,
+                  "Highlighted": "\u001b[0m  \u001b[38;5;245mblue_green_update\u001b[0m = []",
+                  "IsCause": true,
+                  "LastCause": false,
+                  "Number": 5,
+                  "Truncated": false
+                },
+                {
+                  "Annotation": "",
+                  "Content": "  copy_tags_to_snapshot = false",
+                  "FirstCause": false,
+                  "Highlighted": "  \u001b[38;5;245mcopy_tags_to_snapshot\u001b[0m = \u001b[38;5;166mfalse",
+                  "IsCause": true,
+                  "LastCause": false,
+                  "Number": 6,
+                  "Truncated": false
+                },
+                {
+                  "Annotation": "",
+                  "Content": "  dedicated_log_volume = false",
+                  "FirstCause": false,
+                  "Highlighted": "\u001b[0m  \u001b[38;5;245mdedicated_log_volume\u001b[0m = \u001b[38;5;166mfalse",
+                  "IsCause": true,
+                  "LastCause": false,
+                  "Number": 7,
+                  "Truncated": false
+                },
+                {
+                  "Annotation": "",
+                  "Content": "  delete_automated_backups = true",
+                  "FirstCause": false,
+                  "Highlighted": "\u001b[0m  \u001b[38;5;245mdelete_automated_backups\u001b[0m = \u001b[38;5;166mtrue",
+                  "IsCause": true,
+                  "LastCause": false,
+                  "Number": 8,
+                  "Truncated": false
+                },
+                {
+                  "Annotation": "",
+                  "Content": "  engine = \"postgres\"",
+                  "FirstCause": false,
+                  "Highlighted": "\u001b[0m  \u001b[38;5;245mengine\u001b[0m = \u001b[38;5;37m\"postgres\"",
+                  "IsCause": true,
+                  "LastCause": true,
+                  "Number": 9,
+                  "Truncated": false
+                },
+                {
+                  "Annotation": "",
+                  "Content": "",
+                  "FirstCause": false,
+                  "IsCause": false,
+                  "LastCause": false,
+                  "Number": 10,
+                  "Truncated": true
+                }
+              ]
+            },
+            "EndLine": 22,
+            "Provider": "AWS",
+            "Resource": "aws_db_instance.target",
+            "Service": "rds",
+            "StartLine": 1
+          },
+          "Description": "Ensure IAM Database Authentication is enabled for RDS database instances to manage database access",
+          "ID": "AWS-0176",
+          "Message": "Instance does not have IAM Authentication enabled",
+          "Namespace": "builtin.aws.rds.aws0176",
+          "PrimaryURL": "https://avd.aquasec.com/misconfig/aws-0176",
+          "Query": "data.builtin.aws.rds.aws0176.deny",
+          "References": [
+            "https://docs.aws.amazon.com/neptune/latest/userguide/iam-auth.html",
+            "https://avd.aquasec.com/misconfig/aws-0176"
+          ],
+          "Resolution": "Modify the PostgreSQL and MySQL type RDS instances to enable IAM database authentication.",
+          "Severity": "MEDIUM",
+          "Status": "FAIL",
+          "Title": "RDS IAM Database Authentication Disabled",
+          "Type": "Terraform Plan JSON Security Check"
+        },
+        {
+          "CauseMetadata": {
+            "Code": {
+              "Lines": [
+                {
+                  "Annotation": "",
+                  "Content": "resource \"aws_db_instance\" \"target\" {",
+                  "FirstCause": true,
+                  "Highlighted": "\u001b[38;5;33mresource\u001b[0m \u001b[38;5;37m\"aws_db_instance\"\u001b[0m \u001b[38;5;37m\"target\"\u001b[0m {",
+                  "IsCause": true,
+                  "LastCause": false,
+                  "Number": 1,
+                  "Truncated": false
+                },
+                {
+                  "Annotation": "",
+                  "Content": "  allocated_storage = 20",
+                  "FirstCause": false,
+                  "Highlighted": "  \u001b[38;5;245mallocated_storage\u001b[0m = \u001b[38;5;37m20",
+                  "IsCause": true,
+                  "LastCause": false,
+                  "Number": 2,
+                  "Truncated": false
+                },
+                {
+                  "Annotation": "",
+                  "Content": "  apply_immediately = false",
+                  "FirstCause": false,
+                  "Highlighted": "\u001b[0m  \u001b[38;5;245mapply_immediately\u001b[0m = \u001b[38;5;166mfalse",
+                  "IsCause": true,
+                  "LastCause": false,
+                  "Number": 3,
+                  "Truncated": false
+                },
+                {
+                  "Annotation": "",
+                  "Content": "  auto_minor_version_upgrade = true",
+                  "FirstCause": false,
+                  "Highlighted": "\u001b[0m  \u001b[38;5;245mauto_minor_version_upgrade\u001b[0m = \u001b[38;5;166mtrue",
+                  "IsCause": true,
+                  "LastCause": false,
+                  "Number": 4,
+                  "Truncated": false
+                },
+                {
+                  "Annotation": "",
+                  "Content": "  blue_green_update = []",
+                  "FirstCause": false,
+                  "Highlighted": "\u001b[0m  \u001b[38;5;245mblue_green_update\u001b[0m = []",
+                  "IsCause": true,
+                  "LastCause": false,
+                  "Number": 5,
+                  "Truncated": false
+                },
+                {
+                  "Annotation": "",
+                  "Content": "  copy_tags_to_snapshot = false",
+                  "FirstCause": false,
+                  "Highlighted": "  \u001b[38;5;245mcopy_tags_to_snapshot\u001b[0m = \u001b[38;5;166mfalse",
+                  "IsCause": true,
+                  "LastCause": false,
+                  "Number": 6,
+                  "Truncated": false
+                },
+                {
+                  "Annotation": "",
+                  "Content": "  dedicated_log_volume = false",
+                  "FirstCause": false,
+                  "Highlighted": "\u001b[0m  \u001b[38;5;245mdedicated_log_volume\u001b[0m = \u001b[38;5;166mfalse",
+                  "IsCause": true,
+                  "LastCause": false,
+                  "Number": 7,
+                  "Truncated": false
+                },
+                {
+                  "Annotation": "",
+                  "Content": "  delete_automated_backups = true",
+                  "FirstCause": false,
+                  "Highlighted": "\u001b[0m  \u001b[38;5;245mdelete_automated_backups\u001b[0m = \u001b[38;5;166mtrue",
+                  "IsCause": true,
+                  "LastCause": false,
+                  "Number": 8,
+                  "Truncated": false
+                },
+                {
+                  "Annotation": "",
+                  "Content": "  engine = \"postgres\"",
+                  "FirstCause": false,
+                  "Highlighted": "\u001b[0m  \u001b[38;5;245mengine\u001b[0m = \u001b[38;5;37m\"postgres\"",
+                  "IsCause": true,
+                  "LastCause": true,
+                  "Number": 9,
+                  "Truncated": false
+                },
+                {
+                  "Annotation": "",
+                  "Content": "",
+                  "FirstCause": false,
+                  "IsCause": false,
+                  "LastCause": false,
+                  "Number": 10,
+                  "Truncated": true
+                }
+              ]
+            },
+            "EndLine": 22,
+            "Provider": "AWS",
+            "Resource": "aws_db_instance.target",
+            "Service": "rds",
+            "StartLine": 1
+          },
+          "Description": "Ensure deletion protection is enabled for RDS database instances.",
+          "ID": "AWS-0177",
+          "Message": "Instance does not have Deletion Protection enabled",
+          "Namespace": "builtin.aws.rds.aws0177",
+          "PrimaryURL": "https://avd.aquasec.com/misconfig/aws-0177",
+          "Query": "data.builtin.aws.rds.aws0177.deny",
+          "References": [
+            "https://aws.amazon.com/about-aws/whats-new/2018/09/amazon-rds-now-provides-database-deletion-protection/",
+            "https://avd.aquasec.com/misconfig/aws-0177"
+          ],
+          "Resolution": "Modify the RDS instances to enable deletion protection.",
+          "Severity": "MEDIUM",
+          "Status": "FAIL",
+          "Title": "RDS Deletion Protection Disabled",
+          "Type": "Terraform Plan JSON Security Check"
+        }
+      ],
+      "Target": "main.tf",
+      "Type": "terraformplan"
+    }
+  ],
+  "SchemaVersion": 2,
+  "Trivy": {
+    "Version": "0.76.2"
+  }
+}

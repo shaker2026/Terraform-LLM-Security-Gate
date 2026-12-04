@@ -1,0 +1,64 @@
+{
+  "job_id": "claude_cfg_d47cd8c526dd49025f84_hcl_r2",
+  "attempt": 1,
+  "provider": "claude",
+  "input_id": "cfg_d47cd8c526dd49025f84",
+  "representation": "hcl",
+  "repetition": 2,
+  "requested_model": "claude-haiku-5-5",
+  "prompt_sha256": "b0c76fbba42073d09c7a351e3eb1022f678864d18fde8cd257936da5f52f3bd3",
+  "accounted_usd": 0.0002452,
+  "status": "COMPLETED",
+  "utc": "2026-12-02T16:41:00.902746+00:00",
+  "raw_response": {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011ChdENFfrEqiUe1m4PFhu5",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "thinking",
+        "thinking": "",
+        "signature": "CAQShQkKEAgUGAI4AUIIdGhpbmtpbmcSDLwfDBe2GLxz3ujBGxoM6RvJ7HMipIodVa2aIjD7RJdacNyHx5/GsEB8npkMpTSzB6EjCaZe1drc5ma2HTDoSG7fRZmkJWh1bqqQnEcqoghoE4BJjOQWTVeLIhPJFrgGMLxghYJ3HG3hu6k1zun9vogZ8hfbANYJ2e4rVvsv//JclCogfMI9NsC7ahT9g3aMU22qI1jP5iDK5r7vDpYuH88MqRKhxVD3cUAktArhivNSEeBzOoVAjnbEgdrNvG1sgu458OxpbDXQ0Wdtp9cH/Gy2SwpiIYJf8H+EYVcVuYtHUMZ4GDP5GW6SB4zr77UKfQBW7G87WPNp2khMXsJ0eOk+za+/q7SV7/WWQan0+hlPKzVow6G2jmE0cHjbG8Mo0IAgW8FyY4d4jzsRJKL671Ykul+W8W61vY/0iQB6XQeCzhf61yAokLOH9pi20Dk2ckpFLhg6L1BFi2dcNWnGGgiVshTP0i9wGhlvPalok9zWTs4YGbiUVp2lvj7FP90TPOQ3XBqzu5KHj/gmtW+fPy2QKQXDzPGbw5KqPrXYadJ2PaESpfjo6lQIyUkx8cUcpUgvXFxlklJ2g1X1LIGsac05HTIIT7LBArQKLN8NnamYn+AhM3VFWgwJh67zCZGx0NDhufmqhKIp4lSoDu/Hm6phr9523dXYT5FhwbqAnAKgz3K61oLgC4PZBTjW5CidCTj3iU0n+LpS9jdu1Xp6xgbFK3Rte+AX3NiSncdTKp3ACw9rZ9wLkdHem/xlvFkkgeG5YU+cFh91apv3zuGCDVRMUu0pt5CPkaZHnifgAjMY3E54DNvBlSl6N9yNWupmCjmcA14ArHmFwwTzu5sVu1b7rXV+op8MjLdSkWfqJ+YvKnN2MtxsM2sENajn73mqB3hxaPXc2gVMNoUDZctXDO39DpXfhFiInxi9TsbD0G81xYBgP1ndvvW2JTJMzbd+LshUOOVEdpPu9/MriOYj8ZKY82tWCPbXrhtqw2Uwr6DXoOxmo+PdPm2gdt7p8Juo+5dau9xCghx2/3KfubOOF3yZVo1IGtPDdl1ZKFWuqA/QA3DCZKZtEDZUSLKaB9weRFvvtx+hBOw1XHsl2bs9tneX/Ch9bwsZqsJOnVga6M2dWiXa0s69uk3ecjs5x9XIpcYYOEAt1Wu7Ze+oVu9vr861y8NtLSeHURUXMDAZerirMlW22HM5if2XzkdNu4rvgyVkq1uWqDRYEqkBP8k7yszx8MHBkNUUKttB5DdCljnvy8ezF1RlPD8vp8EgawxY+KC5Z93iFIlW7WHB2JOIe5+CsRmxBCwpLl3P6JA8t8jhAXKrXL0YzTueAGDg8bterdpBeUJ5A5XAfEUTovujjLo+gFk1chCmS/a+rOqE5NC6WqbGzorAMVPoIMFjrUO31xl2ZkVahtoAPE/0ms4XBlmPfDQUHAmymPnwpUG436tEgfbcFJH7mTQDUyNICt7AQjMrXxNXRbiDrxKhiEvxtuFDaTHKOqP97+yMb66KcXnsxRgB"
+      },
+      {
+        "type": "text",
+        "text": "{\"verdict\":\"PASS\",\"resource_address\":\"aws_cloudtrail.target\",\"property\":\"is_multi_region_trail\",\"observed_value\":true,\"explanation\":\"The property is set to the expression `true ? true : false`, which deterministically evaluates to true, so the policy requirement is satisfied. This is a static evaluation of the supplied file and does not verify runtime state.\"}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 817,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 327,
+      "output_tokens_details": {
+        "thinking_tokens": 203
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  },
+  "latency_seconds": 1.847706399857998,
+  "input_tokens": 817,
+  "output_tokens": 327,
+  "returned_model": "claude-haiku-5-5",
+  "estimated_usd": 0.0002452,
+  "response_text": "{\"verdict\":\"PASS\",\"resource_address\":\"aws_cloudtrail.target\",\"property\":\"is_multi_region_trail\",\"observed_value\":true,\"explanation\":\"The property is set to the expression `true ? true : false`, which deterministically evaluates to true, so the policy requirement is satisfied. This is a static evaluation of the supplied file and does not verify runtime state.\"}",
+  "verdict": {
+    "verdict": "PASS",
+    "resource_address": "aws_cloudtrail.target",
+    "property": "is_multi_region_trail",
+    "observed_value": true,
+    "explanation": "The property is set to the expression `true ? true : false`, which deterministically evaluates to true, so the policy requirement is satisfied. This is a static evaluation of the supplied file and does not verify runtime state."
+  }
+}

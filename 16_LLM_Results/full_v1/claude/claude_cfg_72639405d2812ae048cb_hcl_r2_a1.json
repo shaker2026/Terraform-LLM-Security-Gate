@@ -1,0 +1,64 @@
+{
+  "job_id": "claude_cfg_72639405d2812ae048cb_hcl_r2",
+  "attempt": 1,
+  "provider": "claude",
+  "input_id": "cfg_72639405d2812ae048cb",
+  "representation": "hcl",
+  "repetition": 2,
+  "requested_model": "claude-haiku-5-5",
+  "prompt_sha256": "272d9356cac8027b1ea4a2e89a1beea8cfb15188e221cd139c23f44537640bad",
+  "accounted_usd": 0.0002743,
+  "status": "COMPLETED",
+  "utc": "2026-12-02T16:37:12.471509+00:00",
+  "raw_response": {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011ChdE5Qu13iKzQms7o9cNJ",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "thinking",
+        "thinking": "",
+        "signature": "CAQSygoKEAgUGAI4AUIIdGhpbmtpbmcSDH9RKuRZ7ucs9INhBBoMYvQ0LMUpTP5wrRgEIjCQ2wGL0vXfBv+0oBjeydIV5nHXx31hkeL1XndG3DVhcD0OxB8sHFze7ipe1ZxO0Hgq5wm2CeId/DKVueJTIFPrVifwT73cuP3bWUjHmestytXfdnIe/fZfHI99J/70w2c26Wdu/1qVVqQRnNEIYLH9w8muq9mLqkZ/qdeCjMAXY0PAR07ePrVWhBNd9i2OnjiUHQ4xEH67gKa+aQ8xS8QDLSfXgdBPHGIVo9YJzPAZyGAvOb/C11FZ0a+nexRKX2GoAE/AqnFeq+DlVzkNitynP2wWlP1yK2cUHJ3WjYfN/+fRpt+4VGqA/thYPFjybkUJOfQNvGoAYejYr7kWOwvVVV7xYDoRwbcdtpWSho7BEsSm5S5QNppX0rgPDWPhSjeuIqVgNlH0raB3jFHc+C5HMtkdwE3zcKHs9J/dIHI6wdJMLkfEZmRqNxuj/6SYab5mf2HeIsNxsTL7IJCPCXs3y/74oQgjjY3Ku6wMr+tFwE/gJFGut62vW70j+LFcRcpZhAblF/TwaPewdJcMinqQwJelwPDXXcrtlCkXVgfTmyGrEtk4q0ajppXoeZF7yXESHbgH9d6uFGbVX4Og2nEvF1qWCE2H4D9q1e5Vzs3sXMSeTycAF/s684iaK43JVdD5vg3/4xkFUE9vvMHv6DX2KsPle7EeCYXsfNL5Z25Kv/+hnCExH2b1ZKTe5Kz4fsllmTs3u+msoplY/9ASUdP6uYddMv0SHPQxiO2WZX7CkSBQ9pZJvoL8aRJmw1PjNenOCuwd64xjDHo0Tw1pBKrmX3zLhJtAsGS/mdQSc4wYUGJyczIB0o9+WrRI0aiIO09qr/1/0QGAuMDHsp3Rpma0t6ozs9DxFTwPmR4fa55jo+IrsePm2l5g38YVyZ3EMmmwIevHdhtmjlinirB5Xkhmt4KaJoF15ODfUIP+IAFRSj/V3exsw6iVF3hC7x5JJivHdWRI7xtOAquT7rY9mxRkoMXgiirmr1IK354XHRfZkKNqa7d6mu/OXb59j3Y1QvCbFOhtzUvCad7jgY8S6LPJEV4539XW6zAShNBu1JVPBs0S7bcyw3Mjtxdedr7Fx2tlQU6HtmYYLZrPeCnf+1Y2gYolS7cbgBxHNCWd6Rjxt/VS2B53Df7eDyIKWl9KL/StYUp8IiDwbQKfNZy80rWEHfZWJl7BeC01M7D6F1fm+CqGQ5R4V8FLzFa70mZ+rKSVHQB3i0W7U1Hnq5Tz7KRrftxYRfwOogtXPa+1M4qgo5KieQiKbE5GvrZHUVhHsrFlkjJ4fb7tqleo9MKMQsYaw0oLd5bfcq2Q86nauCrXvXPFYEogGzOngpGNDfFjOG6KYq2oWPXgT6gnT2Vw+P2Gy275kzDeQq1Z7GltN/dh1zJJFhvGX83xpvedQZbtb4dEYqYMt+SjDRedpT6tmurhv69qaor4ebnmSWYbrb+wjm69PX8sYCVL9kSCj5xSmjjtyjvAxnEiibuqppU2kQx7S7H3GO//NHCLhksvc4y7dyzSKvR+AMmhDqvuqouYrvfLg6UchYcBBVpyFBfXFKYRB6GuFDvPLakmyArIDhyfRBBsVd5Cp6JqdKFKFbvkyQLG1T5eVr0RYF2jWSFHODaVngENul5k6wmxhbQEUfZLIlijREbDO5/thLZrp6PnLTPVTC1896H9C2zXqva53Gx2i0/GFZ21pdOav/nKUG6S7J5A7xo1YPYRi8Bgtah07Rd5r2oI2or2mDYrGAE="
+      },
+      {
+        "type": "text",
+        "text": "{\"verdict\":\"PASS\",\"resource_address\":\"aws_db_instance.target\",\"property\":\"storage_encrypted\",\"observed_value\":true,\"explanation\":\"storage_encrypted is set to var.research_mr_0, which is declared as bool with default true and no other value is supplied in the provided files. The variable resolves to true, so the policy requirement is satisfied based on the supplied data.\"}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 833,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 382,
+      "output_tokens_details": {
+        "thinking_tokens": 256
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  },
+  "latency_seconds": 2.1764072000514716,
+  "input_tokens": 833,
+  "output_tokens": 382,
+  "returned_model": "claude-haiku-5-5",
+  "estimated_usd": 0.0002743,
+  "response_text": "{\"verdict\":\"PASS\",\"resource_address\":\"aws_db_instance.target\",\"property\":\"storage_encrypted\",\"observed_value\":true,\"explanation\":\"storage_encrypted is set to var.research_mr_0, which is declared as bool with default true and no other value is supplied in the provided files. The variable resolves to true, so the policy requirement is satisfied based on the supplied data.\"}",
+  "verdict": {
+    "verdict": "PASS",
+    "resource_address": "aws_db_instance.target",
+    "property": "storage_encrypted",
+    "observed_value": true,
+    "explanation": "storage_encrypted is set to var.research_mr_0, which is declared as bool with default true and no other value is supplied in the provided files. The variable resolves to true, so the policy requirement is satisfied based on the supplied data."
+  }
+}

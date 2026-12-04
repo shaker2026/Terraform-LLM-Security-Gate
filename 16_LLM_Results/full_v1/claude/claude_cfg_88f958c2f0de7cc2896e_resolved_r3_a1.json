@@ -1,0 +1,59 @@
+{
+  "job_id": "claude_cfg_88f958c2f0de7cc2896e_resolved_r3",
+  "attempt": 1,
+  "provider": "claude",
+  "input_id": "cfg_88f958c2f0de7cc2896e",
+  "representation": "resolved",
+  "repetition": 3,
+  "requested_model": "claude-haiku-5-5",
+  "prompt_sha256": "bf76b05c482fc99dd7a6b787137f6723c65c6fac6ac996554b1c6eb26504af11",
+  "accounted_usd": 0.0002434,
+  "status": "COMPLETED",
+  "utc": "2026-12-02T17:14:33.736487+00:00",
+  "raw_response": {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011ChdGvdMDSsx6SWeMfMfN1",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"verdict\":\"FAIL\",\"resource_address\":\"aws_db_instance.target\",\"property\":\"publicly_accessible\",\"observed_value\":true,\"explanation\":\"The policy requires publicly_accessible to be false, but the aws_db_instance.target resource sets values.publicly_accessible to true. No unknown mask applies to this property, so the literal value is the observed configuration.\"}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 1819,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 123,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  },
+  "latency_seconds": 0.9466430998872966,
+  "input_tokens": 1819,
+  "output_tokens": 123,
+  "returned_model": "claude-haiku-5-5",
+  "estimated_usd": 0.0002434,
+  "response_text": "{\"verdict\":\"FAIL\",\"resource_address\":\"aws_db_instance.target\",\"property\":\"publicly_accessible\",\"observed_value\":true,\"explanation\":\"The policy requires publicly_accessible to be false, but the aws_db_instance.target resource sets values.publicly_accessible to true. No unknown mask applies to this property, so the literal value is the observed configuration.\"}",
+  "verdict": {
+    "verdict": "FAIL",
+    "resource_address": "aws_db_instance.target",
+    "property": "publicly_accessible",
+    "observed_value": true,
+    "explanation": "The policy requires publicly_accessible to be false, but the aws_db_instance.target resource sets values.publicly_accessible to true. No unknown mask applies to this property, so the literal value is the observed configuration."
+  }
+}

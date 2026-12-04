@@ -1,0 +1,64 @@
+{
+  "job_id": "claude_cfg_d56f5cb11423fccc683e_hcl_r1",
+  "attempt": 1,
+  "provider": "claude",
+  "input_id": "cfg_d56f5cb11423fccc683e",
+  "representation": "hcl",
+  "repetition": 1,
+  "requested_model": "claude-haiku-5-5",
+  "prompt_sha256": "000ea31d2a11edb72cdfa470c9e15648b2af82662c79c89b0be6b5d1cf29be93",
+  "accounted_usd": 0.0002184,
+  "status": "COMPLETED",
+  "utc": "2026-12-02T18:00:50.916749+00:00",
+  "raw_response": {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011ChdLTM6cjxitfiaZC8qKz",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "thinking",
+        "thinking": "",
+        "signature": "CAQSoQcKEAgUGAI4AUIIdGhpbmtpbmcSDF4XwNIqOOJFGFYj2hoMuMIySjf8WH0jWQJsIjCPEPS2TqVbT33X7Ko/5wFv3WK56GYj2X1qYfKLlJolQW/Uu8jDXjEz8K2J/G80lIMqvgaO7Vl9FHpvdVIYLfz9rgvxgeKO7JT87E0kxgy4rEbQWIhRdLFc85JlS9s5G+ZLb1MrkI72Qk/AlVx8IIr8q6FkoxMERabeslCSSjjvbi4qLN/iIYRIfVgqnfq2wBz1hHEE9qf//TIQka+r9X6BTNQDZ/p0EOdUviO5/QDCpkeleWM8Wy5j6tUxow3+4YfUpTCnIv8J7X50b5zaHpDgOyPHerrSkFh2AZifVforzGiAcjc3NeqjGMOSKUC0Ji9vumjfFmMdUzP6YIU050J4+Fbc9uT7WGTcaa8ZdTH0O64+DgpXLcHsGaeWn/zl5tON9KxUoq/M6XyuF3xeifYroSLzLImrYKXi42Req2IUVRLd4jGBoFuTByGflcY11aGA0kSAmYKstungC20hy7s5X9VqD/peUFq3x1KBkbdWlbrhc4QbNOFjzI5AlU87q9OV70FRPXC4sNvDhNjQCprUx1i5BWJEduHFD25WfM4V2Qd5ojwPFO/OjghA2IcReEsdX+Ysvis0lW0EiS34tYSCkIt8tRg5Mo4tb4x5uFfjh8xSHl/zPqn0yq8JVlD3zyocu59tWkGKVEalYwNkfjy+3EXNAUQnylyzQNtOQBMm0EzOkk8ghhBgaEdmlbLwHGZlpe1SidGcz7WwiV8gFK02otM6FoqpjO7xPMjLxwGAuJXxEnnLjrH1eZbfhQxStZL3JBNK8UC4ZD4MtOD+Kz3VfJFJSIDLXoOVZlVl9zGOwoM4yqCrpimSHB+6kJvqEQY3RfuFbL+MvYehW9izXfIZnlCV95CNUwud0KsKW6M8go3KU31v27GBOY+D941PomSoC0zapYVeoi7jmRpNndxjVIo9FZGKifRzijxT8RxrsgmSawTGHcXBKvyK74PF0LpZFbgLRkQx8fZeheocjSDGZFyskUTm0UHf28WCWNxwdtiT8Swwp1eqyDO+xG0GfE1f0FY53fJSML7pWJXnt0v5RgYZtTgFUcN9I9qI9foFQ1mvSxWiNSxQw7wDoeiBlM/BMWe3OfgxuTw/WTa4qT3JnX7VQQfLnIb73CBkZXlibHiV8S4FVMZ+rZtOR1F8+C5iLYMgXKaUg/7OCZ6q+QCTpxgB"
+      },
+      {
+        "type": "text",
+        "text": "{\"verdict\":\"FAIL\",\"resource_address\":\"aws_ecr_repository.target\",\"property\":\"image_tag_mutability\",\"observed_value\":\"MUTABLE\",\"explanation\":\"image_tag_mutability references var.research_mr_0, whose only supplied value is the default \\\"MUTABLE\\\" in file_02.tf. No overriding tfvars were supplied, so the repository resolves to MUTABLE, which violates the IMMUTABLE requirement.\"}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 724,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 292,
+      "output_tokens_details": {
+        "thinking_tokens": 139
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  },
+  "latency_seconds": 1.6447781000752002,
+  "input_tokens": 724,
+  "output_tokens": 292,
+  "returned_model": "claude-haiku-5-5",
+  "estimated_usd": 0.0002184,
+  "response_text": "{\"verdict\":\"FAIL\",\"resource_address\":\"aws_ecr_repository.target\",\"property\":\"image_tag_mutability\",\"observed_value\":\"MUTABLE\",\"explanation\":\"image_tag_mutability references var.research_mr_0, whose only supplied value is the default \\\"MUTABLE\\\" in file_02.tf. No overriding tfvars were supplied, so the repository resolves to MUTABLE, which violates the IMMUTABLE requirement.\"}",
+  "verdict": {
+    "verdict": "FAIL",
+    "resource_address": "aws_ecr_repository.target",
+    "property": "image_tag_mutability",
+    "observed_value": "MUTABLE",
+    "explanation": "image_tag_mutability references var.research_mr_0, whose only supplied value is the default \"MUTABLE\" in file_02.tf. No overriding tfvars were supplied, so the repository resolves to MUTABLE, which violates the IMMUTABLE requirement."
+  }
+}

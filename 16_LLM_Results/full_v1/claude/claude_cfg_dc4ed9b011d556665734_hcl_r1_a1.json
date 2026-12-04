@@ -1,0 +1,64 @@
+{
+  "job_id": "claude_cfg_dc4ed9b011d556665734_hcl_r1",
+  "attempt": 1,
+  "provider": "claude",
+  "input_id": "cfg_dc4ed9b011d556665734",
+  "representation": "hcl",
+  "repetition": 1,
+  "requested_model": "claude-haiku-5-5",
+  "prompt_sha256": "57e895c9f7ecbc4851c63fb703849cedcc6fd3248eebfd0c7181bf4c8614d011",
+  "accounted_usd": 0.0001995,
+  "status": "COMPLETED",
+  "utc": "2026-12-02T16:31:13.823159+00:00",
+  "raw_response": {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011ChdDcyWYvom8w4uP9TeYp",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "thinking",
+        "thinking": "",
+        "signature": "CAQS2gYKEAgUGAI4AUIIdGhpbmtpbmcSDI0klhvd/T6CuohsRxoMElKjiVfJ5+N7v+CPIjAyWS0lK5bOJphqwadQLgh3HVuiHmLJ74+vsV09wm1kQ3cHr2ubZBO3MLkz3TNHxy4q9wWwWqWdA0W/XnZdky47mlCY8ooxMKT9D1Myz4vPY6agtkmvDTTxPfnuyQT7LTnxgbAaR+Af1t2668YJaSyx3QJ+ikJVu5diGzKpr2Bin30soTHir2jZx11oVUJgv4AMIcuY4Kf5uesM8Z4ryBb1THC6N7WD64cdKmpylPnRDxMnH+aQvJ9hykhspRWUHhyQuw5bs+fSWcUUfz9XYsmAWndabKXILQkGyXzDXzVAEzoGoUIfDr8R/eNMSSJCnfmrCZuNyheZQbEkcOGedmzXqC8njcc3r0D4Z16f4IgbPUQKJhRsMhbf46nLi97/1/M5zQo2ZieOdgmxvxAyTMBLliPyLYRW5c/oXoBAo3D9U8MY/kdzvmNbN2B67NQmmI4sYQ47iYAfSsOc2n5t6Qda9R7m5K7hgjgW4Jn74HmT7Wf7RItl0JWdgSF4RmgyDOSaWhDdY0++EoFoyYcz9WO5RxMUm/iLpxPteHmiYLBDLDY1IoWmgd07FclLp3/K4TAhCxjeDq3Hoa7l/8O9fe8P+4J9Xmmr70ynXeEv5Lp/E4Bc9XW4wvncPiTHRuSEwAgcwba4R9aIZwgwqdgWhkuVV7R4wnS5wHJgTQuEXPDz8Ehy5JHR4RGkvU87vZCU9mRLxXJ3Jt6xR/cB+ztoNFt+vpcpTvKG+5zTXtdg+CkhWNlaumu+Hiy8dgJLCkr0XNt1aTs6/aAFBjScpg6xl8L0IKB5JIP1jlSelgXMMfQNpNy4Csy1lxfT7rQCifPRq9dMjI1pkZdrHo8E5MnsWcwhYdySNV45PeA+OS5KeGNHpFBGjT7aY34vr3IU2cdtqXX4vdUOkeI6D2vvlZIDuo/nKrJ1eon3EQKV+7VXCqDgCBweMEG46mn5XHUZ7WA1ML5qpYx5OiOajrCGwZSYkwDAriODjptxhSsZ/f53q8IkONyYRQaopeKy2TVOYirKV95wJM3PbODV8Kn4c3/c7sXbTctqBK2PL2pooAMwSYOgVxJn+tK4yB/cuJMYAQ=="
+      },
+      {
+        "type": "text",
+        "text": "{\"verdict\": \"FAIL\", \"resource_address\": \"aws_api_gateway_method.target\", \"property\": \"authorization\", \"observed_value\": \"NONE\", \"explanation\": \"The method's authorization is set to local.research_mr_0, which resolves to \\\"NONE\\\" in file_01.tf. The policy requires AWS_IAM rather than NONE, so the policy is violated.\"}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 855,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 228,
+      "output_tokens_details": {
+        "thinking_tokens": 103
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  },
+  "latency_seconds": 1.2652396999765188,
+  "input_tokens": 855,
+  "output_tokens": 228,
+  "returned_model": "claude-haiku-5-5",
+  "estimated_usd": 0.0001995,
+  "response_text": "{\"verdict\": \"FAIL\", \"resource_address\": \"aws_api_gateway_method.target\", \"property\": \"authorization\", \"observed_value\": \"NONE\", \"explanation\": \"The method's authorization is set to local.research_mr_0, which resolves to \\\"NONE\\\" in file_01.tf. The policy requires AWS_IAM rather than NONE, so the policy is violated.\"}",
+  "verdict": {
+    "verdict": "FAIL",
+    "resource_address": "aws_api_gateway_method.target",
+    "property": "authorization",
+    "observed_value": "NONE",
+    "explanation": "The method's authorization is set to local.research_mr_0, which resolves to \"NONE\" in file_01.tf. The policy requires AWS_IAM rather than NONE, so the policy is violated."
+  }
+}

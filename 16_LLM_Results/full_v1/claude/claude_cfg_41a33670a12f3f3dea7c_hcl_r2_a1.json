@@ -1,0 +1,64 @@
+{
+  "job_id": "claude_cfg_41a33670a12f3f3dea7c_hcl_r2",
+  "attempt": 1,
+  "provider": "claude",
+  "input_id": "cfg_41a33670a12f3f3dea7c",
+  "representation": "hcl",
+  "repetition": 2,
+  "requested_model": "claude-haiku-5-5",
+  "prompt_sha256": "5757a1063f0cdf3cc9f3cd22f407dca5532f546eeca96d1ba0a6453c434d96a5",
+  "accounted_usd": 0.00020160000000000002,
+  "status": "COMPLETED",
+  "utc": "2026-12-02T18:07:55.706694+00:00",
+  "raw_response": {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011ChdLzf7whjAYF1dmAZnJ7",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "thinking",
+        "thinking": "",
+        "signature": "CAQSkAcKEAgUGAI4AUIIdGhpbmtpbmcSDLi9/Dsrrn0q/tjJrxoM9cPPy/sjLDd5NtJ8IjD/lU+EDWmyxlf8tKzBP5gl34yPaPI77w0xrPmpf1RFRqlOLD2tA0TvfuvFTR3moPwqrQYnDhZT298MklbjAm/faSQYTrdqoFl4bDD+nsGx0XKj6z4p1Ev4OHL/patwPRG+BcOFKuXoJrUv2Zta7YOWOccoHB39lthhGiWleorJb0DKYPcyOAfE1Sfovetsqpc6xbTk0uaDi8foyAqNctWWCH+CBn/siawna7menSEGXz3kwT73hi0ppnuoWXMHhiTeVOqXaNgaFEod6vNX2J72/LyyBo9g3O1//HDFpel+76p+MAZ3l3Xr7wN4wbnnYk/apaOhk2P72eR1CAGRbR5dUjhv21vTBsAvizqIoUfLLSDLmjCVfxu/679EOiWkDKu4f/EAz2vNZ+YypE/QVUFKAM4vETQdTBPeZqJGc+grmRAEpU5XmcqzqLhUKtJ6PdRqE5lqW7xX4fUIUlBaGgpR8wY7Z1bhb3RMFBt/GOVepEstp1gV9vU13BhCs9HkuslsZIC2vaZ2KtkuTK0Zp4eMekb8ytqWk/OShHQ0FJYNipzC834IrOQijK7zxxW4eXz7EBbuPgh/vgZ0asN89XPMf9aTn93j+t+Y5jcau2QkkHN4TCEHxXR6lJ4mAWsqmu+wW06gqw9v/Hv1vncCLnBAEIgSsyPuAKuUhe531HIIijZ8UjYs+i6rzuHeMnFIUebXNaQ7wieuE5pfo6QvAs7f5Te2JGgt1YkUJtmqPGBnqwTQaiYZxmoZbt1B6LlH+Sl2XtV4J1Rr6ZjpIOxIHsGwI6LdD9PY0hkaNTjZek5KLxbg8MRkXr5b7grgrOuR5WOepwRrKqOnmCz8qElVH6MCAUpHit2+mgelFn6nw+q+urWek0TCehZObTwPm3obi8wW08Lvf/YbiJ0pUXyNEsCJuLTqn7BwjQnIZwAPuJ5fJM6s7CHlMjCbT/VVqk6BYpdkoJ7FEdWeiRgHzsWbPxg6y1z4uFquoGQuHQOrOv2QQ7rnKibDCAbwd4awpLK0LxUm17wfdgMFNC477lrOMwQrq2IKOz5+/oEA7FQqApsLv66TecJyDpV75KhulPpbWWB42Ct2sA3YuXjjBu3G2ybDYjh6DURzrn1rV0nvtwSA37I986vO5WAntQMuck7u/CkYAQ=="
+      },
+      {
+        "type": "text",
+        "text": "{\"verdict\":\"PASS\",\"resource_address\":\"aws_db_instance.target\",\"property\":\"storage_encrypted\",\"observed_value\":true,\"explanation\":\"aws_db_instance.target sets storage_encrypted to the literal true, and no variable or mask overrides it in the supplied configuration. The kms_key_id references aws_kms_key.target, which is consistent with encryption at rest.\"}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 801,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 243,
+      "output_tokens_details": {
+        "thinking_tokens": 114
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  },
+  "latency_seconds": 1.540911299875006,
+  "input_tokens": 801,
+  "output_tokens": 243,
+  "returned_model": "claude-haiku-5-5",
+  "estimated_usd": 0.00020160000000000002,
+  "response_text": "{\"verdict\":\"PASS\",\"resource_address\":\"aws_db_instance.target\",\"property\":\"storage_encrypted\",\"observed_value\":true,\"explanation\":\"aws_db_instance.target sets storage_encrypted to the literal true, and no variable or mask overrides it in the supplied configuration. The kms_key_id references aws_kms_key.target, which is consistent with encryption at rest.\"}",
+  "verdict": {
+    "verdict": "PASS",
+    "resource_address": "aws_db_instance.target",
+    "property": "storage_encrypted",
+    "observed_value": true,
+    "explanation": "aws_db_instance.target sets storage_encrypted to the literal true, and no variable or mask overrides it in the supplied configuration. The kms_key_id references aws_kms_key.target, which is consistent with encryption at rest."
+  }
+}

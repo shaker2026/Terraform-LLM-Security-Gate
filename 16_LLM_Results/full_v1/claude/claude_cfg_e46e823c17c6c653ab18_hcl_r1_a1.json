@@ -1,0 +1,64 @@
+{
+  "job_id": "claude_cfg_e46e823c17c6c653ab18_hcl_r1",
+  "attempt": 1,
+  "provider": "claude",
+  "input_id": "cfg_e46e823c17c6c653ab18",
+  "representation": "hcl",
+  "repetition": 1,
+  "requested_model": "claude-haiku-5-5",
+  "prompt_sha256": "10466f8c874c497e4956df89ba0b493458dc315c0d07ffcd48dad0e7b7154baf",
+  "accounted_usd": 0.00021610000000000002,
+  "status": "COMPLETED",
+  "utc": "2026-12-02T16:30:15.948404+00:00",
+  "raw_response": {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011ChdDYi7jQha5SWzXPGS8z",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "thinking",
+        "thinking": "",
+        "signature": "CAQS7AcKEAgUGAI4AUIIdGhpbmtpbmcSDOSVqIOK1muvZEBZShoMdfkFZF1+HyONM+EFIjAEkVgTSahLOvLjyEq45R7++frM64MIeEbp2G8AAatiDuK2/hBZ8C6OklnyMcx2ONcqiQfNIE3B38my7ExBP8S9JtfdUDwuPEpijjnwFjFPdDtd3PfXMOCXEkqec4Vj3orpGg2BGqKQNrZEG3Uvk0XKPGDtqLw4NDFLH3vb2Jatm7b3nfwmhy5otpnEUn2xp1T0ALD+Qd+ZdZ8k2/nfmzryT+3llL5/KthzexE1JSXItw9rUVZZ96OEVAYg0cVZZBKM03HOHeWtAQXGNns/yYDACEpgVY9qZO1ab6/I4Kf0iVphVTRE/f6O9O1DMubSgSaaFBisiaWLfp39jkmN5jZXOkT314i+i8X+6UUjYRSRIdkLmeYcd8gY8RiwskJpZcAV5LJbP84ZwW6zrhVDb9rGj39UQu8ox8cleuJDeM0UEPXbQ0ndo5n0AyvYlkL9twRCJ/aTVTMDSHQbhB2d3xiXRRJLlUrvnx6BL2ESaJmSNkrzqJePnm08wUzf20x3kzE+8VyYmBRUK9s1uMF8ufaElrKS7uESmFZ1gl3/rhUd1obMIGiDZe1FI7Npr4Bj16qtQJzVyVFNkzYh+F8uKNAtFgmHyj1UErhLAk8Jk/996xcw79DkYYPJ2E8PtouepDIM1sYT+Xii59IEYvpYD4vyGStUo/l9qYSblEYlPmzDw+3BNQcvhlHo1xehbrn42jZegOaoDk8Vj10Tr8y6QVEbppaIyydmOGGyVqZIjD9iEjcxDuNDu6lLR2tB7CSx6FyRmBysD5uOaPYVXxNmQJ6Ce+RLz4+czMb3hKjyY02O/Hnu3nZvf28yC78br9d4fqm5XVsxwTVCfxblyFippaQtIhKzFzSZgLuXsee/Dn+YhCs05rkxegX9OCxUzqTSNZD+Fnr1jVOYVz2A2aeLwL426oNujHRwydq3VwIEY2PFyMLT8Vj48TogUXxDtkPSs0NgxSoOJt3DUaOzxCmDzT8Lf+Hut6gn0buHp9STm0f3HqFkvhR7stjIwTY0QAEan/O6XehBmn50BUhsbirgq2nTMZ1Sg9wDthPrgGW2NjqcMS83lRx74pQz+JdEFv51fJhCYjS7dz74mHzS/p7pHMiJJIFjvp6WMEUDX+manynuJARVh73PHUys2xDGqTZS0bZ5SJAI2CuWc+3v0+ybwLkvLeGvgWQfIe7sERy9M1/HdGq6LKe1ownuh1j9jE5HTA4XJ0YijWWUUpcGaoYfFPnZqDrbo3fb+/bXMq4Du+lRzoVGxnYM5dByrrBNnxgB"
+      },
+      {
+        "type": "text",
+        "text": "{\"verdict\":\"FAIL\",\"resource_address\":\"aws_api_gateway_method.target\",\"property\":\"authorization\",\"observed_value\":\"NONE\",\"explanation\":\"The method aws_api_gateway_method.target sets authorization to the literal value \\\"NONE\\\" instead of \\\"AWS_IAM\\\". No override or mask applies in the supplied data.\"}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 831,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 266,
+      "output_tokens_details": {
+        "thinking_tokens": 151
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  },
+  "latency_seconds": 1.4152961999643594,
+  "input_tokens": 831,
+  "output_tokens": 266,
+  "returned_model": "claude-haiku-5-5",
+  "estimated_usd": 0.00021610000000000002,
+  "response_text": "{\"verdict\":\"FAIL\",\"resource_address\":\"aws_api_gateway_method.target\",\"property\":\"authorization\",\"observed_value\":\"NONE\",\"explanation\":\"The method aws_api_gateway_method.target sets authorization to the literal value \\\"NONE\\\" instead of \\\"AWS_IAM\\\". No override or mask applies in the supplied data.\"}",
+  "verdict": {
+    "verdict": "FAIL",
+    "resource_address": "aws_api_gateway_method.target",
+    "property": "authorization",
+    "observed_value": "NONE",
+    "explanation": "The method aws_api_gateway_method.target sets authorization to the literal value \"NONE\" instead of \"AWS_IAM\". No override or mask applies in the supplied data."
+  }
+}

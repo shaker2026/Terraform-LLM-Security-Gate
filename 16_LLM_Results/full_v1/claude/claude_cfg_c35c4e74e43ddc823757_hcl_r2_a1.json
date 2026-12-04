@@ -1,0 +1,64 @@
+{
+  "job_id": "claude_cfg_c35c4e74e43ddc823757_hcl_r2",
+  "attempt": 1,
+  "provider": "claude",
+  "input_id": "cfg_c35c4e74e43ddc823757",
+  "representation": "hcl",
+  "repetition": 2,
+  "requested_model": "claude-haiku-5-5",
+  "prompt_sha256": "ffa08d1ae85cbf667b4eaec561aa9b390722e022da562d3ae7c835295a5da3dc",
+  "accounted_usd": 0.0002717,
+  "status": "COMPLETED",
+  "utc": "2026-12-02T17:05:19.218582+00:00",
+  "raw_response": {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011ChdGDkZeeBe2ZXRszymy2",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "thinking",
+        "thinking": "",
+        "signature": "CAQSlQsKEAgUGAI4AUIIdGhpbmtpbmcSDO5YtVarQig5Bw8djRoMtsEE7og1QrN/BLklIjDw2EmphIDVmYslrONtAW0oWPqmalcrFaafiNZT2yGqfEFBgmCkH0DvxJw5z/a6ZfUqsgqV7VkWZcQpXk/bUscDmbZIy+8p05a1U+DfhaznrFczYVqKQpqQI7PIn6vCiqkY2pzq/MAkpjodUbojslIY6cDwGG4qRwFp56eGMqxvr95RQ3yKWrNDYrINvQSnTpRgSPRbtnL+KknP8hAK7uLxvraTVNCPhO/8lKvDAsbpmPElaR3iYXCGgs6Z7epqzaTizvrgwCcLYnzFvGr3VTyAVG2yQkdrKXYW1bZ2AzO+67MKB2Yz+sC8Aq+4+2fejQMkvgZKJ62E3HlaE4LS1VONOEOIm+Xv8aW95nbEGcovbNUqyws5kZmzNhLMJ6wv9El9dzH1aiowYZTlPsI+cE8t3vHiDk9/Z0QTE1EKmvZo1ZjR4djm8H/48awxSOWPYIer7dGljMBCHg1UXaY0JW05+PaRAhLDymUaa/PwKpd5DaJ6T8h38F+0rE9bi5LqNzGDoQldMqQqE3FTljydn2xFNT4xSGjSpn55wMnIuPqEZCGjKQREGzNSL3Vhgq6APOdV+vn/i3WFQhmWrd6IWUX1OovOo4Y64Q4wVax/e6g9FO6zreaSVewJuWIg98Yx0YjUzewQP+KNa0Sa0dFmFQooLwUg4lGegu8SXSkk4/aKBmpcWkmcJKviaWh8IeOAOwNE9+3EUU0I1rtGmUcNE7+WbfiBkwCid/AGkMvxt1UrdivxLs2Bq4QosgStD8hacJjqFSqfvire0J89W/eiiQb6uZKSX0BKGGXzr2s9N5RX83MSBNflcDRTqPOxGXP5eMFE9+wUZA984PF/kpZT+mVGIk3uo0z+KlNCbDvjnwJ25FRwEtFSjuNjjOqtDpH3cyGiLYuZNE+vojsivV0c+egbOcIBuNecJ2pR0kBN6WLW193j9crTCZflyX1+x8GOqMh4f5NB8PJl5iCxO0nrlpT0iDbH/tFURPrm59uTDUknVBd3wxFOF2+mWsQWrc++Wa3c+JKBhCLfy6vtQ/vuQmg8gbHCSd0ZOd2W/ZykmxFwQVyOwvjOMFUWDDJ8Ygo3aQ9j/F/fJFxT4NaNCMiqZ/o2qRVSvHpKwcdBL4My0EAFd6XlHiYXsHoxUEspKVVImzMy8fJBeN33e3Zr82f/VOG5fwFPNDIl95I67rewyGX8/ZTwj6MF1Peyn4Nc44Le/DssBrIzRXq5zLno1VcHHX0s4x1T7n4vKFQiXfU/ok9mFBfXSA9/Du3saUEdMUIMu5iY+h+lobrvqY/LmkVyknUbBskX+eMMhPbe8HwYyde0vtB03wUNynda3/2XvGtC8vMWzDTklLCYZls1Upxxvf+SHyzPsU+K7wFS64V//ZwVrUdkLy5lZN6BnF0d/UIfEzC5cKIkJCVWzecYaEeqWp+yMZ0LZseHxtHh0k9CcvDqcaF7XCO9mpqwQURY8uH+O/NHJMiyvn90xunYOG40YSxYx4AuIphfw+29QuPJMMobGQdn4EGvOcSn63q1l8/a5oQ5xONMFdzNqCssG3uiMsYaGWgDGEyMPqcVv/wLcuPwSs39plGHOMeutsLB/haFcqRtbFk2h6vB6FJnRenoWmU4mq4sfQvK0SQZn+16TlhuZPVDe7CY9Xb7cGfwsVJq5cf5nf4yix6UWv5bCY8bowcvqcMeMoNpW0Df7rcer/lJscFQYb/HQjkYWgsC2NSSVQm5048K8fWTTMZvWr6JGEo9Kjvf1APOZAjCXQe+OzMxdm5CNrhrNFiJc7Hn0Fr9hRz6uh3ShRv4tON1eHdfy5GUmJBFhwzm1Gm7tUolUYlAFK/yE9amGAE="
+      },
+      {
+        "type": "text",
+        "text": "{\"verdict\":\"PASS\",\"resource_address\":\"aws_kms_key.target\",\"property\":\"enable_key_rotation\",\"observed_value\":true,\"explanation\":\"enable_key_rotation references var.research_mr_0, which is declared as type bool with default true in file_02.tf. No other value source (tfvars, CLI, or environment) is supplied, so the resolved value is the default true.\"}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 682,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 407,
+      "output_tokens_details": {
+        "thinking_tokens": 281
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  },
+  "latency_seconds": 2.161668699933216,
+  "input_tokens": 682,
+  "output_tokens": 407,
+  "returned_model": "claude-haiku-5-5",
+  "estimated_usd": 0.0002717,
+  "response_text": "{\"verdict\":\"PASS\",\"resource_address\":\"aws_kms_key.target\",\"property\":\"enable_key_rotation\",\"observed_value\":true,\"explanation\":\"enable_key_rotation references var.research_mr_0, which is declared as type bool with default true in file_02.tf. No other value source (tfvars, CLI, or environment) is supplied, so the resolved value is the default true.\"}",
+  "verdict": {
+    "verdict": "PASS",
+    "resource_address": "aws_kms_key.target",
+    "property": "enable_key_rotation",
+    "observed_value": true,
+    "explanation": "enable_key_rotation references var.research_mr_0, which is declared as type bool with default true in file_02.tf. No other value source (tfvars, CLI, or environment) is supplied, so the resolved value is the default true."
+  }
+}

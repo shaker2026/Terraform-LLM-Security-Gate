@@ -1,0 +1,64 @@
+{
+  "job_id": "claude_cfg_d5b8594cf1e808c08dba_hcl_r3",
+  "attempt": 1,
+  "provider": "claude",
+  "input_id": "cfg_d5b8594cf1e808c08dba",
+  "representation": "hcl",
+  "repetition": 3,
+  "requested_model": "claude-haiku-5-5",
+  "prompt_sha256": "ce06823af0a7020ebb4cd28544384189076c2bff021f7868d7d84eae6f084211",
+  "accounted_usd": 0.00024680000000000004,
+  "status": "COMPLETED",
+  "utc": "2026-12-02T17:26:39.043179+00:00",
+  "raw_response": {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011ChdHr6NdinhPK6hQXi9fy",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "thinking",
+        "thinking": "",
+        "signature": "CAQS1wcKEAgUGAI4AUIIdGhpbmtpbmcSDPrjeggPWwCPYWHx/BoMLvYkqim4Li0RuayJIjCBeBw2rpdb2MwZtZA4BmwfKAde3mlezecl/C/da1CJT4Jf+CsMM93+8a2Fd1TEaIUq9AZ0rqktKKL17hkvAuLqtYT/RHyoHweDPl155RXgJHtdt1nfLRY3LEhytWH2b4UjysWSMobRKEE1Ao5lntx82EpKGfnEekVhbj8mpzdc+T6yY10KMOiZ21+37lFoW4ns/jnfTvR6Rkbh02esJj+39zUBpcXkh+z8VcspKpm4EXZLmiLMaYE+RFVAs2wPQXPJvXVSfkfADZgiHLt3AtsdsCp4ral2gLux+cG26Vl7PJ6RjJk3rkA8vgMnrxFGEDdC9inttpibASvXh9P0M8els3QkOKx2tbi+LQt9qXXNP9HCovJgHFrEBXgwtkVo7EWkJkQWBi2IsrSHtUi/v54yUFoJr2xpzhZ8WHiZBla23e/YrfuHfb1eW4EsYjtUeRdojGkb9KhmodwTEtUsfSAbH53Zh+gkJ27vi4fw88N/c6rvvRxVP//iLBBoj9VjPy4nKjy6vtAcTet54cKcT9AblKXejW2lWQP+uAmY7s6EnVKte4oV9X7xi4uq9HEdCGwuleM5vqgymdnFQvZro6dW7wMAA5lMhltvidFRpNtsEEmV9rGtCyIiFfG8kkU7ApMNvR0gxZ8UIkoOQ5Rr4ZTLKdzoSkplD6iMasP6kkyah0XwirVkJVOsa860vyCdmbP56lO3xbGXscZqUPd8yPdjPpfmLVl/9k3wUtq1xpRbBfbg37WF+35CQ+LT17kHIs7gg70FBNl3w1SqEz2H3YmMEpGwCbrIi5M2UgFhZJ+GnH8ddKjzswQBhVAHpCR3G/rtfjywy3/bPQmoQV2SGCk0erhUtMNKhK6hQY7OTbRjwVYErLhSJO1bkmtMnK96VbtlWGTPlHkD07VXHTHIujbHArqmbjajhwA39LCHFu8W0LQHVNcEXPUYD6JEbBN7R/bBadAB6mzZk5zZBhwAhIYP5JrSuxZ30+l3Fia6VIasQdeXmNyD8VX/1lL8ceVj+tGeEHu8WxygMaaZ91PGMmH+Fyf2vStkc3NlW+a4u1ky9uXXRplTUAERN+3H+YTADswun0BVemlOw6CVokPocvfSQviN8OzCT3g7g3U/amlz7HSdAyqAZj1I/7ecGGQZlbDMUzwbXIZN3qTMcNM5XYKaVluSdDlwamoIn8ndzTKusAJZMleLIZRwQJvY6hAGoE0mwOwhwLbNp4yphyd3RcPA3S7OzgmqgRgB"
+      },
+      {
+        "type": "text",
+        "text": "{\"verdict\":\"FAIL\",\"resource_address\":\"aws_cloudfront_distribution.target\",\"property\":\"default_cache_behavior.viewer_protocol_policy\",\"observed_value\":\"allow-all\",\"explanation\":\"The conditional expression `true ? \\\"allow-all\\\" : \\\"research_alternate\\\"` always resolves to \\\"allow-all\\\" because the condition is the literal true. The policy requires \\\"redirect-to-https\\\", so the setting violates it.\"}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 958,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 302,
+      "output_tokens_details": {
+        "thinking_tokens": 151
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  },
+  "latency_seconds": 1.682584600057453,
+  "input_tokens": 958,
+  "output_tokens": 302,
+  "returned_model": "claude-haiku-5-5",
+  "estimated_usd": 0.00024680000000000004,
+  "response_text": "{\"verdict\":\"FAIL\",\"resource_address\":\"aws_cloudfront_distribution.target\",\"property\":\"default_cache_behavior.viewer_protocol_policy\",\"observed_value\":\"allow-all\",\"explanation\":\"The conditional expression `true ? \\\"allow-all\\\" : \\\"research_alternate\\\"` always resolves to \\\"allow-all\\\" because the condition is the literal true. The policy requires \\\"redirect-to-https\\\", so the setting violates it.\"}",
+  "verdict": {
+    "verdict": "FAIL",
+    "resource_address": "aws_cloudfront_distribution.target",
+    "property": "default_cache_behavior.viewer_protocol_policy",
+    "observed_value": "allow-all",
+    "explanation": "The conditional expression `true ? \"allow-all\" : \"research_alternate\"` always resolves to \"allow-all\" because the condition is the literal true. The policy requires \"redirect-to-https\", so the setting violates it."
+  }
+}

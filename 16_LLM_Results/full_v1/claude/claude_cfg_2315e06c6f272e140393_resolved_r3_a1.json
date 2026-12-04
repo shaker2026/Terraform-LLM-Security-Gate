@@ -1,0 +1,64 @@
+{
+  "job_id": "claude_cfg_2315e06c6f272e140393_resolved_r3",
+  "attempt": 1,
+  "provider": "claude",
+  "input_id": "cfg_2315e06c6f272e140393",
+  "representation": "resolved",
+  "repetition": 3,
+  "requested_model": "claude-haiku-5-5",
+  "prompt_sha256": "48873c8abe035d91e5905cf230037d6bc0460d5dba7e55369ef72c5706a98c5c",
+  "accounted_usd": 0.0004915,
+  "status": "COMPLETED",
+  "utc": "2026-12-02T17:59:32.364833+00:00",
+  "raw_response": {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011ChdLMZDDNZq6rNbywPduj",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "thinking",
+        "thinking": "",
+        "signature": "CAQS5AkKEAgUGAI4AUIIdGhpbmtpbmcSDC0Yg43H76GaKvihthoMdNpIH6S3LG2YsP2BIjDnCYLFHE6uaVpzgIfSNantiIFoDMu2b4mUcT3y0leHGKS/DjtbogotAF42MtedFYQqgQmqWW7zlfCf6OnwI1oHVa6G+p9Pg/0M54Enr28tKixEAmv7n7N6ZrL97xT98jJDOAndboDRiNhI1Yo11s3cboahNSJ5KD2z8QzQ5n0I6w96wF9PH4Wjp0YEj6WerK1WApX8CiXZRQ9WhiFiGRRXx6J3M6COgyO32AWmVSrigo4+hvODc5nuodYFngxPn1Vq/gmJJHV8SDRfaunYJlAJL27lUU6kWjx6u27y+EhMv+rRYf6RXd2yuHqpHsYElZAfavD0y6LPD2W9tvnoaRqj1+0XKvJKj7DhiA6moRf80Sp3pt8o6r3FY+k8LRfHTJpG5S5HY03LHctaknyZPDx2wOzst5bpJuRp9n8XzjW+gsNjMqAkb/hP+ky8CLlXK+jqvpCscMbBhvN5+SJHpU3Vxq56ZwaXdJwGxipBrsY0ODDTgVPVKKGmh0ZWYsEOLATiiOiplOZDgZkMOPh5Qu24t9smfuaWD7geZO3xZm6SnCVii/LjttPhhEGkyP/96g9dfsaoCPjCF8hZnBfAgZX0WQvn59ihb1tl3Lcr15/oQLKw/Z6ku6D4tjJ/aPVqomocv8SxoKjty704ivDZnpqZcOfu6AE61aodhbXk6p4AB1uTnREFDspzZ9jikT8httKMOH0+UwyDqxHyMXA9DdibubH45PP2AKK+Iiy94jTaUbNMEu1ftaiGYVXo2RouZiCFyfZdsH95BBOt3apU8eKA/ajg/NfQlyhrBi+9spOFLjCbb+aDvgLvJzzN4/wJw9PEDT9RJlcJQ7AQ4/e9j4Yl6qUXXPBjRF4+Kmes6LxoMsW+aKHFibPK0SwHln9zT36Xy5PM1I8rjFwFkwHecvSbL4dk7qPY8mO5yacH+uKnU/En0a2cp5etrRfxKKRoJtWvtlOAiOFI1hkLoN8a2tsBBoIE8gXVyzzTyQu9N2SJR3CqcNTDTiMCOpgLKxZBQM8goroctMXv8TbajoOVV0tnZ5C2MIX2RzfUQm18DJihZKmrUUTp8jGpH+JfF9YLkGe21xGofRVH4eD9xm1K9t5mudQlwGe6ODAZrswmOwpypFarxkGO6RzRwlfQV/s0LcI5iCH43XjZdqZvKi0R9J7IElS8tuI+gwEhnlHv+pJMr465oekjuKguWzcLN04TpjzkxxziWpfcbEkstUpxzuILA6fE4rBXBTEKG5hY6LI9oelvvfvGV994+gof+x8xaAfvlVlpqYHhNhTQh2VRLDQCsiqxynbktKxJ0ey0NTUGnoDEc1Ugd9gATkXUlz0JrEmYtrpDOtWm6ooPdR9V1k19B89k5to+VewzNl1VKYK+Vtk+gGP7buV16nnoiPpQKkBTV3VxXg5aQ5n6aBJrZlYp4ENmu4/g0M7RuerB5k/p+URbG91l5UCa7czp43FyyFtA7XXyNA9YMQogs7kgS+yNOTYwKEHX7LKCpbYnidl0tf/ggZB2NkZeFETCBsdPiffwt4MMkBdBF4ABdYg3uNSMOSKGwMZr9RL5SzkWrpV7MXeY4UnXFkcz/D9iIrZFb2SrzzLAGAE="
+      },
+      {
+        "type": "text",
+        "text": "{\"verdict\":\"PASS\",\"resource_address\":\"aws_cloudfront_distribution.target\",\"property\":\"default_cache_behavior.viewer_protocol_policy\",\"observed_value\":\"redirect-to-https\",\"explanation\":\"values.default_cache_behavior[0].viewer_protocol_policy is the literal \\\"redirect-to-https\\\". after_unknown and planned_sensitive do not mask this property, so the literal value applies and satisfies the policy.\"}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 2910,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 401,
+      "output_tokens_details": {
+        "thinking_tokens": 250
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  },
+  "latency_seconds": 1.9368823000695556,
+  "input_tokens": 2910,
+  "output_tokens": 401,
+  "returned_model": "claude-haiku-5-5",
+  "estimated_usd": 0.0004915,
+  "response_text": "{\"verdict\":\"PASS\",\"resource_address\":\"aws_cloudfront_distribution.target\",\"property\":\"default_cache_behavior.viewer_protocol_policy\",\"observed_value\":\"redirect-to-https\",\"explanation\":\"values.default_cache_behavior[0].viewer_protocol_policy is the literal \\\"redirect-to-https\\\". after_unknown and planned_sensitive do not mask this property, so the literal value applies and satisfies the policy.\"}",
+  "verdict": {
+    "verdict": "PASS",
+    "resource_address": "aws_cloudfront_distribution.target",
+    "property": "default_cache_behavior.viewer_protocol_policy",
+    "observed_value": "redirect-to-https",
+    "explanation": "values.default_cache_behavior[0].viewer_protocol_policy is the literal \"redirect-to-https\". after_unknown and planned_sensitive do not mask this property, so the literal value applies and satisfies the policy."
+  }
+}

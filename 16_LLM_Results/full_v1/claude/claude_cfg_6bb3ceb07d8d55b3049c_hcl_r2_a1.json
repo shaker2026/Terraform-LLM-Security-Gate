@@ -1,0 +1,64 @@
+{
+  "job_id": "claude_cfg_6bb3ceb07d8d55b3049c_hcl_r2",
+  "attempt": 1,
+  "provider": "claude",
+  "input_id": "cfg_6bb3ceb07d8d55b3049c",
+  "representation": "hcl",
+  "repetition": 2,
+  "requested_model": "claude-haiku-5-5",
+  "prompt_sha256": "fb84869fd0ebaa674d9c833c681548d04418c4c8532c9f82f6b1837be2d2cfa9",
+  "accounted_usd": 0.0001863,
+  "status": "COMPLETED",
+  "utc": "2026-12-02T16:51:31.552677+00:00",
+  "raw_response": {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011ChdFAjwz52a4zWm8AY39P",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "thinking",
+        "thinking": "",
+        "signature": "CAQS2QYKEAgUGAI4AUIIdGhpbmtpbmcSDJXuThxXHQjkLGP0PxoMKgkIue8kbgxMnXuCIjAUAdXoP4EJH+mgJxugb0HPBc4taUAPp2mXkEY87RpnFDWsYoYthgdE0MLgnbrx3o8q9gXqPRO7Vjq6mFW76z14zz9XWnpe+GC9YXa/XwxyYhkQlWpP9y1xHFbanzQpYecELXkiUVYzuWKfilJJM9tsmiowHQB9V3ni6vj66ienim03N1MUvZvOotH6gVGXU9uHzs4/wWb8QXxGOOrUvSdh4cPcYA18QSc0PKd8flIE2efV6HizSX2Coymouatu0u/Fdv1bINUUX9Zr6ikRupz6FMbn8yh3Mx14jW0uBxhJwXxd8iFEZhok7XItYqYGGlsxP3FAckfsjxeB8RldobKe2WW6rD/8tTwJM2SqCScywthuRRA7ouaaXq8ccJKQ+U0bqCw1PMSg5PJ7gwOTWmcm2fw8sWErNAlXysc18v6I90x2iIL0ZTAo+xfENLcsxVlXug6hZMm/ec/iLoozYHZEri52rYN2bFDBqxlhhzJvCuwrVLlRtRAEmhDoGGr1fwczJ6ygD/KgN/0ghjhz8e+gUSgFZY9fpGCR73svdSwHdcakwqSXUUGAioqpqXpjfD+miXROZzwG8Almau8UHRqBOvB6r5+Mn0iS9gtp6vAwbVgYzkXqi2/UdRy/TORRCESKybtXMbPr8kcP001IO8GA76nvzb/xRr+PSa+WE1/bxcWH6vmYUbJ8VwjUFtNitrZBKqc1bU6exTmcBAgJyp9h4nBCwqVzcP08TKjaJxYhX3ZcfoX82jVOSblC5bhrCWkJD51O5e3F1q89QPXyVWKilr/wKpByXhz078MsKPjBoFOzErm/3OkwOjSRWwI+U5stRB3LVmMHVgRxDqHzmybxOpp9e3uUk58vV2DXz+dqw9BqKb335HJ8p6kdpSqGEjX9krLtnfXUF9ZMvmZ6vgBGV8iznl5ysHXL3jHoOBQj6GQ481Zpz0UsGkPfxCaKhF3PM19mcm9ixQynM4mWXiVMh7SARgYyajsUxeI0TJfbFc1xU66RnCTPS55iz5UNO+oPLeclX3S021AZWj1uXzh/xXkmOfhoHrgDVmczZsQPbPW4Zo5eLUXuHRgB"
+      },
+      {
+        "type": "text",
+        "text": "{\"verdict\":\"PASS\",\"resource_address\":\"aws_instance.target\",\"property\":\"metadata_options.http_tokens\",\"observed_value\":\"required\",\"explanation\":\"http_tokens references local.research_mr_0_next, which resolves to local.research_mr_0 = \\\"required\\\". The instance's metadata_options therefore requires IMDSv2 tokens, satisfying the policy.\"}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 738,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 225,
+      "output_tokens_details": {
+        "thinking_tokens": 99
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  },
+  "latency_seconds": 1.255123300012201,
+  "input_tokens": 738,
+  "output_tokens": 225,
+  "returned_model": "claude-haiku-5-5",
+  "estimated_usd": 0.0001863,
+  "response_text": "{\"verdict\":\"PASS\",\"resource_address\":\"aws_instance.target\",\"property\":\"metadata_options.http_tokens\",\"observed_value\":\"required\",\"explanation\":\"http_tokens references local.research_mr_0_next, which resolves to local.research_mr_0 = \\\"required\\\". The instance's metadata_options therefore requires IMDSv2 tokens, satisfying the policy.\"}",
+  "verdict": {
+    "verdict": "PASS",
+    "resource_address": "aws_instance.target",
+    "property": "metadata_options.http_tokens",
+    "observed_value": "required",
+    "explanation": "http_tokens references local.research_mr_0_next, which resolves to local.research_mr_0 = \"required\". The instance's metadata_options therefore requires IMDSv2 tokens, satisfying the policy."
+  }
+}

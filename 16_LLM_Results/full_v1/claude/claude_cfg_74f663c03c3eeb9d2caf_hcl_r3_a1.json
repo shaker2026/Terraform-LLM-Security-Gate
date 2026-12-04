@@ -1,0 +1,64 @@
+{
+  "job_id": "claude_cfg_74f663c03c3eeb9d2caf_hcl_r3",
+  "attempt": 1,
+  "provider": "claude",
+  "input_id": "cfg_74f663c03c3eeb9d2caf",
+  "representation": "hcl",
+  "repetition": 3,
+  "requested_model": "claude-haiku-5-5",
+  "prompt_sha256": "5b32a189c9d6fcff42f59ea75b13d0ccddc6a7f1014f6f6a7df4a84fd64f8223",
+  "accounted_usd": 0.00029330000000000003,
+  "status": "COMPLETED",
+  "utc": "2026-12-02T17:57:54.760092+00:00",
+  "raw_response": {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011ChdLEMxLutKon9uQe67gP",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "thinking",
+        "thinking": "",
+        "signature": "CAQSggsKEAgUGAI4AUIIdGhpbmtpbmcSDJteXb5U4I9eeZt7gBoMsUt6XKTJhp52C/nHIjAtimDJEWyN4Wmnr9mhnYSiYWQ7IkheFL3ASX3MNJJMKMa/F9Aq1tj0oRLefv3cUHcqnwph7+eCna0GmlN8tFk3hMe0lZgv1B906h3TFP3/MKW7EbhoSc5EBVcZ7Do/5cGNGCwYBaaK0GmPxhJAnL2qv0YupAZBk1veVEH+ijXxCd6AJ7b7/S6fVcpdJ8IWH1xvmFWHGvei6rAZ0R+zkQOTGD1IWyL2X5mH46yu2uh77UVmkbydMHGvnNlwcLKq2if0kdKc+JPo8Kcw94wgDYUsvNKbb2rVdaDFw4QoQ3gzUbIk8Wxwbb7CnR+A/wbnU+V5KrgXzWafKggYt+FpnAuu/bjedaPgIPuYqGgnxyTzvoSU7osAdoUZBftJ9VidxTnuUEmJS24VqNAYIg/c5LNabVHDpqe+UOdCatWsh9S+cP9YWtEtvzHzaipyraM+VcC1AzbHES/O7nAY+oWiu9Z3C4qsWBSODeLUouCkG2zvCv5BoVe1XSRRA6IXBeK7bJIyDgqRM1TDpBD2SRNV2j+QhbG2smQ1FEc6r1tnrFYTx0EL/RH2jo9K/cCti3z3/gBWukluBz5Sl4OTFHpR6ZrMTcpkk5O8mdNuSRtLW6GpF+ojdjB9Ur3K5GVGgnSYZJkBpRHI7gfLdO8JdBgvIy5NpOKStTIyckE2QydDoXaLlH2J84VRJqNjXUcejC+jTavMzQhXIbTaJSRNCAJuQAOCaBIla6hkKSM8JUuAnPhuKzMK7pyODzZcDjnofWJa7RpWgGPIaXOtUVhq9z8O+hFuH4I1CBNl294ueaKfABV801qnmYrsrB/kOJYjOKYK2/Q16KrOCVLO7DRmur1BR8tdDQOrrVAAMtoxhEMpIEZPM8xq7yvTsKMIeOua8VmnETs9gwGpfooRYSdku0TkhFO+TBpiGyc8yzjPXcQMS11Zm+eNQuQLQz1UTtOusS5qPalseas8juaFPlPDJkM2lKdkdqV8IY7ueGm5bQW6eyDAZRJN1zV3UPDiuvMR+YkgBxdABBfJFnqGF0h1H0Lu/ooOGyFpSRXknkdc+y2+Z+zQkuoc52btYCDYH4WRrJo2BhvGbC0rF7hqHm12LaXT/JBoDieA3bRSmSOixCHJpePzTwMgtwEt4hBpFp4e2jwgCv/O+e87PKts/EzGnkcjhWS/wZTZAWQNPptxGJqFebSgHVwBGE/3LgJMvw3Yaw5iX5let6IUyg90d2D+u5mJMvyG8jVfsprYUf9i0UNc03i6/g9f6qpw4QltinJUwVeWhtg46VLmlSE3OJM6y75QlWw7Z6lIkj0EDDNqD669nPC0LmG/ZgjAL8xLosOyipfZVwblLBDhx4jQmU/8VA9dI7BzZnZV1CPV8az0oTAkXO6FAPXzPnFhTBDGBfWQwSt51zk2agr7YVjICJIXtDVjJziRa2QOQ2CA/hHjX0TRsDolBmuyM+aPgUpUZ8ac35JTJ2E9N5o2qYdlAcvkyR/pnUFze0FzQnosPdCy6NvU2S2SOpQOJ25npUXW3J5RgIBUoIyWFV/VEBgfxQ3RJYbfTzaQB+NAg6YiEm8/WHfNE+PLGf0pBeDJFLKe36IfpAwUftPZVbWN3e92p2hN9YnCei4OTd/bV3YFghJgOdByNhOtgy/+CL5LIWr4Sg6VxkfW/NSSQkaFZT91rKXTgiJJVgMI6qvcWHSK3tKhTwh/69F8VpNekpv3uflPDBPKZX8JwbHPq5Be2Aw2ubk+psT4pQnx5Mcii4fJT06gM/668xNX71CqM3u4oCNoC3EIUdTOXJNCP7U9I+frw8WTxDu190uBtAkYAQ=="
+      },
+      {
+        "type": "text",
+        "text": "{\"verdict\":\"FAIL\",\"resource_address\":\"aws_ecr_repository.target\",\"property\":\"image_tag_mutability\",\"observed_value\":\"MUTABLE\",\"explanation\":\"image_tag_mutability references var.research_mr_0, whose only supplied value is the default \\\"MUTABLE\\\". No tfvars or override is provided, so the resolved value violates the IMMUTABLE requirement.\"}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 713,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 444,
+      "output_tokens_details": {
+        "thinking_tokens": 311
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  },
+  "latency_seconds": 2.2597089000046253,
+  "input_tokens": 713,
+  "output_tokens": 444,
+  "returned_model": "claude-haiku-5-5",
+  "estimated_usd": 0.00029330000000000003,
+  "response_text": "{\"verdict\":\"FAIL\",\"resource_address\":\"aws_ecr_repository.target\",\"property\":\"image_tag_mutability\",\"observed_value\":\"MUTABLE\",\"explanation\":\"image_tag_mutability references var.research_mr_0, whose only supplied value is the default \\\"MUTABLE\\\". No tfvars or override is provided, so the resolved value violates the IMMUTABLE requirement.\"}",
+  "verdict": {
+    "verdict": "FAIL",
+    "resource_address": "aws_ecr_repository.target",
+    "property": "image_tag_mutability",
+    "observed_value": "MUTABLE",
+    "explanation": "image_tag_mutability references var.research_mr_0, whose only supplied value is the default \"MUTABLE\". No tfvars or override is provided, so the resolved value violates the IMMUTABLE requirement."
+  }
+}

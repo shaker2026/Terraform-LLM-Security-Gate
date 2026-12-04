@@ -1,0 +1,64 @@
+{
+  "job_id": "claude_cfg_8be1fec09218260a5afd_resolved_r1",
+  "attempt": 1,
+  "provider": "claude",
+  "input_id": "cfg_8be1fec09218260a5afd",
+  "representation": "resolved",
+  "repetition": 1,
+  "requested_model": "claude-haiku-5-5",
+  "prompt_sha256": "3fff60d185fe7e7dafde10d96f47f960ae8848461390318bc17934225f1d50a7",
+  "accounted_usd": 0.0002336,
+  "status": "COMPLETED",
+  "utc": "2026-12-02T16:29:56.993578+00:00",
+  "raw_response": {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011ChdDXKBKkYpUd8QpvHiJC",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "thinking",
+        "thinking": "",
+        "signature": "CAQSsggKEAgUGAI4AUIIdGhpbmtpbmcSDDagQgxB0ZuAXK0COxoMnZlm+rW14uA/old7IjDbBlyny3GmqRzCL9AbasuWdNclxaifkkxd9+3rF9S/6D2au/QSpb/wLJAXSKAVefYqzweZedz/JMW+uICbWjjwezH6VumRe+3Ma0gNYmQ6K8x0oviuuGCComryp3t1sLmtwwLgQkh/orTwNv8jEk+qXoKFx3AqRVIWJ3uvVskEzHT92LAn254Oy7m25zI5U56A5F28Pokt79XFYUZCGE4L8DmmBTBFagd67ALzqbD71R6AlU8akrsuiUq7eUxoRiAcztD/N/YcO8EJY/DYI4TPge+dDQGF8t/IlplHUt7YN9lku7rdNPmD4kc5sJ+C06Oozki7nhZApf43LOF5mF73U7sc6xvkqSAQ18DlQKtYnnrXd2pPvblruo0Tml3aTKaBHZFjwTt1cS5uPdPijIjlLvYMn3AYU9DzLGv36OE9Tad5fji/vmIz+w/y3QJIF9vA3ds3fRONqJC/3lVOmx/nZsthpoaOnJWFK44jmhzqJTj+SNABUZ8GYkqH6+aSteOJQdZHtSLwM95XQt6LKMOF0lObub12ppGcMBTGYiW7sBegRGJosWBddgfAIMitwVG+i8223dARmCQODKTOr7ImpX42SZGWysnT8IrTys81mYcUsnNBSWUgo1CdAiN3aiOzoeNKsQV8ZgUdz579Lp6DDuWL8WWsBmMAlEZOTVAYuTCwaWy/oqxziSmZiLSWWly7cogyd8u4cfPa+7+iiZVQX8uTq2zl1z4i51Ypx60uLQ9qVa0M8Glrii8Ji1H1iCw9/3e1QRPmR6iKDGMPEuhcieSOAsvX6fZQPihCRpKokT/4LNyv1zSn/olr2buI1g6PqiTs2lyr209SEtCDx6QiU0QYrMa8pBH5emgxfVhfWCfAMhNfdKIImbgSi9Aa/PdhFRBih96Bj9AgDLWiw2LKL60fHsZ0LqILiAlSZxQdmc+YwJrCsoHUlDheAsvpGwrCba7Q6XOLZe3mQ7UCTzx1hrr5ATFjMSU24rc9PlwGCqJigK/pOZXPxp0C+xYUohY5wUFqjua1EhCfblHY7YuMpwCoY4gOETWszga0AVBriROW4FHoqMf9TeYyygOEKaEGG/KqheSyL8R0vMhWtoFGbuD9YLahk076wHPDByp+N4nUpBxo4WY2b8jCh4iqjbc5Mq1K2xmFCA82LMb9ryYyEJQL2dGjEFpjGq08kfwVcLyMpim/f03DB91Edk9LuFDB/pmk7Kb1uWY4xNX/d0IHNqMuzzbtSu1l9PPRNbSwrLrOg+IMlu9FFiI2yR91SPQGwxY7R6pe6FDHcsVTPLcdhRlU96SHIXyG5fOugGCUixVBQ+0PXM1JXJkm2wQoI0xv7NZ/FDNkgG+HYbH4vXsLNBgYAQ=="
+      },
+      {
+        "type": "text",
+        "text": "{\"verdict\":\"PASS\",\"resource_address\":\"aws_ecr_repository.target\",\"property\":\"image_scanning_configuration.scan_on_push\",\"observed_value\":true,\"explanation\":\"values.image_scanning_configuration[0].scan_on_push is literally true. after_unknown and after_sensitive for image_scanning_configuration contain only empty objects, so no unknown or sensitive mask overrides the value.\"}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 736,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 320,
+      "output_tokens_details": {
+        "thinking_tokens": 182
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  },
+  "latency_seconds": 1.8615923000033945,
+  "input_tokens": 736,
+  "output_tokens": 320,
+  "returned_model": "claude-haiku-5-5",
+  "estimated_usd": 0.0002336,
+  "response_text": "{\"verdict\":\"PASS\",\"resource_address\":\"aws_ecr_repository.target\",\"property\":\"image_scanning_configuration.scan_on_push\",\"observed_value\":true,\"explanation\":\"values.image_scanning_configuration[0].scan_on_push is literally true. after_unknown and after_sensitive for image_scanning_configuration contain only empty objects, so no unknown or sensitive mask overrides the value.\"}",
+  "verdict": {
+    "verdict": "PASS",
+    "resource_address": "aws_ecr_repository.target",
+    "property": "image_scanning_configuration.scan_on_push",
+    "observed_value": true,
+    "explanation": "values.image_scanning_configuration[0].scan_on_push is literally true. after_unknown and after_sensitive for image_scanning_configuration contain only empty objects, so no unknown or sensitive mask overrides the value."
+  }
+}

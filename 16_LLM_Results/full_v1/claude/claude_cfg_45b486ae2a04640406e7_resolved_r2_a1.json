@@ -1,0 +1,64 @@
+{
+  "job_id": "claude_cfg_45b486ae2a04640406e7_resolved_r2",
+  "attempt": 1,
+  "provider": "claude",
+  "input_id": "cfg_45b486ae2a04640406e7",
+  "representation": "resolved",
+  "repetition": 2,
+  "requested_model": "claude-haiku-5-5",
+  "prompt_sha256": "b1407a9ab78fee67b90725e8c47aad5246702cd4c38e75cc7a2038169b871fb6",
+  "accounted_usd": 0.0003249,
+  "status": "COMPLETED",
+  "utc": "2026-12-02T17:21:20.410415+00:00",
+  "raw_response": {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011ChdHSc2frqErzo1U4qPKs",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "thinking",
+        "thinking": "",
+        "signature": "CAQS9QcKEAgUGAI4AUIIdGhpbmtpbmcSDHK0Dy8SSHTWsnW1ghoMWuBSFIJG8Tn9F+/7IjDIMwE4wyWXqRZy+WMni9gzErZd0G0vwZ1hu7P8DViEFaiChEMr/fLqA24lRTNQl04qkgcJ30zzLM/+vjm1Ty1tL0OlQOZglTDACsojeDCAeexyhmPekiwlZSebDLyz/S5CyX21tkxUSIUbNurEM9WIR0ZyNhB6bJjo8ucGos6P4PSiYPm7E2uYw607QGbJhGdyf2/Koa0/k2zDbHQskemnNRb/z16C2qKZfIrGYS0Come2GwQMDxfZiMZ/FGrGZRrrdKREoz02uZK48yfk+b2kN5GQlUr2+p77i4CGMCMko9fc8R77guQla4vLT7uerSAKV5e8/8BhK9pvOxQV9LskKLWgaOulQ7udHR5Ru+eAntdy64szap4DXrKbtsRDM0zjQTSaQeCdIH9hDOa1Qmx0pku24JqR62FEe0HL0z5SIvuFXCegb5CfSs7+ZEpBtpMiTW62w/YhjCkKkoz0/ZOoz+gv76TfYZRGFcWdluEh4NCRQipzxJg6tx4oB4wk8f5pgaxKzLbjrSfnKZlvNB9I0t7gdXXyAGj1ixUXA9BDr24JAr8m5hOA4ec+m9byFDiX4aVgpBaXmi5/353k4+M8GvzsH5Uv+71VBZdPrO8LyjAEBsvYiFAIU74EiA7UEw4SIcZ6fbGUhde4fjx7YlilE48lBnrVN3cC465bUdgvNYwfqAfHU/9mpu9ck6YAepcXUTyuqmoHtkcaF3DEigIC2R9iEMUQ0oIbb8jTxaMkDhWLYF4aE/W5Abbcy0CyJlvKqV/akut0CB6rk7SDKWYhP3/PeqNx114ocTm9BnieXvXcmEg282tbpyMbzmV31AqXX7l/wxqFBiXdsJ/ZkMmINJA1/khgbwerEZMcqfUrZF104j/zuNHH8rj9UErxCJD+yRGsehRy3AWWaIxMfsdrGDFBqwaVKI6AAxjc25az9H76cNFr6bOP2pP5hTbTuCU7Z1uzWjv8VBwJpFQ6R+Ct2IudujsOTbdkoG5OwX9pAYJKHcn5WL8IYZjzc5zGUQwUYgCfoLkmTWLMnFc/TFXTIxDOB9idOYNxVXPrNSbsYYlhUy5LFT5n4zeBynbt5hTYUttC3IHL0q0EQm2fjZCPDHB0lON8/UjedKT4m7etLOr6N7gIRCgA7/Xvnzdo1NrqB3OENzOwRuJQRYr7xD6PjePIwZ+I8idr/Aos5eOosCHxxSxnqkq4GcmWtlHGGKQAe0fx7VzrqMKmB6d87f8TweWilYvuNRnrr+Zq1H/TVTEJxcdANcMHPVrS2uBsC74d93LcaRgB"
+      },
+      {
+        "type": "text",
+        "text": "{\"verdict\":\"FAIL\",\"resource_address\":\"aws_cloudtrail.target\",\"property\":\"kms_key_id\",\"observed_value\":null,\"explanation\":\"The CloudTrail trail has kms_key_id set to null, and no resource_references entry links kms_key_id to a KMS key. The only reference is s3_bucket_name to aws_s3_bucket.trail, and no planned ENCRYPT_DECRYPT aws_kms_key resource appears in the supplied data.\"}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 1614,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 327,
+      "output_tokens_details": {
+        "thinking_tokens": 166
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  },
+  "latency_seconds": 1.8294591000303626,
+  "input_tokens": 1614,
+  "output_tokens": 327,
+  "returned_model": "claude-haiku-5-5",
+  "estimated_usd": 0.0003249,
+  "response_text": "{\"verdict\":\"FAIL\",\"resource_address\":\"aws_cloudtrail.target\",\"property\":\"kms_key_id\",\"observed_value\":null,\"explanation\":\"The CloudTrail trail has kms_key_id set to null, and no resource_references entry links kms_key_id to a KMS key. The only reference is s3_bucket_name to aws_s3_bucket.trail, and no planned ENCRYPT_DECRYPT aws_kms_key resource appears in the supplied data.\"}",
+  "verdict": {
+    "verdict": "FAIL",
+    "resource_address": "aws_cloudtrail.target",
+    "property": "kms_key_id",
+    "observed_value": null,
+    "explanation": "The CloudTrail trail has kms_key_id set to null, and no resource_references entry links kms_key_id to a KMS key. The only reference is s3_bucket_name to aws_s3_bucket.trail, and no planned ENCRYPT_DECRYPT aws_kms_key resource appears in the supplied data."
+  }
+}

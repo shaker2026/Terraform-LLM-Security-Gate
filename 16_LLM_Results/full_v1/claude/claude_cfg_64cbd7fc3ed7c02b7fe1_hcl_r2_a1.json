@@ -1,0 +1,59 @@
+{
+  "job_id": "claude_cfg_64cbd7fc3ed7c02b7fe1_hcl_r2",
+  "attempt": 1,
+  "provider": "claude",
+  "input_id": "cfg_64cbd7fc3ed7c02b7fe1",
+  "representation": "hcl",
+  "repetition": 2,
+  "requested_model": "claude-haiku-5-5",
+  "prompt_sha256": "039d324418746df5e607d36c97e44668711eae8535209df0878409941c3a6528",
+  "accounted_usd": 0.0001372,
+  "status": "COMPLETED",
+  "utc": "2026-12-02T17:56:54.015037+00:00",
+  "raw_response": {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011ChdL9tPoFU3kV7kxCmKBH",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"verdict\": \"FAIL\", \"resource_address\": \"aws_ecr_repository.target\", \"property\": \"image_tag_mutability\", \"observed_value\": \"MUTABLE\", \"explanation\": \"The aws_ecr_repository.target resource sets image_tag_mutability to the literal value \\\"MUTABLE\\\", which violates the policy requiring IMMUTABLE. No mask or override is present in the supplied data.\"}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 682,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 138,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  },
+  "latency_seconds": 0.978342300048098,
+  "input_tokens": 682,
+  "output_tokens": 138,
+  "returned_model": "claude-haiku-5-5",
+  "estimated_usd": 0.0001372,
+  "response_text": "{\"verdict\": \"FAIL\", \"resource_address\": \"aws_ecr_repository.target\", \"property\": \"image_tag_mutability\", \"observed_value\": \"MUTABLE\", \"explanation\": \"The aws_ecr_repository.target resource sets image_tag_mutability to the literal value \\\"MUTABLE\\\", which violates the policy requiring IMMUTABLE. No mask or override is present in the supplied data.\"}",
+  "verdict": {
+    "verdict": "FAIL",
+    "resource_address": "aws_ecr_repository.target",
+    "property": "image_tag_mutability",
+    "observed_value": "MUTABLE",
+    "explanation": "The aws_ecr_repository.target resource sets image_tag_mutability to the literal value \"MUTABLE\", which violates the policy requiring IMMUTABLE. No mask or override is present in the supplied data."
+  }
+}

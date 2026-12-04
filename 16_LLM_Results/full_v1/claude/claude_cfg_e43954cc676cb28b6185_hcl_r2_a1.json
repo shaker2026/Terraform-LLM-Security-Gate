@@ -1,0 +1,64 @@
+{
+  "job_id": "claude_cfg_e43954cc676cb28b6185_hcl_r2",
+  "attempt": 1,
+  "provider": "claude",
+  "input_id": "cfg_e43954cc676cb28b6185",
+  "representation": "hcl",
+  "repetition": 2,
+  "requested_model": "claude-haiku-5-5",
+  "prompt_sha256": "4cc6c45340f70587b1292d01bc5cf3246f103ee283ae26d64c2b0e0ac0a59ab5",
+  "accounted_usd": 0.0002414,
+  "status": "COMPLETED",
+  "utc": "2026-12-02T17:11:44.966118+00:00",
+  "raw_response": {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011ChdGiBh2FSQBPdHAT8U4m",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "thinking",
+        "thinking": "",
+        "signature": "CAQSpAkKEAgUGAI4AUIIdGhpbmtpbmcSDFbmvNR45TPu6xzzphoMi8H4aZQX5LoyCtopIjCAtYq2euB7LQo5ReUFb0UjdkMUnRS+lPGh7yj9/RcMp6Sw6wi/enBp3WfhpVixTPsqwQjqM0FdX4XojcXsOUQHy9tVKtCAHNVRHRhdJE5R8u5vExOVWy8fBdlK8TiePgfsWP0xC7d7rMHOGB7zkeN+LHby7QC8k1I9PG2nRiXoM/xe2XodMWbYmoo8M9mWEz+CfqJeUoISUIAoNG2nEGAVEF1ToJK1KSbZU29FsUubab63TzRjXi+39P06BetD04KO2eFU+YEhNQixJbjtVmvpjf9elRr01+14y6OLGyQkmv0MHyR/cL1CXFrwQRlyxJlyYMYPMgXQVlkUbw/Gt/u+jsR6osELYrZJCKOlW/E6a/I63+ALK8iamLppQzl2FHdqtHH4JGAjR1GB+f5w8/dfHpJUi5C1WSbL0UPiwGxrQZ80eJKPJ1v96pF5yoOv+g4i/2/hgZsQ1PoeulbBKKjR1uh/zSojb7mczXwNGYBm5JkMWZobeR3mI7kCqcUqkYu//SByItbqUvMUE0Lv0BNLZwUzuQ4QteaqgAtp6VjU4cl+ZM0/nqxOsXaIVfr8AYpNCMg3ynE/HicA8m76UvHPlBaLufCg7qr8bEJWCJpNi/X6F2WWvjWRpLIzaxINCY5/EM+fhPjXi0p6qjjKVPLAV5nvY8rGE2L1OlGJejBnnDKPhO3djHBFeixjire6VIyOKJ7ee9oLMdx3FIUhU04ovFa0FNYmog3Kvj/lxJxjzakrkC08VzH9mGAMl8sntN++QnD7sN2isCYSnYbpSe0QtYLMPnvmeu4Ar3yJqgko1nx9AYLe60t1sfUZYR+7VTVrXyJ7L61K2RN9VA9SNlFESNo3BSHhlefgTrXpjJpIEbauK7gGQHcXkqAW6Wyjh6BO5mCWPCgeEIV5fdcy9HaaR7ay8YCI1rVOhV2svxOh9yZehKV4/LR9rg+Hc/AfJV3rGZ7yGFapcd0YZwzlPcm4Y/7s7iBZgK/QW04vezEWMYlYDJCRpsiZYX3I7sZ4gpWLfuGwltKfvsTzRKCqeBQXxMkU612eGW6E5qLqilPjuOhd99BnYr/uVPWTiyB7K2+9dJERFO3cxdOvq3NGzbY4Ep1sM32igqXIy/ku3ZGtIx2SPm1SecEdpndVjIW9cfd4FDCqGMSSOFHoxOo0o7Y2L47mVFG1zUeAjgHTzHYTzvbvvODsXN6F4B7ty1yYC5dazb7vQe9D8yfuqBYVn4KuIME2k3CMI2lhy5Gxfi0URvZazyuftzy5M9/Eij0s6vluY6rPj1Lb9DGuSnOsilYafZNZIHDAr0qjEXMVZODUZdPzlM1lZSb3lNeUYI6YJLdJoFoxegLL1iSoMWrr7pwYnrnPkkLrcdhJjxr0P1Wv8Z15y+BcqCAbR5MXpEtXUV/8yVEXyyZaSU1m0PDxc3itC99B9EEuzjl78+hIxW20iSMy0JTknK0mBFqiM2KxWo1ZqmJmj+6eVk1PGt+eWJCGohob/+Osk3gLzmhvdAevJQbFU7wYAQ=="
+      },
+      {
+        "type": "text",
+        "text": "{\"verdict\":\"FAIL\",\"resource_address\":\"aws_db_instance.target\",\"property\":\"storage_encrypted\",\"observed_value\":false,\"explanation\":\"storage_encrypted is set to the conditional expression 'true ? false : true', which resolves to false. The RDS instance therefore does not have storage encryption enabled, violating the policy requiring storage_encrypted to be true.\"}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 784,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 326,
+      "output_tokens_details": {
+        "thinking_tokens": 199
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  },
+  "latency_seconds": 1.7348364000208676,
+  "input_tokens": 784,
+  "output_tokens": 326,
+  "returned_model": "claude-haiku-5-5",
+  "estimated_usd": 0.0002414,
+  "response_text": "{\"verdict\":\"FAIL\",\"resource_address\":\"aws_db_instance.target\",\"property\":\"storage_encrypted\",\"observed_value\":false,\"explanation\":\"storage_encrypted is set to the conditional expression 'true ? false : true', which resolves to false. The RDS instance therefore does not have storage encryption enabled, violating the policy requiring storage_encrypted to be true.\"}",
+  "verdict": {
+    "verdict": "FAIL",
+    "resource_address": "aws_db_instance.target",
+    "property": "storage_encrypted",
+    "observed_value": false,
+    "explanation": "storage_encrypted is set to the conditional expression 'true ? false : true', which resolves to false. The RDS instance therefore does not have storage encryption enabled, violating the policy requiring storage_encrypted to be true."
+  }
+}

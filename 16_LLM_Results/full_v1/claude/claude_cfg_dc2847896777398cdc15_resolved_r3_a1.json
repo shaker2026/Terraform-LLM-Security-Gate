@@ -1,0 +1,64 @@
+{
+  "job_id": "claude_cfg_dc2847896777398cdc15_resolved_r3",
+  "attempt": 1,
+  "provider": "claude",
+  "input_id": "cfg_dc2847896777398cdc15",
+  "representation": "resolved",
+  "repetition": 3,
+  "requested_model": "claude-haiku-5-5",
+  "prompt_sha256": "3fff60d185fe7e7dafde10d96f47f960ae8848461390318bc17934225f1d50a7",
+  "accounted_usd": 0.00023210000000000003,
+  "status": "COMPLETED",
+  "utc": "2026-12-02T17:18:36.819949+00:00",
+  "raw_response": {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011ChdHEYdT36cyHGHniyMSL",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "thinking",
+        "thinking": "",
+        "signature": "CAQSyAgKEAgUGAI4AUIIdGhpbmtpbmcSDHjM0F6rE6Xjm0NM4RoMKfnvMJWAAb8hrKErIjA8TBFpL8NJnMsvWYa40Tqzo1Iv+GHtnuS/setSjENzlhjVrTuYNWZ5xq9ulcH5I1wq5Qd8Vda4w6AiwMOmmERWbG+aixt4Nc77G7ug2Cn2HWUdtdGeCr6+eVXbyC1/zyj5SwvqdPw7G5IxNmIjqaMYOj35bThcdXgAuk2vVTV/TixBQxTNznDYySE/OJ9juMpt2KmCIm+PpEfiAgTbivIWhfxsLiXgMEzaHxWYO5aUmL98MLXlZcFrw1ujPFh+pesCSzbcYJsvCIvF8rrdq/Qt+UEtoI3G8vDJOcw7/gjcL2Wkl37FqikqnAL1q/rNH6ssoVDaDyfCbmIcyq4NvBWfhW3vqsrcM6qtEubkE9hxTUCnGKRXNgiZ3fGs4JyBhUUw3boptEDEvEc8U7VUxFDXNp9OXcn9LR2E9r30ANOkpWdZZPeovmOb4+b4MUzV5xL7VW2bAjzv9yx5kElT9fP5E/gZbNAGSwPAjLuMXqory3Ku8WaJg5TNjD9BiLB6vNObmFJqlFBWVZrdr3hulvMqSB/TW0Lxf3aoDCErtuydAuVHVc9A0GrhBJuzaAr2QCW4XI1bgmnQsE6EcoxElRWdA1rSs2eg+jDFJ64Mm6IRX27YnlUdTzJ+E0+J3mV+Ti/D2W/Fn4yrC7ME6nTE+Wz4m2LVwRLHfFDqMl/y4gOlHxebQm79yE5hiw9XG781Q706MVrDhy+2ljasEJow9lSCDfe2YfLjceCmIqoyLpSU0NwZOLY631fc+ROasvS+OJjuwXgT66PJ3IDi3H/8poQIgHiy6UP+l8bAJzeQ7v6nDm666npFvdG0lUd3sRugaQTPAu9dVnbYt6YrXVl2j6l/PIsy4WmniC1YzOzUgnyn72Rdg1NwZ+Skq2/jiGbPVSuIxLBUCMxmVBpJVFecNOSfuZi37saAHzi7Hh0yhWhbEUQ14cVji6E/cMAsYSxm0alRBLcwAPDhN7TC13GCpA2e5K0VV5SSv96l2LhQH6fSHfJ4yJnc4q/Uu8nsW8CaCludwL1wiWCYjGXzZXTjb/wIBrYnnJhnBxUSvyD+eXt/Eu3cgqNv/WrbELKHE+8aWjzLQ4+IF04R5i0sA8n7pYcI0LO2vboyWycUoCHbQSZKDd5HxjVP4V4j2jOBvF2jkbHGaaW8MNdUQMUKyvhM8Vrw9cZh8vK98tEEvfeMbeutpDeoF1q6SqXBP72E6QJyQedvvd+SdxcA5gEwt1cBKzirdVE0EwEOiRGNZE2sSscWYd9q7rNmz5l7XqQzSx/JWxmOmSV7XEDwODjpEHTI/G9GfpoZ7YEfX0xymdcVaMeI29pydkFGBJI5wZnG0Aojy+Oz4MOHOkP57SIiBiYbvNP3TDKvx0gYiI4TTvmQRQNPZ1RjH42DNwwlGAE="
+      },
+      {
+        "type": "text",
+        "text": "{\"verdict\":\"PASS\",\"resource_address\":\"aws_ecr_repository.target\",\"property\":\"image_scanning_configuration.scan_on_push\",\"observed_value\":true,\"explanation\":\"values.image_scanning_configuration[0].scan_on_push is literally true. after_unknown and after_sensitive do not mark scan_on_push as unknown or sensitive, so the value is determined from the supplied data.\"}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 736,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 317,
+      "output_tokens_details": {
+        "thinking_tokens": 182
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  },
+  "latency_seconds": 1.6433452002238482,
+  "input_tokens": 736,
+  "output_tokens": 317,
+  "returned_model": "claude-haiku-5-5",
+  "estimated_usd": 0.00023210000000000003,
+  "response_text": "{\"verdict\":\"PASS\",\"resource_address\":\"aws_ecr_repository.target\",\"property\":\"image_scanning_configuration.scan_on_push\",\"observed_value\":true,\"explanation\":\"values.image_scanning_configuration[0].scan_on_push is literally true. after_unknown and after_sensitive do not mark scan_on_push as unknown or sensitive, so the value is determined from the supplied data.\"}",
+  "verdict": {
+    "verdict": "PASS",
+    "resource_address": "aws_ecr_repository.target",
+    "property": "image_scanning_configuration.scan_on_push",
+    "observed_value": true,
+    "explanation": "values.image_scanning_configuration[0].scan_on_push is literally true. after_unknown and after_sensitive do not mark scan_on_push as unknown or sensitive, so the value is determined from the supplied data."
+  }
+}

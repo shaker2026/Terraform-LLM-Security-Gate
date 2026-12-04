@@ -1,0 +1,64 @@
+{
+  "job_id": "claude_cfg_526238df247f8e374796_hcl_r1",
+  "attempt": 1,
+  "provider": "claude",
+  "input_id": "cfg_526238df247f8e374796",
+  "representation": "hcl",
+  "repetition": 1,
+  "requested_model": "claude-haiku-5-5",
+  "prompt_sha256": "729e09eea512e30289ce22a8076cd142def91de28b68a1e1ab3a172f3536f847",
+  "accounted_usd": 0.0002229,
+  "status": "COMPLETED",
+  "utc": "2026-12-02T18:03:02.729521+00:00",
+  "raw_response": {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011ChdLd4tKkXXL922hdJSMj",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "thinking",
+        "thinking": "",
+        "signature": "CAQS1ggKEAgUGAI4AUIIdGhpbmtpbmcSDOvXx4I5qUidOLv2sRoMYqLWH/VFQJUj9H8iIjB5sy7IV5uVOjWLfWSnKTNe/3RlizQZo82KtOitovjuXh7rFw0b//82aTYgVSdCehYq8weuXGf62F5aNm+W4LGfg74hRQIBjNrhqsY5/fZpUOZPgUB9ltlUCnsm1utjULVnnce+jcBYp15AF9RYchjNp/KPuD5yZXsq8Tz9MerAxFeuLXFuKv3NDmNTUftvr2kHlqCX92AMjZaGHUggUWBld5URHPE9oVc3TPFQl4RvtF/myV9csJoLJEMCZ7Q/3eqGmOwKH01vdVMho897xZWuVGrmwm3UnvsIOs3fShwS85zLs5ZAqmIr2AL0urEkdWRIZwr2S9Zryha0GDBOPEFApXieyMyPc7GsCR/p9PL//LIHTEJ+Hiwm71Pj7+8WK+RoMa1+kiCgTTUnOq1wts6NyPvmTBQrEfYuEOHAHcRF8X019SvcuDrQe44Dq6Tf+Es7x2usDQ+i7R812gUPWRARPTZHGrOLv5/RlQO7p/pUIkkLMCz4s8Ygn/mofgV27d3MfFQcIFObJJZqXA4yt2QnLminxEkXSv8+2YmElAFm+cv1Sg4q+9ZnMTR84HH5IAgZfSy5piW3btVRkEvgK5PxmGoa9vDSFehuBWlY911D4y3j/Gqgj57f9m77M4/9wAYyx6S/fMG/vx1JVQgecK3yayhRv/QWBUpoWGaRVNJfuRq3EDQdWtl1fktK7vb0uLeI7S41A7zwXMiGE75P9Av/6ATYydHUMufqi1ZeXVpIeTNpzz7CkIkFl18QD4LgIamEKaEnOGyi5z4sICs+h/DYcrmIMZIKgyjAifbvD4pWQLmBZoEdISpLEsMorVpFgE3GkYvu66Oe5Takn2ejTg8h6yRWtLbucmk92f98aCQtD7zkolCH+MOqrno/EyI6V2C4y2nEMIpbrFLSDw5X1u8CZDQ3xEZkVJ4NAaiWdf6zm86RmAOUglRv/eTvuMVrhi/9auFKfO9gKjswjIcSvf8XjdO4hx77FyCw+AJSA2W85iNkmV/8KcSA0G4dU/14wtwCSP+oOIUGlrhU5H+rw8AnLcJv7AcTkF9dhd14jiUDGJhNYNRHh8d9M64KkCMzthsNXUcRj4iCKTF3uzf389zE+voJI4WlGsGBSdCPu3dacoCQbYXv25Fjjs9MgdS3iS1mTpK2vmdQMiwuDKP1XRF35IhLKev5VWleCKIK0xuxa9iOVN1NP9rzFsSz14+dderPeNkOsKYwbnkORsencwoZAf3kRz/zVS59ujFZ7J0hNKci3E3ILm/r/G+v/JYwE+aasVhblhFNWTOCpSFkrPhPDizxrpaGIyNGnsYdFbB0NDYRtIXeWXhCC/qppLSMXZF8RrjjD84nkDKnwY+8epyg1rmbSdeZ5jATrL6OnFqoU+52BSokHLX2yxhntbp5BsD8cTN2xmkYAQ=="
+      },
+      {
+        "type": "text",
+        "text": "{\"verdict\":\"FAIL\",\"resource_address\":\"aws_vpc.target\",\"property\":\"aws_flow_log association\",\"observed_value\":null,\"explanation\":\"The supplied configuration defines aws_vpc.target but contains no aws_flow_log resource referencing its VPC ID, so no planned flow log is associated with the target VPC. Absence of a flow log violates the policy.\"}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 719,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 302,
+      "output_tokens_details": {
+        "thinking_tokens": 176
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  },
+  "latency_seconds": 1.6633379000704736,
+  "input_tokens": 719,
+  "output_tokens": 302,
+  "returned_model": "claude-haiku-5-5",
+  "estimated_usd": 0.0002229,
+  "response_text": "{\"verdict\":\"FAIL\",\"resource_address\":\"aws_vpc.target\",\"property\":\"aws_flow_log association\",\"observed_value\":null,\"explanation\":\"The supplied configuration defines aws_vpc.target but contains no aws_flow_log resource referencing its VPC ID, so no planned flow log is associated with the target VPC. Absence of a flow log violates the policy.\"}",
+  "verdict": {
+    "verdict": "FAIL",
+    "resource_address": "aws_vpc.target",
+    "property": "aws_flow_log association",
+    "observed_value": null,
+    "explanation": "The supplied configuration defines aws_vpc.target but contains no aws_flow_log resource referencing its VPC ID, so no planned flow log is associated with the target VPC. Absence of a flow log violates the policy."
+  }
+}

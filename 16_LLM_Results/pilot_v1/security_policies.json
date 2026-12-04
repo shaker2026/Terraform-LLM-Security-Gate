@@ -1,0 +1,17 @@
+{
+  "CMP-MUTABLE-IMAGE-TAGS": "Require ECR image_tag_mutability IMMUTABLE rather than MUTABLE.",
+  "CMP-NO-IMAGE-SCANNING": "Require ECR image_scanning_configuration.scan_on_push true.",
+  "CMP-NO-IMDSV2": "Require EC2 metadata_options.http_tokens required rather than optional.",
+  "ENC-NO-KEY-ROTATION": "Require KMS enable_key_rotation true.",
+  "ENC-UNENCRYPTED-DATABASE": "Require RDS storage_encrypted true.",
+  "ENC-UNENCRYPTED-VOLUME": "Require EBS encrypted true.",
+  "MON-NO-LOG-ENCRYPTION": "Require an explicit CloudTrail kms_key_id; a direct reference to a planned ENCRYPT_DECRYPT KMS key is sufficient evidence of the intended setting, not runtime encryption. Null without a key reference violates this policy.",
+  "MON-NO-TRAIL-VALIDATION": "Require CloudTrail enable_log_file_validation true.",
+  "MON-TRAIL-NOT-MULTIREGION": "Require CloudTrail is_multi_region_trail true.",
+  "NET-ALB-INVALID-HEADERS": "Require load balancer drop_invalid_header_fields true.",
+  "NET-NO-FLOW-LOGS": "Require a planned flow log associated with the target VPC. A direct reference to its planned ID is sufficient evidence of intended association, not runtime delivery. Absence of a flow log violates the policy.",
+  "NET-NO-HTTPS-REDIRECT": "Require CloudFront default_cache_behavior.viewer_protocol_policy redirect-to-https rather than allow-all; other settings outside this comparison are UNKNOWN.",
+  "SRV-NO-API-AUTHORIZATION": "Require API Gateway method authorization AWS_IAM rather than NONE; other settings outside this comparison are UNKNOWN.",
+  "STO-PUBLIC-BUCKET": "Assess only the four S3 public access block flags: all true PASS, all false FAIL, mixed or unresolved UNKNOWN. Do not infer effective public accessibility.",
+  "STO-PUBLIC-DATABASE": "Require RDS publicly_accessible false."
+}

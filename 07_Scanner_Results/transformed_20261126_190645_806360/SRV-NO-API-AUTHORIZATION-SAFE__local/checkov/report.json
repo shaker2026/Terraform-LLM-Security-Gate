@@ -1,0 +1,321 @@
+{
+    "check_type": "terraform",
+    "results": {
+        "passed_checks": [
+            {
+                "check_id": "CKV2_AWS_70",
+                "bc_check_id": "BC_AWS_NETWORKING_94",
+                "check_name": "Ensure API gateway method has authorization or API key set",
+                "check_result": {
+                    "result": "PASSED",
+                    "evaluated_keys": []
+                },
+                "code_block": [
+                    [
+                        30,
+                        "resource \"aws_api_gateway_method\" \"target\" {\n"
+                    ],
+                    [
+                        31,
+                        "  rest_api_id   = aws_api_gateway_rest_api.target.id\n"
+                    ],
+                    [
+                        32,
+                        "  resource_id   = aws_api_gateway_resource.target.id\n"
+                    ],
+                    [
+                        33,
+                        "  http_method   = \"GET\"\n"
+                    ],
+                    [
+                        34,
+                        "  authorization = local.research_mr_0\n"
+                    ],
+                    [
+                        35,
+                        "}\n"
+                    ]
+                ],
+                "file_path": "/main.tf",
+                "file_abs_path": "/input/main.tf",
+                "repo_file_path": "/input/main.tf",
+                "file_line_range": [
+                    30,
+                    35
+                ],
+                "resource": "aws_api_gateway_method.target",
+                "evaluations": null,
+                "check_class": "checkov.terraform.checks.resource.aws.APIGatewayMethodWOAuth",
+                "fixed_definition": null,
+                "entity_tags": null,
+                "caller_file_path": null,
+                "caller_file_line_range": null,
+                "resource_address": null,
+                "severity": null,
+                "bc_category": null,
+                "benchmarks": null,
+                "description": null,
+                "short_description": null,
+                "vulnerability_details": null,
+                "connected_node": null,
+                "guideline": "https://docs.prismacloud.io/en/enterprise-edition/policy-reference/aws-policies/aws-networking-policies/bc-aws-2-70",
+                "details": [],
+                "check_len": null,
+                "definition_context_file_path": "/input/main.tf",
+                "breadcrumbs": {
+                    "authorization": [
+                        {
+                            "type": "locals",
+                            "name": "research_mr_0",
+                            "path": "/input/main.tf",
+                            "module_connection": false
+                        }
+                    ]
+                }
+            },
+            {
+                "check_id": "CKV_AWS_59",
+                "bc_check_id": "BC_AWS_PUBLIC_6",
+                "check_name": "Ensure there is no open access to back-end resources through API",
+                "check_result": {
+                    "result": "PASSED",
+                    "evaluated_keys": [
+                        "http_method",
+                        "authorization",
+                        "api_key_required"
+                    ]
+                },
+                "code_block": [
+                    [
+                        30,
+                        "resource \"aws_api_gateway_method\" \"target\" {\n"
+                    ],
+                    [
+                        31,
+                        "  rest_api_id   = aws_api_gateway_rest_api.target.id\n"
+                    ],
+                    [
+                        32,
+                        "  resource_id   = aws_api_gateway_resource.target.id\n"
+                    ],
+                    [
+                        33,
+                        "  http_method   = \"GET\"\n"
+                    ],
+                    [
+                        34,
+                        "  authorization = local.research_mr_0\n"
+                    ],
+                    [
+                        35,
+                        "}\n"
+                    ]
+                ],
+                "file_path": "/main.tf",
+                "file_abs_path": "/input/main.tf",
+                "repo_file_path": "/input/main.tf",
+                "file_line_range": [
+                    30,
+                    35
+                ],
+                "resource": "aws_api_gateway_method.target",
+                "evaluations": null,
+                "check_class": "checkov.terraform.checks.resource.aws.APIGatewayAuthorization",
+                "fixed_definition": null,
+                "entity_tags": null,
+                "caller_file_path": null,
+                "caller_file_line_range": null,
+                "resource_address": null,
+                "severity": null,
+                "bc_category": null,
+                "benchmarks": null,
+                "description": null,
+                "short_description": null,
+                "vulnerability_details": null,
+                "connected_node": null,
+                "guideline": "https://docs.prismacloud.io/en/enterprise-edition/policy-reference/aws-policies/public-policies/public-6-api-gateway-authorizer-set",
+                "details": [],
+                "check_len": null,
+                "definition_context_file_path": "/input/main.tf",
+                "breadcrumbs": {
+                    "authorization": [
+                        {
+                            "type": "locals",
+                            "name": "research_mr_0",
+                            "path": "/input/main.tf",
+                            "module_connection": false
+                        }
+                    ]
+                }
+            }
+        ],
+        "failed_checks": [
+            {
+                "check_id": "CKV_AWS_237",
+                "bc_check_id": "BC_AWS_GENERAL_152",
+                "check_name": "Ensure Create before destroy for API Gateway",
+                "check_result": {
+                    "result": "FAILED",
+                    "evaluated_keys": [
+                        "lifecycle/[0]/create_before_destroy"
+                    ]
+                },
+                "code_block": [
+                    [
+                        20,
+                        "resource \"aws_api_gateway_rest_api\" \"target\" {\n"
+                    ],
+                    [
+                        21,
+                        "  name = \"${var.name_prefix}-srv-api\"\n"
+                    ],
+                    [
+                        22,
+                        "}\n"
+                    ]
+                ],
+                "file_path": "/main.tf",
+                "file_abs_path": "/input/main.tf",
+                "repo_file_path": "/input/main.tf",
+                "file_line_range": [
+                    20,
+                    22
+                ],
+                "resource": "aws_api_gateway_rest_api.target",
+                "evaluations": null,
+                "check_class": "checkov.terraform.checks.resource.aws.APIGatewayCreateBeforeDestroy",
+                "fixed_definition": null,
+                "entity_tags": null,
+                "caller_file_path": null,
+                "caller_file_line_range": null,
+                "resource_address": null,
+                "severity": null,
+                "bc_category": null,
+                "benchmarks": null,
+                "description": null,
+                "short_description": null,
+                "vulnerability_details": null,
+                "connected_node": null,
+                "guideline": "https://docs.prismacloud.io/en/enterprise-edition/policy-reference/aws-policies/aws-general-policies/ensure-aws-api-gateway-enables-create-before-destroy",
+                "details": [],
+                "check_len": null,
+                "definition_context_file_path": "/input/main.tf",
+                "breadcrumbs": {
+                    "name": [
+                        {
+                            "type": "variable",
+                            "name": "name_prefix",
+                            "path": "/input/variables.tf",
+                            "module_connection": false
+                        }
+                    ]
+                }
+            },
+            {
+                "check_id": "CKV2_AWS_53",
+                "bc_check_id": "BC_AWS_GENERAL_190",
+                "check_name": "Ensure AWS API gateway request is validated",
+                "check_result": {
+                    "result": "FAILED",
+                    "entity": {
+                        "aws_api_gateway_method": {
+                            "target": {
+                                "__end_line__": 35,
+                                "__start_line__": 30,
+                                "authorization": [
+                                    "AWS_IAM"
+                                ],
+                                "http_method": [
+                                    "GET"
+                                ],
+                                "resource_id": [
+                                    "aws_api_gateway_resource.target.id"
+                                ],
+                                "rest_api_id": [
+                                    "aws_api_gateway_rest_api.target.id"
+                                ],
+                                "__address__": "aws_api_gateway_method.target"
+                            }
+                        }
+                    },
+                    "evaluated_keys": [
+                        "request_validator_id"
+                    ]
+                },
+                "code_block": [
+                    [
+                        30,
+                        "resource \"aws_api_gateway_method\" \"target\" {\n"
+                    ],
+                    [
+                        31,
+                        "  rest_api_id   = aws_api_gateway_rest_api.target.id\n"
+                    ],
+                    [
+                        32,
+                        "  resource_id   = aws_api_gateway_resource.target.id\n"
+                    ],
+                    [
+                        33,
+                        "  http_method   = \"GET\"\n"
+                    ],
+                    [
+                        34,
+                        "  authorization = local.research_mr_0\n"
+                    ],
+                    [
+                        35,
+                        "}\n"
+                    ]
+                ],
+                "file_path": "/main.tf",
+                "file_abs_path": "/input/main.tf",
+                "repo_file_path": "/input/main.tf",
+                "file_line_range": [
+                    30,
+                    35
+                ],
+                "resource": "aws_api_gateway_method.target",
+                "evaluations": null,
+                "check_class": "checkov.common.graph.checks_infra.base_check",
+                "fixed_definition": null,
+                "entity_tags": null,
+                "caller_file_path": null,
+                "caller_file_line_range": null,
+                "resource_address": null,
+                "severity": null,
+                "bc_category": null,
+                "benchmarks": null,
+                "description": null,
+                "short_description": null,
+                "vulnerability_details": null,
+                "connected_node": null,
+                "guideline": "https://docs.prismacloud.io/en/enterprise-edition/policy-reference/aws-policies/aws-general-policies/bc-aws-2-53",
+                "details": [],
+                "check_len": null,
+                "definition_context_file_path": "/input/main.tf",
+                "breadcrumbs": {
+                    "authorization": [
+                        {
+                            "type": "locals",
+                            "name": "research_mr_0",
+                            "path": "/input/main.tf",
+                            "module_connection": false
+                        }
+                    ]
+                }
+            }
+        ],
+        "skipped_checks": [],
+        "parsing_errors": []
+    },
+    "summary": {
+        "passed": 2,
+        "failed": 2,
+        "skipped": 0,
+        "parsing_errors": 0,
+        "resource_count": 3,
+        "checkov_version": "3.4.11"
+    },
+    "url": "Add an api key '--bc-api-key <api-key>' to see more detailed insights via https://bridgecrew.cloud"
+}

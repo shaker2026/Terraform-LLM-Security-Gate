@@ -1,0 +1,64 @@
+{
+  "job_id": "claude_cfg_80ea34332db092c57b5d_resolved_r1",
+  "attempt": 1,
+  "provider": "claude",
+  "input_id": "cfg_80ea34332db092c57b5d",
+  "representation": "resolved",
+  "repetition": 1,
+  "requested_model": "claude-haiku-5-5",
+  "prompt_sha256": "8e97fdc7c6e970defca07eeb74da08c70e2593ec39cfaff7dd8859a700110736",
+  "accounted_usd": 0.0003784,
+  "status": "COMPLETED",
+  "utc": "2026-12-02T18:05:40.583027+00:00",
+  "raw_response": {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011ChdLphakyf9tLAzfEww5T",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "thinking",
+        "thinking": "",
+        "signature": "CAQS8AcKEAgUGAI4AUIIdGhpbmtpbmcSDJ73ikj0/To5fbeQEhoMXkym40YhN9jLTfg0IjCGcQgJxBUwbljPDyxXFB2XS/Cn9k26aABk2khEcPX/dv0dgY2KivUKiGVszT6TWdwqjQepzYHSfpi2HoReT15d/3HUSgr1PyoEKi1nISjwLtl6aV4hQdJ6q/HbHvVNnB+UqKvCzzdVbmyPH5kyRv5TWHI6JtGDwd8kl6fURCYzoXlD9rQoPHl282NgaKKzpHnfAQhEodNW9lUzf9Fad298YgFN6D/IQaSkUcmWze3BxmF8zPEYmIw2ab/sJ0jTQRTvW4pzQHRVyKydgsoJtimzYkZaXpkjcRqKWGGnFNuSBoeI5zjgnjn2jmwiXVnARjc8FDVWsdk6P8OVb0Od1x0x7H3vULImCo9/XQ8hOVOBVyvkKFXZaLP4Z3P6aT/XZuvfYEyhdappHWPgq1VnNMH+8FX5UHwTWBqOZbYdPLraGv7I/ztDgNamSG9Ac9efqn2DwzaKNu4Hs6vWdit8IwT4Mc32Fwfuf28fGJsF3rRw+w+6WqFt6G7TlJH6bpYX713/TdcbUMYYYamhFD9VkSmeu9FpgAaCXmRk3pG5uKJzcdx/OimU5kVEcE9DZW8MDEbRD81t5yeg4yVc2pxQWZRxBiG5YWCCv3v4ao6mc/9ZakcrzA0iI+jKfDv0565lELFUAO1XafkzzoKzFiHA7/lZfumouRjbYbb8RePNHv8TcCl9BNswZqk3ewaGo7aDf/j9mNFrTJ2+FIbTS4aSfoekWz2nz7vUeJttKhDoJKqu7LyGryhK+Rlkn+Obg/P2z0dPT2qcG7WFOSESI5INgVVnIwWrC/njXEsCfTnQ2Rrv66lF3QCnwUs7D3v3mPrSIA04QxF3oQUcyPbAa83+nT4W9+vQMUL01RrjUtoei5OO7ynjmy/w2kRPJbCLWXY5A70uZ23hPqXXgc5zdJVOJNstV5bUwXsZ/yRMOAT/0nNZCknJAs7XMFXWsUxDgb/35yJDnULmmj+4dE7w9HASzpBVYMmWA1NOp0Nh/ppj797MOj+2wo/Mg0wgzyolJYLTMTaGTeOM2zFomMDfD2FwrBeEboAcDVgyWI4JvGosj/d/5ZWUc8EwWn3piEKEJW5jiDs7gjCEvwt8p1LXsLKA3Mu+iB3dsH4KuOTbG+Q45M01mosxg4+jGHvp3no880ESUU8Ks2K53IMqzM9uZKWy8J+dNynVh+NzhRPj0dGLgLrwkJkEt0aYVlSg744URfucFXQk9l2sFVKDrIo0adFT4nSiM0iOZfuEYEJgpG83MSbN3r5m4xSwhjezM4maLAQ9kdgYAQ=="
+      },
+      {
+        "type": "text",
+        "text": "{\"verdict\":\"PASS\",\"resource_address\":\"aws_cloudtrail.target\",\"property\":\"kms_key_id\",\"observed_value\":\"aws_kms_key.trail.arn\",\"explanation\":\"The CloudTrail kms_key_id has a direct resource reference to aws_kms_key.trail.arn, and aws_kms_key.trail has key_usage ENCRYPT_DECRYPT. This is sufficient evidence of the intended setting per the policy, without claiming runtime encryption.\"}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 2039,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 349,
+      "output_tokens_details": {
+        "thinking_tokens": 184
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  },
+  "latency_seconds": 1.7279929998330772,
+  "input_tokens": 2039,
+  "output_tokens": 349,
+  "returned_model": "claude-haiku-5-5",
+  "estimated_usd": 0.0003784,
+  "response_text": "{\"verdict\":\"PASS\",\"resource_address\":\"aws_cloudtrail.target\",\"property\":\"kms_key_id\",\"observed_value\":\"aws_kms_key.trail.arn\",\"explanation\":\"The CloudTrail kms_key_id has a direct resource reference to aws_kms_key.trail.arn, and aws_kms_key.trail has key_usage ENCRYPT_DECRYPT. This is sufficient evidence of the intended setting per the policy, without claiming runtime encryption.\"}",
+  "verdict": {
+    "verdict": "PASS",
+    "resource_address": "aws_cloudtrail.target",
+    "property": "kms_key_id",
+    "observed_value": "aws_kms_key.trail.arn",
+    "explanation": "The CloudTrail kms_key_id has a direct resource reference to aws_kms_key.trail.arn, and aws_kms_key.trail has key_usage ENCRYPT_DECRYPT. This is sufficient evidence of the intended setting per the policy, without claiming runtime encryption."
+  }
+}

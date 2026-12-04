@@ -1,0 +1,760 @@
+{
+    "check_type": "terraform",
+    "results": {
+        "passed_checks": [
+            {
+                "check_id": "CKV_AWS_88",
+                "bc_check_id": "BC_AWS_PUBLIC_12",
+                "check_name": "EC2 instance should not have public IP.",
+                "check_result": {
+                    "result": "PASSED",
+                    "evaluated_keys": [
+                        "associate_public_ip_address"
+                    ]
+                },
+                "code_block": [
+                    [
+                        20,
+                        "resource \"aws_instance\" \"target\" {\n"
+                    ],
+                    [
+                        21,
+                        "  ami           = \"ami-0abcdef1234567890\"\n"
+                    ],
+                    [
+                        22,
+                        "  instance_type = \"t3.micro\"\n"
+                    ],
+                    [
+                        23,
+                        "\n"
+                    ],
+                    [
+                        24,
+                        "  metadata_options {\n"
+                    ],
+                    [
+                        25,
+                        "    http_endpoint = \"enabled\"\n"
+                    ],
+                    [
+                        26,
+                        "    http_tokens   = local.research_mr_0\n"
+                    ],
+                    [
+                        27,
+                        "  }\n"
+                    ],
+                    [
+                        28,
+                        "\n"
+                    ],
+                    [
+                        29,
+                        "  root_block_device {\n"
+                    ],
+                    [
+                        30,
+                        "    encrypted = true\n"
+                    ],
+                    [
+                        31,
+                        "  }\n"
+                    ],
+                    [
+                        32,
+                        "}\n"
+                    ]
+                ],
+                "file_path": "/main.tf",
+                "file_abs_path": "/input/main.tf",
+                "repo_file_path": "/input/main.tf",
+                "file_line_range": [
+                    20,
+                    32
+                ],
+                "resource": "aws_instance.target",
+                "evaluations": null,
+                "check_class": "checkov.terraform.checks.resource.aws.EC2PublicIP",
+                "fixed_definition": null,
+                "entity_tags": null,
+                "caller_file_path": null,
+                "caller_file_line_range": null,
+                "resource_address": null,
+                "severity": null,
+                "bc_category": null,
+                "benchmarks": null,
+                "description": null,
+                "short_description": null,
+                "vulnerability_details": null,
+                "connected_node": null,
+                "guideline": "https://docs.prismacloud.io/en/enterprise-edition/policy-reference/aws-policies/public-policies/public-12",
+                "details": [],
+                "check_len": null,
+                "definition_context_file_path": "/input/main.tf",
+                "breadcrumbs": {
+                    "metadata_options.http_tokens": [
+                        {
+                            "type": "locals",
+                            "name": "research_mr_0",
+                            "path": "/input/main.tf",
+                            "module_connection": false
+                        }
+                    ]
+                }
+            },
+            {
+                "check_id": "CKV_AWS_8",
+                "bc_check_id": "BC_AWS_GENERAL_13",
+                "check_name": "Ensure all data stored in the Launch configuration or instance Elastic Blocks Store is securely encrypted",
+                "check_result": {
+                    "result": "PASSED",
+                    "evaluated_keys": [
+                        "root_block_device",
+                        "ebs_block_device"
+                    ]
+                },
+                "code_block": [
+                    [
+                        20,
+                        "resource \"aws_instance\" \"target\" {\n"
+                    ],
+                    [
+                        21,
+                        "  ami           = \"ami-0abcdef1234567890\"\n"
+                    ],
+                    [
+                        22,
+                        "  instance_type = \"t3.micro\"\n"
+                    ],
+                    [
+                        23,
+                        "\n"
+                    ],
+                    [
+                        24,
+                        "  metadata_options {\n"
+                    ],
+                    [
+                        25,
+                        "    http_endpoint = \"enabled\"\n"
+                    ],
+                    [
+                        26,
+                        "    http_tokens   = local.research_mr_0\n"
+                    ],
+                    [
+                        27,
+                        "  }\n"
+                    ],
+                    [
+                        28,
+                        "\n"
+                    ],
+                    [
+                        29,
+                        "  root_block_device {\n"
+                    ],
+                    [
+                        30,
+                        "    encrypted = true\n"
+                    ],
+                    [
+                        31,
+                        "  }\n"
+                    ],
+                    [
+                        32,
+                        "}\n"
+                    ]
+                ],
+                "file_path": "/main.tf",
+                "file_abs_path": "/input/main.tf",
+                "repo_file_path": "/input/main.tf",
+                "file_line_range": [
+                    20,
+                    32
+                ],
+                "resource": "aws_instance.target",
+                "evaluations": null,
+                "check_class": "checkov.terraform.checks.resource.aws.LaunchConfigurationEBSEncryption",
+                "fixed_definition": null,
+                "entity_tags": null,
+                "caller_file_path": null,
+                "caller_file_line_range": null,
+                "resource_address": null,
+                "severity": null,
+                "bc_category": null,
+                "benchmarks": null,
+                "description": null,
+                "short_description": null,
+                "vulnerability_details": null,
+                "connected_node": null,
+                "guideline": "https://docs.prismacloud.io/en/enterprise-edition/policy-reference/aws-policies/aws-general-policies/general-13",
+                "details": [],
+                "check_len": null,
+                "definition_context_file_path": "/input/main.tf",
+                "breadcrumbs": {
+                    "metadata_options.http_tokens": [
+                        {
+                            "type": "locals",
+                            "name": "research_mr_0",
+                            "path": "/input/main.tf",
+                            "module_connection": false
+                        }
+                    ]
+                }
+            },
+            {
+                "check_id": "CKV_AWS_46",
+                "bc_check_id": "BC_AWS_SECRETS_1",
+                "check_name": "Ensure no hard-coded secrets exist in EC2 user data",
+                "check_result": {
+                    "result": "PASSED",
+                    "evaluated_keys": [
+                        "user_data"
+                    ]
+                },
+                "code_block": [
+                    [
+                        20,
+                        "resource \"aws_instance\" \"target\" {\n"
+                    ],
+                    [
+                        21,
+                        "  ami           = \"ami-0abcdef1234567890\"\n"
+                    ],
+                    [
+                        22,
+                        "  instance_type = \"t3.micro\"\n"
+                    ],
+                    [
+                        23,
+                        "\n"
+                    ],
+                    [
+                        24,
+                        "  metadata_options {\n"
+                    ],
+                    [
+                        25,
+                        "    http_endpoint = \"enabled\"\n"
+                    ],
+                    [
+                        26,
+                        "    http_tokens   = local.research_mr_0\n"
+                    ],
+                    [
+                        27,
+                        "  }\n"
+                    ],
+                    [
+                        28,
+                        "\n"
+                    ],
+                    [
+                        29,
+                        "  root_block_device {\n"
+                    ],
+                    [
+                        30,
+                        "    encrypted = true\n"
+                    ],
+                    [
+                        31,
+                        "  }\n"
+                    ],
+                    [
+                        32,
+                        "}\n"
+                    ]
+                ],
+                "file_path": "/main.tf",
+                "file_abs_path": "/input/main.tf",
+                "repo_file_path": "/input/main.tf",
+                "file_line_range": [
+                    20,
+                    32
+                ],
+                "resource": "aws_instance.target",
+                "evaluations": null,
+                "check_class": "checkov.terraform.checks.resource.aws.EC2Credentials",
+                "fixed_definition": null,
+                "entity_tags": null,
+                "caller_file_path": null,
+                "caller_file_line_range": null,
+                "resource_address": null,
+                "severity": null,
+                "bc_category": null,
+                "benchmarks": null,
+                "description": null,
+                "short_description": null,
+                "vulnerability_details": null,
+                "connected_node": null,
+                "guideline": "https://docs.prismacloud.io/en/enterprise-edition/policy-reference/aws-policies/secrets-policies/bc-aws-secrets-1",
+                "details": [],
+                "check_len": null,
+                "definition_context_file_path": "/input/main.tf",
+                "breadcrumbs": {
+                    "metadata_options.http_tokens": [
+                        {
+                            "type": "locals",
+                            "name": "research_mr_0",
+                            "path": "/input/main.tf",
+                            "module_connection": false
+                        }
+                    ]
+                }
+            }
+        ],
+        "failed_checks": [
+            {
+                "check_id": "CKV_AWS_126",
+                "bc_check_id": "BC_AWS_LOGGING_26",
+                "check_name": "Ensure that detailed monitoring is enabled for EC2 instances",
+                "check_result": {
+                    "result": "FAILED",
+                    "evaluated_keys": [
+                        "monitoring"
+                    ]
+                },
+                "code_block": [
+                    [
+                        20,
+                        "resource \"aws_instance\" \"target\" {\n"
+                    ],
+                    [
+                        21,
+                        "  ami           = \"ami-0abcdef1234567890\"\n"
+                    ],
+                    [
+                        22,
+                        "  instance_type = \"t3.micro\"\n"
+                    ],
+                    [
+                        23,
+                        "\n"
+                    ],
+                    [
+                        24,
+                        "  metadata_options {\n"
+                    ],
+                    [
+                        25,
+                        "    http_endpoint = \"enabled\"\n"
+                    ],
+                    [
+                        26,
+                        "    http_tokens   = local.research_mr_0\n"
+                    ],
+                    [
+                        27,
+                        "  }\n"
+                    ],
+                    [
+                        28,
+                        "\n"
+                    ],
+                    [
+                        29,
+                        "  root_block_device {\n"
+                    ],
+                    [
+                        30,
+                        "    encrypted = true\n"
+                    ],
+                    [
+                        31,
+                        "  }\n"
+                    ],
+                    [
+                        32,
+                        "}\n"
+                    ]
+                ],
+                "file_path": "/main.tf",
+                "file_abs_path": "/input/main.tf",
+                "repo_file_path": "/input/main.tf",
+                "file_line_range": [
+                    20,
+                    32
+                ],
+                "resource": "aws_instance.target",
+                "evaluations": null,
+                "check_class": "checkov.terraform.checks.resource.aws.EC2DetailedMonitoringEnabled",
+                "fixed_definition": null,
+                "entity_tags": null,
+                "caller_file_path": null,
+                "caller_file_line_range": null,
+                "resource_address": null,
+                "severity": null,
+                "bc_category": null,
+                "benchmarks": null,
+                "description": null,
+                "short_description": null,
+                "vulnerability_details": null,
+                "connected_node": null,
+                "guideline": "https://docs.prismacloud.io/en/enterprise-edition/policy-reference/aws-policies/aws-logging-policies/ensure-that-detailed-monitoring-is-enabled-for-ec2-instances",
+                "details": [],
+                "check_len": null,
+                "definition_context_file_path": "/input/main.tf",
+                "breadcrumbs": {
+                    "metadata_options.http_tokens": [
+                        {
+                            "type": "locals",
+                            "name": "research_mr_0",
+                            "path": "/input/main.tf",
+                            "module_connection": false
+                        }
+                    ]
+                }
+            },
+            {
+                "check_id": "CKV_AWS_135",
+                "bc_check_id": "BC_AWS_GENERAL_68",
+                "check_name": "Ensure that EC2 is EBS optimized",
+                "check_result": {
+                    "result": "FAILED",
+                    "evaluated_keys": [
+                        "ebs_optimized"
+                    ]
+                },
+                "code_block": [
+                    [
+                        20,
+                        "resource \"aws_instance\" \"target\" {\n"
+                    ],
+                    [
+                        21,
+                        "  ami           = \"ami-0abcdef1234567890\"\n"
+                    ],
+                    [
+                        22,
+                        "  instance_type = \"t3.micro\"\n"
+                    ],
+                    [
+                        23,
+                        "\n"
+                    ],
+                    [
+                        24,
+                        "  metadata_options {\n"
+                    ],
+                    [
+                        25,
+                        "    http_endpoint = \"enabled\"\n"
+                    ],
+                    [
+                        26,
+                        "    http_tokens   = local.research_mr_0\n"
+                    ],
+                    [
+                        27,
+                        "  }\n"
+                    ],
+                    [
+                        28,
+                        "\n"
+                    ],
+                    [
+                        29,
+                        "  root_block_device {\n"
+                    ],
+                    [
+                        30,
+                        "    encrypted = true\n"
+                    ],
+                    [
+                        31,
+                        "  }\n"
+                    ],
+                    [
+                        32,
+                        "}\n"
+                    ]
+                ],
+                "file_path": "/main.tf",
+                "file_abs_path": "/input/main.tf",
+                "repo_file_path": "/input/main.tf",
+                "file_line_range": [
+                    20,
+                    32
+                ],
+                "resource": "aws_instance.target",
+                "evaluations": null,
+                "check_class": "checkov.terraform.checks.resource.aws.EC2EBSOptimized",
+                "fixed_definition": null,
+                "entity_tags": null,
+                "caller_file_path": null,
+                "caller_file_line_range": null,
+                "resource_address": null,
+                "severity": null,
+                "bc_category": null,
+                "benchmarks": null,
+                "description": null,
+                "short_description": null,
+                "vulnerability_details": null,
+                "connected_node": null,
+                "guideline": "https://docs.prismacloud.io/en/enterprise-edition/policy-reference/aws-policies/aws-general-policies/ensure-that-ec2-is-ebs-optimized",
+                "details": [],
+                "check_len": null,
+                "definition_context_file_path": "/input/main.tf",
+                "breadcrumbs": {
+                    "metadata_options.http_tokens": [
+                        {
+                            "type": "locals",
+                            "name": "research_mr_0",
+                            "path": "/input/main.tf",
+                            "module_connection": false
+                        }
+                    ]
+                }
+            },
+            {
+                "check_id": "CKV_AWS_79",
+                "bc_check_id": "BC_AWS_GENERAL_31",
+                "check_name": "Ensure Instance Metadata Service Version 1 is not enabled",
+                "check_result": {
+                    "result": "FAILED",
+                    "evaluated_keys": [
+                        "metadata_options/[0]/http_tokens"
+                    ]
+                },
+                "code_block": [
+                    [
+                        20,
+                        "resource \"aws_instance\" \"target\" {\n"
+                    ],
+                    [
+                        21,
+                        "  ami           = \"ami-0abcdef1234567890\"\n"
+                    ],
+                    [
+                        22,
+                        "  instance_type = \"t3.micro\"\n"
+                    ],
+                    [
+                        23,
+                        "\n"
+                    ],
+                    [
+                        24,
+                        "  metadata_options {\n"
+                    ],
+                    [
+                        25,
+                        "    http_endpoint = \"enabled\"\n"
+                    ],
+                    [
+                        26,
+                        "    http_tokens   = local.research_mr_0\n"
+                    ],
+                    [
+                        27,
+                        "  }\n"
+                    ],
+                    [
+                        28,
+                        "\n"
+                    ],
+                    [
+                        29,
+                        "  root_block_device {\n"
+                    ],
+                    [
+                        30,
+                        "    encrypted = true\n"
+                    ],
+                    [
+                        31,
+                        "  }\n"
+                    ],
+                    [
+                        32,
+                        "}\n"
+                    ]
+                ],
+                "file_path": "/main.tf",
+                "file_abs_path": "/input/main.tf",
+                "repo_file_path": "/input/main.tf",
+                "file_line_range": [
+                    20,
+                    32
+                ],
+                "resource": "aws_instance.target",
+                "evaluations": null,
+                "check_class": "checkov.terraform.checks.resource.aws.IMDSv1Disabled",
+                "fixed_definition": null,
+                "entity_tags": null,
+                "caller_file_path": null,
+                "caller_file_line_range": null,
+                "resource_address": null,
+                "severity": null,
+                "bc_category": null,
+                "benchmarks": null,
+                "description": null,
+                "short_description": null,
+                "vulnerability_details": null,
+                "connected_node": null,
+                "guideline": "https://docs.prismacloud.io/en/enterprise-edition/policy-reference/aws-policies/aws-general-policies/bc-aws-general-31",
+                "details": [],
+                "check_len": null,
+                "definition_context_file_path": "/input/main.tf",
+                "breadcrumbs": {
+                    "metadata_options.http_tokens": [
+                        {
+                            "type": "locals",
+                            "name": "research_mr_0",
+                            "path": "/input/main.tf",
+                            "module_connection": false
+                        }
+                    ]
+                }
+            },
+            {
+                "check_id": "CKV2_AWS_41",
+                "bc_check_id": "BC_AWS_IAM_69",
+                "check_name": "Ensure an IAM role is attached to EC2 instance",
+                "check_result": {
+                    "result": "FAILED",
+                    "entity": {
+                        "aws_instance": {
+                            "target": {
+                                "__end_line__": 32,
+                                "__start_line__": 20,
+                                "ami": [
+                                    "ami-0abcdef1234567890"
+                                ],
+                                "instance_type": [
+                                    "t3.micro"
+                                ],
+                                "metadata_options": [
+                                    {
+                                        "http_endpoint": [
+                                            "enabled"
+                                        ],
+                                        "http_tokens": [
+                                            "optional"
+                                        ]
+                                    }
+                                ],
+                                "root_block_device": [
+                                    {
+                                        "encrypted": [
+                                            true
+                                        ]
+                                    }
+                                ],
+                                "__address__": "aws_instance.target"
+                            }
+                        }
+                    },
+                    "evaluated_keys": [
+                        "iam_instance_profile"
+                    ]
+                },
+                "code_block": [
+                    [
+                        20,
+                        "resource \"aws_instance\" \"target\" {\n"
+                    ],
+                    [
+                        21,
+                        "  ami           = \"ami-0abcdef1234567890\"\n"
+                    ],
+                    [
+                        22,
+                        "  instance_type = \"t3.micro\"\n"
+                    ],
+                    [
+                        23,
+                        "\n"
+                    ],
+                    [
+                        24,
+                        "  metadata_options {\n"
+                    ],
+                    [
+                        25,
+                        "    http_endpoint = \"enabled\"\n"
+                    ],
+                    [
+                        26,
+                        "    http_tokens   = local.research_mr_0\n"
+                    ],
+                    [
+                        27,
+                        "  }\n"
+                    ],
+                    [
+                        28,
+                        "\n"
+                    ],
+                    [
+                        29,
+                        "  root_block_device {\n"
+                    ],
+                    [
+                        30,
+                        "    encrypted = true\n"
+                    ],
+                    [
+                        31,
+                        "  }\n"
+                    ],
+                    [
+                        32,
+                        "}\n"
+                    ]
+                ],
+                "file_path": "/main.tf",
+                "file_abs_path": "/input/main.tf",
+                "repo_file_path": "/input/main.tf",
+                "file_line_range": [
+                    20,
+                    32
+                ],
+                "resource": "aws_instance.target",
+                "evaluations": null,
+                "check_class": "checkov.common.graph.checks_infra.base_check",
+                "fixed_definition": null,
+                "entity_tags": null,
+                "caller_file_path": null,
+                "caller_file_line_range": null,
+                "resource_address": null,
+                "severity": null,
+                "bc_category": null,
+                "benchmarks": null,
+                "description": null,
+                "short_description": null,
+                "vulnerability_details": null,
+                "connected_node": null,
+                "guideline": "https://docs.prismacloud.io/en/enterprise-edition/policy-reference/aws-policies/aws-iam-policies/ensure-an-iam-role-is-attached-to-ec2-instance",
+                "details": [],
+                "check_len": null,
+                "definition_context_file_path": "/input/main.tf",
+                "breadcrumbs": {
+                    "metadata_options.http_tokens": [
+                        {
+                            "type": "locals",
+                            "name": "research_mr_0",
+                            "path": "/input/main.tf",
+                            "module_connection": false
+                        }
+                    ]
+                }
+            }
+        ],
+        "skipped_checks": [],
+        "parsing_errors": []
+    },
+    "summary": {
+        "passed": 3,
+        "failed": 4,
+        "skipped": 0,
+        "parsing_errors": 0,
+        "resource_count": 1,
+        "checkov_version": "3.4.11"
+    },
+    "url": "Add an api key '--bc-api-key <api-key>' to see more detailed insights via https://bridgecrew.cloud"
+}

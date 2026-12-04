@@ -1,0 +1,64 @@
+{
+  "job_id": "claude_cfg_3e7ffd2c5e5c08d7697b_hcl_r2",
+  "attempt": 1,
+  "provider": "claude",
+  "input_id": "cfg_3e7ffd2c5e5c08d7697b",
+  "representation": "hcl",
+  "repetition": 2,
+  "requested_model": "claude-haiku-5-5",
+  "prompt_sha256": "38cf23e652cee6049274ad30ea08d581f7ab443404f4e4c90dcc372c8b53b609",
+  "accounted_usd": 0.0002089,
+  "status": "COMPLETED",
+  "utc": "2026-12-02T16:43:28.147170+00:00",
+  "raw_response": {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011ChdEZ7NaydoziWyaSHVSd",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "thinking",
+        "thinking": "",
+        "signature": "CAQSuAcKEAgUGAI4AUIIdGhpbmtpbmcSDAv90e7UWaQpA3plzxoMmZYdcc65hgfZ5J5TIjDAsbt0Vkf9PeXkhqZSP3kck3fWzuW6OoV3Uixm0+i2vz1bVc6aqGZzqZcL4wp6QCYq1QY9nUH83d47Gwx8JwRaAK69aPVHnQJ0pZjOIAc39qw28cTb6nv5dQJn0gqfkVaBjC+jd/cV8klKcLRFPOzW3beGRb+e3tjQgxtZG4NtFjHdOszQoVGGOHx11aFTF46HK722wGIlWSEITZSjvsaQg8DH08BwydUY1Qu2ZvBUx1V8b0+6WeoHiwaRjOdsvH1H8jzTxIDDsnvsMA6AA0OXY7zsQhppYWYvDwzrRxi+rkY9OIYYipaZy5Tc2WY5XEvADK7FIKYDXDr8ypJF2O1+lIuOS4nlU7iKi2hYKQwfRgJ9wNPHTAXMZQWex9LjkIV7ckVAG+dSpWPHvQNV10C3kwg16w2fG0Ozte+gMxwO2l4OyCXwe85fUV2oR79InSGjxsJ8IKrqFQQbryYkchVMnY5kgtSj6oQ2WIn3FVd7F+HsdAhOQzCmnw+3K2IPvdgPuEaiXWjnQQXDOQ0sRSq9fctqbkbhvdkf7NtesRQWSHJIgdrE1iVxaHdaTozGCDYGFc7ZGXxrNiH8KBOd4+atYmH+LZt7aLhUpvHhqCJqRGKTIS9O3ss//ZoE+ArS+admrvNcsiHh7iHty2tkr6XiqeJBzph4396Grn5gnsaU+EpPUuCX0qpVctubNuqx7eETa+SmvRlT0iv/7emvQIsq3ST8R90qUTGy38TaJOiCKmJUC4+BX5ZrqVUBXdHWk89ibIfpHmaRoIag67okWa90LMn1P+JmBzPA9UV5fwIKmZ2kPaJbXhgr4NlliGspKKbRMCiKCBlAP354Ea+gZEKGh+0zkdQRw8ghGqHPLvuzP1jfYBHJWt6993+ocsHsUvOXC7b8dbiC7MLTjA7HXi0b6cLY9Vu4otgPPZo7rTB34jguvRKGyAMv//gGWGRghusB7GJNYrSKC6p84UenTPqTzbLgkyxKaBCMdSphfCD33Ru3fUwZtmzYsNIZy0h386WayvGeTjtXuh3HCHW/cYpbdBWH2mtRkmLwjJoxxRZ19tgxOboQG9Uxvk4Rw1/b9OQ7yChXoFtoYxDPkU3RarE0HsZCnShY77+PvPx5orlDLnLXR1Mtu0BvYNmMSDmR1t+xIIMmAZAQ4QN2OBFScfx+otfCWAi6dy+sGOgyFjx08NUzBQNp4776GAE="
+      },
+      {
+        "type": "text",
+        "text": "{\"verdict\":\"PASS\",\"resource_address\":\"aws_lb.target\",\"property\":\"drop_invalid_header_fields\",\"observed_value\":true,\"explanation\":\"aws_lb.target is an application load balancer and sets drop_invalid_header_fields to the literal value true in file_01.tf. No overriding mask or conflicting setting was found in the supplied data.\"}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 829,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 252,
+      "output_tokens_details": {
+        "thinking_tokens": 132
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  },
+  "latency_seconds": 1.472344599897042,
+  "input_tokens": 829,
+  "output_tokens": 252,
+  "returned_model": "claude-haiku-5-5",
+  "estimated_usd": 0.0002089,
+  "response_text": "{\"verdict\":\"PASS\",\"resource_address\":\"aws_lb.target\",\"property\":\"drop_invalid_header_fields\",\"observed_value\":true,\"explanation\":\"aws_lb.target is an application load balancer and sets drop_invalid_header_fields to the literal value true in file_01.tf. No overriding mask or conflicting setting was found in the supplied data.\"}",
+  "verdict": {
+    "verdict": "PASS",
+    "resource_address": "aws_lb.target",
+    "property": "drop_invalid_header_fields",
+    "observed_value": true,
+    "explanation": "aws_lb.target is an application load balancer and sets drop_invalid_header_fields to the literal value true in file_01.tf. No overriding mask or conflicting setting was found in the supplied data."
+  }
+}

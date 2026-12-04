@@ -1,0 +1,64 @@
+{
+  "job_id": "claude_cfg_8be1fec09218260a5afd_hcl_r3",
+  "attempt": 1,
+  "provider": "claude",
+  "input_id": "cfg_8be1fec09218260a5afd",
+  "representation": "hcl",
+  "repetition": 3,
+  "requested_model": "claude-haiku-5-5",
+  "prompt_sha256": "97e79e1b467c157d94716a20e56e8518737b2f8ee2909963fe0594866ccc0803",
+  "accounted_usd": 0.00021860000000000003,
+  "status": "COMPLETED",
+  "utc": "2026-12-02T17:23:47.769042+00:00",
+  "raw_response": {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011ChdHdU7yKSYQubKvMGPDZ",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "thinking",
+        "thinking": "",
+        "signature": "CAQSpgcKEAgUGAI4AUIIdGhpbmtpbmcSDFc1EAoW3gj5d5oWVxoMCMDnZ3ARMZ7nzy6HIjBG7S1wbxuBXzvAq2Ps0ZangzHxiNee25caYjwTqsngUeaL1kGV1OuDUfci4OpmK7AqwwYRm7PgIs7imu2ZgJK8K5MNH7tYhLUxi9m6vcFvryUsTYkDRF6HpUVdNjk/hDtyPyxeHrJaR3+KY4BFr7BfbfPjbgZ6/G9urRsbzShxUI3/qpb/TSr2BqEzP//NtXgJbhPE9C9MhG0fFhQW9LhV2v/nhNt4WkAFE0ns5dlBJ+YqvcnG4k1Sr8FJMI6OQPlXPUYimltkYoiNqFcLwFylPHr8CMjnXX/jROfLEtI53XnDGrnDdjRPPjFzX77hwKOw5QfyVpR+OmrfuwKd8ey6yrYhAltogYioBM0jUSF+ivFJNAmIZ9xTKhQ3MnBZtxSj7r5VoVCAfyRdDY7s+uKNNcd9LM9fG//olc2ApnlGMaPXLcc6qcA1HL+WTdWBJbHVeLXkKnmkfNFmalzH/Hbs9OFl8Bu9gPng02stogxmImbr0ZfvlIMNdU7r65KWpSb/Gwb5lHI+cWEi2ZISTuGP3c7VdPj2iYVTkamFbVRdqDrC0iTNFDwqSMGcJshuSweI/8YpZiqHhKJvzm7CVvX/TEy5G5kusmktypFo7GVqudZnhMNwpBKtimmL5Sj5JqUlQv9GKEOBUb4WN0DrAw2nXWv0CNrvuhRvVMZxdOPBEShEPk55GAgnu9y/qTTWT4pv66/nnBsvN5rWwSYLH4HwaaW8IHxWqdiLKsIbyf7OUVrqb6EVSJZahUkAihn+zqStdR4pnEoQp1GKgm2RQ+ohoWQZVGPN+mpjZi/vMWFR4a6Js6qc0jywDHZe8Ag/yW6PyAHtVuK1QhYC7zCSiDTNO39x3vtvlXTzcoJr6bEngmtPDyhoLCyL9IdjdY2vPyinYd5qdxGImFzYcri8fmQAPrzXIpFDYoVmFckfol1+xEHke45TDs/vUze4icNR0axKUmRN8XzJN7PcdgMRXPdRXY24ir8QfJw71QYiHAhBASmq/bpz+J/w56RULttRCb2a0nJQqoya+hwlM5vW0VX2ULlOBQ7qNi54bw2t1R+EL2SLoPRdBcR4VSEF6ShAZrSHy7NhrFumNQ4tOP3O/yMo1IfiGyZIZDtQyjYmW6rtqTdnABEjtGwqm9/IkxNv42hoh4PuAGwTuj/dttV3iIMNSFRFEtk1GAE="
+      },
+      {
+        "type": "text",
+        "text": "{\"verdict\": \"PASS\", \"resource_address\": \"aws_ecr_repository.target\", \"property\": \"image_scanning_configuration.scan_on_push\", \"observed_value\": true, \"explanation\": \"scan_on_push references local.research_mr_0_next, which resolves through local.research_mr_0 to the literal true. The ECR repository's image_scanning_configuration therefore sets scan_on_push to true in the supplied configuration. This is a static evaluation and does not verify runtime state.\"}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 721,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 293,
+      "output_tokens_details": {
+        "thinking_tokens": 131
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  },
+  "latency_seconds": 1.7162635000422597,
+  "input_tokens": 721,
+  "output_tokens": 293,
+  "returned_model": "claude-haiku-5-5",
+  "estimated_usd": 0.00021860000000000003,
+  "response_text": "{\"verdict\": \"PASS\", \"resource_address\": \"aws_ecr_repository.target\", \"property\": \"image_scanning_configuration.scan_on_push\", \"observed_value\": true, \"explanation\": \"scan_on_push references local.research_mr_0_next, which resolves through local.research_mr_0 to the literal true. The ECR repository's image_scanning_configuration therefore sets scan_on_push to true in the supplied configuration. This is a static evaluation and does not verify runtime state.\"}",
+  "verdict": {
+    "verdict": "PASS",
+    "resource_address": "aws_ecr_repository.target",
+    "property": "image_scanning_configuration.scan_on_push",
+    "observed_value": true,
+    "explanation": "scan_on_push references local.research_mr_0_next, which resolves through local.research_mr_0 to the literal true. The ECR repository's image_scanning_configuration therefore sets scan_on_push to true in the supplied configuration. This is a static evaluation and does not verify runtime state."
+  }
+}

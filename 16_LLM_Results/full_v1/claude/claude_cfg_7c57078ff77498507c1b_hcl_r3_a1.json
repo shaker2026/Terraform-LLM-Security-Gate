@@ -1,0 +1,64 @@
+{
+  "job_id": "claude_cfg_7c57078ff77498507c1b_hcl_r3",
+  "attempt": 1,
+  "provider": "claude",
+  "input_id": "cfg_7c57078ff77498507c1b",
+  "representation": "hcl",
+  "repetition": 3,
+  "requested_model": "claude-haiku-5-5",
+  "prompt_sha256": "ee354c67ed2c790dbb6425149a90f63f6588d31b891a08315ab81f755e4af19d",
+  "accounted_usd": 0.0002775,
+  "status": "COMPLETED",
+  "utc": "2026-12-02T17:08:28.012440+00:00",
+  "raw_response": {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011ChdGTfmp2kuweYam9TLTc",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "thinking",
+        "thinking": "",
+        "signature": "CAQS7wkKEAgUGAI4AUIIdGhpbmtpbmcSDHvnnr67AQVEpKqb+xoM/3lNcNohrh4dzt5BIjBvUElr5jOr1XZElC9KCCZ1bFKm+mgFyrL4LRdoOIDj/eByrkiqVPwRa9BsU2pOMeAqjAlqqIQGv1OiiUkypvSrf7r9/Dt4AMKUXfM5xWaso4HRrNB45po3QvQalg7JCwpx1eUxoq51AqG2Z34Q+YDSw24foA2m/N4MeUl1j/58A9sPu0KHhlrafawYaGQvNgdQcI7Glg9K44K3Vdbg7jbN+q5qLdRVbR+NXfQpLdLwiYV1OjlC2Gfua3GHWMwBDm4KK++1JZ27ad4K79LiuYIAioi1cvIFtQTCibGIa/T05YX8Rv4opYldtissI2IMe0vgcA3thNt+LvO/4d+8QIvmZqSRJcJZrt+pw0PdzIsNGn/CxRf30pcXmqjuEmYdlzwh4ncWdTViDgiHteQx0AQ+tLlxhfkQFpted8iCTNqyR+s+mYj9bWvUoAmzRgJloMNyKWsSQWcTkcPoyJK3UdUPsaXHXagZ4Td580+BCAw82jTQec28XKrZ2zf3UuKbs/Q6sxoozhBzGnvepBgt/fqOwn7NObDZFNBc5HmmAUjU49DqFR/K5Ilhw5DaKAWzodSFomw/fxhwZ0MQhdKxk1SNwkXwix46CREMNPR75hbpLZ91DkPBz5PGRCQpSlTjKPgpi7RF1o41yiUV4FyEpoc4uWqDN5mESorC7BSQJ+ELCZAVOZdyWhRg0i04AMEoJwSsQrOxO/mF9NBA9OT0k4uYGdN3FfCOOCFXAInwl3c0Ubkl0aP16edN6zXflrjyw7Y0HAUqw9wQsx+i54iFdatRBAmmWz+myqOYyNPCVpRaUgtMV6u/cMu4OxbyxYVdYtUeTt9SAmVmqMPgx5dzOpIGcOMFyKPSYUGuHzCn+hQFz689Auaum4Ff9hAFxAF6c4QcOsSOavQfBI/QC/c4nvn9jUnrIqoVGu6dujuHIfDtZECpxtgczoADTyJcrt1+weq/ajWqg0mG+vzE2Nh+Qy7h3RrWtucuddhIdOji/nbN5kwYH+0XfsgO9p5xRtmwPA2PZKiiCH7aYSQpxONzbf/ablvlJ6asPlJPf7z4A+2qd3JvagCdQsBdt7c5/q40M4XAWfNi6S2YjLM4guUrG5uGB10ZioDY67UvkdPYxD0H5LXCNSywp3rffs6BNM+Rmnsl39voUInonG8pSV8ASXAWlxV8kLUOnOm1gCGSgS+TGRBPYWpmcvsLMBUOiDgumdQN/bWmBPEbMJHjvcEoqQmvxXYoHiUuWIFqNSvt64XVZPxKzNMEjlO2xga1UXBmfi0Nv4uckkVUmNts/mU1AXAIbKeoV2DFQQO2n9/Tr4IZuQV1NsU0mm3w/XTntzUYOApPipCYXtw20TJP/tj8uw90vISGUE9YrU/RkXBtvRuR/YB7nV9hiohOoXhyZ5ZuYVl5slOgi+ALW61wcD1XqvRQpz9cGMizjiQGI9hzriEuonVPcF8BKwwIZ9RnFlmPfwS5JfhNyLkuy3POrlk/WwDh2hrOVcAaxipqOzXsjQGRjSWBeir0p4gU9NBOwSZNLRyXGcDQfFXnLnkgb8r0bXWVZMqRa03PCS7/DYxCFrAFhAvfqpwOTGebqbEK1NIZHYx2IZ3j0n45OlkbIlAEStUYAQ=="
+      },
+      {
+        "type": "text",
+        "text": "{\"verdict\":\"PASS\",\"resource_address\":\"aws_ecr_repository.target\",\"property\":\"image_tag_mutability\",\"observed_value\":\"IMMUTABLE\",\"explanation\":\"image_tag_mutability references var.research_mr_0, whose only supplied value is the default \\\"IMMUTABLE\\\". No tfvars or override is present in the supplied data, so the configured value resolves to IMMUTABLE, satisfying the policy. This is static analysis only and does not verify the deployed state.\"}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 715,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 412,
+      "output_tokens_details": {
+        "thinking_tokens": 248
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  },
+  "latency_seconds": 2.353583199903369,
+  "input_tokens": 715,
+  "output_tokens": 412,
+  "returned_model": "claude-haiku-5-5",
+  "estimated_usd": 0.0002775,
+  "response_text": "{\"verdict\":\"PASS\",\"resource_address\":\"aws_ecr_repository.target\",\"property\":\"image_tag_mutability\",\"observed_value\":\"IMMUTABLE\",\"explanation\":\"image_tag_mutability references var.research_mr_0, whose only supplied value is the default \\\"IMMUTABLE\\\". No tfvars or override is present in the supplied data, so the configured value resolves to IMMUTABLE, satisfying the policy. This is static analysis only and does not verify the deployed state.\"}",
+  "verdict": {
+    "verdict": "PASS",
+    "resource_address": "aws_ecr_repository.target",
+    "property": "image_tag_mutability",
+    "observed_value": "IMMUTABLE",
+    "explanation": "image_tag_mutability references var.research_mr_0, whose only supplied value is the default \"IMMUTABLE\". No tfvars or override is present in the supplied data, so the configured value resolves to IMMUTABLE, satisfying the policy. This is static analysis only and does not verify the deployed state."
+  }
+}

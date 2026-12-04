@@ -1,0 +1,61 @@
+{
+  "provider": "claude",
+  "input_id": "cfg_242c3bdb8ed75650db8a",
+  "representation": "hcl",
+  "requested_model": "claude-haiku-5-5",
+  "prompt_sha256": "ee3dedf8165dc12b37712331b90aa1cb3a20ddc5e389817f49f619e07291aee3",
+  "accounted_usd": 0.000234,
+  "status": "COMPLETED",
+  "utc": "2026-12-02T15:43:07.373734+00:00",
+  "raw_response": {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011Chd9xEDQNHqPG42Y6qHYg",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "thinking",
+        "thinking": "",
+        "signature": "CAQSxAcKEAgUGAI4AUIIdGhpbmtpbmcSDC/ERu9Se4oGqoZSshoMWWuo/Y7ZL2ueeUGCIjA9ryMqXKocR1ecWHi58THcpCOQ88AKAoXqlsZnE7i7Icsbe7r2Bg2mFpUWMDIzKn4q4QbBFshLGUIen7LwGp30oZ5zKKYJTr8MOoquVX5GbDItc39FVuYqcBEe7BCbaA9nkHF7VPF52HsQ36yPYUjsxTBHxXVETDDAqWhJEzi2WBanKDAawU0bSsTfQd1wU6HakYduXyCwRxQmC4mQTc2eOeEfUai8fNURAbmTGcgd+WL1rEiDeeSf6EeRgp9qNXTwTOGWZ2GK/3QPfodCyB7Ouofl6uGvSu4kO8nDAsVLVlrdXwT8ClM9F/9GH93unmo/H92cLA9mlwFWFanH5+zrsH5Qi8h9a3HocC2jMMWrkO9DFD8XfHpsrfD2qjwC1cwk+2zOzwHzVNIVpHfqAu06k5W48KHkWj/RUvQ9K6BMjJatyM5YZoc88MI5U6yyUSTcRcm3PVy3a73BfhFTOwNldgRSI0cSBxALfgbJ2btUTOO0ZapF5dt5DWU+i2nqDuPibhcpF04KSYW39OfjDy2+MueduQrpvQBSj0dZUhwBPPFOcAuHuOgSrinAiRS+17ibdyeEXArcIaD6a3u4loQGiidi0MHMB3BohujQ+NAfgaXwjHYql60PzLenA6FSu2iSNdDjJ5ldNf9xib52dsgsCe644KgrRgm9VghAsrkw5ynJc1rQoYE0rWmTGyXW6YyYcaXoMRAnb8J0OlKDxoBQWxs5l5SIK0L6Wew5yeeb44lsAxpyUSRnenUYFFa1MjewHwbSxn23CGyjNdicKbHPl8uJ4vTL6MP3L3domvh+spYh/oE+LvzelYaSzQvrqtJ/LPsaCOOTTlHl2n2chAYEEhpxqOjc9Prwa3Pg3zfx6wVVhllYDvwh+fYotnaXzk3rMqL9w1P67eKvhZVsnxakb2mblHAyREhSBU3Kq02di4idRuZLWHNyEhyOx7yxzyz99KdOVetnl0I7uISToMud4P8DGRegpw4PCuGg9TPAv1AHVEuCkNGqvYM0/FVgGjML6BwbEfa+WLM4EHEepCc4kmujbY5+6sN/QrVnI2vREpMXeeGL8ffOPLKgSV2vC8XfKmmHX+mct0Ec4+M3IlB0m/ohEmEt9HBzFziABbWewHQv7zaowUHBblTJrpu0TMqRdKF/ErkWck5H0IbEr2ImbTZD+bCezOfHXaLbK2c9rV1RHvFDN2MPVdIzfc6B6E1Aqb1YGAE="
+      },
+      {
+        "type": "text",
+        "text": "{\"verdict\":\"PASS\",\"resource_address\":\"aws_flow_log.target\",\"property\":\"vpc_id\",\"observed_value\":\"aws_vpc.target.id\",\"explanation\":\"aws_flow_log.target directly references aws_vpc.target.id via vpc_id, which establishes the intended association with the target VPC. This is planned-configuration evidence only, not runtime delivery verification.\"}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 980,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 272,
+      "output_tokens_details": {
+        "thinking_tokens": 144
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  },
+  "latency_seconds": 1.7260748001281172,
+  "input_tokens": 980,
+  "output_tokens": 272,
+  "returned_model": "claude-haiku-5-5",
+  "estimated_usd": 0.000234,
+  "response_text": "{\"verdict\":\"PASS\",\"resource_address\":\"aws_flow_log.target\",\"property\":\"vpc_id\",\"observed_value\":\"aws_vpc.target.id\",\"explanation\":\"aws_flow_log.target directly references aws_vpc.target.id via vpc_id, which establishes the intended association with the target VPC. This is planned-configuration evidence only, not runtime delivery verification.\"}",
+  "verdict": {
+    "verdict": "PASS",
+    "resource_address": "aws_flow_log.target",
+    "property": "vpc_id",
+    "observed_value": "aws_vpc.target.id",
+    "explanation": "aws_flow_log.target directly references aws_vpc.target.id via vpc_id, which establishes the intended association with the target VPC. This is planned-configuration evidence only, not runtime delivery verification."
+  }
+}

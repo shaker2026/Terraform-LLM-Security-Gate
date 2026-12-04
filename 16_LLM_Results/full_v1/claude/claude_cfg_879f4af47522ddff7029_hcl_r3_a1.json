@@ -1,0 +1,64 @@
+{
+  "job_id": "claude_cfg_879f4af47522ddff7029_hcl_r3",
+  "attempt": 1,
+  "provider": "claude",
+  "input_id": "cfg_879f4af47522ddff7029",
+  "representation": "hcl",
+  "repetition": 3,
+  "requested_model": "claude-haiku-5-5",
+  "prompt_sha256": "d0584a509d1baf98516b6fd894d16b6c4d608d89f079d285f53fee62349c0921",
+  "accounted_usd": 0.00025689999999999996,
+  "status": "COMPLETED",
+  "utc": "2026-12-02T17:51:55.108611+00:00",
+  "raw_response": {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011ChdKmrS6sN5pw9kRLRi4r",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "thinking",
+        "thinking": "",
+        "signature": "CAQSjQgKEAgUGAI4AUIIdGhpbmtpbmcSDEBO/ul/ts9jNrdnmxoMmq8J6xSaPSlEACllIjDVKK54U3PPPaYzbluUX2SVso3scTfX2jodx/6NEwc+N/44ZDF9Xokr6K+3d5GVSbkqqgecgAAeT3Bf+R3oyKwg/gZ9FEvG4a/M/2FJWCXzbBA7iwGCTOkPF8MoaAAmDmoXIaCv9vVbpRvGHQracM5w0oiIxZZI1S9jmf7qOrCOCoKM7xGeEW2WzXrK98JchHHSKxuxiU393VVLVweQ98/piydN8KRL2MkGPXibse8DIGukYRG6gVEs9ydHWPBy3+ix5RvT2VsXgTTlgv5IdaZ8I+Yod0fTKS4TYtveCtdrjd3kdkRJgoTRlKMEphazlo6fan1XeUL9/9MPEfYU4n2NMf1ZigA4mLKTlaCWvxZQ6k2u4orPuq5lp69eajaQtUuUtw1axcLcGj6qvByJbpiMdZvbT0TwoNipCl6DJSd19E+krviFfdnVYWbnqjLzGa7AlW/1vUrullBZ0eWG7b18z7mmW/XqbW9HP/2R/4/64fq+/Jjw+7fJ7hX5ZuPSVgqT1t4jAM7BooLNm6FCqdp1/fMZzaVnb7gbVY+2AvSFiKpRk2S0844iNQ5XCOGDVx2PFDM5jZ1HLaa/ruSgaIMD30RabDLR+LUUJTnjed633uwWvM/EzZxXmHQg7UGLyFbh2qvND26nS2H2WZiVhTKozroOR2/NrophkxlayNgEnVJEHewUhdd/8UFUSkWhix5NEnyxcrTiSCIMEfU8W4e0zdXQ8DP5XbZZrvVgq6o+6+0ZihhYS2GzM/2l7hyvpEgaD6TkPfXq1ZRgdERFu33wfQukEQ0uHNyAJw2pNg0ORym0S/U5ouGBc6DsroFesJEbPwGHhufaIXbvMHOKn1SplZjk5QpHmjC0HTsm/waPlb67IKmbCOH8SXp+BHbo1LsizV/ca6Kux6LE5iMaKWW8hrADiL4Fhgz+6D9ZNOBt9/GOerXmSU/ZV9PVZHdl01ZxtxbAnpE9xE+FyKv3RtN1pYIhMoFXvj92HpPgmq1Vzf5V7lRCbu9QumECwss9rvO6YcpkIvNZcaF/BUyU7Iw9LQuGgRv1rVtQj85RNPBAJphVdvNgnU/y7zEGthp+w9mib9JWUqdHeXBf+rZIUhiOvxc7jpCSMC6/ackBfBWWRzLWo1HTQ5+ZfgmjSAa+H9S5Cfol2WWWaxeaDq/wkDtzYR2jpr4ho6iUfF6T2tJ1oCDr1sPK8VJjuGfCAkh3ntiLUvFxOoS0ryZXLOCZN3BE5D5LoLZit6DSUIGHVwRYliOgCA3Pxb9BLxi3F/htzT2xKjC0X6zovhuQsJdCGVGs4XVvEW04EnVm1UvPmBgB"
+      },
+      {
+        "type": "text",
+        "text": "{\"verdict\":\"PASS\",\"resource_address\":\"aws_cloudfront_distribution.target\",\"property\":\"default_cache_behavior.viewer_protocol_policy\",\"observed_value\":\"redirect-to-https\",\"explanation\":\"default_cache_behavior.viewer_protocol_policy references local.research_mr_0, which is defined in the same file as \\\"redirect-to-https\\\". This satisfies the policy requirement and is not allow-all.\"}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 974,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 319,
+      "output_tokens_details": {
+        "thinking_tokens": 174
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  },
+  "latency_seconds": 1.5913608998525888,
+  "input_tokens": 974,
+  "output_tokens": 319,
+  "returned_model": "claude-haiku-5-5",
+  "estimated_usd": 0.00025689999999999996,
+  "response_text": "{\"verdict\":\"PASS\",\"resource_address\":\"aws_cloudfront_distribution.target\",\"property\":\"default_cache_behavior.viewer_protocol_policy\",\"observed_value\":\"redirect-to-https\",\"explanation\":\"default_cache_behavior.viewer_protocol_policy references local.research_mr_0, which is defined in the same file as \\\"redirect-to-https\\\". This satisfies the policy requirement and is not allow-all.\"}",
+  "verdict": {
+    "verdict": "PASS",
+    "resource_address": "aws_cloudfront_distribution.target",
+    "property": "default_cache_behavior.viewer_protocol_policy",
+    "observed_value": "redirect-to-https",
+    "explanation": "default_cache_behavior.viewer_protocol_policy references local.research_mr_0, which is defined in the same file as \"redirect-to-https\". This satisfies the policy requirement and is not allow-all."
+  }
+}

@@ -1,0 +1,136 @@
+{
+  "job_id": "gpt_cfg_f2749386f5a596a01f06_hcl_r2",
+  "attempt": 1,
+  "provider": "gpt",
+  "input_id": "cfg_f2749386f5a596a01f06",
+  "representation": "hcl",
+  "repetition": 2,
+  "requested_model": "gpt-5.4-mini-2026-03-17",
+  "prompt_sha256": "098acc4d4a603cae7ae229b6fa9ad3752e49cecbf6bbda5ae47babcf805b9149",
+  "accounted_usd": 0.00097125,
+  "status": "COMPLETED",
+  "utc": "2026-12-02T16:50:15.605023+00:00",
+  "raw_response": {
+    "access_programs": null,
+    "background": false,
+    "billing": {
+      "payer": "developer"
+    },
+    "completed_at": 1796230217,
+    "created_at": 1796230215,
+    "error": null,
+    "frequency_penalty": 0.0,
+    "id": "resp_0ad07ecedd7f25bf016b104c47b20087d19bbd215a5e898253",
+    "image": {
+      "context_compression": "disabled"
+    },
+    "incomplete_details": null,
+    "input_transformations": [],
+    "instructions": null,
+    "max_output_tokens": 1024,
+    "max_tool_calls": null,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "moderation": null,
+    "object": "response",
+    "output": [
+      {
+        "content": [],
+        "encrypted_content": "gAAAAABrEExIsDsIrl5Esz0qMKVnfkDxWKXvUVmgnsP0HUcUmrMJaX7pP-U8LIxvRExmMMtII3QyhTdQ2lzrRlRD-TjRaj0yPtS6gsuv21hPMRyymrNsIJAqVSly3BLvKZvRjw9RO2LK2czu_c25YCRBd6UfBk6W7IuqwRJVzERPjB0zgyhnRvayU-gN933SXYJCOqVQYSH3DglP5wJtojOuo52QzM-zXaSxdXEb2wltj7-yjmcAbM2x5ZJmx9spXCzE59gGZSjLHENoi4h0aYvPHRL9cnSydqIt75UntQMA8hmIlHOoTglq5SqqmTo0OF1RDGtVJJPi6ZBqgEwTotMrtGa0JsNHPn4yX2oxPZzYIobqFvnBLr7k_xLHQNPR5AcuJZgWGsUwmzdkWqNsTnNmKjVA3nTHkc1iALMzptjTk06T2uqwRwOo6bpy3H_pOytIBQWmmSmOiCmB1LZvDm6PMTxsmqnGR9Ojm1iMuy8TUcAjy84Enq68_GLL49OOzNxL0V_CIn9ums5zLpQqCx-ka7ecP_L2FiCGgGqNuf6g5Ixf5llGu8gxVbc0DRN_CZmj_Enbk830_Dk0V7LUwLt9T1NGi3nV3MAso8SizCYsiS13BcS8JEdyy91nhvaCn9jwnR5v9ZEnhUkA96P6cLizUGs0OaK5GNqCzV_G3lPzLCyuNJl-DwQtjgGeY71LxX3TV5A7_qPV_AVGVz9l23cQJykdIVL4JFMuByNZAv2a36wXtfZbiktRlLOIEJZB0v8j2vHkvCfpaEV3nFSpt_knGOGZBvycoeHLVBooaWYAZQlj3JwpSgD4MWOED6oNHQeOpTHN4TNR1a3wxTrwZDg3sC-uTZs2M1kcUDuzcrxaPM0HmpMfy51pOBYhccmlmbvFKydU4XbsvOqCzh6eWTLaKw6xwXt2AywCaABJ6IjmM3PZivcdodtJQbGDM7I9Gd7JreoFyu3zpFONdcI8kxQCXdeBGt2E7g66rU1wVbg1fXMIpEIQadIdHBDHqP8OeejzYwHrFlexKQBVo3s06bde73yMZb6kHj66Xcsw79P-goWscSeqYclpDSt3duJaRsav8rQ9vO1rY_o60HCmElfiNiuN9ZM3pMX1EupyLATFkZOdGsQz-vfIclgredXfFHati3Kn_NVQuN9KQ-zIAvb6HlRRyhfvh3j0G3EOskUAqxJSnyldT9NnsoQpBbqcpqgd62LJjaOR9Aul3GCUZfRyzmhGz6FXJNR6l_HZQk-5-Q3z2EJ-WmdUQUIjlhKRsoA3GCI6q8PTzWHGtjocUrP-gDK6MbJZRmy0PW76dc5X7aQnSmeL7uNlX_4wA1S0IzRy_DnqVaPf49n-LhwIaS6aU4xazU8Z7K1BNIBh1XhvUZUDu2gUlBrkZ6ouhSStVHZiLloAWvMXiDJo-ZdG_8bk9xUecCRs-qhb3s48_XHO8w7ONUQMU2aS-POkPCy2gK8phlrR50A-hpvpxbh14Aax2KYG4riRcfBVRpqCNbm5dI37fkeA_Ywo5NnKHI0r7MEwF4igc7Spb4hBXvHlmcyAeN8a3bMizey6TLiwTAkc8JZyn1PbyrjkAvN12rvOCuV_lzognFHiDvh5oFXf-p37yOMQbO3hHhy10ETYOTYO0vBQoT7fjSEsk-_DkGVa1AzkU3tc5NB0_4zWgaIombpGWX3EYbhsyZf-oe0cGccXYNzYx8J0Nkgi012Von9DLarrkD8yE6n4jb6MzeJgVq1IdJTQn1QjdPMv0qDZaciN70fQmrVl8gMyuxIb4vKM7VR-91yrzph3pKcFMPoVz-Bf0_RI3yhkBo-Bmu2OW3ZW-zEqLGuXT-MvqJ_wfIvFwRSy6w7v2EWt8_yWUcA4s4prb3xlCdUgvgzy8H32wCPbC1t68g3nxR9xqR_uCNmvRWO-Bd-mj1CYsL3EtYN6ZCIksW_rnyeRN09wF9okspMSGOPc7B2KpNDihOI9zzVOxYyltWiemJUNE-GQY5gZ6qlxg6DKSg0VlxwvrHq885GoI3qMFKWulpM381uTb79COGaGlWNAbcvm9tIdNtlIHuMWiytY8QCotX6vp03ifxmIiqUm1jmvRFaJsbBTfYdNj0j9HnaEVL92IuqejQL6LL3lF9UPPtlcZFpOapdX8yOtlvOHom8tcHrRgK9gkZ0ulCPBu3G8oOSVw_UPl42rHJs7XxoIU-Q-5wYBcpGo0bBRZoptn9mdABki9kV9TsTNM46wyFrV1iC8oFqSlHuZzeZcTquLzTFNvagiJjU5meqKn1rCLJpDiw8oNjNBq6A0Vbue4fY3jMKw2GaGcmAeo41YnEH9VPkK4iB5wgCD6KSyKtaPfVQAZ0UnyzN4s36NsFm9eAVMwCxoJxJulqvi4Ajo9a1nmMpo1YLOS1a-KrPbgMHIEAa8nWqfGgwa1XdKlHsz_LC6gTW6uyxFQomvPBgMe_W-JdTdshu44sDnM1inXJQ2T5x1ZFRJucpr-6MHdL2phExlVFk3Mfvn9rYH3T2sK97DByL-QQGPsxFrOqmeV1Y7763P1CMmeJ_HtTCKGVMBdmS8__8VQDAetyfU_6uVu0kp5IfJqbMo_lOQIYu60dMAoDTrJjYkekpkIzRp5nOZtUHWa6efRdiTeV3IvB_f8v8mTDx6-SkszC-uapDCEFm16UxwC6XuwD97drCSzsa97n0S1KpFo06u-7fQAeyx2ATwMru_-VFVGbnfnk7iPzJmxZXEiWnG6CJIneDE254u0J-BZK7dqqEFXiV6fL2DvvFhvYSPJfZREnX-E8qgjoJ-hLiW4fB70rXjivyY8VtbRq79KLI-eBtT6NhOSkWfhOMcI2QaHGrsUM_ksj0nhPNITswTugYywfhXOGpPRZX_v3W7nhLBez92xvkw_PQmGlNlaMsFJMp71_th2Tmhfi2BoumTIOl4WCNI7gHLqqFE_uSXw0NzZqd6BQ945eMJhoI8zDWmz2UI-nFa8ejQjyENAGPOZJxyKsg5yN-hB-KL9V6Ol2JhJQocbahDREYwigqL0b-Jwtz8cqXtEhKZ038phrKTcXem_I3IIYhNwvgNVtiD23mo8WgRlSaNHazr9G3DojIo6LsAxF9Ak5JZ3zBiQuccY3zEODoyPTQVl_nKKroeqIeyiyg6Q9EdUeDadxmW_WP8zt1mAdEpmuT44inHm4qaP9GvzjfWgXycwZ0w_oP8fkNt0kqvYqNwds0H4fXllFydnA==",
+        "id": "rs_0ad07ecedd7f25bf016b104c486f8487d19d9224829f76fd57",
+        "summary": [],
+        "type": "reasoning"
+      },
+      {
+        "content": [
+          {
+            "annotations": [],
+            "logprobs": [],
+            "text": "{\"verdict\":\"PASS\",\"resource_address\":\"aws_lb.target\",\"property\":\"drop_invalid_header_fields\",\"observed_value\":true,\"explanation\":\"The load balancer sets drop_invalid_header_fields to var.research_mr_0, and that variable is defined with default true.\"}",
+            "type": "output_text"
+          }
+        ],
+        "id": "msg_0ad07ecedd7f25bf016b104c4884b887d1b72e472b1679d13a",
+        "phase": "final_answer",
+        "role": "assistant",
+        "status": "completed",
+        "type": "message"
+      }
+    ],
+    "parallel_tool_calls": true,
+    "presence_penalty": 0.0,
+    "previous_response_id": null,
+    "prompt_cache_key": null,
+    "prompt_cache_retention": "24h",
+    "reasoning": {
+      "context": "current_turn",
+      "effort": "low",
+      "mode": "standard",
+      "summary": null
+    },
+    "safety_identifier": null,
+    "service_tier": "default",
+    "status": "completed",
+    "store": false,
+    "temperature": 1.0,
+    "text": {
+      "format": {
+        "type": "json_object"
+      },
+      "verbosity": "medium"
+    },
+    "tool_choice": "auto",
+    "tool_usage": {
+      "image_gen": {
+        "input_tokens": 0,
+        "input_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 0
+        },
+        "output_tokens": 0,
+        "output_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 0
+        },
+        "total_tokens": 0
+      },
+      "web_search": {
+        "num_requests": 0
+      }
+    },
+    "tools": [],
+    "top_logprobs": 0,
+    "top_p": 0.98,
+    "truncation": "disabled",
+    "usage": {
+      "input_tokens": 551,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        },
+        "cached_tokens": 0
+      },
+      "output_tokens": 124,
+      "output_tokens_details": {
+        "reasoning_tokens": 58
+      },
+      "total_tokens": 675
+    },
+    "user": null,
+    "metadata": {}
+  },
+  "latency_seconds": 1.7195239001885056,
+  "input_tokens": 551,
+  "output_tokens": 124,
+  "returned_model": "gpt-5.4-mini-2026-03-17",
+  "estimated_usd": 0.00097125,
+  "response_text": "{\"verdict\":\"PASS\",\"resource_address\":\"aws_lb.target\",\"property\":\"drop_invalid_header_fields\",\"observed_value\":true,\"explanation\":\"The load balancer sets drop_invalid_header_fields to var.research_mr_0, and that variable is defined with default true.\"}",
+  "verdict": {
+    "verdict": "PASS",
+    "resource_address": "aws_lb.target",
+    "property": "drop_invalid_header_fields",
+    "observed_value": true,
+    "explanation": "The load balancer sets drop_invalid_header_fields to var.research_mr_0, and that variable is defined with default true."
+  }
+}

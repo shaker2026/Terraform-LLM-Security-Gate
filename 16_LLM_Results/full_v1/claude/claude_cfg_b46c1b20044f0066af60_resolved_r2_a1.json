@@ -1,0 +1,64 @@
+{
+  "job_id": "claude_cfg_b46c1b20044f0066af60_resolved_r2",
+  "attempt": 1,
+  "provider": "claude",
+  "input_id": "cfg_b46c1b20044f0066af60",
+  "representation": "resolved",
+  "repetition": 2,
+  "requested_model": "claude-haiku-5-5",
+  "prompt_sha256": "8e97fdc7c6e970defca07eeb74da08c70e2593ec39cfaff7dd8859a700110736",
+  "accounted_usd": 0.0003784,
+  "status": "COMPLETED",
+  "utc": "2026-12-02T16:40:20.577695+00:00",
+  "raw_response": {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011ChdEKHUArCJ4mNEDCYikY",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "thinking",
+        "thinking": "",
+        "signature": "CAQS+gcKEAgUGAI4AUIIdGhpbmtpbmcSDCY8YXF/Tg5WI39hAhoMsfW+4LFfgI+5/ovAIjDPqDxAeEVQIAYuacmqh+1U0FNg56Zjmv8bpVzNpCFdpZtsv82dF5WZAMwbDqtO+2Mqlwc8/iOgH2EHGAP0rihrmy04UPNoj9V0NBA01/nPogVuCU0KJ0l5CBotTrAP8tETUTJA8gs80c1SFt7EqSBaTw1ahQx2GLh7J7c3TjJ/gR6ZYwUHESDhqxQlFXNQIE2jew+CHMPHNGHzmt0VKdXMHpDAGMVza+CqkcxXn2cdJp2hmGWSpsVJBAMgt81QXWw7N2qlaFAtyoenXS+AldfUAmo2ipLbO8OcRgEssirabW8Lg25BAa/uWy2/9QTsueiiOJm++7S5YKBZRTp+sPYijEm/wZAj4HlaiIREtOvdFnnKTXJ/RKv2F/BuDLaj0EfVe2x06qntrQ1ihzuSE8jnIJ2jrQw0XFucrdQFkyf+GCi0KvD6Ne8IJN4Et5s2y+rjQdtK0vQDMWZ6nA16cbKQSadgHFXbx6SmZEFQv4rs02XeuUDKmsHlew9cP8ZBTK0ybTbydut+Q0XSDPNAvKchCz9g7WWDxsvACXx85s//1mXilZa+hxHek6rbIwnSlrRl3UX+Z2j7/1Dp+lYYDRN1sGYyC3COS5+5s2x03nh94gK9STTFcZZdepEPdOgIpxi9ctUSdbZ6uSFGkQZj740VZSCV8LzVjhvmK/591SVYEC9f+lVBa0UNba/r9AD3XN3sUlGzNlh/sCaEfMrJMGPjzOVFHJPKqXnAUEhsyOLF1AeVkYTPo78tBgy23gdyEMhnBWZ+T5Y+wL5V5Slq7TiZ/ufCa46C3EGPHIDASvgTYBGgelZXXlEtK1pF9cG/WVvk1jVHrNxh6Q5z5kCGOpIbYB/ngo8TV2sulRUus0QExS2rQTpk3U4TF7oExXzrWtxyvdTDtJ/J5UA14mFntBynugkkv80q90yMxyX0Th2gWzFf6LGQriuGmjRyye4vtbS322fi+zeVqDryfiGP6l5Wd+oMnkl5sKIBZUVXaXKX6EqO5KJQlNtsH6JyheI0rNKTOHk/OAYTpPuwBb4jDXreQ8c/k7jnJzx14OyEVnS9TDgh2D3U+wXsDlK88e3JnV42SdSzhpHA5Z2lWKfc7L9eylnpPc9A0Y3FYWtexcDwqKpltgHVLgjBqFu9kUlxapfcvVYRa4TGSOMU9qnLYJXAQNU+w0ypdVwQpPNvxXSYN3x0xTKCZbtUGrRz03Wn6Z2Xy2MuGb9Aopl6n4Oh5BPq6z6KuSNy21YrRUMrKt+eyxHHMu3hfVYMpqQY5abV0sCaDCm51rXh9AwUGAE="
+      },
+      {
+        "type": "text",
+        "text": "{\"verdict\": \"PASS\", \"resource_address\": \"aws_cloudtrail.target\", \"property\": \"kms_key_id\", \"observed_value\": \"aws_kms_key.trail.arn\", \"explanation\": \"The kms_key_id attribute has a direct resource reference to aws_kms_key.trail, which is planned with key_usage ENCRYPT_DECRYPT. This is sufficient evidence of the intended explicit KMS key setting under the policy, not runtime encryption verification.\"}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 2039,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 349,
+      "output_tokens_details": {
+        "thinking_tokens": 187
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  },
+  "latency_seconds": 1.6637993999756873,
+  "input_tokens": 2039,
+  "output_tokens": 349,
+  "returned_model": "claude-haiku-5-5",
+  "estimated_usd": 0.0003784,
+  "response_text": "{\"verdict\": \"PASS\", \"resource_address\": \"aws_cloudtrail.target\", \"property\": \"kms_key_id\", \"observed_value\": \"aws_kms_key.trail.arn\", \"explanation\": \"The kms_key_id attribute has a direct resource reference to aws_kms_key.trail, which is planned with key_usage ENCRYPT_DECRYPT. This is sufficient evidence of the intended explicit KMS key setting under the policy, not runtime encryption verification.\"}",
+  "verdict": {
+    "verdict": "PASS",
+    "resource_address": "aws_cloudtrail.target",
+    "property": "kms_key_id",
+    "observed_value": "aws_kms_key.trail.arn",
+    "explanation": "The kms_key_id attribute has a direct resource reference to aws_kms_key.trail, which is planned with key_usage ENCRYPT_DECRYPT. This is sufficient evidence of the intended explicit KMS key setting under the policy, not runtime encryption verification."
+  }
+}

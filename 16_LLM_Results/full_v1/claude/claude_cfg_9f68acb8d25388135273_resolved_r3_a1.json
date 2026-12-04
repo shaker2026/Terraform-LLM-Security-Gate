@@ -1,0 +1,64 @@
+{
+  "job_id": "claude_cfg_9f68acb8d25388135273_resolved_r3",
+  "attempt": 1,
+  "provider": "claude",
+  "input_id": "cfg_9f68acb8d25388135273",
+  "representation": "resolved",
+  "repetition": 3,
+  "requested_model": "claude-haiku-5-5",
+  "prompt_sha256": "3fff60d185fe7e7dafde10d96f47f960ae8848461390318bc17934225f1d50a7",
+  "accounted_usd": 0.00022360000000000001,
+  "status": "COMPLETED",
+  "utc": "2026-12-02T16:36:10.731801+00:00",
+  "raw_response": {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011ChdDzrxmea6Lb6QQPghRN",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "thinking",
+        "thinking": "",
+        "signature": "CAQSqAgKEAgUGAI4AUIIdGhpbmtpbmcSDCa4xjJmkdKub3Tb4xoM6ZgYoNd1A+NYgD7lIjD64HPuWXJxbeh1+0nPqhesHClP/e43w03gGfTCRVGhJcSpEEUaarD0dticKqAWK3UqxQcAHQOt3ULTIFphIvnV+kMZ86av2NlEEujiLjA0SD3lLsv2dtl3P5aPbf2uraYB4+FUOg5eRcOJsVL3Pso64OrJW0067H1sKpdJ8TDPbe8a2oXCMu2OXcVm6tNXOHX4ltiRO/u1nd2yqwL4OSIaib9gbZiTXKh5I5YtU/huJIKE20A2zLEUiewhARK7NGohGqCu3kpODd2Uukz6PXl6SXZrWaVZeyPl8aIBSZS02npGIVnoxQ8NRj/31z+JEQx9bKbvzlWodx8ykL6G3ZrN+DC2B+2Niw0lX6TI00HgZDnIQMMbQxrM/cUqbFziKNCajKsOJWjI8bodHKtMlYH9os3njyxggWBS5ZnbzXwjyDmw8xfxkWNo0UFZfgeivENEKCu4P5ofnX90/KMNrDzXu05APRf0YFnPmqYvDM6jR6Hp6QbwRhudepT9ier2Cj2lBMIeH17zaGJsJpcsehowOxyfg7z5M8U0eufSfwTPnNedd8MrS+zcriKNotXSZOk1nnppBt0AhXzOl3LrvfHwOCS2hBT1oiSQr4+Sf4cJQi8/OhK7EpGpitGQXUAPs5Sb/9O3uEKELm+O6IMOiPpGpnxfPzGS5YN2JFp1jaET2zXNffsJunullMb9+X30rGG79IHnxSr2OHdXXTO9//rvu/HcNu+Aas9FLr8vrdW3tutz3YVSpILvvMcB3INcKKoh1zunQZkesbdaDWjnsdBk8/ouMvPKNnbDmWi0440LM4NA2qQ3/X1kJknauxCavBc6PtDZCfs8S60iPuQr3ShW0OqKRWbn5KTchlNau1c+MenJWIWiqA8slawmKLriLPLknjTZzrKs+Itm51HOj21EIzQfp4d13tSy7nlw1Quqs+yXtu+TQg17AVHbn9RDZbCTcKSzP32QY9KGj2DZ6pwO+vdkyVSiSE8nmvtIRLcyRZqai8zPDGvQ3gjqfVwlPUx+KGsnCOKjQSlLh7/GFUHbcmhMcRChNG7rskjIxVfADFahKwGVC6RdpvnMZDOocwawhMjDgvl5axiH4XFhZFTkis5tOVxLiCLqNCOL4LKtmNyqkGvM8UYSXclj+SgBturBAz+lY8rgnaPkJ2sJxA1fE/BblcQOdPQNz4n7m72Vv0Jve7GGWcxbM2vqR/4liV+PpTyK65SPnLgvidWFUCjJV3WA0FSAdBUI8uvYMBeoaFkdBQ9eoXs6dErkeoFP/OJRYlBHp6jpS1lIA+UarrQ0xjGxno3+HkMgDSqRRavj0XzPf2KQySFno5CuEs2NRj1wQVW+uKoIpxgB"
+      },
+      {
+        "type": "text",
+        "text": "{\"verdict\":\"PASS\",\"resource_address\":\"aws_ecr_repository.target\",\"property\":\"image_scanning_configuration.scan_on_push\",\"observed_value\":true,\"explanation\":\"The planned values set image_scanning_configuration[0].scan_on_push to true. after_unknown and after_sensitive do not mark scan_on_push as unknown or sensitive, so the literal value applies.\"}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 736,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 300,
+      "output_tokens_details": {
+        "thinking_tokens": 169
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  },
+  "latency_seconds": 1.6723490001168102,
+  "input_tokens": 736,
+  "output_tokens": 300,
+  "returned_model": "claude-haiku-5-5",
+  "estimated_usd": 0.00022360000000000001,
+  "response_text": "{\"verdict\":\"PASS\",\"resource_address\":\"aws_ecr_repository.target\",\"property\":\"image_scanning_configuration.scan_on_push\",\"observed_value\":true,\"explanation\":\"The planned values set image_scanning_configuration[0].scan_on_push to true. after_unknown and after_sensitive do not mark scan_on_push as unknown or sensitive, so the literal value applies.\"}",
+  "verdict": {
+    "verdict": "PASS",
+    "resource_address": "aws_ecr_repository.target",
+    "property": "image_scanning_configuration.scan_on_push",
+    "observed_value": true,
+    "explanation": "The planned values set image_scanning_configuration[0].scan_on_push to true. after_unknown and after_sensitive do not mark scan_on_push as unknown or sensitive, so the literal value applies."
+  }
+}

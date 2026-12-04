@@ -1,0 +1,64 @@
+{
+  "job_id": "claude_cfg_8061813329c4f816af84_resolved_r3",
+  "attempt": 1,
+  "provider": "claude",
+  "input_id": "cfg_8061813329c4f816af84",
+  "representation": "resolved",
+  "repetition": 3,
+  "requested_model": "claude-haiku-5-5",
+  "prompt_sha256": "f154fac00d04df5ae81215b472b357c611d622c5ad6848e4e34bd505203a656b",
+  "accounted_usd": 0.00034520000000000004,
+  "status": "COMPLETED",
+  "utc": "2026-12-02T17:39:26.025199+00:00",
+  "raw_response": {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011ChdJpdvW3HJ1mPDmcanes",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "thinking",
+        "thinking": "",
+        "signature": "CAQS0QgKEAgUGAI4AUIIdGhpbmtpbmcSDKeVE1ULWUG/DgqYShoMoqgTz9YJ/Ptk3KRcIjBDmL0kiLlEKRj5OzimcqtkfuSXJFvjFvCS8wzt5HNa5AkHlLd0UqJHKyYKoPdra4Mq7gf9AGf59rxxNU7FQ9+XXeQFpqG7A9/l2VOE0NjTiPLQM6GI6YiVGnpHDJBYAziTqRQklD0W9DKa0MG1VPTSurz/nrHIn5ToZ0CzqTBvoXDhMLeRiYJxTvKj4EzqgdOrmBJAqzl3JovgaApQSQoGJEKINqppZeLBf9u3JIlOpcfLogEaAiQKgF2Y3Nom622aZF580k33fyKi7eEVxMhgiE9gvGszp8vl8V2mJmTf/wpp13jrXHUHK4LNb9g6klFaqbR2OuLx/0iigetNBMBYAZ24rWupAy0ZoLi7WeZh0k/AS4+APAaC1taaTkotyZPiyM863e0VsQ0SpUId5uWQDGYG+irpqu9k2qTYnFboRkrwnwO1FUK0/AJpRdyHA40yaUk/QbUYvUzWXhsq2kFfzDm5pn8sLI/LHro8dachnjr3m4ZXERaHJ39IF/LtjMlaXmfGq8jwYcSezRNDLpMPmVezaIfnqjQLetSebu2IpUGMIXFoW8mYRrOrg2fqfJBNvGzHai80K14FzqsBxLlHGHVRlG7MzL/4wDthlub+3M8Ir1Piy0hbyvgMGVoNvz4gPHFjGqVlcOjCjiBmqA2aEWoJejQWVtFf1W2mjKJRrsWX41dR+Tob3GCyVYVqVy2FsEprqkvW8FsEabT9Y0TbNbdT6Bnn5Nhjo9+6rK06GNaa49YG2GuDx7g7G/s2VNmPL+uAc2PkhSxftY6c8RropXdb65WQkre/9ix5Zgyx0690mGhFsCDrBo6uX7pKi6AjseY3u3YPFeYyei3I7fVqmdd41jXi3XRW0ZiKPHUt0Gb7aiz6pgrsW7BeBgoUwnkafawNm82bvIQKR0QOqC5Kz4Tz8HFzcPIdefayEaEONqwS82AZy2d0xZMTvHJ7Ect1/0Up7MvJOLRs872248FRdsI3+DiWfkWsz4Q4/Hla1ZkAUVFHn/DwvLtbvQnoedlDt9xQWLJcZAWO+WUeH9EmkaI9fbK8toQHHv6u/cEhDrKkgM/QeOJ/jficGUtjP/ce5E/zDqmacoJlUAG3EmnxCDcNQB4Gcqyw+CbdM/nMJtTJbR5HfsQGkTCIaQKU6BKjfX+NuPCn77/j4rva11G2wpjnrdhW5AEtzv27avNzGEYRcYAm5/zJiRkXoaL8zm5T9peKMol8M9qHdZqij0NEgbpmjMFHCoURFDiRA3QUVhjkHDyaikj/OSvXjWgeUxBRaqy72iOUftXJF1kv3AzATGZdOFHj639pzQyJZOZH3qBGhRPi6SUeuoDaa35cCtIlR7ITXNzBmLl2D/a+rLMYG+/Ll9MZmjyTlWtUkh+WNp0fduBv8mfs2pylORuxidQ8GAE="
+      },
+      {
+        "type": "text",
+        "text": "{\"verdict\":\"PASS\",\"resource_address\":\"aws_instance.target\",\"property\":\"metadata_options.http_tokens\",\"observed_value\":\"required\",\"explanation\":\"values.metadata_options[0].http_tokens is set to \\\"required\\\". The after_unknown mask does not include http_tokens, so the literal value is not overridden. The planned_sensitive and after_sensitive blocks do not mask it either.\"}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 1927,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 305,
+      "output_tokens_details": {
+        "thinking_tokens": 173
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  },
+  "latency_seconds": 1.7473887000232935,
+  "input_tokens": 1927,
+  "output_tokens": 305,
+  "returned_model": "claude-haiku-5-5",
+  "estimated_usd": 0.00034520000000000004,
+  "response_text": "{\"verdict\":\"PASS\",\"resource_address\":\"aws_instance.target\",\"property\":\"metadata_options.http_tokens\",\"observed_value\":\"required\",\"explanation\":\"values.metadata_options[0].http_tokens is set to \\\"required\\\". The after_unknown mask does not include http_tokens, so the literal value is not overridden. The planned_sensitive and after_sensitive blocks do not mask it either.\"}",
+  "verdict": {
+    "verdict": "PASS",
+    "resource_address": "aws_instance.target",
+    "property": "metadata_options.http_tokens",
+    "observed_value": "required",
+    "explanation": "values.metadata_options[0].http_tokens is set to \"required\". The after_unknown mask does not include http_tokens, so the literal value is not overridden. The planned_sensitive and after_sensitive blocks do not mask it either."
+  }
+}

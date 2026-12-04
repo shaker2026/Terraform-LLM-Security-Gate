@@ -1,0 +1,64 @@
+{
+  "job_id": "claude_cfg_2ab7fcd05eab35f3ef25_hcl_r1",
+  "attempt": 1,
+  "provider": "claude",
+  "input_id": "cfg_2ab7fcd05eab35f3ef25",
+  "representation": "hcl",
+  "repetition": 1,
+  "requested_model": "claude-haiku-5-5",
+  "prompt_sha256": "f38c534602e821b01a9f4a682e5f6314c010fd9d819785494375965550989b70",
+  "accounted_usd": 0.0002637,
+  "status": "COMPLETED",
+  "utc": "2026-12-02T16:47:24.713507+00:00",
+  "raw_response": {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011ChdErYXeoHa6FiDr8duU4",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "thinking",
+        "thinking": "",
+        "signature": "CAQSwAkKEAgUGAI4AUIIdGhpbmtpbmcSDKyzEiR4VoZrYoH89hoM2EgLWVqxncF7psaCIjCUxhhL4z+qu6H9dj7Fn1v5IQcGqm/0gYvDKHtCzQZcqR6ftx3YfcZPh5YSlkh6PfUq3QhO3M6ovHNRyS8ik0q5VqxbcrDQinghJ7obqxjP5TGJ/D/7tsBiSz0ShvqPOQv/BgndgpLf+Lcv7xXxgicGfWOzC8Kww3BZ5lmggkaa8quvCMVl8We1DzIAl8HHGMXsxJrSvnROgqEr1K4LVF97yhUxgMJn34MlTzCu69oni3MELFazr/0wsrHz+bzoWYhuHvldCixlY6It7C/o1CYsUric9C4X1pNwh2506YqAQavrn1ckA+yG2jkX9xACn4MavRvQrVTHbb+3YrEwAuR7aNb5vfTUgplPdfvRYjSB8Mr0MkAlRQHRSbWNMgkFQ/TDzKeqrV8KpuYrMgdyngyiviDth7Hcor/ipqw9QF6s7ZG82xeEXvxz2nwrWJU2nvaVJRAEZibdAWaBC0elwaY7c7jJo7j93sl9Ws5Rrp0VVFMWiseoXbi6kodFXv6sUNaJbs7ZZ1PH/bp5BdhXV9/AprHOUSbMHmVHAnMdGkOCbH8npgqA+7bs15TW1XHMChIww+uuZvE22gjCKrc0dhiHMCeYse1tqOAgKTQdGupkBs3NlxeJ3yZeXYU4l0BogXeXO/7prYLvN2gYeo/EeXyvpI+TBh86Ixl6eeIvWF5YouGagg2JhZ6yg1bgiQ6xnTcBmIOVhR/1oJkiQtIb8Pc42i1n8s6FgfYruEbIY7HEarFbWL25MEh6kqg4lIYQdAPI6Wp9yEQJX4/onpPerd/aEa/IJpQVrgyXKni0gUR7q2bBrUkUUalyQmlPSKDosVanukDe5nnSc0eabcG722UFIamFM6YTaYgpIPiunYC/bPY770D1HV4JrYaOKiT84lPRtE/NNomtwJfV0HnjxWsMEofNzyg53F6yRhihzfM10uMdnDodrY0ilTYUWa70VBZNc/THtqSnwbx36UbxqECZ1CMasI0zlUEGc8iu9cUOpkY4/2NGBx2xhllCdITUX3wKccBWAnymq8laJsYDKkye3On7aDUuAPS3euuVBs7cu6JXcPIQTGA4/Pmm7X/I9KtPy3+NE7R3iQP2taDQwRCWHUnOUG+C8laWaHgJjyQh8/rb1U8Kuuu9fC8cLOjbRP0iSicZK6BmMz3/94tLfJwzhHJOSJ9SmzjFX3xHkiHPzHxITqF3POo+n0r/PPab+GctPRfF3SctqvM8dzSHXVVwgbTcVQqoDeRwdfiFdyrABCpt5ojh5h0JkdOS4raoV/3ueCZdHwwOt+V6dNOyZt8E//MGF9becuvT8IzUzSIakL9vtVjo31V2DiNua5hLz11ZWDfgRj6csMOa7gGbQRhsDD1DWUT5mgqyGvI8HGTS8GGjzEIT2XKw8IErYI7Eb6DWU4U+q9ak/9ZsLa1wsm2jEZ+gCJgfOltDmQYHREkGnCQx5nV5PyeI4zu2ckEB11fEoxI2sKEruBQZo5oo8RgjBLhVlth0HzEAqMtQeDHMUt0IUoICsmQDKCzl6wy0KrVoc4h5CZ38diHV/L1mRXlWGAE="
+      },
+      {
+        "type": "text",
+        "text": "{\"verdict\":\"FAIL\",\"resource_address\":\"aws_api_gateway_method.target\",\"property\":\"authorization\",\"observed_value\":\"NONE\",\"explanation\":\"The authorization expression 'true ? \\\"NONE\\\" : \\\"research_alternate\\\"' resolves to \\\"NONE\\\" because the condition is the literal true. The method is therefore not AWS_IAM, which violates the policy.\"}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 842,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 359,
+      "output_tokens_details": {
+        "thinking_tokens": 231
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  },
+  "latency_seconds": 1.7208787999115884,
+  "input_tokens": 842,
+  "output_tokens": 359,
+  "returned_model": "claude-haiku-5-5",
+  "estimated_usd": 0.0002637,
+  "response_text": "{\"verdict\":\"FAIL\",\"resource_address\":\"aws_api_gateway_method.target\",\"property\":\"authorization\",\"observed_value\":\"NONE\",\"explanation\":\"The authorization expression 'true ? \\\"NONE\\\" : \\\"research_alternate\\\"' resolves to \\\"NONE\\\" because the condition is the literal true. The method is therefore not AWS_IAM, which violates the policy.\"}",
+  "verdict": {
+    "verdict": "FAIL",
+    "resource_address": "aws_api_gateway_method.target",
+    "property": "authorization",
+    "observed_value": "NONE",
+    "explanation": "The authorization expression 'true ? \"NONE\" : \"research_alternate\"' resolves to \"NONE\" because the condition is the literal true. The method is therefore not AWS_IAM, which violates the policy."
+  }
+}

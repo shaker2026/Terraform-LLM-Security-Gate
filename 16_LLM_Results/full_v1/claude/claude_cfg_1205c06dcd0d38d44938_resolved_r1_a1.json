@@ -1,0 +1,64 @@
+{
+  "job_id": "claude_cfg_1205c06dcd0d38d44938_resolved_r1",
+  "attempt": 1,
+  "provider": "claude",
+  "input_id": "cfg_1205c06dcd0d38d44938",
+  "representation": "resolved",
+  "repetition": 1,
+  "requested_model": "claude-haiku-5-5",
+  "prompt_sha256": "3c6665e1f4773b012f1fff211937fa8c3236f53f9a929fe9ba50a382ede1c7d4",
+  "accounted_usd": 0.00030639999999999997,
+  "status": "COMPLETED",
+  "utc": "2026-12-02T16:54:21.143889+00:00",
+  "raw_response": {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011ChdFPEvc9h3k1wJeQt6VD",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "thinking",
+        "thinking": "",
+        "signature": "CAQSwQYKEAgUGAI4AUIIdGhpbmtpbmcSDFKmmwBNZj1swe6m4BoMwQanJ/WvQlDy4L0UIjD8cAUm+jKLPV6dXeyLYyPVSg7X7APCbcg9LefvgewLDLwFJotQNAfBICkGdI9aHBcq3gXA/wSk85AhKItbC/Pyy/xWKuBDZdKDDixU4XD56jjTRAFCfjvFNjcXrRdGIcUeh5xxtFAC3cO04QuBQwMmBUQX6ZFoman6lzsDp3WIl1lyh5y3VigyzLZh24VTf34XrgJVtYxmDVHYU07roEnFP11C9hRhy/bxWL/TWhnaQhULvuuUaN55aiMMCDRyhD2dsE5+ugXSQXWm+NgK1suMTuLEQbLeJ4pcmkfd6+Q1bY9LXNU+lfGuYhMTpWYDMlWvV0Qi1ftoSLYhmvqIZt/nHewTGI8fX36Dhr08u8OcTsZFnl+FovYvIUsM4pSW8u0KkolDirvOOe5cwYItLRtYWpSIel2FL8p9dwQxBjZZ8LvyB+I6+KD+9/D2QxXlBiPIq0yItq9YpEDKWWgH7tSoK0M8qOo/aZ/ZVIVp3si8QbE19kTfjVGz2ugwmWqEVQ6FDOTxXShGpO5RxuAiLvka9eQDkquzXyFhEWfLAeF07fvYlsGWmUqg0fjxIXn4vfTx6POZAcdZtjovAdeEbuEHUjoFXtqNG1GOVy0ZUy2PXK5zI45aTzZVUikAoDx4xn5gpiC1LY7fT06S7AVqo0WdeIH8qmOI1hSpi2B23V0i7qij7mvP0d6wvEKwgSSzXBLMU/Crw2rL71bzFYsHpD3+dotKUox+St8saWTp0CfiTsW45/kNQwzwVtjjz0DBxCJNYlsmPFFqURtjYfaGdGTCEpZskGYhBIcQQlMuY8otZhiZpodwpwWsuMczlBassQwmyYckL+6yHsJGWR4SbUQxErniTp2yhSixWMAA+A3g0ScuzWfon2k19qFzpvekTRAc+XA1a6ncrMboysN/gDEA5Q8IYL81G74fxMKVaWHtkWFjkefZFm1bmSDbW7lVXSSQz8gdGAW/b+MIsO8qdC9PbkFR9SFGk7YKsrn52NyFwBoQ52n7xvedk4Mbjtqa1VZnsKfhHphmGYGHuB9k71gSyhgB"
+      },
+      {
+        "type": "text",
+        "text": "{\"verdict\":\"FAIL\",\"resource_address\":\"aws_cloudtrail.target\",\"property\":\"is_multi_region_trail\",\"observed_value\":false,\"explanation\":\"The aws_cloudtrail.target resource explicitly sets is_multi_region_trail to false, and this value is not masked as unknown, so the policy requiring is_multi_region_trail to be true is violated.\"}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 1974,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 218,
+      "output_tokens_details": {
+        "thinking_tokens": 92
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  },
+  "latency_seconds": 1.3569952000398189,
+  "input_tokens": 1974,
+  "output_tokens": 218,
+  "returned_model": "claude-haiku-5-5",
+  "estimated_usd": 0.00030639999999999997,
+  "response_text": "{\"verdict\":\"FAIL\",\"resource_address\":\"aws_cloudtrail.target\",\"property\":\"is_multi_region_trail\",\"observed_value\":false,\"explanation\":\"The aws_cloudtrail.target resource explicitly sets is_multi_region_trail to false, and this value is not masked as unknown, so the policy requiring is_multi_region_trail to be true is violated.\"}",
+  "verdict": {
+    "verdict": "FAIL",
+    "resource_address": "aws_cloudtrail.target",
+    "property": "is_multi_region_trail",
+    "observed_value": false,
+    "explanation": "The aws_cloudtrail.target resource explicitly sets is_multi_region_trail to false, and this value is not masked as unknown, so the policy requiring is_multi_region_trail to be true is violated."
+  }
+}

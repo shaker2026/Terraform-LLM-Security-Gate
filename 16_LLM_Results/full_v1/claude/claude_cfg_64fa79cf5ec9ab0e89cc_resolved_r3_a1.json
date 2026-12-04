@@ -1,0 +1,64 @@
+{
+  "job_id": "claude_cfg_64fa79cf5ec9ab0e89cc_resolved_r3",
+  "attempt": 1,
+  "provider": "claude",
+  "input_id": "cfg_64fa79cf5ec9ab0e89cc",
+  "representation": "resolved",
+  "repetition": 3,
+  "requested_model": "claude-haiku-5-5",
+  "prompt_sha256": "a01d83f9e9e2150a4672a6de92e81d03ee527891c9364c356944f5a81a57e231",
+  "accounted_usd": 0.00023760000000000003,
+  "status": "COMPLETED",
+  "utc": "2026-12-02T17:59:52.524017+00:00",
+  "raw_response": {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011ChdLP3Nf39kRymYxB1Fs7",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "thinking",
+        "thinking": "",
+        "signature": "CAQS4AgKEAgUGAI4AUIIdGhpbmtpbmcSDNnOPNE32svvm8ql4hoM9UlpfWOkUscXeWbsIjCB1Yk/jxg8cU92Koub4kdRMZBwu0XHAeStKvBmTpSO7/0tyertvfLrTghS7I5phq4q/QdL2cmKqjkYSr35drYcz515y7OWR4kMC3GnVWvj/d7yxbqpbbDkLiPQyVJ0oPEn8lySqu/sKJ70scngKNnOb/8uKxN/Tr1FW76AgCh2Pcf7u5iR019+sFUyRgUx0FISTuxE80JNuB2dYqQRTW8Z4WrE2g42q/MsLV7YaxxBBXRb2L1lM943gGUNVa5HoNTapHS43QuB3vnh+WswNKadE9x08jmD3bfQYew6Df0YH29jOyNK1aL2F6e+t+zzZJOKLlxXhjBk8OBP2vBC02H0NC5vhGS7Lf8lfs6dgt3nWSk3TS4tYYV6KGhHhCEE19eDmBkE7fNE8Oh5uzdPvXgA7xVF1kysKr4pb20/+3wzXxQhtVElofgWtLtqsuT+QzauWvEEGmJnOODEqPK7VHpsT2mLorYXqGNOvQwMpSQzetM4Fs65JFlvwvrfYyXthAWXyxVBJ2ofiRzBeobvznJhrgPxI/h+XHBlVvmEmenHfSQ7SnknLuSh5pxnNdSe3QYRsT2bOh/+GjVCJ2qUHY0oASj9jUs8o9zbZHiRnhtBS8q13h0izqBN1Uyh4JvmfyQRkO3WsNbf0NQt+zZj+o4pSF5eOLLh4dK0dcTtA2uVeIDrLkZQsg+mL2eC2KQV2Ut2KMoDpkaU2cyaI5yepvvX+1rDoumsoLzKJKP1YmXPuAt3e4qrHjHuzc19U3IMJDMyYcWfVbbJZauaURpDhDT0e7CUttMaceVIxoOsjx9u/1F5Qdo0Wt1otAE+iEli02+jd5MAPj/Lfslkky8J8PgPkFHC4QmGiXos5C9fnJwReYGfe7MbXkoClUScG6RJNxGb2UuHcnNYbH5kVJUIBSfoU1zYB5D9F5J/27yR5Ip1SWqk8NZkOMRoLz7HOpD3Q/fHTIHXorHbgKs73WgeDCtsGaziggieAcr7449a4pcRV1uEgpT3T9ahcGPQl7wEtPbjNVgGtc7Wlzs0b/zMvKoJS+X/4pG92/DJywZN9O4kXAJy/qpnNULQ482Nl5x9XYYPQzW2WX8f7Rgq1wq0nhhCQIuhrcTut7S58KcRAcmMTBu23oG4TqHBwrMxOmptU+wk0x1K48TkKxKW7E60lrA9MvaGewXxCHC4TBS+c84WTYRrvqwdp2/ajcZgkthTPYOsWZXKgz8upjEIA/31PcFllAzhsHRFzNNQ05WSwyHTzg0Rqe5xCVXgzBUzVPhkP7eG21dwJsJTk5QTSCa1dNX2pK8e0OoEz1HzR7TT4/lM4P2e2rqcAl2BSOmEWO6UOXB9TdQn1uIi9vCvvOMxyxZKbMKQjUYCyfd/eauk+F8CwtICsWDFFSXIE55sqPgpkwKRLNZIFafGBxoZZUGkYf1LGAE="
+      },
+      {
+        "type": "text",
+        "text": "{\"verdict\":\"FAIL\",\"resource_address\":\"aws_ecr_repository.target\",\"property\":\"image_scanning_configuration.scan_on_push\",\"observed_value\":false,\"explanation\":\"The planned values set image_scanning_configuration[0].scan_on_push to false. The after_unknown entry for the block is an empty object, so it does not mask scan_on_push as unknown, and the policy requires true.\"}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 736,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 328,
+      "output_tokens_details": {
+        "thinking_tokens": 194
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  },
+  "latency_seconds": 1.8675170999486,
+  "input_tokens": 736,
+  "output_tokens": 328,
+  "returned_model": "claude-haiku-5-5",
+  "estimated_usd": 0.00023760000000000003,
+  "response_text": "{\"verdict\":\"FAIL\",\"resource_address\":\"aws_ecr_repository.target\",\"property\":\"image_scanning_configuration.scan_on_push\",\"observed_value\":false,\"explanation\":\"The planned values set image_scanning_configuration[0].scan_on_push to false. The after_unknown entry for the block is an empty object, so it does not mask scan_on_push as unknown, and the policy requires true.\"}",
+  "verdict": {
+    "verdict": "FAIL",
+    "resource_address": "aws_ecr_repository.target",
+    "property": "image_scanning_configuration.scan_on_push",
+    "observed_value": false,
+    "explanation": "The planned values set image_scanning_configuration[0].scan_on_push to false. The after_unknown entry for the block is an empty object, so it does not mask scan_on_push as unknown, and the policy requires true."
+  }
+}

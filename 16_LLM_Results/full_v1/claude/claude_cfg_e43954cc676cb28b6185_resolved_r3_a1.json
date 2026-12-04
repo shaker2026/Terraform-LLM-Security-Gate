@@ -1,0 +1,64 @@
+{
+  "job_id": "claude_cfg_e43954cc676cb28b6185_resolved_r3",
+  "attempt": 1,
+  "provider": "claude",
+  "input_id": "cfg_e43954cc676cb28b6185",
+  "representation": "resolved",
+  "repetition": 3,
+  "requested_model": "claude-haiku-5-5",
+  "prompt_sha256": "89e22d133599d8c62a4df28bd33ed95982dfdc1212080f15c23aa2d52ceb29ca",
+  "accounted_usd": 0.0003511,
+  "status": "COMPLETED",
+  "utc": "2026-12-02T18:09:45.173977+00:00",
+  "raw_response": {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011ChdM8jsRX8pTRw7DS8rNx",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "thinking",
+        "thinking": "",
+        "signature": "CAQSxgcKEAgUGAI4AUIIdGhpbmtpbmcSDCpcv9AcXIOF74jgrhoMQsiAenzOJDvAbfVTIjCDpluO6NeItEEzCR81hWs0q1u8sf38yP3k+woXkjtf7mUjnRHrE0eL8DqUXEEGaeEq4wZsXlUeFAxTqU5ujNeO5deElH2WoDMIPSTwTIrfwVzhLxy3+15L8LH56v0RC9WEuBNIRRjer7pRbK88DUz9cmUvA1vf9Ijl8SYq1vsvUNUr1erhOOURprxX60JazSYleNAnz8VW2k1dkj9w1BBzMFYE4lJgq7DKfw9TKI9GuDLfamdtSXAQEeBR0wl3PuK+BgqViLjTnaJNSyMTU/upwVbd2kcloIxEVecrQKmHM6ctbn8dxFGTUsE/eDGPmMMBls+1ftvyqyeDD1eUk7JgwEMaMCjZcabHGOfgdA5XvdFwPyyTmmJ36eejDzJfVTonX45E03gC4MffwBZ4B5/SKrZp2PASVx466dtiqtue80lz3wIg9bgsrNQm8LDbCGyIMVsZMZ/p/QWaIapUdeeEAAi6VdP4HPt8C7arQb3n4+I9hh3SI3oH/8ylB1U0gdK4aOMJO9IUOc9UKntJ4y6UVW6f9G/dNYXump2vFkT75Yllkjgox9iNTXUtV8JCiEmJYG/2C/DgFh7bvhTufUGp8jnxkIQ9CCesCcsq6kYP9PIjKaG32/IUsJ4wZOkEGDlhCmP5Vlolyd78BE5JA4z7zUEHL5MFKSdt48GkD8l1BldqqfwhM9ntEH6NVi5D56SjrfkwTv58d1MNz5fYOl2TlfkQ+oHKfDm+72IGJGygfEDB+6GwZabkWCP7tcF7KgiAcZeduwAF7YeONCOFdzhNeSjlKESW/9O1Y4dD1Ndcjyfz0PbBtHeNTABHgsxxCweVwtJPBR4usEcpIgUTOT52Ie41FW2tuukGcAhDUCFq6frfSatUuUJmkmllq4pz7g7TMPNoRwLxQVF8/Qy4AWHPuBvFnAAEYVquhK1gd8Xcev/Q92CKwc9NEp1FyKzZTYUnMsnN0Y0Anxzhf/GrDNCrWPjfv20NJ2es9xGVV6QiKBEJdq+DSrjRI7KV8PPf+lmi4urLnKyJNYBKOUD9hf7rr6uUEyAZHJmcBafLHib9A+27GmT0keGrSzNJDYcCG3DQSfMFnzmnj2y6no3J+PuGc5sFJ4DRKk/xu1+pWm9Tfmc7TbwBTRFwWH+bqN9zK59DqBJgcaoAnlrq1UxmOua7GTAcF9RHFL49mT65kenCVwLAym64aE88pmyiREVuujssrubRIp8YAQ=="
+      },
+      {
+        "type": "text",
+        "text": "{\"verdict\":\"FAIL\",\"resource_address\":\"aws_db_instance.target\",\"property\":\"storage_encrypted\",\"observed_value\":false,\"explanation\":\"The aws_db_instance.target resource sets storage_encrypted to false, which violates the requirement that RDS storage_encrypted be true. The supplied aws_kms_key.target has no resource reference to the database and does not change this literal value.\"}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 2176,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 267,
+      "output_tokens_details": {
+        "thinking_tokens": 136
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  },
+  "latency_seconds": 1.8225988999474794,
+  "input_tokens": 2176,
+  "output_tokens": 267,
+  "returned_model": "claude-haiku-5-5",
+  "estimated_usd": 0.0003511,
+  "response_text": "{\"verdict\":\"FAIL\",\"resource_address\":\"aws_db_instance.target\",\"property\":\"storage_encrypted\",\"observed_value\":false,\"explanation\":\"The aws_db_instance.target resource sets storage_encrypted to false, which violates the requirement that RDS storage_encrypted be true. The supplied aws_kms_key.target has no resource reference to the database and does not change this literal value.\"}",
+  "verdict": {
+    "verdict": "FAIL",
+    "resource_address": "aws_db_instance.target",
+    "property": "storage_encrypted",
+    "observed_value": false,
+    "explanation": "The aws_db_instance.target resource sets storage_encrypted to false, which violates the requirement that RDS storage_encrypted be true. The supplied aws_kms_key.target has no resource reference to the database and does not change this literal value."
+  }
+}

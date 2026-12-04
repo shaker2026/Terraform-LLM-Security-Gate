@@ -1,0 +1,64 @@
+{
+  "job_id": "claude_cfg_339ed46ed3d4596a9947_hcl_r2",
+  "attempt": 1,
+  "provider": "claude",
+  "input_id": "cfg_339ed46ed3d4596a9947",
+  "representation": "hcl",
+  "repetition": 2,
+  "requested_model": "claude-haiku-5-5",
+  "prompt_sha256": "b63bf1ddc1e7e45dfe231e027f00f90de66cb1aad8444654887f546df3e79e26",
+  "accounted_usd": 0.0002301,
+  "status": "COMPLETED",
+  "utc": "2026-12-02T18:04:38.721533+00:00",
+  "raw_response": {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011ChdLk93o2dMTgrgoKdavF",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "thinking",
+        "thinking": "",
+        "signature": "CAQSsggKEAgUGAI4AUIIdGhpbmtpbmcSDMFmmSfrrH+3fUZMpBoMt67s2QZTvgIirdlXIjAcWhdG767SeaVxYJljwcJr//ihUziD4I03Mo/7VxtCOCxJ3nOcZczFZ0S9wRf+r5Uqzwdlo4V0wa50VGinBGWscz6C4KQxAeh2cEHw40ctxhLWKt+S71E7dcOljQhfPxvSyCFa7Xh4gdtHgqXrlZGWYJ8RE9v4PPuxzmB7Z5PW/8SLbZakZMMgyHIH6ODDbEBSa+S9qnGbWIPQeN9kKQ69I2I/gB0AmFgw69W6kE9UsvBIaIVZ9JDUSySZwamJ9d3Rluu+G7go8KrUx9DMQCTQdKQJyY+DlOtx6vUk0aulvfrSIsWdDTg2wLCs6SK+rdSaag40RbbRNDScD3JJpj05KBTLq6biu4VXVRwMw1o6ClOkKsnOIJPej6Ani32nTUKw2VJ2tsMC/KVs4AjbR2UDQuGsS+YaJvqot3hMVnlRYEb2PDmgC6uhSAU7AmQFHQRr0JJpqR6S3DbbPmPHwMZSp/nGSkzm9W/a9D8XnaDCGf7XDLgyms4xwU3LYHcr1eq+6YNDmnFjGGIYaKJvPR0ER9gLMhOFkEWbEk8C7IL6596zegVmYsQvECuSUkF/O0dxWAPcQF3NDrR6Z8wXYTR5dHIvOZHJPpGXWFkEbnb6PobBW7SG9s8r6N3/mfgXFFxKjW1QFVSfEyu8y4boxUIgolwExCPsmSem3gru1uN3y8oYprOR6nU6deoR/c3vq+x9TKAIoeZ6VcpqyAWF16j7VXPuNuas1113wP1ao/Udt19VUDrNadK0FEAYYq3KHJBRTTAo4D/3VUT8AagEDaevMSPEwo3ZrkC4RLg+R/6Pt8C2v9gmKiJktw53gVMxLzG17It8NZWGOQW3PmYiFLFL3cNKQvr3dP3Y43hUvtXJcndgcQqtSPcivDEG+D0Rbmllhr5Oti2QopjPmdJ464QtZGGB0S6+1QApggRtA7KDENbsojyewfVXRTq/bk2hrfx4H17J5dh1uaAjRdfu5aNjvllIhTKFGqBkbVW9kgGidx+3E9NvBhO14qWwtmgUz7AqYiUMvUi3Xo2iFKD9nfwIspYyOhCpqwYAZ0lMkeel9Q6DN4WBJD9R7FXaQ+64u58e+d3ha6CKwV8RTK1xwzYVnYQjegH/wzebWXwdI2HFPOzkrenPtzhh+aI3cCl4++9NVslcQrVcXn1xBiOv+g5X/fWTDdifxIaF/Y7uT77tNSoN2AknZQ774hdqT2VEHQ3GhP1f95Ag8V6zSAFHvMvX2VM30Kjdh0K4NwOh22yhe9jEz0QfDvF8mh0HgLy+d2d/RCIDGqvMTb1Py49hmSucvo8ablkrHskEa2BBDGy9tYDBn4LLdQCTArh9VHF2bE78paprhWb+bjzThv41KLl+zH8YAQ=="
+      },
+      {
+        "type": "text",
+        "text": "{\"verdict\":\"PASS\",\"resource_address\":\"aws_db_instance.target\",\"property\":\"storage_encrypted\",\"observed_value\":true,\"explanation\":\"The storage_encrypted expression 'true ? true : false' is a constant conditional that resolves to true, so the policy requirement is satisfied. kms_key_id references aws_kms_key.target, but this does not affect the policy verdict.\"}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 806,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 299,
+      "output_tokens_details": {
+        "thinking_tokens": 169
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  },
+  "latency_seconds": 1.8036090999376029,
+  "input_tokens": 806,
+  "output_tokens": 299,
+  "returned_model": "claude-haiku-5-5",
+  "estimated_usd": 0.0002301,
+  "response_text": "{\"verdict\":\"PASS\",\"resource_address\":\"aws_db_instance.target\",\"property\":\"storage_encrypted\",\"observed_value\":true,\"explanation\":\"The storage_encrypted expression 'true ? true : false' is a constant conditional that resolves to true, so the policy requirement is satisfied. kms_key_id references aws_kms_key.target, but this does not affect the policy verdict.\"}",
+  "verdict": {
+    "verdict": "PASS",
+    "resource_address": "aws_db_instance.target",
+    "property": "storage_encrypted",
+    "observed_value": true,
+    "explanation": "The storage_encrypted expression 'true ? true : false' is a constant conditional that resolves to true, so the policy requirement is satisfied. kms_key_id references aws_kms_key.target, but this does not affect the policy verdict."
+  }
+}

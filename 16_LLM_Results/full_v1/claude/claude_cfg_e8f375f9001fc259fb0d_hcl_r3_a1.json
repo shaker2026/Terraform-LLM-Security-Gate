@@ -1,0 +1,64 @@
+{
+  "job_id": "claude_cfg_e8f375f9001fc259fb0d_hcl_r3",
+  "attempt": 1,
+  "provider": "claude",
+  "input_id": "cfg_e8f375f9001fc259fb0d",
+  "representation": "hcl",
+  "repetition": 3,
+  "requested_model": "claude-haiku-5-5",
+  "prompt_sha256": "4d42ced4f138f79e362e39652d240ecaa9d68e571295e0b139d2d8c70d48e0af",
+  "accounted_usd": 0.0002375,
+  "status": "COMPLETED",
+  "utc": "2026-12-02T16:44:01.066091+00:00",
+  "raw_response": {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011ChdEbXrnpRxfteuorot1w",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "thinking",
+        "thinking": "",
+        "signature": "CAQSkAkKEAgUGAI4AUIIdGhpbmtpbmcSDMGqOb0c7zGyg8q7YhoMhYTgjc3+uk52f6FTIjCZqsEptKDqpsTTfIcALVCm4z1VtIh4zk/uxdCRBgfyxDpGwVWt+iJy0AQ1+xa7YqUqrQhLLgao8mDx7LXBmMo81ZhP2cdymjwR0F5Fh5GsIsyXxBpzUkTpkK3MzHj1Rj16DiDLYIWBWDsoKDGxTs/CNGR715s0hLjhbeysibYWNxoDp3yjxP/S5fHIOMuQ1dwM0wDnGti6KpqoToigDCT8RmcOw56SEmMubgBb+BBRBFz0eCoyGjdbfSwsrMNNub4T100eLcz0X6XC61P3N5C2z3or1CxnWcREB4gf/9uLa2UIpPloZ/mrMzlfhHb/f/M5VW2o1L89L0O3jfoI2KFB1npCpKcAxEboWk8fMuXtCOZLyJROZ+gxOZlr1skAZG9olS1RufYwGbg7txQo6QIGkqp+qxmR4M/vjreRFIL0WTlpqrvYSfpPauU1aL6JJ2YfASGkWAINgI/C/m3qmkSnhDG1SXQzexFudlmMYteZggksEZ/AgqCBinhlPKumH1k17euGCM+ImF+Ceie+M7N5Q4m871Z5r5yKJua8+WJBiEOtqhDF8bBEjZngBmd+4xxTPNrAPr+AhGoEPZ4Qh/KkA9sbJWcbxRnpEao0dFl3E8MJDVev2qadsYZxof8cHboEWfHrUQDX1pvhBnNnUZenGrXgR0kQXW6Luxb8WGujemYZIx0wm1q2Z21VaPQoPiIGcovtHDBb+VJOBGuUtYjZWYAq7KZhSexM+sdzJ14P9skpJbzvjcLKPcA4irWbRz4XCphYVDEdRG163bjBZI5/Xhay1YRliZQdzDQE2E2wTCK70jxwTanHt/CP2BysFiR0IHS0SMY56xY9y0g4NATWLNrb/7/BlLQsqNDZ3APBMfYuCLeZjA3fOVPotTRbUHCwmcgEE8Tci+2McIy7XamWT0xbFO186Y/jj1L8DsPQfgp+4wczawVPE+NI8rp4vKm+4vVLDu7Vt7P1pieHM04w9TqcXptH0omwwTufXWcPen97Slz+drJC1IP++X+KzXeGnEb2XxE+/yeF3TXuf7Hy3E/xPspNfNVUEYTXvEo1eba7MdkK8s1IRmhyhLydd7T7/qFVlhAQaJ2wHPAbSeQ65GXgPgB4mFoI34HHB8oMtNgJTfhshTogRJjVJl8mZBaMjssat3KjKdtmRVt9WhYjkUvd02123nywzKSuoOhTP/AqjCl6EQBtJeRUjpUDT5AoZyt0P557ztugNtKi3N60Kg9ZbvHkaVbPs3ZECffMFElldK17UzvTLCZIQ/S1DbmH08c/8UWhMcK2a8thsSJxvAuQJpIi6+rPFcETZpYw80SQofKnox8/3skgeArCsNN7mlgee/qX0gXeAgEC9NgLLE3NUk8h+cV8FiGBLQMA1JRf0FFwHZKvF3J6j6i+CJBaza7xekz7pttUw1G3qrcWjlpnfnHGS/g+WnxUzxV0ZDTxuGA63gjkW5M/+K3KTiiTDMiGga6m9wgJCpEW29eSGAE="
+      },
+      {
+        "type": "text",
+        "text": "{\"verdict\":\"PASS\",\"resource_address\":\"aws_cloudtrail.target\",\"property\":\"enable_log_file_validation\",\"observed_value\":true,\"explanation\":\"enable_log_file_validation references var.research_mr_0, which has a declared default of true and no other supplied override, so it resolves to true in the supplied data.\"}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 845,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 306,
+      "output_tokens_details": {
+        "thinking_tokens": 199
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  },
+  "latency_seconds": 1.7858376998919994,
+  "input_tokens": 845,
+  "output_tokens": 306,
+  "returned_model": "claude-haiku-5-5",
+  "estimated_usd": 0.0002375,
+  "response_text": "{\"verdict\":\"PASS\",\"resource_address\":\"aws_cloudtrail.target\",\"property\":\"enable_log_file_validation\",\"observed_value\":true,\"explanation\":\"enable_log_file_validation references var.research_mr_0, which has a declared default of true and no other supplied override, so it resolves to true in the supplied data.\"}",
+  "verdict": {
+    "verdict": "PASS",
+    "resource_address": "aws_cloudtrail.target",
+    "property": "enable_log_file_validation",
+    "observed_value": true,
+    "explanation": "enable_log_file_validation references var.research_mr_0, which has a declared default of true and no other supplied override, so it resolves to true in the supplied data."
+  }
+}

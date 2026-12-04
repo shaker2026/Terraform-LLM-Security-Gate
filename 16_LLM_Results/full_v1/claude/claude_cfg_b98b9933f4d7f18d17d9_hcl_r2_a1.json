@@ -1,0 +1,64 @@
+{
+  "job_id": "claude_cfg_b98b9933f4d7f18d17d9_hcl_r2",
+  "attempt": 1,
+  "provider": "claude",
+  "input_id": "cfg_b98b9933f4d7f18d17d9",
+  "representation": "hcl",
+  "repetition": 2,
+  "requested_model": "claude-haiku-5-5",
+  "prompt_sha256": "84b814ed686d55f2ed9c591acc5b83bef1327c3cf12022c91acb2b678dee9de7",
+  "accounted_usd": 0.0002465,
+  "status": "COMPLETED",
+  "utc": "2026-12-02T16:29:17.275862+00:00",
+  "raw_response": {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011ChdDUPiLbmRCGAhchE7rw",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "thinking",
+        "thinking": "",
+        "signature": "CAQSqQcKEAgUGAI4AUIIdGhpbmtpbmcSDPIWToPgu7N36UkilRoM7Q+pJHShTxMJeD4nIjB6DkcYU27uSekEM5QhLxdE1ZQEjsWspmHLN6AQ8eH+Fe4v4U/2daEA//b6yJoN6AcqxgYPkpcnQol6a/GkcR8uBvh1OVacDo8gX/uFRYVwiX4ivjPMsIp8gfAo0LrzywqkZPs/qc0j6/eQ5TPAwybYdH1GKOKp0ywh1KeKRYQVXq/Lk0XwX1hDOZV2yBRkIcp7bt+Igqo3mUVLSJucQRQoxemAVTZD8oHcg6hcNfefVvYYpGnsxLcIHDq/m1y7YcZHDpH9TRcIZWDnn0+1cTgAd/Df87uP3ydfRVfcipK7uYrv6DLBUEQe8Uo/RGo3jxbW7p9zsLg5lcY5Kc3oZNxN1kIMiRT0skvqRC3l+VBVK/2HnCrHh8OlpXJBONwpETCDGoqoTuNcmvH0Zc50c9ndUDbX/CjW9p/+Goje2bereD5tWlGCQySevx535bWL7lzjD/4QFOmXmNTfNcxI9jpZdzgeI9s/VXbt0nYI5AmLfNrqVImIeE2QIMq0155zl4x2CE7k3hBBL4csp7QHLt4/Z2YHsd9kKZ6r086RefnbYauLIC5hTHYwwmFGQEHtiMk0ZoaZQfvCgsMj1f5dGO9UbRyQzCdS45fRLJoUcMmxbgAm33/g+AunxvValxC4mHWY+Oo4HzL0h04JSUPbyT8Q4qbWRhBRtF/TxCjcqcMR062/rJzJxmSPme4TRsWjPBjiBKeQzWpbYaAMuAYALOo7BUDRIRpYCdVRnCdODEVn7TR2i6mKRVw1Eed0EB7u3zp61EdVm9vP9demdkh2jo4rdqqKBkyP3MR7ZgPJJUhNgWE1ygGOyhId6XNk8nJJRZ0nHELLznLg4Im9tjT/EZWtA5kL20M3FA+KRGPk//e3sQHzHfp+zYacThOpsEhdUa5vR9zC9ntn3RLzXnrEMrG5F6UfxvMghWhpSHE1FdxrNTQWkh2MeiDZ+bjhcFLM0z76Q1c5P7PzxCf8QWv8XXgMV/eRs7BM5xcdQ3f05sObQztq0gkl7bqP8owWYNrM3AK02XMaruGZauMuCqa9Lrw6fZX6KKTJUP02Nq/tASkvVxdwgkpQWga7WqCZYqTNJPrJ9U7TtEANqbH9/od7WN/zfydanZ0+OzOxqasQu9akXK0CaqK4FHkrm30k5tmVNQKdPkxLB+opHu1D32WJpBI68laY+FvFyv+LGAE="
+      },
+      {
+        "type": "text",
+        "text": "{\"verdict\":\"PASS\",\"resource_address\":\"aws_cloudfront_distribution.target\",\"property\":\"default_cache_behavior.viewer_protocol_policy\",\"observed_value\":\"redirect-to-https\",\"explanation\":\"viewer_protocol_policy references local.research_mr_0_next, which resolves through local.research_mr_0 to \\\"redirect-to-https\\\", satisfying the policy. Other distribution settings are outside this comparison and were not evaluated.\"}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 995,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 294,
+      "output_tokens_details": {
+        "thinking_tokens": 139
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  },
+  "latency_seconds": 1.493662599939853,
+  "input_tokens": 995,
+  "output_tokens": 294,
+  "returned_model": "claude-haiku-5-5",
+  "estimated_usd": 0.0002465,
+  "response_text": "{\"verdict\":\"PASS\",\"resource_address\":\"aws_cloudfront_distribution.target\",\"property\":\"default_cache_behavior.viewer_protocol_policy\",\"observed_value\":\"redirect-to-https\",\"explanation\":\"viewer_protocol_policy references local.research_mr_0_next, which resolves through local.research_mr_0 to \\\"redirect-to-https\\\", satisfying the policy. Other distribution settings are outside this comparison and were not evaluated.\"}",
+  "verdict": {
+    "verdict": "PASS",
+    "resource_address": "aws_cloudfront_distribution.target",
+    "property": "default_cache_behavior.viewer_protocol_policy",
+    "observed_value": "redirect-to-https",
+    "explanation": "viewer_protocol_policy references local.research_mr_0_next, which resolves through local.research_mr_0 to \"redirect-to-https\", satisfying the policy. Other distribution settings are outside this comparison and were not evaluated."
+  }
+}

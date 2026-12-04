@@ -1,0 +1,64 @@
+{
+  "job_id": "claude_cfg_85bf95438a006350a921_hcl_r3",
+  "attempt": 1,
+  "provider": "claude",
+  "input_id": "cfg_85bf95438a006350a921",
+  "representation": "hcl",
+  "repetition": 3,
+  "requested_model": "claude-haiku-5-5",
+  "prompt_sha256": "d58b96f8f9111e00badeb241768735341a792b490094b25d021087fb14587906",
+  "accounted_usd": 0.00028910000000000003,
+  "status": "COMPLETED",
+  "utc": "2026-12-02T17:22:39.063967+00:00",
+  "raw_response": {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011ChdHYQTZST8WsvxPuRAqT",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "thinking",
+        "thinking": "",
+        "signature": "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"
+      },
+      {
+        "type": "text",
+        "text": "{\"verdict\":\"PASS\",\"resource_address\":\"aws_kms_key.target\",\"property\":\"enable_key_rotation\",\"observed_value\":true,\"explanation\":\"enable_key_rotation references var.research_mr_0, whose only supplied value is the default true. No tfvars or other override sources are included in the supplied data, so the resolved value is true.\"}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 671,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 444,
+      "output_tokens_details": {
+        "thinking_tokens": 331
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  },
+  "latency_seconds": 2.5759447999298573,
+  "input_tokens": 671,
+  "output_tokens": 444,
+  "returned_model": "claude-haiku-5-5",
+  "estimated_usd": 0.00028910000000000003,
+  "response_text": "{\"verdict\":\"PASS\",\"resource_address\":\"aws_kms_key.target\",\"property\":\"enable_key_rotation\",\"observed_value\":true,\"explanation\":\"enable_key_rotation references var.research_mr_0, whose only supplied value is the default true. No tfvars or other override sources are included in the supplied data, so the resolved value is true.\"}",
+  "verdict": {
+    "verdict": "PASS",
+    "resource_address": "aws_kms_key.target",
+    "property": "enable_key_rotation",
+    "observed_value": true,
+    "explanation": "enable_key_rotation references var.research_mr_0, whose only supplied value is the default true. No tfvars or other override sources are included in the supplied data, so the resolved value is true."
+  }
+}

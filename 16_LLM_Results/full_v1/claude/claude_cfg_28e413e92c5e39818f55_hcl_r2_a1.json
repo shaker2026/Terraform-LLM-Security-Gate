@@ -1,0 +1,64 @@
+{
+  "job_id": "claude_cfg_28e413e92c5e39818f55_hcl_r2",
+  "attempt": 1,
+  "provider": "claude",
+  "input_id": "cfg_28e413e92c5e39818f55",
+  "representation": "hcl",
+  "repetition": 2,
+  "requested_model": "claude-haiku-5-5",
+  "prompt_sha256": "d22d01b0638ea81d4181b546b27af47c57106bec5930f3cc214e16eb3af21079",
+  "accounted_usd": 0.00022769999999999998,
+  "status": "COMPLETED",
+  "utc": "2026-12-02T17:00:24.975363+00:00",
+  "raw_response": {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011ChdFr4U3oV6eYNRcuMDWo",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "thinking",
+        "thinking": "",
+        "signature": "CAQStggKEAgUGAI4AUIIdGhpbmtpbmcSDJQUd1djpusCtIBzuBoMlM8RAzGPZrYVW342IjA1QJFllrU2AK301YlSvIkNR84zw/lSfQe9NXukE/9xe2DvArFcN3saUosajpYjDuIq0wcPsMyMQlDo1qgFYbBwa0NGGXN931EIgB07+SQcKzhmrLRIvrTT7QPLh1aIKnytcIHxyl6UdroVKtRcSTXjQ8ZakFt0CzsjhkNIVFd0HO+puQJ2wxgWs0YfiPjdKpmStO5wkzAzCH6+Ry6f7FSq/umyb7f9DlvDc7vNXpoluw8c71yq7WxxoAp26jylYnZg5Km4PuhUyxYVFZm9v6sSWafkwTBT0VxHsaQDLnmhgVPAn56OU94LVT1bxYSW4fCD8agGwZW7QGwX3AB2SSzcM7cF3WlUXKTGnn2iQK676BIkpRFnXfXhtDtItrmOFhZABGYn7uuyXcjiaUuVs/EfMSSONwwvoGc4D0C33+3SeIZwF0x3bOTCgKjR38FvIF/IBSrGTJT6I8BbMMJuWbai74jR7HBuoLdpYLK+XjvVrtLkMakKFpJnlHV5GXHNB0GWwrKmrRuivI6yyZcpf3OyEEO+VPrmJsVk1nHO9lYmnK6OwSoikuBVaqnl67THr3HaRzpXJ4PtnHH9QB20BUruOIQPwielMiwa1UDoP+hsR3Z5B1oKJyki6YOwd8wnY3MKIUTIzVfeerFjpkWhdB9xrBWZ4+9oaDv/jcHq5Etpdskj2XUmlxowzO3q5OBnrl3k609n6pNaBRpRK9J3G4svfRXhb6NsRvkoD1oeFlhrOrUmZfFSSHJDvvnzN93UMgGBP+AsPfyqR1Z0kzqZ/7YpQQc/r7pX27dGUawvFpEqmY8oI4CpeytRDui0BhMMmoS01c6AEDLZIzslP5FIUTA1wjVBKF2dzRrOGFNaSqjb3ZL8eKN/ZvZOOY5pWKGGTdVtXAjJFBUlSK/bn4noJZkcPj+2nTpXiNhlfXGOvdUerO10KZp2Z52lXIYZ3STWOt7pc3EO/grl2kZ3DWlbYdFV2zPOK/46WPEXfiEd9kD2xs3al+6SEOihD4lrJLtPElzEKPdll1ZCOMyiqNGUb5eHsRyYTkKxjaaKC5DR4LwPgl2C7w09wXzt0/P1D1BT4LqT2kt6fom290vT2riULfsVjPm8dcVYQlKruStnv7KanafwLcG92S8mXfX2afLldMO277qCuDUSmi/iu9/o90y6wrDU42tyu2FAe82TnewY5C6JgFfiZqK/4NCa/T+vxtsDS/4A9mCASgr4CfLS2a3LebVjboEriZ36S61qSBZp8FY8Y9s9xjc185h63cppHsXjLntW1musfPnAoMQ3Dl7HakmBjUFzpsnQBxQ+nbQN6xt7GIUFLZai0ZpzyMtmSWhl06FZ/8obEe56FnWyQUpBjKhIH0nRGAE="
+      },
+      {
+        "type": "text",
+        "text": "{\"verdict\":\"PASS\",\"resource_address\":\"aws_ebs_volume.target\",\"property\":\"encrypted\",\"observed_value\":true,\"explanation\":\"encrypted references var.research_mr_0, which is declared in file_02.tf with default true. No other value source (tfvars, -var, or environment override) is supplied, so the resolved value is true and the policy is satisfied.\"}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 752,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 305,
+      "output_tokens_details": {
+        "thinking_tokens": 182
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  },
+  "latency_seconds": 1.802121500018984,
+  "input_tokens": 752,
+  "output_tokens": 305,
+  "returned_model": "claude-haiku-5-5",
+  "estimated_usd": 0.00022769999999999998,
+  "response_text": "{\"verdict\":\"PASS\",\"resource_address\":\"aws_ebs_volume.target\",\"property\":\"encrypted\",\"observed_value\":true,\"explanation\":\"encrypted references var.research_mr_0, which is declared in file_02.tf with default true. No other value source (tfvars, -var, or environment override) is supplied, so the resolved value is true and the policy is satisfied.\"}",
+  "verdict": {
+    "verdict": "PASS",
+    "resource_address": "aws_ebs_volume.target",
+    "property": "encrypted",
+    "observed_value": true,
+    "explanation": "encrypted references var.research_mr_0, which is declared in file_02.tf with default true. No other value source (tfvars, -var, or environment override) is supplied, so the resolved value is true and the policy is satisfied."
+  }
+}

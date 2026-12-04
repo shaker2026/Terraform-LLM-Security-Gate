@@ -1,0 +1,64 @@
+{
+  "job_id": "claude_cfg_4fe8b12193d05c7964c6_resolved_r1",
+  "attempt": 1,
+  "provider": "claude",
+  "input_id": "cfg_4fe8b12193d05c7964c6",
+  "representation": "resolved",
+  "repetition": 1,
+  "requested_model": "claude-haiku-5-5",
+  "prompt_sha256": "48873c8abe035d91e5905cf230037d6bc0460d5dba7e55369ef72c5706a98c5c",
+  "accounted_usd": 0.000503,
+  "status": "COMPLETED",
+  "utc": "2026-12-02T16:45:22.845104+00:00",
+  "raw_response": {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011ChdEhdnQzBJPkuH8x73A2",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "thinking",
+        "thinking": "",
+        "signature": "CAQSqQoKEAgUGAI4AUIIdGhpbmtpbmcSDJtbyDXekMd2SsTaYBoM03OPnFoULqMyzPdwIjCWWR39uM4xtkhIo4ZWvMhgBCUVxY9vZnQca/LRMX8cStLrISsRHar55bPidBQsTj0qxglAxwtFwvcVDtGUelP3aIn67J5Qi7/EjEuKILLqulHL+snjtJES90ZhO86LeNNY/Ix/HefoJpY+/pWlMphtCVhJF2AUShEes93My2MZ9ZGM/JRuOaRedlQHDOfN6pOgLfyuunNVg1AnWjdkHC/iXJpB2yImrql4d5ES5+avVYI+laxx8gePXUGcrXB3oWQ1MSmpfXt0EIz/pTvl+rqfLl/X+W6zcCG4dkhC69kl3jxuP9Kt/fmku7USBl8ZJxqs26qlGu9t5CE4dYywVBt3YzwXVZzngtfoOuN17d2beVzY99JLqHqqnHaLhhTyc6tOQGDcBLofvxCEaSnBIj+8MYv1bCLwMpCDvxxC6tRm1Mz469k2fwelHxFNHN85gpJyVLLHbzrMueIpLKTrbHaINFlWShLGA1osYcIdlWstJkcluN5RbYivhbQekcCBQLeQjMAKseUnSeB0dEdMYEDyex6tMG2P8IvWSp/pPxkxHUaYtRXRpLSDk8w1Z6c485/O6qHQFGMrUhYXmuYAkr8210QDd1x8ReI+oJ0VAHYMVkg5L15lnV3x0j1yIQrrgq9mZZsmUqnoHYX3op0nmxjrdT7PzeBRPEx2XL8R4FUD7eDZSTOcmx4k2VStHGI+VSLRx0sV1fv1owze43D7CjzS5PFU6beS14bxafT7vb+quysH/1LXFNvw+JFENhq5u8wIhjqHYKTFyNMUIMG4J8ovR//K8dP9rJNkq69X9drDiuFGEKcyCNeah46Tcmovlnh5SU8bNtfCMn82WGxl0NoXQ2+N2Yepo+LQJVJL16lIT9SaeDpcoPNiXtSQQXN7yGrB1nD+7Q73avJgmjfZE/WA/Mgo/ZkxEpvUgb60aT2dC0JfgSd5ynIC4rV72/u01MXmp8+xJ/JHir/AEIuaickQMQwY5aUkAGE9/h5jyz9iExpBmU8lNV221iApc5qDmesmBtmqfVw/qRHQkygIQ9zVauj1gANf1d3KelpsjlmIYwFkkHux6Rqx3P5sHJi2PfC8ETOJ4bALInTxTRLms9M6GYN/notAdKMq4PpwsyxttdvyvEbKuWFbvjpHVdAugfje4R5LjfMcP0U1yygoUyKQLWuwenWK9ZZ1Ou+2zaVrhVZT2BEZDAdq9Kb6k8jzYm55VfNODgmT/HbyIAWL4AcTYeit9lLP7sk823YUu9a+g2VGYzXbns98Ugaq2zWxQcOXJ9ZZmTIbN2EB9wOOCU2nuwi4WgMZ066WJZX79ri9v1O8kiGaeG9Cgk3FEw3fCnwVwOoIQk44NGSz3cYeI8Nkl3pvJqCtIF1jx/Qds3F4cV3ayDPIiu3SDp0Tzrm4WFOa6YYGxAkKbQ6HIHUYDQKIiFyuHYBM33kPYfPbIfzPg1nZg7CzyFAaURJnf/GapjptKic3CqpGifQ/iLK8z4a/N7UyeU04/TjNgaVGYhHmpoDz9PFyTVTZjlnBVikWRPSrbUZx58RM2iT67+ASflaPrCprm6m21zJGHE2n3y92qdrom3re8zFeYPVBau8jBW32zEF8R2FcTDDn+h+90BZXqgu6EsRC3JtqjDIqwQDV8DadIgdpbzIGWYgVuyRoLOur2y8yDq7IUZFpJqJ2dfkZ4Rmbe+lCAZu7GAE="
+      },
+      {
+        "type": "text",
+        "text": "{\"verdict\":\"PASS\",\"resource_address\":\"aws_cloudfront_distribution.target\",\"property\":\"default_cache_behavior.viewer_protocol_policy\",\"observed_value\":\"redirect-to-https\",\"explanation\":\"The values block sets default_cache_behavior[0].viewer_protocol_policy to redirect-to-https, which satisfies the policy. after_unknown and sensitive maps do not mark this property as unknown or masked, so the literal value is used.\"}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 2910,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 424,
+      "output_tokens_details": {
+        "thinking_tokens": 269
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  },
+  "latency_seconds": 3.0065168000292033,
+  "input_tokens": 2910,
+  "output_tokens": 424,
+  "returned_model": "claude-haiku-5-5",
+  "estimated_usd": 0.000503,
+  "response_text": "{\"verdict\":\"PASS\",\"resource_address\":\"aws_cloudfront_distribution.target\",\"property\":\"default_cache_behavior.viewer_protocol_policy\",\"observed_value\":\"redirect-to-https\",\"explanation\":\"The values block sets default_cache_behavior[0].viewer_protocol_policy to redirect-to-https, which satisfies the policy. after_unknown and sensitive maps do not mark this property as unknown or masked, so the literal value is used.\"}",
+  "verdict": {
+    "verdict": "PASS",
+    "resource_address": "aws_cloudfront_distribution.target",
+    "property": "default_cache_behavior.viewer_protocol_policy",
+    "observed_value": "redirect-to-https",
+    "explanation": "The values block sets default_cache_behavior[0].viewer_protocol_policy to redirect-to-https, which satisfies the policy. after_unknown and sensitive maps do not mark this property as unknown or masked, so the literal value is used."
+  }
+}

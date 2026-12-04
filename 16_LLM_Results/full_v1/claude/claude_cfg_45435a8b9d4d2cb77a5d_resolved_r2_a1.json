@@ -1,0 +1,64 @@
+{
+  "job_id": "claude_cfg_45435a8b9d4d2cb77a5d_resolved_r2",
+  "attempt": 1,
+  "provider": "claude",
+  "input_id": "cfg_45435a8b9d4d2cb77a5d",
+  "representation": "resolved",
+  "repetition": 2,
+  "requested_model": "claude-haiku-5-5",
+  "prompt_sha256": "89e22d133599d8c62a4df28bd33ed95982dfdc1212080f15c23aa2d52ceb29ca",
+  "accounted_usd": 0.00037210000000000005,
+  "status": "COMPLETED",
+  "utc": "2026-12-02T17:40:47.119863+00:00",
+  "raw_response": {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011ChdJvcJCJNuZ8hjs6zQaY",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "thinking",
+        "thinking": "",
+        "signature": "CAQS5AcKEAgUGAI4AUIIdGhpbmtpbmcSDKJkwMLa5zH42bvlSxoMFKC8AAUB5eyNGNorIjA7w49UrtqWzBQbEBfT7LBPnexJpBRi4Gs/GTzmChXLkfjFOzdWgXLxGq86G0LRhiYqgQd8AWea+ZXcY7MOv0S25URSlskXc2ih1fXMiFYVRlLL3qTI9wOmuiwry7pp1sQm1qq58wdRJHi45G4RugIbfAVtOOcjII4dII1FR6TfFy/U/QfR2NKtdKqqlY4mo5Hedqc5kDbw7TRN3NlGgeX1ni53uJXGv7jivXUv56T7r/g8eLB+8ihFHJX6oSWEZqemKfgg62eESIm6T+5iwTnszR80/7qkWvzdi+HFXuHEjgSUM4VwoyNOFon5icFa3DFKKHrMiXUfVUyl4XHmlbuiocinAzpuyJY4WDF++4wMvRmA0l4+9WXlBh+CcItSX6JCKlFrPzcMxXX6tlm0zi3gDzJpHMGhV0fF3cUcaoCmOXFLkArIKrOOIDXjDGIGbjRNEhmcedHbVzVVNxxPa1yZm0PutGdHlqHLLiDuOoL9SFoXCb4R4NCMUsZawsFGdULA8sSqS8T09Pi5ydJDzEeo7Ezm2yY/38HJYJpvh/e5u8U/jBWemNW2k/fTjM1tFfr5JTMRnYgPyQvIq2pALckofiX2haIMBPnnYcUT98AeEupHrGpHtQMYQQxkJ+eXchWXE9FSji2QXWMzLeGi4M8tfflYAvH2PKQdyXXWdiMUH4MzIa3OERFLeBczQjH4Z9zD9pvFSsEDcromYwK4nrPFwe7SjJ+gn3VfWKc2EgOjg+5XdissVeRHw93kwvz+XTd5+EpkDRK/bYx2avdX3wdSOFXSBIqV5/FUrjCaEVTRIJhSOsQ3xaOBX3VIewgMt229wtJD8JFwN2lnsihT3VFamBau6evMmVPh/nAFqwqWoxaMAiTE369AXWnfVHllA12fWqpBbU5H0rtXHbPxKc9KT3imb4wTcg4emsiRQ7Y3wgkf0tvwh2ym6QmBBWnsA8n6yjnJ+1P61q/EnVi1DygwJDjs15wOMeTbJ1/NPP6XMcFfRoUxtsA2QDUbgz1OMNoM2/bN+k79yikXHn+DQLkFUBpFNYa/6ZKX+XFEWCYcJ6KCwMb7GZBXvyKeeAr4JlYwmtQiyTG6AzrdKyxJk6GoFWcFI+TyFTZFQgQ1oqth79nKQofr+xWhyXw/N9N6vS5OWd+SvXMREXCUiAWiPVMA1BFfpoJQRNqt/Ja5w8LbRQzNiQ12KXXjYuKbZkAQ0mmbnnYRWBAevsZ81SzvP5kb8IArGcqtBVoW5Fhy107q6P7YJWYYAQ=="
+      },
+      {
+        "type": "text",
+        "text": "{\"verdict\":\"FAIL\",\"resource_address\":\"aws_db_instance.target\",\"property\":\"storage_encrypted\",\"observed_value\":false,\"explanation\":\"The planned values for aws_db_instance.target set storage_encrypted to false, and storage_encrypted is not masked as unknown, so the policy requiring storage_encrypted to be true is violated. The separate aws_kms_key.target resource is not evaluated here because the policy concerns only the RDS storage_encrypted property.\"}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 2176,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 309,
+      "output_tokens_details": {
+        "thinking_tokens": 149
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  },
+  "latency_seconds": 1.7831421999726444,
+  "input_tokens": 2176,
+  "output_tokens": 309,
+  "returned_model": "claude-haiku-5-5",
+  "estimated_usd": 0.00037210000000000005,
+  "response_text": "{\"verdict\":\"FAIL\",\"resource_address\":\"aws_db_instance.target\",\"property\":\"storage_encrypted\",\"observed_value\":false,\"explanation\":\"The planned values for aws_db_instance.target set storage_encrypted to false, and storage_encrypted is not masked as unknown, so the policy requiring storage_encrypted to be true is violated. The separate aws_kms_key.target resource is not evaluated here because the policy concerns only the RDS storage_encrypted property.\"}",
+  "verdict": {
+    "verdict": "FAIL",
+    "resource_address": "aws_db_instance.target",
+    "property": "storage_encrypted",
+    "observed_value": false,
+    "explanation": "The planned values for aws_db_instance.target set storage_encrypted to false, and storage_encrypted is not masked as unknown, so the policy requiring storage_encrypted to be true is violated. The separate aws_kms_key.target resource is not evaluated here because the policy concerns only the RDS storage_encrypted property."
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "job_id": "claude_cfg_30efdd449886cbae58fc_resolved_r1",
+  "attempt": 1,
+  "provider": "claude",
+  "input_id": "cfg_30efdd449886cbae58fc",
+  "representation": "resolved",
+  "repetition": 1,
+  "requested_model": "claude-haiku-5-5",
+  "prompt_sha256": "b6bc869f19207e46a78aa236a2f5dc7bbee68daae75982392844f9b65b1d8dbf",
+  "accounted_usd": 0.0004035,
+  "status": "COMPLETED",
+  "utc": "2026-12-02T17:08:24.011797+00:00",
+  "raw_response": {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011ChdGTNxXMo4Vus6mSxCQL",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "thinking",
+        "thinking": "",
+        "signature": "CAQSlwgKEAgUGAI4AUIIdGhpbmtpbmcSDC3o/l/A9UrW/8h8wBoMgdBzrPE/JKcmfbxsIjAY66IDUoQ2p/JRTW/GAS955L6GRGvDgWYOqJYxdEYmZY/t39jY/Lw6+mTFwJeEMo0qtAeW/EuValGqAZ3f1+sRT3SoALhvLabbdmNDEjarp4lFG56STFC1wTH9Fn1tM1ryeH2CJDON/uLTs6DAJysLsglQQxJSgvTL8e211+UuQl8/o5V0tPTJJsZx/Vj87YW+2zQHk5FWBAvirFQt0x0kzhDOla3ntRDv5zUXO7N/AbsCS6I+U5vvV8KgaHgu96TWFlLeuy9UNYrWIMyy4mNazjLPFmFXNRZO6MeRL3dAwyAfbK7XbGXPNjeuoBhWxjxhKbm9Q7FqQay9cjR3lZ3glQB1qiVGchwFiUMpV6KMTpsIAbx4rJ5IltnJr2ApbPyg+IXc3YOOVkf59Bur4NTipLg5R9jESeL1/hJD5WQlRnCi01bYXU95lVyHM2TF24pp0ss+x+CeB0ZXb3ZaIG4pVY+yVjaKPSWuq5jWkkRdAlhdyWXupsC2ZufDXB0vlTNS3lZJ3CmN00SCdm175LO6zLekHwmhqrH/UpNgLH0oN//VeRwypgvSvnGthIIsHp5QFryWIxiws4mNZjEy92e5O2FNcZeSCn+coU9Nky3E/cq1yplG6wNsEX61CATJc9Fl643Ui0n8NKSwnoZm/hBISJA+M9C3few3HcqXjT/8ra665uKrZk3zMFkNDLXfOTG2NfTIclkS5FBVMeb//0pUeQ0REXsTHLHAAgBqi1tjL/GUjz8x13eHguF8c0VBkZ20rLTXEfOVDja9c/AjvgdTO+eWx7rdjqfQiqokEcboVlnQ2b9VO7M1ef4JECL4D7cClGXR4xn2jDBhb4f4Av+YM5lYi4Hmvflq+3G6RNro1SRxraQb1vwbvzR7EhOo+Vq+4h2CQU6iVedExlEVlGnfHrEc14B76NFiVzTEgT/gezh7/nJn13RXl8l4T4zV10QrOX0ptYJobSsRlewN0jTKE0PIma2xylyP32lMm5w+x77nr2zq+/x9tqAm3iZMlcmI7Gk0qNUEMM5z1U7q7rWFrW7aT+wS19QddL6quWd2sDTENxwR88Vasa2nICaZRrAiOR3617oVGbe/yGD6Sle8z16bG2dRfeB5TR8Fvxw007FK6iEYeBul0ifMe48c5nMoXvljq+cg9SfHVbnvWls9TMDOPxq+0+oJZmjaYWY+S8nxWBAp8JrHwleQYnGefyzYeGxmb4W93B6jgaxA22d2lMf3uy24E0PCHIwuIQ7EO0bsNSIJHG4gXFNiNIF+M+vBJDUX2OxqNWKVBsip1WRQZtdrwBnN3e3iV6sNn54a8rQ9r3cmjyoYAQ=="
+      },
+      {
+        "type": "text",
+        "text": "{\"verdict\":\"PASS\",\"resource_address\":\"aws_lb.target\",\"property\":\"drop_invalid_header_fields\",\"observed_value\":true,\"explanation\":\"aws_lb.target sets drop_invalid_header_fields to true as a literal value, and this property is not marked unknown in after_unknown, so the policy requirement is satisfied.\"}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 2625,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 282,
+      "output_tokens_details": {
+        "thinking_tokens": 168
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  },
+  "latency_seconds": 1.6529377999249846,
+  "input_tokens": 2625,
+  "output_tokens": 282,
+  "returned_model": "claude-haiku-5-5",
+  "estimated_usd": 0.0004035,
+  "response_text": "{\"verdict\":\"PASS\",\"resource_address\":\"aws_lb.target\",\"property\":\"drop_invalid_header_fields\",\"observed_value\":true,\"explanation\":\"aws_lb.target sets drop_invalid_header_fields to true as a literal value, and this property is not marked unknown in after_unknown, so the policy requirement is satisfied.\"}",
+  "verdict": {
+    "verdict": "PASS",
+    "resource_address": "aws_lb.target",
+    "property": "drop_invalid_header_fields",
+    "observed_value": true,
+    "explanation": "aws_lb.target sets drop_invalid_header_fields to true as a literal value, and this property is not marked unknown in after_unknown, so the policy requirement is satisfied."
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "job_id": "claude_cfg_45b486ae2a04640406e7_resolved_r3",
+  "attempt": 1,
+  "provider": "claude",
+  "input_id": "cfg_45b486ae2a04640406e7",
+  "representation": "resolved",
+  "repetition": 3,
+  "requested_model": "claude-haiku-5-5",
+  "prompt_sha256": "b1407a9ab78fee67b90725e8c47aad5246702cd4c38e75cc7a2038169b871fb6",
+  "accounted_usd": 0.0003279,
+  "status": "COMPLETED",
+  "utc": "2026-12-02T17:55:03.612582+00:00",
+  "raw_response": {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011ChdL1kHRKSeeGakqs6yqE",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "thinking",
+        "thinking": "",
+        "signature": "CAQSpAgKEAgUGAI4AUIIdGhpbmtpbmcSDAXwUImGJqNvL449vRoMlfGKcUtd+12iwU+sIjBBb1vWbUD9g8hboPJgEXzBNzEk/oiYaC/fVwqOJB1uqGB88lA/fR0RQJ1r0SnYdQUqwQciw4mNXrYa9VWUptVSMpEVpoeMnq9d5J5SkkkKu3sZUoQOBEaCxn+M6+ysx3Jw8W6UIeae435LME1FKzwYNVnSXd02opH6CnG2x3MDtZqpJDrKSZECvEiAbfe5ij0KF+gUubarTk7HcWmNh6GBe8/O/WD7be11yUbSQDundlo9NkMihBMmoNoMWtUzHjSE7nzpdEdpSTdblPLJXjAJxNAew2nmlJSJas2dJecyYnYi+t8xNDL53OajAZw9s4U2pE/M72Q48AeW89wiIl/OyMbrv0b/SiGM+N2cD9BDIBY/sfD5ygn662IR0hjQq7f6zBIHhWI459A5CtWnaNaYJSW9txNP5eKl3E1pn/11jPYzIx/q1ooiwhq/crITdjEgrRSCxlMjwsow6r1kVf3GbjZTg7j2jh797G2BRtMDaIw/KFGgRR3FEdEbfFBvzWaXqZJf7/PPCjj9GxxK0gOZC/qpsRoW3MKQf9QddjB3Lp0+ognyuhDpJru16WVF8N4KfKUyip4qKAS8uQibfQdnuThfdtuQJq0IYjP4lfcLRjHceKkgkMK39kg2aqKTz4O6tc5z0KH8Xg5NnGJT2R4CtHFobOtNkaulqnGOvKwvP5MvYZ2bAb9dNmcn+/uZh1JhyZjXhbQ2+weYQf/idcoFeN4Bfo42bSXZyN9EcGZ2S1lvoiPFP2qYfNQe/9EfcUdvf3hAK4GjiVuHgGLlBSA0J05Bj3wldLTGZFksnigbjqYsibHtZ+0OYz5F87XvR/bV3Te7dnIN23u/lY7TIdrJ5VcmdzOOPKkJc8VgMycIyoMnmXMmWvL2Mv18NCWAtWJBg1OPOha0eo/hZgVpZJwEtRqdlSsSBXGPiN9n45ueleXImWvdeO3tHbDjoQFk2DnCaMAfNhIKc/ajAR4ttKpes+FHh8R5lFRUfNM2Hq3GQTQAy9BQ00XZafazGnFQ3zdG5/qjQuO1rycwMANSLDlZfhjPqoTkM+gFX/ccgzXo9fOsecphSf70Zxb9ehDZZKH+BqetP3Jj5CEoiKfHtIjKcxl1vno/KXbthmQQDFxZ+FE7/7xEyf1dWBtb/kE9n3E+zy3s3F8Iq28i5UpzhlGQwFq0RbVBTVB4PQLYGQ+Ir85qdQTvhMMq6EHDGGSQEbL9tPpL4N9ZyOvJS7oHuj2T6Tp/R0U+uB1rrStFS8aCLl0Gl7KLRAWXSmWfiE9zR9os/0UxdUgluJsYXHWSyB6w5oZn1k7x6Ql9PTf85EGi1mXlvDh84DKDf6+rnv8yBP9W71q6GAE="
+      },
+      {
+        "type": "text",
+        "text": "{\"verdict\":\"FAIL\",\"resource_address\":\"aws_cloudtrail.target\",\"property\":\"kms_key_id\",\"observed_value\":null,\"explanation\":\"The CloudTrail trail has kms_key_id set to null, is not marked unknown, and has no resource reference linking it to a KMS key. The supplied data contains no planned ENCRYPT_DECRYPT KMS key, so the policy's explicit key reference requirement is not met.\"}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 1614,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 333,
+      "output_tokens_details": {
+        "thinking_tokens": 185
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  },
+  "latency_seconds": 1.735033500008285,
+  "input_tokens": 1614,
+  "output_tokens": 333,
+  "returned_model": "claude-haiku-5-5",
+  "estimated_usd": 0.0003279,
+  "response_text": "{\"verdict\":\"FAIL\",\"resource_address\":\"aws_cloudtrail.target\",\"property\":\"kms_key_id\",\"observed_value\":null,\"explanation\":\"The CloudTrail trail has kms_key_id set to null, is not marked unknown, and has no resource reference linking it to a KMS key. The supplied data contains no planned ENCRYPT_DECRYPT KMS key, so the policy's explicit key reference requirement is not met.\"}",
+  "verdict": {
+    "verdict": "FAIL",
+    "resource_address": "aws_cloudtrail.target",
+    "property": "kms_key_id",
+    "observed_value": null,
+    "explanation": "The CloudTrail trail has kms_key_id set to null, is not marked unknown, and has no resource reference linking it to a KMS key. The supplied data contains no planned ENCRYPT_DECRYPT KMS key, so the policy's explicit key reference requirement is not met."
+  }
+}

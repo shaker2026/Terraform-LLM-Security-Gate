@@ -1,0 +1,21 @@
+{
+  "SchemaVersion": 2,
+  "Trivy": {
+    "Version": "0.76.2"
+  },
+  "ReportID": "01a213ce-ea6e-787e-9682-79397e2ad778",
+  "CreatedAt": "2026-11-25T17:44:17.262558909Z",
+  "ArtifactName": "/input",
+  "ArtifactType": "filesystem",
+  "Results": [
+    {
+      "Target": ".",
+      "Class": "config",
+      "Type": "terraform",
+      "MisconfSummary": {
+        "Successes": 72,
+        "Failures": 0
+      }
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "job_id": "claude_cfg_2315e06c6f272e140393_hcl_r3",
+  "attempt": 1,
+  "provider": "claude",
+  "input_id": "cfg_2315e06c6f272e140393",
+  "representation": "hcl",
+  "repetition": 3,
+  "requested_model": "claude-haiku-5-5",
+  "prompt_sha256": "cb8bcd9edafcf055bc119248f0efd695dedcc68a47f32bc1351d67fbcb5ff44a",
+  "accounted_usd": 0.000181,
+  "status": "COMPLETED",
+  "utc": "2026-12-02T17:18:25.862799+00:00",
+  "raw_response": {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011ChdHDjgvsobNd88ZxAgKv",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"verdict\":\"PASS\",\"resource_address\":\"aws_cloudfront_distribution.target\",\"property\":\"default_cache_behavior.viewer_protocol_policy\",\"observed_value\":\"redirect-to-https\",\"explanation\":\"The aws_cloudfront_distribution.target resource in file_01.tf sets default_cache_behavior.viewer_protocol_policy to the literal value \\\"redirect-to-https\\\", which satisfies the policy requirement rather than allow-all. No variable indirection or masking applies to this property.\"}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 950,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 172,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  },
+  "latency_seconds": 0.9944774999748915,
+  "input_tokens": 950,
+  "output_tokens": 172,
+  "returned_model": "claude-haiku-5-5",
+  "estimated_usd": 0.000181,
+  "response_text": "{\"verdict\":\"PASS\",\"resource_address\":\"aws_cloudfront_distribution.target\",\"property\":\"default_cache_behavior.viewer_protocol_policy\",\"observed_value\":\"redirect-to-https\",\"explanation\":\"The aws_cloudfront_distribution.target resource in file_01.tf sets default_cache_behavior.viewer_protocol_policy to the literal value \\\"redirect-to-https\\\", which satisfies the policy requirement rather than allow-all. No variable indirection or masking applies to this property.\"}",
+  "verdict": {
+    "verdict": "PASS",
+    "resource_address": "aws_cloudfront_distribution.target",
+    "property": "default_cache_behavior.viewer_protocol_policy",
+    "observed_value": "redirect-to-https",
+    "explanation": "The aws_cloudfront_distribution.target resource in file_01.tf sets default_cache_behavior.viewer_protocol_policy to the literal value \"redirect-to-https\", which satisfies the policy requirement rather than allow-all. No variable indirection or masking applies to this property."
+  }
+}

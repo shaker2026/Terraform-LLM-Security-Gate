@@ -1,0 +1,64 @@
+{
+  "job_id": "claude_cfg_e43954cc676cb28b6185_resolved_r1",
+  "attempt": 1,
+  "provider": "claude",
+  "input_id": "cfg_e43954cc676cb28b6185",
+  "representation": "resolved",
+  "repetition": 1,
+  "requested_model": "claude-haiku-5-5",
+  "prompt_sha256": "89e22d133599d8c62a4df28bd33ed95982dfdc1212080f15c23aa2d52ceb29ca",
+  "accounted_usd": 0.0003506,
+  "status": "COMPLETED",
+  "utc": "2026-12-02T16:58:36.215956+00:00",
+  "raw_response": {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011ChdFi3YGgMY8CtQ8JEQni",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "thinking",
+        "thinking": "",
+        "signature": "CAQSpQcKEAgUGAI4AUIIdGhpbmtpbmcSDIelVUOsmQRlBO4UQhoMltuzmVPGpPC63yPdIjB/tzlZcYJJkzzmE0wILQQ7+Rs+8tssh77oDglv6MNrpeEHTdP+05VsbG+WDzSnNysqwgbQEx8Ju5u82/HRwmJWFwpd7Q0RUOhOX9zp0Kkgs4L+UzNmW+AYIYC5kB9Di959+FPwjSocl76OTsqRZ6MKu44Ug5hO0DvZNudwmw3bs/YWw3F8vNg6czi1VKplkR3PNqiWo/DU3NU0VMY8TuCxGKXzsKmYQ76RobhcO7WF7dLrSgcE2cuyLt+RD5x7FWLWSHEL7vEJKfizc+on0YOn24rLAFCyrIo35JaXh3rrNb7m3VtWzxCDf+mn0pjhrnAWYJmXI8g0p1c5CP8So6uudufK8uoiIqIo3USjAsb4WOzI4OCJx/QCo1hYt9csoGdBiRhOVJ6jrmRLJHllbJrVaZL6UGKMMX/AesU+DUZos64LJ7vdyYRqYjTPR13xljf6KLA2rKT8LV6qr/iPYXtFWDGuoKbAyJiD1G3nuez2i2AOOzZD7hxKo4vEQDp3A45VFDoTMCSTdi3HNtXXl24vQAbyGx13/bNtlbk7QR1UMigiI0X057ZvAUq/Ix+G6Px4rkHnMbfSmjuPArIyW3G6kJolEdLAn3j2TrdpWUiaR4aFFdvcUzlIGRG68Ocyo3JllSvK6yIMy7QNgb/J/wPJVtfHOkJTTRYx9LMO5qE5nh+NBcWYPtlHk19rnl3zwgNeDHEUIXd6QpW/24hrKgpqcvxAJleqiaetjat5UT17HIHIIacZU7rMZG0eKVNBzOr41lH2wHhrQ8DXVojaVQ2uFsZVoCHRoT+EJyaX6Z7kPVAo4KJLl0EKdZH8tRQOAJHIgfdu7SvWYm42U7eKlLlyL5N5ReVy9Ug6futRoof6tfByvaEQxe+7R49FsP/MWQ+3bS5mp7rao/oalSXU7f3yVpFyvCrSEgY/eJW4bkGbXxQVSfP/n7ftOo9+7QaYaKuTKDQdIPMhW+JqZs5W4kYOTo5ghERoLXY3P8bVzuLhsOjDjgNMcToGkfmfyFHYSRW8H+kYTR4n5qicEGH4fa/BinbyISzM+8RlBv6Z+ZTN1vLRZfhr0piAuFfqUq+qkbq6ALsppAT24sdLDVn0u+yJIHsCIsJEzLE2V5CYoqSiUP2G1YcQJWB3I57FeJ1X9fxlIMILCkymg6ESmLt8i+KYDisYLDQYAQ=="
+      },
+      {
+        "type": "text",
+        "text": "{\"verdict\":\"FAIL\",\"resource_address\":\"aws_db_instance.target\",\"property\":\"storage_encrypted\",\"observed_value\":false,\"explanation\":\"The planned values for aws_db_instance.target set storage_encrypted to false, violating the requirement that RDS storage be encrypted. The aws_kms_key.target resource is not linked by any resource reference, and kms_key_id is unknown, so it does not change this result.\"}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 2176,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 266,
+      "output_tokens_details": {
+        "thinking_tokens": 125
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  },
+  "latency_seconds": 1.8111284000333399,
+  "input_tokens": 2176,
+  "output_tokens": 266,
+  "returned_model": "claude-haiku-5-5",
+  "estimated_usd": 0.0003506,
+  "response_text": "{\"verdict\":\"FAIL\",\"resource_address\":\"aws_db_instance.target\",\"property\":\"storage_encrypted\",\"observed_value\":false,\"explanation\":\"The planned values for aws_db_instance.target set storage_encrypted to false, violating the requirement that RDS storage be encrypted. The aws_kms_key.target resource is not linked by any resource reference, and kms_key_id is unknown, so it does not change this result.\"}",
+  "verdict": {
+    "verdict": "FAIL",
+    "resource_address": "aws_db_instance.target",
+    "property": "storage_encrypted",
+    "observed_value": false,
+    "explanation": "The planned values for aws_db_instance.target set storage_encrypted to false, violating the requirement that RDS storage be encrypted. The aws_kms_key.target resource is not linked by any resource reference, and kms_key_id is unknown, so it does not change this result."
+  }
+}

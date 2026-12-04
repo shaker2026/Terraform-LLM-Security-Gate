@@ -1,0 +1,59 @@
+{
+  "job_id": "claude_cfg_30efdd449886cbae58fc_resolved_r3",
+  "attempt": 1,
+  "provider": "claude",
+  "input_id": "cfg_30efdd449886cbae58fc",
+  "representation": "resolved",
+  "repetition": 3,
+  "requested_model": "claude-haiku-5-5",
+  "prompt_sha256": "b6bc869f19207e46a78aa236a2f5dc7bbee68daae75982392844f9b65b1d8dbf",
+  "accounted_usd": 0.00033,
+  "status": "COMPLETED",
+  "utc": "2026-12-02T16:46:35.539989+00:00",
+  "raw_response": {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011ChdEnvhYA5HPpkCoQuCXB",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"verdict\": \"PASS\", \"resource_address\": \"aws_lb.target\", \"property\": \"drop_invalid_header_fields\", \"observed_value\": true, \"explanation\": \"The aws_lb.target resource has drop_invalid_header_fields set to literal true in values, and it is not listed in after_unknown or planned_sensitive as unknown, so the policy requirement is satisfied by the supplied configuration.\"}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 2625,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 135,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  },
+  "latency_seconds": 1.076230000006035,
+  "input_tokens": 2625,
+  "output_tokens": 135,
+  "returned_model": "claude-haiku-5-5",
+  "estimated_usd": 0.00033,
+  "response_text": "{\"verdict\": \"PASS\", \"resource_address\": \"aws_lb.target\", \"property\": \"drop_invalid_header_fields\", \"observed_value\": true, \"explanation\": \"The aws_lb.target resource has drop_invalid_header_fields set to literal true in values, and it is not listed in after_unknown or planned_sensitive as unknown, so the policy requirement is satisfied by the supplied configuration.\"}",
+  "verdict": {
+    "verdict": "PASS",
+    "resource_address": "aws_lb.target",
+    "property": "drop_invalid_header_fields",
+    "observed_value": true,
+    "explanation": "The aws_lb.target resource has drop_invalid_header_fields set to literal true in values, and it is not listed in after_unknown or planned_sensitive as unknown, so the policy requirement is satisfied by the supplied configuration."
+  }
+}

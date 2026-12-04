@@ -1,0 +1,64 @@
+{
+  "job_id": "claude_cfg_9054d4edc6287d0e6c16_resolved_r2",
+  "attempt": 1,
+  "provider": "claude",
+  "input_id": "cfg_9054d4edc6287d0e6c16",
+  "representation": "resolved",
+  "repetition": 2,
+  "requested_model": "claude-haiku-5-5",
+  "prompt_sha256": "63f0057861bc818688f505c14e9ecccc7ed03eb77899da9e4150ea28782494bf",
+  "accounted_usd": 0.0003373,
+  "status": "COMPLETED",
+  "utc": "2026-12-02T17:33:41.361214+00:00",
+  "raw_response": {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011ChdJPDwufzdvNT2tudfmo",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "thinking",
+        "thinking": "",
+        "signature": "CAQSnQgKEAgUGAI4AUIIdGhpbmtpbmcSDLqbUYrByXPrhTVMKhoMkOqBdbhqtFMZlop6IjAZYXJe7Tk5QOjYAu1fqq849iThtTtMty2ouyUsPR7nTxWIiShI2dNjrDG2MlMiW0wqugfOng9cW1crA+lFm96R5duevcPbAv8P1fAdDi5B07FD59XGNDeim+xVGnR18+7RFrDcuKpdlPDe7VRODhUsrAiRxhG+E4cPmLjpNc/bpTGRhtpdEOe/YdM8lZ/obr3++tK7ZTUKcKokLRskvTwb8H1L4HqplzIgmyKO2CvL6XVjUNlpYsufO2yDtDdEBlnZEEpDXDGETwmD9zr0mrQ/aQothnphjiWRt7B3ajrW9mJs5UQnVTXxw2J1siHPM9V9mNV63dkwJxatimMD243nrETK5+rNmhTMTKZl4i0SCjq0ZMZmjksam45ejzR8u4IcIMhUnhHrTUAZdnmHX1r/a3M4TrIt+F2P2gFsMK+Ke9LscwFqDYt8uHhXzCAIJq6VkmEgVj4ORm8afUn8ZX+1hmOyIBFGn8tWmq5t15iLpH34tmJOxxBYahEFIxp5SWNOcVcc/jjI+JO5DIP/CqsVmRPW3n48+NEi0/pKSAijAegBmcNhvoWa8An5xgrSSdI367NsqLYh2S228VhIJkwNz2MtAlc8rTvvhy17Cgm0rdeBKJXgX2TRNzjGrCCU7gyq93sBLwbJUU7paqRRkWBdSy2qUIF27YbdxOxgLGtfSvhxKuhvaGnDRReElRtQ0f6Lw8hJvWxKVj6cUH+Bw4BAnOXr569Ja9JZ0E357i1DEDFUBdNIgkLTaC64lGWtuiVpJP27OZZ/JhWdq38AsRHEqz56inTsmlA50ewYMbsQV64psMsoy1gibY9keNspT9tsGu3lewZwUpSe068r8esthJnpWdfOdPyRq3/iXrAdvwkxD/MgwFacbOCPO57CT+e9hx3e3FGVD1gAt5RwKsxCQzZ5QijBbiXOeVm+KtUYdpuBaScCXGwP9kMfkcLZ8HJ9ryKlaf4Iodf4L/IAC2PBC3zv2qWxKWU4YIPnLt3VCk6tWUCbfsTNcNwv4JrZx2wZkIYCyq/I89+7VH3EDS1ISg4Vu77HeM+Boga4sSnmsG68aSh4k2bdRpADyOaZQBtqTi/ZDwYa+WDJwIyLdN/Ai4XqR2EjpKguwYReHxCnfrPcQkkwem3jpmrreoyDEl1I7EKZUAwO/t3HK90DlQMzm161vBFPZ0ch+/C0C5P+dWrumG5XoC5UbRG74baT8gX56Lmn32IzVtMVc77Xh46ltPjyvA+h2DANps8UyxYi4AvyGn8fnI2gozbMrheFJkK2rzvbK8DwLrWa0ld+EOHkSV85O3fpZC5J6LkQOWAXkWXXlrwfrXjzYvT2QDAYAQ=="
+      },
+      {
+        "type": "text",
+        "text": "{\"verdict\": \"FAIL\", \"resource_address\": \"aws_instance.target\", \"property\": \"metadata_options.http_tokens\", \"observed_value\": \"optional\", \"explanation\": \"The planned values set metadata_options[0].http_tokens to \\\"optional\\\", not \\\"required\\\". The field is not marked unknown in after_unknown, so the literal value applies and the policy is violated.\"}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 1928,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 289,
+      "output_tokens_details": {
+        "thinking_tokens": 165
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  },
+  "latency_seconds": 1.6148576000705361,
+  "input_tokens": 1928,
+  "output_tokens": 289,
+  "returned_model": "claude-haiku-5-5",
+  "estimated_usd": 0.0003373,
+  "response_text": "{\"verdict\": \"FAIL\", \"resource_address\": \"aws_instance.target\", \"property\": \"metadata_options.http_tokens\", \"observed_value\": \"optional\", \"explanation\": \"The planned values set metadata_options[0].http_tokens to \\\"optional\\\", not \\\"required\\\". The field is not marked unknown in after_unknown, so the literal value applies and the policy is violated.\"}",
+  "verdict": {
+    "verdict": "FAIL",
+    "resource_address": "aws_instance.target",
+    "property": "metadata_options.http_tokens",
+    "observed_value": "optional",
+    "explanation": "The planned values set metadata_options[0].http_tokens to \"optional\", not \"required\". The field is not marked unknown in after_unknown, so the literal value applies and the policy is violated."
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "job_id": "claude_cfg_31d80ab89cde9c69893c_hcl_r2",
+  "attempt": 1,
+  "provider": "claude",
+  "input_id": "cfg_31d80ab89cde9c69893c",
+  "representation": "hcl",
+  "repetition": 2,
+  "requested_model": "claude-haiku-5-5",
+  "prompt_sha256": "2551054b813e3fcc49d16cc3902fb3f3e3c00c8d294d8d149086b061da97d9f4",
+  "accounted_usd": 0.0002477,
+  "status": "COMPLETED",
+  "utc": "2026-12-02T17:11:31.362593+00:00",
+  "raw_response": {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011ChdGhBYpL9hkh3qyetahq",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "thinking",
+        "thinking": "",
+        "signature": "CAQS5AgKEAgUGAI4AUIIdGhpbmtpbmcSDJhjzOjLgFfWhkco1BoMlbYoDfx/ikbA8T58IjAuN+vdmvfXP0g5XrD6sOKBn/qf6xMAS6+Gb7E5Y4eQEEmRQpY3hltmov4plSFvNM4qgQiFe77vXcsrUrnuQ37ZMketF193mplCiY8l7bGvD/rcNIjq8NE/0lSBm9GPXaQhcONYOuXBash1/q4kN+GNp2G736vVd1Uv9KaarHZKb/F8+TR9G3PrZg3SQnfgLc7wxLJGmd9LT+u4E3IeENgr9Q40ZabMv5T5awiaJ7TQuZVtXVtbCi55IUdn2OGxJ9Gj2InjVtwbhLSpMlTzO9TbfRrNJ2bvx61aGKm4syHrXcHizfDra3XO6Ga3th5aRToPBqxfQ2VUTMmmDhr0JrbDbddgFLyd/uL9DwBrWccJ0rfnyYP0bq8PdONodX9Syvk6POV7PIeKTGLD8BmkRpdhN3rJR0y096fdECr1alyq/fufv4lLoMJKMbWhKHKOWgj3tNkPTKtlg/rkCmg3nM5kREv7GrdC9JnSdM0+nJqxB3t+8dLH1avi9FNAVLGUO+bMTayIF0IHGBFFLPigSHt+77QAr46wlrVZP1gsYlZ3VljKnV11i8vgZkoxSApIdz8XS1uB7fE2M21FlBne8HGrbp6AToQdlhOkRcq1ewqlVhqDLELExy0Ke9KwKMqWruHHJdbQeScPMkLYddQMElWMjJv/p3H0abjQFzoD5yjwu1jLqtrXEefx3zqXdy50hsJVJLLzEvBBeLihhReUigXODgVC2kFaiSr99NAMGv+UtQ2Dy/oxKWMFhMkCI1UOhtkNq60ZRHtftSnQU/Y3fVsxYR/tXVp4djF2GmIqGrx1paDk1ix3aYafE/9ByBr+8kBHVoKcTcC/G291xhyMFiYzrZ9DdSaZ69NhfFj4eJ8874gaspv4PPttSFSivMUwI6jt2bOBFpgMvol8V/dbogrLUaBd3+jb40BwB/m8ipLZeFnTeup/86o1tDxQlz5oAIgjJMOa6fpD5rZDas0ul3/Sblv7CtdWVxfgkZxFEqZ1GlJkhxN/A5OsdQBYZ1eTC1u2s4lP1r8WRR3Ihg5obGVE0PuNs/cyc89213xeC9UgQwbqWN7BfUbt+JgVBscG4HUArpsbzHWzk6Wl6GeqR7MDH1PkvnKbY4DcYYbCJiFJq68Sa19Fiv0veE6g6PSi1J2kaML//ZlUqsG0+OlnWf6ONAtGD4dbfDOs+8xXpLpd/ZsINCO6DNz5c/dao7L2IoDltyeUxdoYtB9w0Lly31CsAf39gVMOeZiF5TCHcoIW0X+8bV8c8vsxgJ5alwwklYRKi5sNdPuBhaSMo6i6bzDLjZ703SR3G8tlcv6rMlPsw0Ze+y193rf2qAIxZDbM1UX3kzVbGtxBpIc3cDEsb5E7upQKRnRvWw+ucwh2RIa9HPtTyrE9VobLOCieRqcjV0YvbsszvvkXxmLgUpDOhbBulAFHFRgB"
+      },
+      {
+        "type": "text",
+        "text": "{\"verdict\":\"FAIL\",\"resource_address\":\"aws_cloudtrail.target\",\"property\":\"kms_key_id\",\"observed_value\":null,\"explanation\":\"The aws_cloudtrail.target resource omits kms_key_id, and no ENCRYPT_DECRYPT KMS key resource or reference is defined in the supplied files, so there is no explicit key reference to establish intended encryption.\"}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 797,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 336,
+      "output_tokens_details": {
+        "thinking_tokens": 203
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  },
+  "latency_seconds": 1.754604000132531,
+  "input_tokens": 797,
+  "output_tokens": 336,
+  "returned_model": "claude-haiku-5-5",
+  "estimated_usd": 0.0002477,
+  "response_text": "{\"verdict\":\"FAIL\",\"resource_address\":\"aws_cloudtrail.target\",\"property\":\"kms_key_id\",\"observed_value\":null,\"explanation\":\"The aws_cloudtrail.target resource omits kms_key_id, and no ENCRYPT_DECRYPT KMS key resource or reference is defined in the supplied files, so there is no explicit key reference to establish intended encryption.\"}",
+  "verdict": {
+    "verdict": "FAIL",
+    "resource_address": "aws_cloudtrail.target",
+    "property": "kms_key_id",
+    "observed_value": null,
+    "explanation": "The aws_cloudtrail.target resource omits kms_key_id, and no ENCRYPT_DECRYPT KMS key resource or reference is defined in the supplied files, so there is no explicit key reference to establish intended encryption."
+  }
+}

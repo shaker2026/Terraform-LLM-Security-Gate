@@ -1,0 +1,59 @@
+{
+  "job_id": "claude_cfg_e580494013922a2f86db_hcl_r3",
+  "attempt": 1,
+  "provider": "claude",
+  "input_id": "cfg_e580494013922a2f86db",
+  "representation": "hcl",
+  "repetition": 3,
+  "requested_model": "claude-haiku-5-5",
+  "prompt_sha256": "e82f89380485adc0efc1d784fd0f82a17a0f3203c9cd7841ef04cce9e4a980ec",
+  "accounted_usd": 0.00013710000000000003,
+  "status": "COMPLETED",
+  "utc": "2026-12-02T17:13:32.715091+00:00",
+  "raw_response": {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011ChdGr8UX4ZXwcg7CQnT1R",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"verdict\": \"PASS\", \"resource_address\": \"aws_ecr_repository.target\", \"property\": \"image_scanning_configuration.scan_on_push\", \"observed_value\": true, \"explanation\": \"The aws_ecr_repository.target resource in file_01.tf sets image_scanning_configuration with scan_on_push = true as a literal value, satisfying the policy. No unknown masks or overriding conditions were present.\"}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 676,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 139,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  },
+  "latency_seconds": 0.957707199966535,
+  "input_tokens": 676,
+  "output_tokens": 139,
+  "returned_model": "claude-haiku-5-5",
+  "estimated_usd": 0.00013710000000000003,
+  "response_text": "{\"verdict\": \"PASS\", \"resource_address\": \"aws_ecr_repository.target\", \"property\": \"image_scanning_configuration.scan_on_push\", \"observed_value\": true, \"explanation\": \"The aws_ecr_repository.target resource in file_01.tf sets image_scanning_configuration with scan_on_push = true as a literal value, satisfying the policy. No unknown masks or overriding conditions were present.\"}",
+  "verdict": {
+    "verdict": "PASS",
+    "resource_address": "aws_ecr_repository.target",
+    "property": "image_scanning_configuration.scan_on_push",
+    "observed_value": true,
+    "explanation": "The aws_ecr_repository.target resource in file_01.tf sets image_scanning_configuration with scan_on_push = true as a literal value, satisfying the policy. No unknown masks or overriding conditions were present."
+  }
+}

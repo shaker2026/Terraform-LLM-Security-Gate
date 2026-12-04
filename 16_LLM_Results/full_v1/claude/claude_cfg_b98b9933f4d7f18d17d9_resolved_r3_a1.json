@@ -1,0 +1,64 @@
+{
+  "job_id": "claude_cfg_b98b9933f4d7f18d17d9_resolved_r3",
+  "attempt": 1,
+  "provider": "claude",
+  "input_id": "cfg_b98b9933f4d7f18d17d9",
+  "representation": "resolved",
+  "repetition": 3,
+  "requested_model": "claude-haiku-5-5",
+  "prompt_sha256": "48873c8abe035d91e5905cf230037d6bc0460d5dba7e55369ef72c5706a98c5c",
+  "accounted_usd": 0.0005055,
+  "status": "COMPLETED",
+  "utc": "2026-12-02T17:03:38.332890+00:00",
+  "raw_response": {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011ChdG6K9VLhDhMgxBsxamp",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "thinking",
+        "thinking": "",
+        "signature": "CAQSrQoKEAgUGAI4AUIIdGhpbmtpbmcSDG0aTKZIAl8QN6ymKBoMKuy5gfzVdVLt+RYqIjDWd25kvt5cv5bevlqL643721Ap+/qzr2tBtLN5yU+B/4BDOoANcmjONBsC8z0YQGsqygnkdSywHfFehlcVMtOWl6Qtdoy5GBFnD0LkE+KzRnSRwMIpLY7i78ocmlLyFJevV7I1A4gxhB5SQmsoyWPuB8SSgyJUu5LYZQMMhteR3ebAU7zezbsTynwBIhcpfoxhycN6gNdSgyf1W2mNyC3mLjimDbpiSclF3folMN09ePecO6Cqqo02PGHdDkzTy3339HAqTkaChMRYmddthq5T0u0Bl2zC1NH3VDgizr6AcR8q77CyvZunWlKAkhZQDSBkVZFZdYJySntqln8EU9VJzC+p1nHbjabr7fzD5hkrDO36ywPOqz62RNsl7ej4bp8c3dLSXp0ynzIidRy6Du/crvRWAohXX+xqjfGqYKI9qt8o8A5/eJ2rTXliYsbWlQc/Dzm3A/N+kIRAq5ynDCJRIMbCxI9xkdM8Hjzc19CflpXoLxxAq755BUWE4RatPjQ5qWcb30IJbAtswqn8TpdCcl/z3TUBiBkNjn8DeResETh9sslUcuaqPmikD4+6xBygHY+zbLsn5ftv0wJLedDsBD6SntIDpLo9IeqFtRKKVjXsDK9g2OdFOIwwRcTitdg12PM5ky3hBnEl3Jm/Y2b9wJ1Th8Wg+84/hFgOgIpnW9ZCWltmJq6X6D4zNBCJRviib/lO1TW+BFMVJx1QHHPvreLjmANL3k6rJt9I08EGUnl7ZDr9/aLq4FWlJStcqPjdUm8hqlg03pElHIP0wPHz77L7+jjhM/7fPzVJgqq18Ht6cRhsUshx1X4vav6EYsRUg0I+cvvbIo50fb/0QM0bLKo3GB6iyLyBAiMNKgHMEMHZVOp/iKtGwFpcjbbXEvHmcUkAnKrFlaBMN+WMSlRwSxrSlHhLzjIJhiPLvQqqd1Z6ZPUi0AaDN7cs/YVQAx0P0frV4KoOX0hI8k9jMbhjH76Agyrfp5uQv2DScAi1NeHblBmOBDfNpq7vkwz7VL6N3TtwD36uySTRaXBvaeFw6IZLFpR62u88PA49jHRO1+Ly9S0gxbqZnivguQ7WixIpg+BedAfY8EyPMbdu6kcN6TOoa3Q7pmg8rrFEh0gGIcELaPEWvyozy/8uIsj/gZOUuwCqOj/vr2HdlyVgAOpKRmCKgb7GJyL1FPQc3PH/NQiUxZNDUqQ+WxIwxmf2mN/C6JrwcBUkh6UgqEz/+JEfuLTYf7NZVnl2yrnXOT1gg7lSp0BSyTyZ4Y2X57kuK0p8Y8fqCWALIlPaRpLzL2AjMuztEQ0+M4vPJx8h73u08CPpum8CFkfP6Ah3bdZnmHK0KVYFBO26IdFnzvviEBXX6Ly4BX3kJFujpKtgfTnruwpSRRIawFACJVBM6wd6gJV6tTa1PtB4DGdobFasBoc9i339w7vFme6Wn1Kp0/vJT3fGTyWxObycpVwm9FHlU4pStdd4ykqih65zPYNc2P2Fjbb9sgmxMBMPp9Qs+aTW/bqMepuduXrzyeQV6tqyuSu5DUxOri74vqZoBomAQ5Aqo7wLnYhZ6Cd4gmcGVrIWeS5w8PK1UAGOUzqkKyShzu7mvtmwNlHXsJjvQ5bsBsNfoPdFSZKYCscTbZuS/huk0Z7qWPPn1I0fTUQw/IbhzBfX+Ayd8Pif4q5qzZY/w8B5BzSTVEDcuMbfE88mkxgB"
+      },
+      {
+        "type": "text",
+        "text": "{\"verdict\":\"PASS\",\"resource_address\":\"aws_cloudfront_distribution.target\",\"property\":\"default_cache_behavior.viewer_protocol_policy\",\"observed_value\":\"redirect-to-https\",\"explanation\":\"values.default_cache_behavior[0].viewer_protocol_policy is 'redirect-to-https', which satisfies the policy requirement. The property is not listed in after_unknown or after_sensitive, so the value is known and not masked.\"}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 2910,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 429,
+      "output_tokens_details": {
+        "thinking_tokens": 276
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  },
+  "latency_seconds": 2.157728699967265,
+  "input_tokens": 2910,
+  "output_tokens": 429,
+  "returned_model": "claude-haiku-5-5",
+  "estimated_usd": 0.0005055,
+  "response_text": "{\"verdict\":\"PASS\",\"resource_address\":\"aws_cloudfront_distribution.target\",\"property\":\"default_cache_behavior.viewer_protocol_policy\",\"observed_value\":\"redirect-to-https\",\"explanation\":\"values.default_cache_behavior[0].viewer_protocol_policy is 'redirect-to-https', which satisfies the policy requirement. The property is not listed in after_unknown or after_sensitive, so the value is known and not masked.\"}",
+  "verdict": {
+    "verdict": "PASS",
+    "resource_address": "aws_cloudfront_distribution.target",
+    "property": "default_cache_behavior.viewer_protocol_policy",
+    "observed_value": "redirect-to-https",
+    "explanation": "values.default_cache_behavior[0].viewer_protocol_policy is 'redirect-to-https', which satisfies the policy requirement. The property is not listed in after_unknown or after_sensitive, so the value is known and not masked."
+  }
+}

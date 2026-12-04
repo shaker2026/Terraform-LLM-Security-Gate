@@ -1,0 +1,64 @@
+{
+  "job_id": "claude_cfg_ef3126647b69e3132d82_resolved_r1",
+  "attempt": 1,
+  "provider": "claude",
+  "input_id": "cfg_ef3126647b69e3132d82",
+  "representation": "resolved",
+  "repetition": 1,
+  "requested_model": "claude-haiku-5-5",
+  "prompt_sha256": "3fff60d185fe7e7dafde10d96f47f960ae8848461390318bc17934225f1d50a7",
+  "accounted_usd": 0.00024460000000000004,
+  "status": "COMPLETED",
+  "utc": "2026-12-02T17:23:20.534544+00:00",
+  "raw_response": {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011ChdHbThNDqU6CKEkX42oL",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "thinking",
+        "thinking": "",
+        "signature": "CAQS4QgKEAgUGAI4AUIIdGhpbmtpbmcSDM5aMeD8I+cShk8FFhoMPxrbsNulZHOD7k8mIjBdJwNqTKGNmNkkiQnylPvJOkVC0+twtKtLsVIkfqgohrQYCnXDgnn9dv7ZiWUeu1Mq/gfkIHsuAZ1N63YukgDQpg3h1cVfJrOJ5kV5iSJypb9aKC+hpF/SoFqm8x2SFOcYGhbCWeieUW3UDlzvbPVKNYc25QzgaYxhta9wpsxzGNX46pwpNowFRZEvbvsZWMfaVA8msTy8vHC7uOHww2mvCoO6Clt9V+8MY0hjR3s8OukkMw/1AFdY5Y7fu2ig/L8hpMoMprcletLJLYuTIec4Y9JpdJ8cjwdWgvTmIbD3Qt9VO+QE25mrjL8bsQ6Uw2Xyo/28KMqvR/Yk1v7pyyHKc5yqdRKXh8JIE6bSWdp69R0zATDRNrKFT9zAbd6fWbH37E/qvCX4w0eaDvm09xROjbtJlNcX5jBTr/y0Kf5utObI8tScqjrpeXxpD+O93V72jtgPnx7t3/7ZFAJcRYt/Hd8xCaEAPsr56KvpWGvYVopBbHDB18zQpwzVRjwR+MgynnkPLxJ889oh7iX4Tny53IpSOpqNMWV0VUnY0xAzYDChiNBDjb1gUHTUriQ9/0fFuC4MEpkf0bXjoO4Yw/03ar+D2nJiLidHWoWVMUvkzoaEUNQMHsxwjYtgMQmTy4KwWXfeFzNhR6oGC1cVbK64wflzuuSqykmrR9Pj8TQnHqoBD2+vndmw22ypals7jZKEOqtYJj6nyeUmV5I93uYye9TOOhBG3Mmd39MGUdyQyI2oQKLFy3mF6rYFgtbUFgjUeSFlYE2wdwqVetVetDHRQl5hdv58YQxGCNL9EkT1NGI+oPzkLINj5jECYwmb+S+nheeZWRA6+vzdhVWSFqNkLWcQGRYaCgZC2aSB5+MmgtFmhxRariS6iW8Zamu1Xy8Ls4W2L55kRN+9CvFMg6HW6UB83TgOQ1FLfRVMszeVz6NTXfrwZ5f+BBckFD/uicRuoK1K9iE/cFknsmOjbo1flKcLxicpfHQSTE0RQDL4BQLoHncMYyYV/qSSF2G7kvLR39Zv3D5I0swFYDUp+Ng2btPXTHWMGinxsv6Ei77OTsoF8Q6mOcsvZZPXdgjSWarU67yhJegSA2xy9AWXuHffN1Z4NsyHFQtbaPhW7j44KO0o7UpIvpctCH98T0Zbj2dcDYZBFJbfs68Ogx6539GGA0AR5jAl08V0KeZZIJJ1N7O4F/eM1Dnd+haYRXaOjFMTc51gSLXuJox7fboDSKSmaYMa0HDeOsvkveHXKlstfs5zQH2nPY0ome8o9Xy4eaD7WZLa1r/JBSS+LNReVP3l7Bt+XXgyq2CG8IfKTgCCGDtcrWj9GkY6ZtAlC1NVZkz5v9I+nq0eKOiFPs6fr4l4xlcoaoRq003VX52EHKzbn0vhd9Cua/IyYUG4soGKiA3qqt9Y1AqZSpTYWkZxo7MfpxgB"
+      },
+      {
+        "type": "text",
+        "text": "{\"verdict\":\"PASS\",\"resource_address\":\"aws_ecr_repository.target\",\"property\":\"image_scanning_configuration.scan_on_push\",\"observed_value\":true,\"explanation\":\"values.image_scanning_configuration[0].scan_on_push is literally true. after_unknown and after_sensitive for image_scanning_configuration are [{}], so no nested field is marked unknown or masked and the value is not overridden.\"}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 736,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 342,
+      "output_tokens_details": {
+        "thinking_tokens": 202
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  },
+  "latency_seconds": 1.8275378001853824,
+  "input_tokens": 736,
+  "output_tokens": 342,
+  "returned_model": "claude-haiku-5-5",
+  "estimated_usd": 0.00024460000000000004,
+  "response_text": "{\"verdict\":\"PASS\",\"resource_address\":\"aws_ecr_repository.target\",\"property\":\"image_scanning_configuration.scan_on_push\",\"observed_value\":true,\"explanation\":\"values.image_scanning_configuration[0].scan_on_push is literally true. after_unknown and after_sensitive for image_scanning_configuration are [{}], so no nested field is marked unknown or masked and the value is not overridden.\"}",
+  "verdict": {
+    "verdict": "PASS",
+    "resource_address": "aws_ecr_repository.target",
+    "property": "image_scanning_configuration.scan_on_push",
+    "observed_value": true,
+    "explanation": "values.image_scanning_configuration[0].scan_on_push is literally true. after_unknown and after_sensitive for image_scanning_configuration are [{}], so no nested field is marked unknown or masked and the value is not overridden."
+  }
+}

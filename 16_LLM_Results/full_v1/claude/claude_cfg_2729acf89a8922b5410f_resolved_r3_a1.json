@@ -1,0 +1,64 @@
+{
+  "job_id": "claude_cfg_2729acf89a8922b5410f_resolved_r3",
+  "attempt": 1,
+  "provider": "claude",
+  "input_id": "cfg_2729acf89a8922b5410f",
+  "representation": "resolved",
+  "repetition": 3,
+  "requested_model": "claude-haiku-5-5",
+  "prompt_sha256": "a01d83f9e9e2150a4672a6de92e81d03ee527891c9364c356944f5a81a57e231",
+  "accounted_usd": 0.00019510000000000003,
+  "status": "COMPLETED",
+  "utc": "2026-12-02T16:42:00.955115+00:00",
+  "raw_response": {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011ChdESgd9QtsFLGB3bpmjE",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "thinking",
+        "thinking": "",
+        "signature": "CAQS2AYKEAgUGAI4AUIIdGhpbmtpbmcSDDWaCIP1814pATqQtBoMIYac0w776DxkhPc/IjCLUshmwJzuF50MRHzvyf6Xz5T4t21utlopT16LuVJNlFJ5EPXTH/sZ/STac1I2P0Iq9QW23k1W8cOBBfRRRzFdzb7qhwxEVQSleQuWBtb/6dm4s3J/y5P1P0RY4DNfomZmYwPzD0/znOTfXA1sgBDf8FTCy5KUl7lRR+R2CVQDU5ks9RU3i63fsyda+/90QQeK4RZMG7BEFdOGqiJTgu7FoPMwga5B/VoWxFG6xKXpK8GxJrjxT+W+wmO0LdnOfgVFBbaTMl1qthEL4+NEa6eDk07819XdhxQyblqr25BT1x+hH1xT4+sg+LlWrZwFX/gC7ylF2n1sMMt9s5CXr0hLfqao16vpQ55h/+XDfEq0/ipKo9OerJWaxA25wH8es7vgSsiSRp8DOdFh1C2F6DZlAOiJKOOyl1+eUa36s93qc831K6aM2tPZHk5f6QnehZ34HeIHSwtePfYlhJSlEWWisRRYsmZPmilmdVkv/KzrIdcZ+eFD6V4QC4eDmhS5QwZaQv6Ze8Vz9c6mZfj9PokXu8Ba2YHjmkr1lyldfFjbs0XknoAjMUlJZope3Q6WbTgpqyLei3bzZ0F7yIduRmzyOxSAIBPo2PRPdB6bGF3oVh7WfwhTcGVdHkRaCvNT6+8K+kcV3DDx9kVdGJzunLNT5ahPW9XGv9ZqgCedd1lBwJEuLvJIdPzChdZ2iY8VzkW7KRoNfq+qMOfi0wKds0ZN683XN9KzapzJwlhibUUxKpV6Z3MDRtArTEUARjBIpxPfGh/ZAqTQwSr6pet1MVj6JQJW7GJIiC2qyx6SWC12qOznEPeRz83+MoX/YEOi9yr323wfp5P6dLkFMwWLzjhbBAVx2ovbwuAFF4CbwlGby4IvILQouk2zNHrMcTsNbdzQrnR2mrSVI6alCgdh1LZ1lSRyEjpSXL2n5jf4CcjEvSiUqbkgp8GmDLoVqj1eShQ5WKIpLwVt/QO5pj9P4rFj2j0gOE1WtxHR+FkcgcVMEpya8qG5/ntILCixg8p/EA9Yj+jxU0UWb/jZ5aAFnqq4JntMwTr6QT2/VNveViAuXazb47TzCeGoGAE="
+      },
+      {
+        "type": "text",
+        "text": "{\"verdict\":\"FAIL\",\"resource_address\":\"aws_ecr_repository.target\",\"property\":\"image_scanning_configuration.scan_on_push\",\"observed_value\":false,\"explanation\":\"The ECR repository sets image_scanning_configuration[0].scan_on_push to false in values, which violates the requirement that scan_on_push be true. The after_unknown and sensitive masks do not cover this property, so the literal value applies.\"}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 736,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 243,
+      "output_tokens_details": {
+        "thinking_tokens": 101
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  },
+  "latency_seconds": 1.3930854999925941,
+  "input_tokens": 736,
+  "output_tokens": 243,
+  "returned_model": "claude-haiku-5-5",
+  "estimated_usd": 0.00019510000000000003,
+  "response_text": "{\"verdict\":\"FAIL\",\"resource_address\":\"aws_ecr_repository.target\",\"property\":\"image_scanning_configuration.scan_on_push\",\"observed_value\":false,\"explanation\":\"The ECR repository sets image_scanning_configuration[0].scan_on_push to false in values, which violates the requirement that scan_on_push be true. The after_unknown and sensitive masks do not cover this property, so the literal value applies.\"}",
+  "verdict": {
+    "verdict": "FAIL",
+    "resource_address": "aws_ecr_repository.target",
+    "property": "image_scanning_configuration.scan_on_push",
+    "observed_value": false,
+    "explanation": "The ECR repository sets image_scanning_configuration[0].scan_on_push to false in values, which violates the requirement that scan_on_push be true. The after_unknown and sensitive masks do not cover this property, so the literal value applies."
+  }
+}

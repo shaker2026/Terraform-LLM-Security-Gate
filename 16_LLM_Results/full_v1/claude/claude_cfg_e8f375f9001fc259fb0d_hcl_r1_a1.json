@@ -1,0 +1,64 @@
+{
+  "job_id": "claude_cfg_e8f375f9001fc259fb0d_hcl_r1",
+  "attempt": 1,
+  "provider": "claude",
+  "input_id": "cfg_e8f375f9001fc259fb0d",
+  "representation": "hcl",
+  "repetition": 1,
+  "requested_model": "claude-haiku-5-5",
+  "prompt_sha256": "4d42ced4f138f79e362e39652d240ecaa9d68e571295e0b139d2d8c70d48e0af",
+  "accounted_usd": 0.000275,
+  "status": "COMPLETED",
+  "utc": "2026-12-02T17:47:51.046219+00:00",
+  "raw_response": {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011ChdKTrjDaRW23paohMsA8",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "thinking",
+        "thinking": "",
+        "signature": "CAQS+woKEAgUGAI4AUIIdGhpbmtpbmcSDI8rKZ46xtjsHpN+HhoMpG6s0SJZl4YQLCnTIjBcdWEDWYrEXYkvUEorH6YsZtuM9Bamg7PcC49xGZLA4V2+q6RA7v8U7LveM1GTb6kqmAoE32jn9+lH6bOwxiXTtin9FYt1ziQO38zK9Zgw/Z3p5bXo18lTqS0Mf2JFwnnQv0coPqzLTeQZ/GGPO+7Y6CJuVOIYvgQPmmKWazxLd9eKUpFp6IUiri+o2+o/240XF3SKj7wgwlvZS6FAqs0+Q7zjHV1UGk0MJs0YwU3TI12ZYeEBYdNlSyfuIQ9rU/8qi36IMB6hpKO8V4ww5P6psvj+W7crIlVWe39Z4mObEnXcQTJwMWiaSjzM/rkX637NvqCwHpivJrMREED9PZFeSs3OqJQEzphLWtd/bHK/IWG4LgwVxnSdcaTblteISUrHvxhKgRg/kl7kcwlVAwCco9RyJc/oRIcvnjdlrLCt1CqSWygq/SWaQeo6HKA10qq2W1aFFzSoHoPQWTe23fAfDf389TOWztTjmWG0jHZhgAZJPteukJrOEMucjF3lkqoOjDqRzPJgW06+PLfFcixblxwoM8LE576RSVu/elb2FUI8eqepwO0wnJNm4+4L3eVaSnajeYtMP3e7fBvFilq3dnLgfuoeADgOSb3GN0z05q/1rBFyJnwqebLpHCCC9e6GQylYTRSjmX2sTlN8vsa61A9QYzKmEgCbBQj/TjT1WAsR7A1xZa/zVdhwpXsm5TzafwvpohmgtT9EeilrjL3Oj59QFijk9YeI6N+mhpgBW1GckAvviM0o4+H1ocp1ISY67sXAo8V1J36NiCwLVtMp2jLlzHhD0iSTrrkFwte2QxUm27Jl/r58TQzHMuAauINjvOptPA1ReXCj6V1j5Y5zVxD2VulD7E9EhUzzH/7nY+0LZ3OM0SMG/EJDGQBH47yuO0QOeFXJeu/E9NHhE2aaccf3b6EdJ75SD4jFRjrm13BjOqqD7s7Xno4Zn1EROkJgQAsnsdDkhm9quOBS4vDmXr2nyZnOxSVyakuZd4zJOyaqtrAETi57ihTZZwMigFe8ZqXUYH88LEBFN8lcOipVedovrU0qJwXtE0hQjvmDI75YCi52m6eHeoG0XcQkozg6JQJXDCzAm9T/3Q88EX9Zqavk7xqL8qFGimvw8eom/uqsRUq5m1FYGsOn/eTI7n+dirgjoifZNBA5uq4rpLHzrpGJH8SAM/uOdVQWEEgH8H7Kd1KP9X4PDnmtDIktK2RLDnvcm3hig6SOQPL3WSgkbdqqTgtDJZDL0kcqvM7kxLW7Iuym7fsNAWvDeMlCZhqyh3acsA0VTwMD45M8ukXaiMr0EBGX6TYIYms2ZdmeankOWk6/s7MPa0WO88/EPwfsUZkMl5Z8ATi/A/Yz7d9gjp2UbQHNX9Gtein3A5tsonEXRdKiaW8tPDAiA3M3791v54ChnZfPv4KkjbNEcKM2j98hCtLLcp4D+kvbtUmz+wrh4FuuXxhJE5gyi9N+C0o0cM6aEkrVORrMawILaF3S4ydentTYLgFeVrqIblDNE4S+2K8DBapnEGa/X6BEDGRjfnSovyuPh3QUgtrmimWPh55+GynPVxdoley9GgBHiE5SubeMiUbIk8hpH7EP/VTcoO3loEbhO4cq9CwONlWSSCbHDuDO+SYpxvrmtjTeuZt0z7eQaHD8x9nty300w1ydHJRgp73HrDr2vT9+bAyTOBzZ2//Zj0PxIe5e2GE1S3QjCeW7HbM/AXNFDJziAzJAFHrTRx/SS7qVi2FbZlfe25t8VJoC1eLOqZD/8D0/axPYAEHJZ2c5Oy06eIrzWysCo8vPlcZLZ/egjRgB"
+      },
+      {
+        "type": "text",
+        "text": "{\"verdict\":\"PASS\",\"resource_address\":\"aws_cloudtrail.target\",\"property\":\"enable_log_file_validation\",\"observed_value\":true,\"explanation\":\"enable_log_file_validation references var.research_mr_0, whose supplied default is true with no override in the provided data, so the CloudTrail resource resolves to true.\"}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 845,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 381,
+      "output_tokens_details": {
+        "thinking_tokens": 271
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  },
+  "latency_seconds": 2.0774911001790315,
+  "input_tokens": 845,
+  "output_tokens": 381,
+  "returned_model": "claude-haiku-5-5",
+  "estimated_usd": 0.000275,
+  "response_text": "{\"verdict\":\"PASS\",\"resource_address\":\"aws_cloudtrail.target\",\"property\":\"enable_log_file_validation\",\"observed_value\":true,\"explanation\":\"enable_log_file_validation references var.research_mr_0, whose supplied default is true with no override in the provided data, so the CloudTrail resource resolves to true.\"}",
+  "verdict": {
+    "verdict": "PASS",
+    "resource_address": "aws_cloudtrail.target",
+    "property": "enable_log_file_validation",
+    "observed_value": true,
+    "explanation": "enable_log_file_validation references var.research_mr_0, whose supplied default is true with no override in the provided data, so the CloudTrail resource resolves to true."
+  }
+}

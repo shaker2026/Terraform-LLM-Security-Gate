@@ -1,0 +1,64 @@
+{
+  "job_id": "claude_cfg_2235faafd36086f22bb0_hcl_r3",
+  "attempt": 1,
+  "provider": "claude",
+  "input_id": "cfg_2235faafd36086f22bb0",
+  "representation": "hcl",
+  "repetition": 3,
+  "requested_model": "claude-haiku-5-5",
+  "prompt_sha256": "c68ae07daafb305db05d191daeb095663b816b81a056cbafcfa27735382be8f7",
+  "accounted_usd": 0.00031069999999999996,
+  "status": "COMPLETED",
+  "utc": "2026-12-02T16:31:10.459765+00:00",
+  "raw_response": {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011ChdDcjVSdXp8zKBf6gCHv",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "thinking",
+        "thinking": "",
+        "signature": "CAQSiwoKEAgUGAI4AUIIdGhpbmtpbmcSDCxJt5kncaKm5kWDzhoM5Mz8e/vfvHXqSWypIjDg24cY8/6O+4Ot+lx8WHp0fDFcSl97XbQpw3bq0XMr9kvuCOY21mg/rKVnFifR6FAqqAniBH4eoAR9fW3kuTHz37mv7Na0OMCKZyZqNxkVqBzU+Qkd7p3dv7R2v+ukqPYhDpzoIF7OZ/35wS2o61UJTmW8ilfbyKPt/RD+XQYu3Cp7ac6pNZIZLk/ScIvBLx82n359sqnCgUfh7BCs2v3xjFdX/qgpXRazaT+9nqFlSOWlOzLJ2ZuxzpVMKekEzj5bMcA2AYDBN39/8coD1RNoMRRsDP+9v2vN12dKacVlXbUzo16uUxiEzPrbR0bQ9O0pKotGloJ7D+b2ba/7KfOGP0sD5DhXQhwdSGt10VM3ugkGTOWdFDpIi7J8rnci39oIJIBuRg3jZZuWQlzT1IUyTkykCCkwywA1j0kwGuctj/HJDWz8eUx5HYtHPFuW1eva/PAcdVR43xw5GYI5F0aNehsl4KzawRg1pA3EQWQzkcMCRlZsWuFqeBHDGPZ+mCBWgiNV+Y50Mb19QxVFKaqjLY9kO+uJsIpXRr16vIyfTjLxtrjtYJmQ3RYtF2/ETc3bdaXUXiof5jSgsybQ12oTmw+q1J43JHqtIjGzej/ubpyT3WjM1Bj4yHdHkdZ1UbWIiR95Qj90KjPRDYAWsnOYPXeXodlMGaHH3ETvpPP0+1GfQ3J/6MAVBtqJvzI5nPHeeuNHXSAAVT8ZdQc8qXn1pYVbiKl2kXBL/9V764eqnT1Alz7iYLzE/jAnxIYfPRASGIyTfHYKHQR61YdfvUCQb5hioF629b0jRZl1O+eWqhq7cJ10O6EuX6nLzbhsaHoBaYRU+Lm+wAPuVgR3/dr4aSjSona3BV8Nx+uFWIYCb5k+cFAYgD9PDxzsc1kQ16cQdzFVgVxv5UHZY5/iwXU8ZIqoIgqI1sgXc35E6jlKaFsKE0Enj14gSSHy2SoZDFRGirw9lDrcYEsvz7qTpZuAaOX/bhrK0McISWq6IEA+g93GOAm7EsWh8IjXtZ81KiYRWQE2Rp7vKRUJsG2cirT6BU1zpKBqLEtyRcFOukEkTg0Gmb5JdEVDiFdNELfGtrVni378eUPFJUF7uPjh8VDUTTMQ7UXj470U89NgGoJv8hLNtiGYxo1Ut6dKtLwUnyrZwKNaeleo/jO72IqwfCje5oHPlS77EGkTcC+9x342jgueTrUtigf71wfNe9DwPkfVYYrBGF1I5kfU9hQxWAeQgXAm5IWsl6YnccVfFIJp8qGMt9TN+8DMZShuNltIEg3QC+RWR5mRD8IroQLHFOUMwS6Mmo20XClm5NGre9jPuNF/1cZvsjz5xsvvKkwHev2X5yJtxhEWQEmguZivTgs4zqbrN/uUbQ+L6Jnf4e2060GQwpBXdqLRWpliuPeHtySMlnX2Nq/PiHAiQ+urfGFDZm1zjzpyFJbbAEf0CPCIShGcvv6+I0dkAPcwkvGBP2A39ZrB+TUua0s69ehryS6qz1lSC3Mc4lvE7wl16S9vAkkkbeNgPuukPOmYWGEiI/2x2QNxRYVyvPIesDZvORfrbpBzNn1Ows7CBtirluU6tXrgKd5sfgDJi8YJv0H/4i37Jn+zRzC+WEnMHZ6XUmCxKuPjooxrQAkUyyZXeORqek3fbI1TxHU3eHo5GAE="
+      },
+      {
+        "type": "text",
+        "text": "{\"verdict\": \"PASS\", \"resource_address\": \"aws_cloudfront_distribution.target\", \"property\": \"default_cache_behavior.viewer_protocol_policy\", \"observed_value\": \"redirect-to-https\", \"explanation\": \"viewer_protocol_policy references var.research_mr_0, which resolves to its declared default \\\"redirect-to-https\\\" in file_02.tf. No override or tfvars input was supplied, so the resolved value satisfies the policy requirement rather than allow-all.\"}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 992,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 423,
+      "output_tokens_details": {
+        "thinking_tokens": 257
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  },
+  "latency_seconds": 2.052511400077492,
+  "input_tokens": 992,
+  "output_tokens": 423,
+  "returned_model": "claude-haiku-5-5",
+  "estimated_usd": 0.00031069999999999996,
+  "response_text": "{\"verdict\": \"PASS\", \"resource_address\": \"aws_cloudfront_distribution.target\", \"property\": \"default_cache_behavior.viewer_protocol_policy\", \"observed_value\": \"redirect-to-https\", \"explanation\": \"viewer_protocol_policy references var.research_mr_0, which resolves to its declared default \\\"redirect-to-https\\\" in file_02.tf. No override or tfvars input was supplied, so the resolved value satisfies the policy requirement rather than allow-all.\"}",
+  "verdict": {
+    "verdict": "PASS",
+    "resource_address": "aws_cloudfront_distribution.target",
+    "property": "default_cache_behavior.viewer_protocol_policy",
+    "observed_value": "redirect-to-https",
+    "explanation": "viewer_protocol_policy references var.research_mr_0, which resolves to its declared default \"redirect-to-https\" in file_02.tf. No override or tfvars input was supplied, so the resolved value satisfies the policy requirement rather than allow-all."
+  }
+}

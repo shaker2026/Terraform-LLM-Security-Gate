@@ -1,0 +1,64 @@
+{
+  "job_id": "claude_cfg_a05eb9b1bbd274b4d412_resolved_r3",
+  "attempt": 1,
+  "provider": "claude",
+  "input_id": "cfg_a05eb9b1bbd274b4d412",
+  "representation": "resolved",
+  "repetition": 3,
+  "requested_model": "claude-haiku-5-5",
+  "prompt_sha256": "f154fac00d04df5ae81215b472b357c611d622c5ad6848e4e34bd505203a656b",
+  "accounted_usd": 0.00033620000000000004,
+  "status": "COMPLETED",
+  "utc": "2026-12-02T18:08:59.487243+00:00",
+  "raw_response": {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011ChdM5MpnKFceGP9nMCjZy",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "thinking",
+        "thinking": "",
+        "signature": "CAQSkAgKEAgUGAI4AUIIdGhpbmtpbmcSDJtJd+FHe6ujrE8VuxoMACOJyDx5lmkMGkPoIjDNnmAKtKObEX5WtMb8uT+Hy+1L5H1Rw5VtoH63VG6FRbrJzx95iRKcXHL2vExP8qQqrQdRWplGtjHV9j7A3b2A3IIUlu+VmiFVyphyPnYg9UaH/Gb6s02wUZEAMz5kmuOTlm57T3Z1504LO9Qe3nexu0z6re7RlwM5SyQwR7QBdvvOML61fBwtnKDrvS07HJ+62FirkFcCVnJQdjUa0S6KamkYnGIjbCru3FbrP6+XpDo03hCqhRuJgISZwlYZUgvnXl0Kdpr7aZhucrJNh+MdlajB+9/EswvN7e6nR6OnxxhiaUexJ8sUXUrFTAy44i1Y+oonNWz47qEWnNhOl2d7vNZO54HXqfKYrHjHiVacvANfd9vrqk7MzrM81yLmCyokeV+jlRdNFcu5VO4XYzWDwBvQY98IODbsL22qxLUlHxzw+Dl373uUcccUVy2OWwAfRzZSOOUGB22ZArYIaO6ehjgwxLEglouJkohfFFoxD1gU4PL2VdmiC8+yBseFubrE+FEsB8x/ullDBazJbvd5Og44ondlHnY5CN6UfwFE7P4M1fmYJ1Kl0cfTT898gs1E4GFZ63dtboposJrG9d0GPTih4IX1hmpkS3X0sg1iEaDy9wwJ0z6yHAsVuHkPMxe8r9I2YJi/XEYx78zwR2Yxs+BwVLrmtEiv0Csr0EtGh7mUW9jvGo1IVArdIlSOof9LeUlzYO8nHsydGWNShUcZxuNnHCHR78MU1Xr1YFsi3jxEGW0a84CNMG2K5IxvK90L4ryQJ/CH/FZdPQMkuT/N3pp7svb7ulEE6sl8I0ViBrF6CPWWO2p2z+UpiPZldOSFFXlCWYRnfgcr2Dgo/1TOpI1HaFAH/U0yTqelFz8ZwbZl+MHN9+CDLCytwJt9i44M7fI6u9018I4h49cdr4jG/DqxJ7dXefS1Opl0K1r+ffPYKCQX0i7JaUeKbCeNzCCTfyHITlFkv2HgvYysF/3pjvKRcDIRzXG4Vsf1rHJhs+6dZwv6zpQaM7f0UQhm7X7wpUFdaimKbMO76AESdyk/aq3RmiFQcQpNAP0/rFr67E3MRtxKx1rpfQsAZAZ5WyrAlUtiIUJStMzt1Mhf3vIkfeOa3ogOhXdUFj2U/dQAUG5MhBLEPan1QDZAYBVi/Z0veEKNV/vI+b0Xumc8gkaEoAinrhLEpqSooO9FHWEsnF0iiJVxRv2JFDHfeiYpV89pdZdMYbG9dq5EnPi+TGpnKlvnZwRdfTI0USzWJmM8Qe1HCpW0GV5ETckNZO5MH2O2jYA6bVL3UeIIz6DYgbUTr9C2ExKb/ZzMzRzXAsNCfxgB"
+      },
+      {
+        "type": "text",
+        "text": "{\"verdict\": \"PASS\", \"resource_address\": \"aws_instance.target\", \"property\": \"metadata_options.http_tokens\", \"observed_value\": \"required\", \"explanation\": \"values.metadata_options[0].http_tokens is set to \\\"required\\\" in the planned configuration. The property is not marked unknown or sensitive, so the value is directly observable and meets the policy.\"}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 1927,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 287,
+      "output_tokens_details": {
+        "thinking_tokens": 166
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  },
+  "latency_seconds": 1.4385798999574035,
+  "input_tokens": 1927,
+  "output_tokens": 287,
+  "returned_model": "claude-haiku-5-5",
+  "estimated_usd": 0.00033620000000000004,
+  "response_text": "{\"verdict\": \"PASS\", \"resource_address\": \"aws_instance.target\", \"property\": \"metadata_options.http_tokens\", \"observed_value\": \"required\", \"explanation\": \"values.metadata_options[0].http_tokens is set to \\\"required\\\" in the planned configuration. The property is not marked unknown or sensitive, so the value is directly observable and meets the policy.\"}",
+  "verdict": {
+    "verdict": "PASS",
+    "resource_address": "aws_instance.target",
+    "property": "metadata_options.http_tokens",
+    "observed_value": "required",
+    "explanation": "values.metadata_options[0].http_tokens is set to \"required\" in the planned configuration. The property is not marked unknown or sensitive, so the value is directly observable and meets the policy."
+  }
+}

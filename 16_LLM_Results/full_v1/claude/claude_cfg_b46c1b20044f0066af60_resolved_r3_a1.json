@@ -1,0 +1,64 @@
+{
+  "job_id": "claude_cfg_b46c1b20044f0066af60_resolved_r3",
+  "attempt": 1,
+  "provider": "claude",
+  "input_id": "cfg_b46c1b20044f0066af60",
+  "representation": "resolved",
+  "repetition": 3,
+  "requested_model": "claude-haiku-5-5",
+  "prompt_sha256": "8e97fdc7c6e970defca07eeb74da08c70e2593ec39cfaff7dd8859a700110736",
+  "accounted_usd": 0.00042439999999999996,
+  "status": "COMPLETED",
+  "utc": "2026-12-02T17:04:30.955499+00:00",
+  "raw_response": {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011ChdGACEdWTwFAzyohskWd",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "thinking",
+        "thinking": "",
+        "signature": "CAQSrAoKEAgUGAI4AUIIdGhpbmtpbmcSDLiFockZl6wJq+D0qxoM5Zfdj1Jr+JeXhu8zIjBS+uLpHHLPi+Q4lAe+wpcMHZU3870+OKb7WJBtQ8VNtcCnckwaNcTW3z8jVGERsxMqyQnMANSvlrru3Kcoghi2OPBi+mbU9RgRer4ohWyHqImoXG6/qn7hQ4+ljwmKch3P6GKtB5F4RTdl5xhmMdiSmyB9l2WXqLg+B9tHdH0/NfcShmW3fPrn8dhydhNFaH5wKjQftIO6hzR0lF97Lkg8A4vGjhg1SIdAG0BU5mU0iKEGXIvxegyRKItsVjrUoG+pe+CKcoEx6qFsOnmJddDM/woDJAdN/PUd8Y4VPg90Lhr3FvWqZFYfryUFc83OiFY4JZta2aVVktxHgZQ7LwViECSmwlxGoBmiWIQ+Jm5W4FRho27o2syTaLrXLagek3PHP8GA7vYPJyqCIyi1wnrW5ljaHeOLzqn9nJKRndoxUtP2ss9ctREFkGQcBMaIPNSgCe4iq492MUmyeMmenQpXIMdrVihLt8sY5fgXzPomAD3CRGPjMyLsRLq4XkRzmgzSdLUAEMDKLIXOfEJQIqlXCRj8jyFlf9exR0P8qyP2yJ1S+Q5S7d4L6C+M+XkGcleESPQMvutj/ydv+HzqYuiU6EAwsioy3gn3PE6h2x7GRLzG8OYULw/G5fJeU0dEZ4DvbMXsViV+zbqVtfVfRxrFRaYu2MdX4yWFbO+lAMMIH7ZLZPYYRUWPiOB0ql4ks39CffKdWBAs6B2Osg1xtGJa+hQ3j5Xx7otq7L8UB53n9YB6jgOFRXoPj7TKYZbjLtxXFlh85Nfmwe2MTxFBMqCE32lBLheMixbpQB80H8q/XnOP8sxq5jcmusicHeL3VWst6nMMBePPu3HKeipp3i4NbiinXiE8hFqhewdQv7FedS1ihV9puwoVbF0HqN04U+jRssrmVqGHXrcMfiU0jY/6EoSEwbSu+9/Fv6dbY967hScqnymR4lfHUKTuybYok2Y1pGdeG07L7LsycgF68NMpJDXbUvOkOk3z6NEDaUs8M25Tk4U0I0OeY/u4VjAFVZ+ZfvDFsWoWQygXBgjqGb+/rgF230vfRfYLf0Jol7M5q8I9lmfuY8hWhf0Zcttsji7uilmQWCEZ5wlhZzZ741IStS1DeCbqeiM0F7d9tKizsZbfCazFlShZRm1Oh/vzJ1B3UYRwoRYAvZD+xQBNkOrM41ARggiL0AL0rTBs1bR/xDcU/m8RrCciUZZhuMR89ecPEUsCXbqVX+d9fMA97WV8yfTO3lwPAuBk3sCVM9csSsQWPtX/5PgDjuD832JjfFt7DMW2LM9tXMsrK1GozzP+ub5kwehy4zg9HxKaCX462VSlfNzSTUovPZbQCh1Lgm2ZhZy3FNTyKM7moI4UIfOm7g6L7fNvNBw5TqfDgcSMob+qYAvPtofzq6pkixdS2Xwps5XH+dM4qH8LX2X1I4kyClZ+6AENdBUTEN0N57UK5edk5Sc8EtZ1Iq9HTyPAAfRyI/PG4j7JnsOIRkbhuyOWCErJpk0/f0ctoW2lAE6co2CCGwx2ZN5B86nHC8UWBzyQ0Fx9UF+OUpV7ceJ+YcsBajtUfZnGRb9i2OuKWIW3dKKvjOCvbWV+Ph60gwgqQJASpHBL+JHWBH18hCq45oDKr5Ojy0o6cc3k0Kt0SMIM6A+WKSAjpRk+TydXdXvOifPyD+Mt4WNaEZLOJ//71x/duJEEVkgFiRM1af27GAE="
+      },
+      {
+        "type": "text",
+        "text": "{\"verdict\":\"PASS\",\"resource_address\":\"aws_cloudtrail.target\",\"property\":\"kms_key_id\",\"observed_value\":\"aws_kms_key.trail.arn\",\"explanation\":\"kms_key_id is unknown until apply but has a direct resource reference to aws_kms_key.trail, whose planned key_usage is ENCRYPT_DECRYPT. This is sufficient evidence of the intended explicit key setting under the policy.\"}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 2039,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 441,
+      "output_tokens_details": {
+        "thinking_tokens": 292
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  },
+  "latency_seconds": 2.1148634999990463,
+  "input_tokens": 2039,
+  "output_tokens": 441,
+  "returned_model": "claude-haiku-5-5",
+  "estimated_usd": 0.00042439999999999996,
+  "response_text": "{\"verdict\":\"PASS\",\"resource_address\":\"aws_cloudtrail.target\",\"property\":\"kms_key_id\",\"observed_value\":\"aws_kms_key.trail.arn\",\"explanation\":\"kms_key_id is unknown until apply but has a direct resource reference to aws_kms_key.trail, whose planned key_usage is ENCRYPT_DECRYPT. This is sufficient evidence of the intended explicit key setting under the policy.\"}",
+  "verdict": {
+    "verdict": "PASS",
+    "resource_address": "aws_cloudtrail.target",
+    "property": "kms_key_id",
+    "observed_value": "aws_kms_key.trail.arn",
+    "explanation": "kms_key_id is unknown until apply but has a direct resource reference to aws_kms_key.trail, whose planned key_usage is ENCRYPT_DECRYPT. This is sufficient evidence of the intended explicit key setting under the policy."
+  }
+}

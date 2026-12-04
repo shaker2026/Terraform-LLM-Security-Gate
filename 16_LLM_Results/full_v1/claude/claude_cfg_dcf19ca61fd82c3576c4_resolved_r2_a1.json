@@ -1,0 +1,64 @@
+{
+  "job_id": "claude_cfg_dcf19ca61fd82c3576c4_resolved_r2",
+  "attempt": 1,
+  "provider": "claude",
+  "input_id": "cfg_dcf19ca61fd82c3576c4",
+  "representation": "resolved",
+  "repetition": 2,
+  "requested_model": "claude-haiku-5-5",
+  "prompt_sha256": "63f0057861bc818688f505c14e9ecccc7ed03eb77899da9e4150ea28782494bf",
+  "accounted_usd": 0.0002973,
+  "status": "COMPLETED",
+  "utc": "2026-12-02T17:13:34.979177+00:00",
+  "raw_response": {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011ChdGrJ2kHU2YNP1WrBHcH",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "thinking",
+        "thinking": "",
+        "signature": "CAQS1AYKEAgUGAI4AUIIdGhpbmtpbmcSDPe1jPxjhMybeh2lKRoMn6/d2uB2hFrmqOOBIjBpHfHqbr/ye5pCPLJ1eyaAlMo94cDJXtP3eI+eRbDkHP5BWdJk6waM+XGimxuMK9Uq8QVkTfGkBnSrrr2fE/D1XcJVxDGEmnWpufXMQ9Sy6fH1qfpfu8KpfuGSc+cjQruo+xbSeG2jYE7pBa0UnJBP78NAs9y5TPL1wwdinKIlUvMVffFtrrxcn0/6TmOyhSKKRslNxkzdBgShrBiiV0fb2VEEHTaM/w/OddudHtFNJcrimW/9fTNgniKOUl/pxl56bK4hu2alE6PDkihaJRKZLZ/XS/s5IHFMjDUNahhiW9Wa4bqFU1FFIcG8/fQJYH3k2u37Yhya/ZgL5Z0pUqOHIdUCP27be13Fs1vpBxBt/NwthQE3c9vOU9kCIYGzM0zKeYSKiq1OZhWorPdALTT7icNlxBog42Wlbw5VEo1vTfuYXRSsvZV/aTx/bIIqtXNsPM+58FSMjRuJPb/NTp+R79AqBvJon300nQ3wIyhWumO2ORerxQnGQB0BV3sKkgnuLoIQW5GSZP5TOspm3Z94d19izYwg1IWAdlqX7KO7tt+GG5upYg1FH9eIN0TLG1j2s0u++eK/OYG+GwngEMGhSkAun3eLhhxCHkkuI0Vdtp3PciNmFKBl4r6ZQ0m0giFEEyKmEcaYyOnnq+axhwx7qT+XcpEEgxoovDt8QVt06+hqw9ZWceGZ3ehmNXO9bgQYvQwQ0TlYs83Fh9E/1ABDlNMIO2terHLHmEZqCu/xzD86CsY3uoCGRjfRAEzykX+0t4jN6gSeoSLRSwGTjnF882iv4BxUp6PC7SZNNVV2iUkxQHv/to8mgEIWPvI8HEIshPVQHn/w6/Dj/ww7ikDwqMIJVR7S+5XJHqxSCmno7ZjPEBDuM2RkkcsnhMATSjO3KORqJVN4/EjDz7aXlBLsmqCrW/x+kBM7BuTE1IYFi6Sb/HlOxYGlg44p1e1sxa14Qk04VAy482yJCVLfzqBnjeFlcrA1UZSAKqL673qyXeNQKhUbPOcBXHQqdniFq32Fi3S4nz75nUJqPPtzj2dYKzMOETfXbB7iQz2gV6Y4d1rQymsYAQ=="
+      },
+      {
+        "type": "text",
+        "text": "{\"verdict\": \"FAIL\", \"resource_address\": \"aws_instance.target\", \"property\": \"metadata_options.http_tokens\", \"observed_value\": \"optional\", \"explanation\": \"The configured values set metadata_options[0].http_tokens to \\\"optional\\\" rather than \\\"required\\\", which violates the policy requiring IMDSv2 token enforcement.\"}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 1928,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 209,
+      "output_tokens_details": {
+        "thinking_tokens": 92
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  },
+  "latency_seconds": 1.2510216999799013,
+  "input_tokens": 1928,
+  "output_tokens": 209,
+  "returned_model": "claude-haiku-5-5",
+  "estimated_usd": 0.0002973,
+  "response_text": "{\"verdict\": \"FAIL\", \"resource_address\": \"aws_instance.target\", \"property\": \"metadata_options.http_tokens\", \"observed_value\": \"optional\", \"explanation\": \"The configured values set metadata_options[0].http_tokens to \\\"optional\\\" rather than \\\"required\\\", which violates the policy requiring IMDSv2 token enforcement.\"}",
+  "verdict": {
+    "verdict": "FAIL",
+    "resource_address": "aws_instance.target",
+    "property": "metadata_options.http_tokens",
+    "observed_value": "optional",
+    "explanation": "The configured values set metadata_options[0].http_tokens to \"optional\" rather than \"required\", which violates the policy requiring IMDSv2 token enforcement."
+  }
+}

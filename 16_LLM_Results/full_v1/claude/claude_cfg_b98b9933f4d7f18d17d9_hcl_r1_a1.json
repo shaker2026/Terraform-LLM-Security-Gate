@@ -1,0 +1,64 @@
+{
+  "job_id": "claude_cfg_b98b9933f4d7f18d17d9_hcl_r1",
+  "attempt": 1,
+  "provider": "claude",
+  "input_id": "cfg_b98b9933f4d7f18d17d9",
+  "representation": "hcl",
+  "repetition": 1,
+  "requested_model": "claude-haiku-5-5",
+  "prompt_sha256": "84b814ed686d55f2ed9c591acc5b83bef1327c3cf12022c91acb2b678dee9de7",
+  "accounted_usd": 0.000252,
+  "status": "COMPLETED",
+  "utc": "2026-12-02T17:51:50.366297+00:00",
+  "raw_response": {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011ChdKmVs6oNYJ1CgWZt6Do",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "thinking",
+        "thinking": "",
+        "signature": "CAQSsAcKEAgUGAI4AUIIdGhpbmtpbmcSDL7ZwsjoMEQKb0w2fxoMgmQZKJAsAeYYJoHBIjAmbTWqX6NVONsct3WsYCkJ3XaMoDJfvM2EjHCnPfCJ1odumwz2EnulrYr5Ng+EE4wqzQbltbjsEVIn3ZWz2v3+8p10ZUsUPEnZzwMCMQBBTW0opA1n7JDeJytiFaF5odT4/x3PZvW/mFqgjOujzQmbcl26OkMXBG2HXpXbXMLW8hNKthyzmEGIj2pGbsnklN+X8jc0mB/ODIyq9DfzjkPmFQUboKLR/WMJXc/2bTwQKc+FwWqiyp3ao1WK8hHQPG1K1qFdAKdaImI1qImUj4GUArc8JrT4CklQuGchHyVkjngN1lxPoKlpGWdiVrHghK/D7W0zDOkh/YbvSbserzcE+odTjHMGakIj+WepWjnVOJ+tlAvSdw4/KF4DbhpIvzutd8LKISAOfcObCmL3tkOaVvAEhlcIRkk+ArfN9OQewZm1i3dQRxke1wxaDt8lc6ABcP2smC+EvWmjxYTz0+zccYIej3nIiMqg6O0+femDr8+u4jfT1rosNU1+1TaACmI8MLqmJVzzyOfbgPy3ooVCU8HDeLESbAmAUrSpb/kCelH2bZZn97vaPcLt3aL1HZPsb7rfdK57Y7uyyRNgdpwutppblhWFu6QoT4mFl09DL8JV9pwkMvoJDA2WGoDQQ+UI0e5BxYrXZ/PZeCIM6t24539+ku4QXfggRBszBtLkCMwCJrfTRUeROoR8/BaWptMThFH0v38GH5PZYS6Epv3XH9Mqecqpp0LHcEV/btltdflA+BaF4ade400Gxd6EM+1QYKUAfV7bSZElA+Chvp7clUj9r4rSbde5ix6LirMi7lin9Fk9SghT7DEjLLOKJ2BJCmGIOub9/PGxlu4xW5qYST4qUzh9VhuQd1hRfOWoYFVy6vuXreZ6isxtMimSgoY0gxoR2mfQ8/E2sSTICEiB54pB6brwxJ0fhot1sJwfllYtduhgSe0NfyLFMnUNPB/FC4chf1w0iHjp4XIMAfLkxH+eG+NqQa7tNsOuuyu5pLIKklf50uqyPy5/bHYxte2QTaJeB1pMQ+AAjplKOoyV1dsdbiIEn0NXWCeiwxsDJZJR0GWJ2psY+TNb8wgFG2uCCXlDOU8+q6O/iEKrcK3Ki5H4yUP/3K+0sA2KOHl4BJfh1aps5AOdmShCqgMqKAVcvIM8kqIIz//WWTyWiwyAueAbC+GRh61sjIGjYMPwyxgB"
+      },
+      {
+        "type": "text",
+        "text": "{\"verdict\":\"PASS\",\"resource_address\":\"aws_cloudfront_distribution.target\",\"property\":\"default_cache_behavior.viewer_protocol_policy\",\"observed_value\":\"redirect-to-https\",\"explanation\":\"viewer_protocol_policy references local.research_mr_0_next, which resolves to local.research_mr_0 = \\\"redirect-to-https\\\". This satisfies the policy requiring redirect-to-https rather than allow-all. Static resolution only; no runtime verification performed.\"}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 995,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 305,
+      "output_tokens_details": {
+        "thinking_tokens": 138
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  },
+  "latency_seconds": 1.628614799818024,
+  "input_tokens": 995,
+  "output_tokens": 305,
+  "returned_model": "claude-haiku-5-5",
+  "estimated_usd": 0.000252,
+  "response_text": "{\"verdict\":\"PASS\",\"resource_address\":\"aws_cloudfront_distribution.target\",\"property\":\"default_cache_behavior.viewer_protocol_policy\",\"observed_value\":\"redirect-to-https\",\"explanation\":\"viewer_protocol_policy references local.research_mr_0_next, which resolves to local.research_mr_0 = \\\"redirect-to-https\\\". This satisfies the policy requiring redirect-to-https rather than allow-all. Static resolution only; no runtime verification performed.\"}",
+  "verdict": {
+    "verdict": "PASS",
+    "resource_address": "aws_cloudfront_distribution.target",
+    "property": "default_cache_behavior.viewer_protocol_policy",
+    "observed_value": "redirect-to-https",
+    "explanation": "viewer_protocol_policy references local.research_mr_0_next, which resolves to local.research_mr_0 = \"redirect-to-https\". This satisfies the policy requiring redirect-to-https rather than allow-all. Static resolution only; no runtime verification performed."
+  }
+}

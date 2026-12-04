@@ -1,0 +1,64 @@
+{
+  "job_id": "claude_cfg_5d0d0822e37d8c3168d1_hcl_r2",
+  "attempt": 1,
+  "provider": "claude",
+  "input_id": "cfg_5d0d0822e37d8c3168d1",
+  "representation": "hcl",
+  "repetition": 2,
+  "requested_model": "claude-haiku-5-5",
+  "prompt_sha256": "7ad5f7f29603ac40be186291d491495621f0aa65dd097aa97b8d5f1fbf4c2c3e",
+  "accounted_usd": 0.0002343,
+  "status": "COMPLETED",
+  "utc": "2026-12-02T17:49:29.996004+00:00",
+  "raw_response": {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011ChdKb9nL6qMZTSuD8q86Z",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "thinking",
+        "thinking": "",
+        "signature": "CAQS8ggKEAgUGAI4AUIIdGhpbmtpbmcSDEefrpxkHkoXvDdfORoMo+Vovhqri00ER31hIjAJbu9YazM3yYrvpzbh9db0kdW7ZJzYkc8TpO8gXLIjYotaLArr71TEhFHpDhZsCUkqjwgWpVJnb1JV7+9Y7MhYmE1Y3ikTKvMHt3wknO52hIsveDwGbRUYpJTIm2zxEl5aDCK6OEnM9aMqHFeyR1BJfkFoTuyXwYFm/Fy/f46PvBhHFb6b1IYXyDQfnfAp6ZsitZ135p2n5PKpagAxO6rr83Qrebxyt5umFH7NID9ZwNA4SYTwA987/uOVxGThIRwzj7znOr9afNsB460c5M8wo7MZNxwTn1xDnpFSmddyDTy4QeT8MrL4nN4Qn2uIGXyPE55QObc67SHhvfnkOLv3CGoko5th5xWaKXx118AIc1xSdVHZhlNOBIlUHlEaqKAENCAnQ8hdXpferYoeWmCcx75kJFu7tW52SJRRt19p77aF1/RZVujWQC5t0ICLThhJ5jiTSOx0liRHBOm4eyPteyS5fOnYczXqYxLnJ/g+Kh7Yc/JoLBSepaC8han7pbksdw5gd3UQcrv18zZN50ydbsOWfOQS5wCdmKux0SvJYh3PRER0RjqMLAGGv++Gq/lOduA7Iqg1qDOAp6rdvQfWAwyn8t1jfA5VHOoU9vf3EVsAJIfCeGszM3tp8EGylrJ0SNx9eEJc5yr4f+XhdcOdJk82xd7JieTMR82gA8GqoEPo5p2T8oSgmhUyoiiWmqPhWKBGq+dk0dK+N7ohC0kdX7+ULbk60nbBECZmAeIXbqbulNh32A9bHeecjpnaQJEZJP4MCO8KEa1RCNTrERG+snU2F44cizwSQRljQZklM005nQbXYZ9ByMjRW4KmR+Jx2fnwdeAfudDDx18HQsO4CAiG9Lf7qCAFpri4Y+NGgYCgopULmbGfwhUR0m+xwrw/sSKGHY5d714nEJ2p/OUvuE7yxYxmWWoCOM4l5mRPvyXoqgQcSMFZ/lJ+kHbTZ+8QP3SzbN8CEO06WbqJ4HKNKnGtXpFor8fkxWbrRzz4KC78Xvww2dh4caauWXjwdFd7yxSzmzSFuVjykL2gwY4L0UuuetXoi60hP4zdRdOmAw3Riik/BcCesXL3apbff7/a/hWWebu0t5knaqldcFtRvQQImcmotXFTtpdfc2nAjxaO1YOy/U2eKB5n8hTe1UPzvuUeffu9yBnOPiblhWed74z09VmBYhlt92F7uRIEdtPVaCdz4sZ1eJ4S2n3btv3o4nina24gCkQt3ROIJ9/qV1ZWJfP6d0FN66ML97XNywLj0M2GP+dtgOcrSBjUQbHPB386d6R0Jk2ihQlC1HrrtovBnX+MOyGIGO0aIPOgCbUxP18dlJg91bVl7wPVsZ1kBBoF7n6iEmjyjpKxXiJb6p9uIguNuNzC3CuESJvAoZo2kS+Md5nWydJgGa9mqwweq2RklgA/fWAIyQuBTApWIqO4x9WBBchZcacDwgbWqQo2GAE="
+      },
+      {
+        "type": "text",
+        "text": "{\"verdict\":\"FAIL\",\"resource_address\":\"aws_vpc.target\",\"property\":\"aws_flow_log\",\"observed_value\":null,\"explanation\":\"The target VPC aws_vpc.target has no associated aws_flow_log resource in the supplied files, so no planned flow log reference exists. Absence of a flow log violates the policy.\"}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 688,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 331,
+      "output_tokens_details": {
+        "thinking_tokens": 218
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  },
+  "latency_seconds": 1.7706699999980628,
+  "input_tokens": 688,
+  "output_tokens": 331,
+  "returned_model": "claude-haiku-5-5",
+  "estimated_usd": 0.0002343,
+  "response_text": "{\"verdict\":\"FAIL\",\"resource_address\":\"aws_vpc.target\",\"property\":\"aws_flow_log\",\"observed_value\":null,\"explanation\":\"The target VPC aws_vpc.target has no associated aws_flow_log resource in the supplied files, so no planned flow log reference exists. Absence of a flow log violates the policy.\"}",
+  "verdict": {
+    "verdict": "FAIL",
+    "resource_address": "aws_vpc.target",
+    "property": "aws_flow_log",
+    "observed_value": null,
+    "explanation": "The target VPC aws_vpc.target has no associated aws_flow_log resource in the supplied files, so no planned flow log reference exists. Absence of a flow log violates the policy."
+  }
+}

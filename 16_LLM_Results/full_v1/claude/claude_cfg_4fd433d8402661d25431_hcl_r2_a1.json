@@ -1,0 +1,64 @@
+{
+  "job_id": "claude_cfg_4fd433d8402661d25431_hcl_r2",
+  "attempt": 1,
+  "provider": "claude",
+  "input_id": "cfg_4fd433d8402661d25431",
+  "representation": "hcl",
+  "repetition": 2,
+  "requested_model": "claude-haiku-5-5",
+  "prompt_sha256": "c872920d22437ddcefa4804447e5e08ff48ffe3414f6af085e2a0e408b125e74",
+  "accounted_usd": 0.0002392,
+  "status": "COMPLETED",
+  "utc": "2026-12-02T17:56:56.768920+00:00",
+  "raw_response": {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011ChdLA5tqkn3HGXfZJK5aR",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "thinking",
+        "thinking": "",
+        "signature": "CAQS/gYKEAgUGAI4AUIIdGhpbmtpbmcSDOzMGCHXPCSI0M9aKxoM9VDRqoeb9zM8NGnAIjBWsieaPaOOf5IbOPQRPlfR9EZRaxt2N8iyqQmNdIneDh+hZtX5C8pxAlTaIfuvjH4qmwaIHhGloP3RQn8yqAbr0Q3fSMpwVsbKUzpSwvI4A6fvR05ruKKCOxLbN/sLk8BbBYclv+vpHu+M4eLQL3370xT4c+pH8+RqvFTNrW4cCV91RU3FZjBga8I0Tda5EgRbAZWhmRCmDLRfgJ7zgQIAfAslEoC/cB/uMTV1Dw8MxSmS8DAbiCbR1T3OYmUG2B3m+myhIAhquqg2XIVpZtlQWxYD5VEL5WDAD+g5YAp9Q6buqcBtH7AknrjtYNqfigh7sxHeZxG1ZyJBu33rQb9j6DjrdOtfIRmbHYKk4diMTzKn0NwYwTo/JJ1sJDeiIr66qH+Cqy1QFtGJv442wpkfLJRuOott93Qr8dwmXTJ6Xis5Ruea75WMRcqG7kthYopS+l0medQQqzWjqws+Ph4G7npazkPjzSkcBX/PFVOYElpJhNiiXtEVql6dhDYTxZcuzoq6DIhFg33T1Tbw9lDAskAc7n0j1VmkvX6kpuA2myE5G0QU5XBDevgjFjA9TYt4xAiiIOMELcDfJRrvE0KcU/ctFDwTQcM3hXOTshW1xLH7714NcnIzP0G31w8LvePw99YTTouNBPG8djyScegUZGvAMAYD87g9oFA5I7GYVFuKt86oaUcBbHaxSTtwygMlopaEH5fdkIzKEvq8pNJCrNnvd/acWKz8WvkI2I3QEadThLjWqp8jt9SktLeUV93HGezPt2aAcqSaKgzwJlukVh2z0BinLdRQm/0FY5XcIczFkBpxIOOHRCH2m64KUUAaluFlFPBPpXzDo2obUa3KIqrXJ4E2/sVBxQDm2BJl3M6zvIFHOgpzmYz0RrtBbd16FlVq15FgzEp1vz2rWUxcxu+k/2emz8HCNi7ghFhDnvzO2TOM3C0I2QjbPCphJ9IIB/Injwz6yuOKM4rX5avTQwLZVPRBhjvUJzdWjkylwSnAQ1ZzPDxL2hPgQlodnh232HcLkxmsf4IBrMUINdcQDyPpCe5KWVdZtpN/fDpcVBEdmb5TTwaEhU1uLQsPNlO8v/FkztWnrtlt4J7rCfujPSocbVrsfP0wYUurIl4YAQ=="
+      },
+      {
+        "type": "text",
+        "text": "{\"verdict\":\"FAIL\",\"resource_address\":\"aws_cloudfront_distribution.target\",\"property\":\"default_cache_behavior.viewer_protocol_policy\",\"observed_value\":\"allow-all\",\"explanation\":\"default_cache_behavior.viewer_protocol_policy references local.research_mr_0_next, which resolves through local.research_mr_0 to \\\"allow-all\\\". The policy requires \\\"redirect-to-https\\\", so the configured value violates it.\"}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 992,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 280,
+      "output_tokens_details": {
+        "thinking_tokens": 126
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  },
+  "latency_seconds": 2.8342780000530183,
+  "input_tokens": 992,
+  "output_tokens": 280,
+  "returned_model": "claude-haiku-5-5",
+  "estimated_usd": 0.0002392,
+  "response_text": "{\"verdict\":\"FAIL\",\"resource_address\":\"aws_cloudfront_distribution.target\",\"property\":\"default_cache_behavior.viewer_protocol_policy\",\"observed_value\":\"allow-all\",\"explanation\":\"default_cache_behavior.viewer_protocol_policy references local.research_mr_0_next, which resolves through local.research_mr_0 to \\\"allow-all\\\". The policy requires \\\"redirect-to-https\\\", so the configured value violates it.\"}",
+  "verdict": {
+    "verdict": "FAIL",
+    "resource_address": "aws_cloudfront_distribution.target",
+    "property": "default_cache_behavior.viewer_protocol_policy",
+    "observed_value": "allow-all",
+    "explanation": "default_cache_behavior.viewer_protocol_policy references local.research_mr_0_next, which resolves through local.research_mr_0 to \"allow-all\". The policy requires \"redirect-to-https\", so the configured value violates it."
+  }
+}

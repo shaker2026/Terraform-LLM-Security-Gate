@@ -1,0 +1,64 @@
+{
+  "job_id": "claude_cfg_ad310ff27af97cfcaec6_hcl_r2",
+  "attempt": 1,
+  "provider": "claude",
+  "input_id": "cfg_ad310ff27af97cfcaec6",
+  "representation": "hcl",
+  "repetition": 2,
+  "requested_model": "claude-haiku-5-5",
+  "prompt_sha256": "199b203cce434fa500d008e68c6afb4245990b6aa7c60beafabeb794b31d73bb",
+  "accounted_usd": 0.00025780000000000003,
+  "status": "COMPLETED",
+  "utc": "2026-12-02T17:15:29.226118+00:00",
+  "raw_response": {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011ChdGziZc3azLNN86WfujY",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "thinking",
+        "thinking": "",
+        "signature": "CAQS0goKEAgUGAI4AUIIdGhpbmtpbmcSDKvnhm9vQ8MZUIIZRxoMH4XNMwRiq8+8avPHIjC7HyrOP8O0KrHYCIxrqxsQhSbQxGmYFgiYCSTPozAVTYRs14HbVgCiGMilIM5ETzoq7wm7jWe8wog1I3MIx/WCxv7pRY8XTj1PxeaqHNthh8DQ46RrysxqV0GzFDnXWJxwVpX2COueKhYppwSfXUl9HvlssvQ3/7WHRLvy01OG5oJeq6ydUCNoTR9bTNuw3u45/MwEyZAf409zNnj8rQriBCefLD+3qNcqCwfku6y1V91z9rw5BjJRngLaJo5OcrjzVWGbpSh79gQkHvSco/3hp1bOdW6cqNSuEjGtivLYzBs5x4p0UPDgQSrBzPi3gHHgSl0vQxZdkAGTMnaCkbQzkvC8FoaCx0QnKfcximD+lvfdOPUjJj6nHQxW3i5Qeh1WaWzkUYyicSc6/nLfXg1OJs3mLTBPpvlfcVlyHXXrbU2VqJ3D2twwcrp9+7frygNkhrr0B0RzQ+M6s/Pe5C1VKp9y+hmO9qwKhSdLL82T8Z7a0ohxBfuaiV3GOYVqsuhRUDVAECbj/ai726R/bn4FG7qL0KpUSLlGAIMHPxZPBhDCT9CPfV6ZehR6QvjxXnGe+S1YQFgWgqY346OM+nD+KGiXx8PP1IOVAZRGrKm/nKfgidX5ZostxJmaQhk4QVXDC9j/4Auky6FVCLorVNRZP1z439KfNbsCT0AiTEwTxtVZmXYkfTDXRQvGZi2YjvpoBdQ4Wl67qCZMMwl9UdZXb781pmfR11lQEOGnWDLuMn0uwQOG9Ce5JEhcbIE28z2++nZSrmPpYxXdznWj7s6faA1/cMvt8Vnyn3GEcVjtwt2N6IOFjuYkJ5YxL4SJNbAILzcl/OXtqa26rVlz3ItoSOvqEfif4un7u9oGvO8YaChKdUzNh1phojX20ScNoQnGCiVjxJbkxzO3sKmJVnha79qF7oqn8UbE4pjNrQ8FFasUPG9TjxIhH+kdHW9AavF3MXJdZaNtwO+QuT9NC0DMIyOSiVg6MIQvQXeJLwEXGDH9L5RbgocVuIMKTwJYUhsy2leHQbp3hkgKOdSbWVp8Sv5pT43cAW2Z1qcnm33VgyCkbU8G8sWVDs2NpDxYnlZByJbwIreCTgeEpfb7j+M+bzEdxjZo5J6RobkXJ7rl8e6En2ElTNwlhFXX21YqTSQEB0iIyjk65j+piQLDX8sEVQdECGlFCyBganV906Tx1xcu6+Suk3Zjg3k7SnuyGHDBfoKvEVwTdhSY6cwgzBlbwmpsvghfdn9l+de5zmDvAaNSUv/zVYK7gX6rrZ6WrVfXGWiKHIQ9cnqRhPl/SEkYpM58O2GTwDC0Cq+M4ylMnAZs96IGJZqzOFPxm6TZtiURmYFJafx36YsqtJ4ImYYvfeNkgxRJEV1QJSbVRiIQLxkFyMqeuse0xQQzj4YqJsSaGKq8WWTtrcTHMWqnWbQSZt+jtXeeM9kLhSC1y3yNoR3bMG2t6AQlsMcZlCtlW3qE5kNvw47e2i5q5tZYlyyFRiK+oaue+MnYbvxTgF7zgRtkJLlXGOHdZNaFVQkL3j8C+z4TJZyCBozbPk//f21Xjs5j/U4WVjpUhKDiGq5Pdj0nN/LM7ihbAp+lXTUoYd/IcQ2S1KsVQyXLvmNgESV3H7yz5d145oJEAkZ8+/i3bTLGuC7DEVXFFx7++TdkPQFDDm0jkNkBjnC3RTGvOgfCzYqHgXmjwaA4EWBNWG9XhJEQ3Zd3eQRXgbBO/4SkggOcA1WQ/hzOeiXrYryiWopaB4oYAQ=="
+      },
+      {
+        "type": "text",
+        "text": "{\"verdict\":\"PASS\",\"resource_address\":\"aws_db_instance.target\",\"property\":\"publicly_accessible\",\"observed_value\":false,\"explanation\":\"publicly_accessible references var.research_mr_0, which has a supplied default of false and no other assignment appears in the supplied data, so the resolved value is false and the policy is satisfied.\"}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 753,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 365,
+      "output_tokens_details": {
+        "thinking_tokens": 252
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  },
+  "latency_seconds": 2.100634700153023,
+  "input_tokens": 753,
+  "output_tokens": 365,
+  "returned_model": "claude-haiku-5-5",
+  "estimated_usd": 0.00025780000000000003,
+  "response_text": "{\"verdict\":\"PASS\",\"resource_address\":\"aws_db_instance.target\",\"property\":\"publicly_accessible\",\"observed_value\":false,\"explanation\":\"publicly_accessible references var.research_mr_0, which has a supplied default of false and no other assignment appears in the supplied data, so the resolved value is false and the policy is satisfied.\"}",
+  "verdict": {
+    "verdict": "PASS",
+    "resource_address": "aws_db_instance.target",
+    "property": "publicly_accessible",
+    "observed_value": false,
+    "explanation": "publicly_accessible references var.research_mr_0, which has a supplied default of false and no other assignment appears in the supplied data, so the resolved value is false and the policy is satisfied."
+  }
+}

@@ -1,0 +1,136 @@
+{
+  "job_id": "gpt_cfg_dc0e0f60dc90c9f5c848_resolved_r1",
+  "attempt": 1,
+  "provider": "gpt",
+  "input_id": "cfg_dc0e0f60dc90c9f5c848",
+  "representation": "resolved",
+  "repetition": 1,
+  "requested_model": "gpt-5.4-mini-2026-03-17",
+  "prompt_sha256": "e1f940f090916d9d7dea4216c53b274bf9f71c853faf79226f67b25443e36443",
+  "accounted_usd": 0.000789,
+  "status": "COMPLETED",
+  "utc": "2026-12-02T16:41:15.304565+00:00",
+  "raw_response": {
+    "access_programs": null,
+    "background": false,
+    "billing": {
+      "payer": "developer"
+    },
+    "completed_at": 1796229676,
+    "created_at": 1796229675,
+    "error": null,
+    "frequency_penalty": 0.0,
+    "id": "resp_01a3e8c063c7fe90016b104a2b604c87d1bdb0bbfecd626f92",
+    "image": {
+      "context_compression": "disabled"
+    },
+    "incomplete_details": null,
+    "input_transformations": [],
+    "instructions": null,
+    "max_output_tokens": 1024,
+    "max_tool_calls": null,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "moderation": null,
+    "object": "response",
+    "output": [
+      {
+        "content": [],
+        "encrypted_content": "gAAAAABrEEoraVyHSf6KDhbKaDjuY_7lRliSFzc6YpYJuXD6ZZoR85zEhXiWq2Nj8qJjCKuG_phPZJe4vr8QI9w2NFWaUtMSHlMGWwrq9XQHOYUnml8PuQoQ6Rw0jGtMu9sIGYiKTHCgQbwRfriESLuNak4oclbiMDFXbtGTa0peAHPcMDmGJMlzKR-Gc0vZ56XAMAABPvGzJjdCYiswq806QH7T7UKVpSbXqyggCAsoKU7tRMus8yWsc0FHLUlCrX8njCZwxsok1PvmCmtRpV35b2QRB-9EksQaDfDvc9zdhSR7RnrrlwloR-MFvdKJp4yCRn8caxfNRLk7ioT64qcUBXUHauOgn4Da8DPPNCfJLLR-4pfFmVqZvXYsFKKJyXR1rgsCxBDEmimfx6gt99G_t7vdIpHYRhUaY1YmuVvZyIQPUuMod0jbnDdnS0BmSuwH4LvYoz19HPHnblJ_hV4zuuwF9WOP86VfRysKbPWjwvXIKDqjYXsvDmtupZpnlThCcXm0IQlI2QVpk6P5ZsBsI_4ezGay2qeds1Osr9J9kJge3Dl75gdT64wdhdGhzWcnTSPB7ps9UD9EfpFzfMw3jP9q9aDDl7sjznGe9YmXIKd8zW3QpIePlHw3Y9SMOleF8D8bKU_XGMe1C0om4KqEs6xV_kXCAwIEu2gbHveoVSFTyAXzyz7UhtXGcz_H4xmJDzQSOVTcxXzJSIyqHjGrc2lI98OPVHZgX8dxwiNC4d6haJq1N47abOV0yqJd86BIxoiByNV3fl9EtbxK-vXjbnhe1BQ1LGjAXVWdbMrkeam4g36gdonmPi7BuHV6lELaefSSCmO0YY54gByfKHc98zgskLumECQlprROJiTYfHJo9OjmnIm0K3NknOFoA68DodSqnPxLFd-FA1d6Gu8ZbeaVBYJ0Z-nQK_YLwcINdNlI_QCYohZJfXVrbnu1Ay-aOP7ipXCWOOT6X-Ckw-6AvVCgy00thPlLp5OyPsGG2C1_ZtfuIEO0Spwg0zKP-E0wWtyQwFBS0UEBbWybiy3elFpNmvcnMfl4UbjZLGmhoL62LLyfCuK-46wnc_Uf8q6KJhdnul3N-APIj1azNHyJEBbX7J-_o9zeL0JSTO3WkpT5sUnIpWxDtTQJmrK2SJuwBY6DmHwXWN0JLUqfyl0AadwRUjSaGef3ti_Gx4e4j_YGtpM_POC--oPCzqr600idUOpakNpU8F_-IIurPEgfgaHk_cgOCDC-t3YzKYrny-D-BHSwzl0tqCTOxoVwTBTEoC0UiQfZ5XFPZMwqS1lx3TfVCapWgAiU-RwtCi5pd_B1LHo1WRj13cK0NG7YRdvrQqkmpTvIFQ5HAE-Xztq7Qr9WkpgWKJH1hI0Za3zzzSEcNl39asiIstmgiJiTcXSf5H8ssJpA51iEKeml52bttoxcCFNfhdTJ5RX5A5ltUFy9XlHE2J4MG4SlcF7B2pCaU2vxWhhaMBsa5O_LYze85vn4EMVAszx3mNIkBy3l5VmlS4gCOX_m4OCgRHszIxD2NQvvvmcC8Xp1SV5LNK04nCD90mcgjldMsUfOGFxlDwMS098LQn0Zz839H8JfWWJoVl0WNWOOnwQ-FDe4WJqyAMI1W1lidRigh_g9iNjRqPDdxihti2M1HNMv7xBYvG94mF6yW6vXfYEvdWJ58s6zNJnn5nI7EPXRfZzX_e0SmuQDWtA5UfmgHeDlg4ITljKamwbb9CLjvLEMIq0NP4kJvMs3SYrMN0crGqgQvvWpwRbMCrhpshOSztRzYes9T-nI4fdIt73Lg4dUtVmtZ8bqieXqBP8K7GvsnmbfhyyhgE8n8QAgOkiuCiLIlXal24jVEtEz_Ygfp41gS6kj-oW5_PnsqbRpS1Flf717iyYeD8V82hh0FiB4u86NFqY-Pr6b49xYl_f2NSoQYEN1mvlH4SW7zcpRiBan8Rh66PLccFHVOvrGeSY-Z2ofcjBJ1VOvjzqVN9hKf_XH35qXvvJvaPWwoZOp6_rI0uyy1L_SIP4W-sxWlGVBxS7wFlpmtzYYR0Go-eSh0j_S7H3i82buqIOtqETDzNqNFPt6jo6CB7y6NDL7nRSsPu6xCKOU3nGHkL4fjT6r9MG4FMkza71PDwcaO3SQbBW6ZTZ8yQK7am8hr8uo0RqIxerszid2IMuCkTKW0lpcW23KKusadEWxeGPGZUOo6NnWhK5jAjWynIN29HGT2WTuUuhE6DBemiY1p6A7z7NpR00vReG2yrkMuHBEXU6jW4A24pAE0I21mBXdRfXySz5Wm8qf1M2axBikTO17WtZSThHeO6OlvV1szc4YpKOuSc6rsc3HTaJdKTHqBqMYaXPJM3TeDg0RNgmmzzM4Q3FoWG3Z1-mdf3AHKg4QvBVX5TPkS6F-AAdsZ7lZ27ADv0XroTiqV8zvGsGZ2Vj4ONTK2-KoQEVZwIn7-_y-NxE_rSHPrcc9Dulq0RcZ7-d9RaQqHMlvy2VtxQKwo8Lzd5nqw_isCX55u3VWkMaX_tXxbXb__cTTk51k5fm97LNzUUkCbgRwmA0mkhaMcBwDSQSjBmiOpPS0d8y517p81mJCL40H7ml8D4CPsh2sZFlVl0HGa8FjY8UcZJKGThGGH4SqBs6ZNRqTXnMUdFTIAz50px5T01Jw00ttvQ1EPJrL-UizOeTz29ucgo3SwuoLhwELMDddDe8VY0o_NvvJrSEMmey1I2xcStYb1yl4Euew1iWW0p0JDeTLi5jq5_Si8uaMpslg_IAroM0b-gnkwrMNdQ==",
+        "id": "rs_01a3e8c063c7fe90016b104a2bbc9c87d1a72896423e2a926a",
+        "summary": [],
+        "type": "reasoning"
+      },
+      {
+        "content": [
+          {
+            "annotations": [],
+            "logprobs": [],
+            "text": "{\"verdict\":\"FAIL\",\"resource_address\":\"aws_vpc.target\",\"property\":\"flow_log\",\"observed_value\":null,\"explanation\":\"No planned VPC flow log resource or direct reference to one is present for the target VPC, so the policy is violated.\"}",
+            "type": "output_text"
+          }
+        ],
+        "id": "msg_01a3e8c063c7fe90016b104a2bcfbc87d1b085080bdaa50361",
+        "phase": "final_answer",
+        "role": "assistant",
+        "status": "completed",
+        "type": "message"
+      }
+    ],
+    "parallel_tool_calls": true,
+    "presence_penalty": 0.0,
+    "previous_response_id": null,
+    "prompt_cache_key": null,
+    "prompt_cache_retention": "24h",
+    "reasoning": {
+      "context": "current_turn",
+      "effort": "low",
+      "mode": "standard",
+      "summary": null
+    },
+    "safety_identifier": null,
+    "service_tier": "default",
+    "status": "completed",
+    "store": false,
+    "temperature": 1.0,
+    "text": {
+      "format": {
+        "type": "json_object"
+      },
+      "verbosity": "medium"
+    },
+    "tool_choice": "auto",
+    "tool_usage": {
+      "image_gen": {
+        "input_tokens": 0,
+        "input_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 0
+        },
+        "output_tokens": 0,
+        "output_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 0
+        },
+        "total_tokens": 0
+      },
+      "web_search": {
+        "num_requests": 0
+      }
+    },
+    "tools": [],
+    "top_logprobs": 0,
+    "top_p": 0.98,
+    "truncation": "disabled",
+    "usage": {
+      "input_tokens": 512,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        },
+        "cached_tokens": 0
+      },
+      "output_tokens": 90,
+      "output_tokens_details": {
+        "reasoning_tokens": 26
+      },
+      "total_tokens": 602
+    },
+    "user": null,
+    "metadata": {}
+  },
+  "latency_seconds": 1.2491733999922872,
+  "input_tokens": 512,
+  "output_tokens": 90,
+  "returned_model": "gpt-5.4-mini-2026-03-17",
+  "estimated_usd": 0.000789,
+  "response_text": "{\"verdict\":\"FAIL\",\"resource_address\":\"aws_vpc.target\",\"property\":\"flow_log\",\"observed_value\":null,\"explanation\":\"No planned VPC flow log resource or direct reference to one is present for the target VPC, so the policy is violated.\"}",
+  "verdict": {
+    "verdict": "FAIL",
+    "resource_address": "aws_vpc.target",
+    "property": "flow_log",
+    "observed_value": null,
+    "explanation": "No planned VPC flow log resource or direct reference to one is present for the target VPC, so the policy is violated."
+  }
+}

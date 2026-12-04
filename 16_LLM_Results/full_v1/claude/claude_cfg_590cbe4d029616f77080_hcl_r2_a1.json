@@ -1,0 +1,64 @@
+{
+  "job_id": "claude_cfg_590cbe4d029616f77080_hcl_r2",
+  "attempt": 1,
+  "provider": "claude",
+  "input_id": "cfg_590cbe4d029616f77080",
+  "representation": "hcl",
+  "repetition": 2,
+  "requested_model": "claude-haiku-5-5",
+  "prompt_sha256": "ee4894137b9d5681c532d11b59e0aadf5c42eeac1c52b90bc09c1dbc13a3a689",
+  "accounted_usd": 0.00024660000000000003,
+  "status": "COMPLETED",
+  "utc": "2026-12-02T18:10:44.721820+00:00",
+  "raw_response": {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011ChdMD7ghD98RNecjKZgBi",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "thinking",
+        "thinking": "",
+        "signature": "CAQS2AgKEAgUGAI4AUIIdGhpbmtpbmcSDB7+Pmdtd0JI7PsUjhoMa29SiSxcbgpinwy3IjADRSstStTPfNn6y1+jNd4543T1FrYfHFz5onf49jO7xBFy9AFMKFFQVxXhesfAZ/4q9Qc5Wy/faBWbTn3o8Waxi7sYMTPf5g8SpmUAdfBBsCwlOrP89yUYzz6jgOxSK628yZPL6+xnmNH+16Ss5NWNgNLgfNJKnpkTJDTdiMcFKHrp57S/QkQW+pCTDx5f+0obQu9Jvsp9q+7jMbg4ijfZfRm/+KsZEsoMD7doazifC1T3LUSME4YhoCgkGypdyhfgN2icqr8DIZsIH581mf1QoGh8dvNQ06Er0nj9r5aEjKm5dbAkofqNei6Mo5imcDBP0/caaZfJ8GyaYj34zDFMdD2ezwxP6pkimA5W63guM6jIjU/zVuDZGEisbFFJhLP5plNOUiwSPyKDXXt7yMARHXsRxrQg8ySJmykeeq2tIlrobg5v8Q5Zmu6nkjAP5Zspr0KBh6yA9GlzfosjQfaWFi1pz6OSFv9IoEQrnKVvG/m3QbMadii80StWqmFP/xEkAz4MfS3sYlr9/SamkIdjAvMkBAsPzZCr+h64ez7xGjcg+VP6pm8tCEs4h2CQP5ke52AW9p74BMz7LXnMrmh5IE8K9tuJTRYz6oWzWRC4ZSKnd2rvWd2086I5zOK0ilo+hyaVcrxwNVDYbnYwm4lvnKG3kKvKvMlOG1KOJHDDDXvbsa6E7A0zdEGR48Pwz/piR0IsYhCVScU4g/YP29UImySBFbJkUUPQOvWLOPNMIz2k/U5TbxkDa6aTtp9Asi1HAark5onszkr7nMwDvJg/NC8spNAmXlL2SueLIP5ql9Q+AONHcWLUrWKfXNO9uZv6KvDWBa52N4wImvFxLxx8fMkn56P7WMT5YHQZSr80x4Er9o4YeEZMpE075irw9rJi8ZLet+4u7ijCRNgKL0A56vlmxDigpo+7L2FBxd0hRhjVa0+0zjn1xfg9J1DXoZKQSd+nUKXUEUhVv12f3d0Ir4xuEGwLSO1wCZQknFMEMtVvcTmzq15t3kxtB1Egv/zXPdFRqGn6T477wfS4B9R5mVIym9/SgAQjg9tmJlNa5bOpgBD1sfGN8j33SQ0rW1K9IOgtSLdfUZiGHq0g+Cz9nE4eAw9Pw3hd/+ufvjRBnGdvfQWk9Z+OSK9GfG2v/pSo5NLwnvIyNvTioENTaWNDNx3aZF1muuqvIxrpEetOtSu9QFqIS4Z/zJ9z+M5LUiok1q4DY7GOACv4KWWKAp1OTur72pM0O/m7ln0kzLR7jMkb5zPawet4oaUNN6fmGQmUbvtW7NrntNmTtGeyMzYhLTOh9vNHYV5nK0s0qKFsMAl/YW6OSqAN42WnNXY5nNbleDv5D6Vhq3alg7+PJqpje6s1DSqMzcOX3Jf7JIjIEDfwPGqmeyLgchYCtK2FsYXnNRmf6XWPaBgB"
+      },
+      {
+        "type": "text",
+        "text": "{\"verdict\":\"PASS\",\"resource_address\":\"aws_cloudtrail.target\",\"property\":\"is_multi_region_trail\",\"observed_value\":true,\"explanation\":\"aws_cloudtrail.target sets is_multi_region_trail = local.research_mr_0, and locals block defines research_mr_0 = true, so the resolved value is true. No unknown masks or conflicting definitions were found.\"}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 836,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 326,
+      "output_tokens_details": {
+        "thinking_tokens": 194
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  },
+  "latency_seconds": 1.7212116001173854,
+  "input_tokens": 836,
+  "output_tokens": 326,
+  "returned_model": "claude-haiku-5-5",
+  "estimated_usd": 0.00024660000000000003,
+  "response_text": "{\"verdict\":\"PASS\",\"resource_address\":\"aws_cloudtrail.target\",\"property\":\"is_multi_region_trail\",\"observed_value\":true,\"explanation\":\"aws_cloudtrail.target sets is_multi_region_trail = local.research_mr_0, and locals block defines research_mr_0 = true, so the resolved value is true. No unknown masks or conflicting definitions were found.\"}",
+  "verdict": {
+    "verdict": "PASS",
+    "resource_address": "aws_cloudtrail.target",
+    "property": "is_multi_region_trail",
+    "observed_value": true,
+    "explanation": "aws_cloudtrail.target sets is_multi_region_trail = local.research_mr_0, and locals block defines research_mr_0 = true, so the resolved value is true. No unknown masks or conflicting definitions were found."
+  }
+}

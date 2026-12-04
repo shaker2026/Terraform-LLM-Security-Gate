@@ -1,0 +1,279 @@
+{
+	"kics_version": "v2.2.1",
+	"files_scanned": 3,
+	"lines_scanned": 60,
+	"files_parsed": 3,
+	"lines_parsed": 52,
+	"lines_ignored": 8,
+	"files_failed_to_scan": 0,
+	"queries_total": 1101,
+	"queries_failed_to_execute": 0,
+	"queries_failed_to_compute_similarity_id": 0,
+	"scan_id": "console",
+	"severity_counters": {
+		"CRITICAL": 0,
+		"HIGH": 1,
+		"INFO": 3,
+		"LOW": 2,
+		"MEDIUM": 3,
+		"TRACE": 0
+	},
+	"total_counter": 9,
+	"total_bom_resources": 0,
+	"start": "2026-11-26T19:19:28.299148686Z",
+	"end": "2026-11-26T19:20:16.836681671Z",
+	"paths": [
+		"/input"
+	],
+	"queries": [
+		{
+			"query_name": "KMS Key With Vulnerable Policy",
+			"query_id": "7ebc9038-0bde-479a-acc4-6ed7b6758899",
+			"query_url": "https://registry.terraform.io/providers/hashicorp/aws/latest/docs/resources/kms_key",
+			"severity": "HIGH",
+			"platform": "Terraform",
+			"cwe": "732",
+			"risk_score": "7.1",
+			"cloud_provider": "AWS",
+			"category": "Insecure Configurations",
+			"experimental": false,
+			"description": "Checks if the policy is vulnerable and needs updating.",
+			"description_id": "32b2985e",
+			"files": [
+				{
+					"file_name": "../../input/main.tf",
+					"similarity_id": "ca6d62a24b9e872b30befd6aa136d16eb57f1bfed0faf4559d36f9bc5261a179",
+					"line": 20,
+					"resource_type": "aws_kms_key",
+					"resource_name": "target",
+					"issue_type": "MissingAttribute",
+					"search_key": "aws_kms_key[target]",
+					"search_line": 20,
+					"search_value": "",
+					"expected_value": "aws_kms_key[target].policy should be defined and not null",
+					"actual_value": "aws_kms_key[target].policy is undefined or null"
+				}
+			]
+		},
+		{
+			"query_name": "IAM Database Auth Not Enabled",
+			"query_id": "88fd05e0-ac0e-43d2-ba6d-fc0ba60ae1a6",
+			"query_url": "https://registry.terraform.io/providers/hashicorp/aws/latest/docs/resources/db_instance#iam_database_authentication_enabled",
+			"severity": "MEDIUM",
+			"platform": "Terraform",
+			"cwe": "285",
+			"risk_score": "5.9",
+			"cloud_provider": "AWS",
+			"category": "Encryption",
+			"experimental": false,
+			"description": "IAM Database Auth Enabled should be configured to true when using compatible engine and version",
+			"description_id": "12b1c8aa",
+			"files": [
+				{
+					"file_name": "../../input/main.tf",
+					"similarity_id": "e0d1a4f3bcf7598191a35e32849610878c1d79a6ba1f9d712004c529e7df11c1",
+					"line": 26,
+					"resource_type": "aws_db_instance",
+					"resource_name": "target",
+					"issue_type": "MissingAttribute",
+					"search_key": "aws_db_instance[target]",
+					"search_line": 26,
+					"search_value": "",
+					"expected_value": "'iam_database_authentication_enabled' should be set to true",
+					"actual_value": "'iam_database_authentication_enabled' is undefined or null",
+					"remediation": "iam_database_authentication_enabled = true",
+					"remediation_type": "addition"
+				}
+			]
+		},
+		{
+			"query_name": "RDS With Backup Disabled",
+			"query_id": "1dc73fb4-5b51-430c-8c5f-25dcf9090b02",
+			"query_url": "https://registry.terraform.io/providers/hashicorp/aws/latest/docs/resources/db_instance",
+			"severity": "MEDIUM",
+			"platform": "Terraform",
+			"cwe": "754",
+			"risk_score": "5.4",
+			"cloud_provider": "AWS",
+			"category": "Backup",
+			"experimental": false,
+			"description": "Make sure the AWS RDS configuration has automatic backup configured. If the retention period is equal to 0 there is no backup",
+			"description_id": "73fdfe55",
+			"files": [
+				{
+					"file_name": "../../input/main.tf",
+					"similarity_id": "41d1393ead75acadddc129ec327375419bed3aa896e854e2ff1d31095cf83e9a",
+					"line": 26,
+					"resource_type": "aws_db_instance",
+					"resource_name": "target",
+					"issue_type": "MissingAttribute",
+					"search_key": "aws_db_instance[target]",
+					"search_line": 26,
+					"search_value": "",
+					"expected_value": "'backup_retention_period' should be defined, and bigger than '0'",
+					"actual_value": "'backup_retention_period' is not defined",
+					"remediation": "backup_retention_period = 12",
+					"remediation_type": "addition"
+				}
+			]
+		},
+		{
+			"query_name": "RDS Without Logging",
+			"query_id": "8d7f7b8c-6c7c-40f8-baa6-62006c6c7b56",
+			"query_url": "https://registry.terraform.io/providers/hashicorp/aws/latest/docs/resources/db_instance#enabled_cloudwatch_logs_exports",
+			"severity": "MEDIUM",
+			"platform": "Terraform",
+			"cwe": "778",
+			"risk_score": "5.1",
+			"cloud_provider": "AWS",
+			"category": "Observability",
+			"experimental": false,
+			"description": "RDS does not have any kind of logger",
+			"description_id": "c499a58c",
+			"files": [
+				{
+					"file_name": "../../input/main.tf",
+					"similarity_id": "1bd86355db32f45cc765fd08baff7c18f58e121e5657b77eab091a9cb9e34913",
+					"line": 26,
+					"resource_type": "aws_db_instance",
+					"resource_name": "target",
+					"issue_type": "MissingAttribute",
+					"search_key": "aws_db_instance[target]",
+					"search_line": 26,
+					"search_value": "",
+					"expected_value": "'enabled_cloudwatch_logs_exports' should be defined",
+					"actual_value": "'enabled_cloudwatch_logs_exports' is undefined"
+				}
+			]
+		},
+		{
+			"query_name": "IAM Access Analyzer Not Enabled",
+			"query_id": "e592a0c5-5bdb-414c-9066-5dba7cdea370",
+			"query_url": "https://registry.terraform.io/providers/hashicorp/aws/latest/docs/resources/accessanalyzer_analyzer",
+			"severity": "LOW",
+			"platform": "Terraform",
+			"cwe": "710",
+			"risk_score": "3.5",
+			"cloud_provider": "AWS",
+			"category": "Best Practices",
+			"experimental": false,
+			"description": "IAM Access Analyzer should be enabled and configured to continuously monitor resource permissions",
+			"description_id": "d03e85ae",
+			"files": [
+				{
+					"file_name": "../../input/main.tf",
+					"similarity_id": "0a7d0464de505a54720d6002d14a22a32e6b20bb8189d444ab621d8ab838304f",
+					"line": 20,
+					"resource_type": "n/a",
+					"resource_name": "n/a",
+					"issue_type": "MissingAttribute",
+					"search_key": "resource",
+					"search_line": -1,
+					"search_value": "",
+					"expected_value": "'aws_accessanalyzer_analyzer' should be set",
+					"actual_value": "'aws_accessanalyzer_analyzer' is undefined"
+				}
+			]
+		},
+		{
+			"query_name": "Tags Not Copied to RDS Cluster Snapshot",
+			"query_id": "6d3dead4-c6b2-4db7-81bd-3a83eae8f255",
+			"query_url": "https://registry.terraform.io/providers/hashicorp/aws/latest/docs/resources/rds_cluster#copy_tags_to_snapshot",
+			"severity": "LOW",
+			"platform": "Terraform",
+			"cwe": "284",
+			"risk_score": "1.0",
+			"cloud_provider": "AWS",
+			"category": "Backup",
+			"experimental": false,
+			"description": "Tags of the RDS Cluster should be copied to the respective snapshots to ensure that snapshots retain important metadata for identification, cost allocation, and resource management",
+			"description_id": "6d3dead4",
+			"files": [
+				{
+					"file_name": "../../input/main.tf",
+					"similarity_id": "e6620291546f9fde58ba8dd8b11c02db39d45337616b983953359e3179f4cfaf",
+					"line": 26,
+					"resource_type": "aws_db_instance",
+					"resource_name": "target",
+					"issue_type": "MissingAttribute",
+					"search_key": "aws_db_instance[target]",
+					"search_line": 26,
+					"search_value": "",
+					"expected_value": "'aws_db_instance[target].copy_tags_to_snapshot' should be defined to true",
+					"actual_value": "'aws_db_instance[target].copy_tags_to_snapshot' is not defined"
+				}
+			]
+		},
+		{
+			"query_name": "Resource Not Using Tags",
+			"query_id": "e38a8e0a-b88b-4902-b3fe-b0fcb17d5c10",
+			"query_url": "https://registry.terraform.io/providers/hashicorp/aws/latest/docs/guides/resource-tagging",
+			"severity": "INFO",
+			"platform": "Terraform",
+			"cwe": "665",
+			"risk_score": "0.0",
+			"cloud_provider": "AWS",
+			"category": "Best Practices",
+			"experimental": false,
+			"description": "AWS services resource tags are an essential part of managing components. As a best practice, the field 'tags' should have additional tags defined other than 'Name'",
+			"description_id": "09db2d52",
+			"files": [
+				{
+					"file_name": "../../input/main.tf",
+					"similarity_id": "1758806bd0366dc779b9f12f2ee33103a8636569a04a5224ae94b79301814bd6",
+					"line": 20,
+					"resource_type": "aws_kms_key",
+					"resource_name": "target",
+					"issue_type": "MissingAttribute",
+					"search_key": "aws_kms_key[{{target}}]",
+					"search_line": -1,
+					"search_value": "",
+					"expected_value": "aws_kms_key[{{target}}].tags should be defined and not null",
+					"actual_value": "aws_kms_key[{{target}}].tags is undefined or null"
+				},
+				{
+					"file_name": "../../input/main.tf",
+					"similarity_id": "a8ca5faa87a7c517aa505ebb3bc58057eb326609961ff0a095a7d67684002ba0",
+					"line": 26,
+					"resource_type": "aws_db_instance",
+					"resource_name": "target",
+					"issue_type": "MissingAttribute",
+					"search_key": "aws_db_instance[{{target}}]",
+					"search_line": -1,
+					"search_value": "",
+					"expected_value": "aws_db_instance[{{target}}].tags should be defined and not null",
+					"actual_value": "aws_db_instance[{{target}}].tags is undefined or null"
+				}
+			]
+		},
+		{
+			"query_name": "Variable Without Description",
+			"query_id": "2a153952-2544-4687-bcc9-cc8fea814a9b",
+			"query_url": "https://www.terraform.io/docs/language/values/variables.html#input-variable-documentation",
+			"severity": "INFO",
+			"platform": "Terraform",
+			"cwe": "710",
+			"risk_score": "0.0",
+			"cloud_provider": "COMMON",
+			"category": "Best Practices",
+			"experimental": false,
+			"description": "All variables should contain a valid description.",
+			"description_id": "b44986be",
+			"files": [
+				{
+					"file_name": "../../input/research_mr_inputs.tf",
+					"similarity_id": "a3ca02c009736836b5e0282a5afd4df35149880b6f6ec5cac11714ea67c58148",
+					"line": 1,
+					"resource_type": "n/a",
+					"resource_name": "n/a",
+					"issue_type": "MissingAttribute",
+					"search_key": "variable.{{research_mr_0}}",
+					"search_line": -1,
+					"search_value": "",
+					"expected_value": "'description' should be defined and not null",
+					"actual_value": "'description' is undefined or null"
+				}
+			]
+		}
+	]
+}

@@ -1,0 +1,59 @@
+{
+  "job_id": "claude_cfg_85cded1c295fd001fdd3_resolved_r2",
+  "attempt": 1,
+  "provider": "claude",
+  "input_id": "cfg_85cded1c295fd001fdd3",
+  "representation": "resolved",
+  "repetition": 2,
+  "requested_model": "claude-haiku-5-5",
+  "prompt_sha256": "8a025a7d1e2e5447e008121e92153f3212b62dee2826f8b21020a358d799570e",
+  "accounted_usd": 0.00026189999999999997,
+  "status": "COMPLETED",
+  "utc": "2026-12-02T16:57:31.125255+00:00",
+  "raw_response": {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011ChdFdFB7rY52xmgHoj2ss",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"verdict\":\"FAIL\",\"resource_address\":\"aws_cloudtrail.target\",\"property\":\"enable_log_file_validation\",\"observed_value\":false,\"explanation\":\"The aws_cloudtrail.target resource has enable_log_file_validation set to false in its values, which violates the policy requiring it to be true. The value is literal and not masked as unknown, and no other evidence overrides it.\"}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 1974,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 129,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  },
+  "latency_seconds": 0.9018310999963433,
+  "input_tokens": 1974,
+  "output_tokens": 129,
+  "returned_model": "claude-haiku-5-5",
+  "estimated_usd": 0.00026189999999999997,
+  "response_text": "{\"verdict\":\"FAIL\",\"resource_address\":\"aws_cloudtrail.target\",\"property\":\"enable_log_file_validation\",\"observed_value\":false,\"explanation\":\"The aws_cloudtrail.target resource has enable_log_file_validation set to false in its values, which violates the policy requiring it to be true. The value is literal and not masked as unknown, and no other evidence overrides it.\"}",
+  "verdict": {
+    "verdict": "FAIL",
+    "resource_address": "aws_cloudtrail.target",
+    "property": "enable_log_file_validation",
+    "observed_value": false,
+    "explanation": "The aws_cloudtrail.target resource has enable_log_file_validation set to false in its values, which violates the policy requiring it to be true. The value is literal and not masked as unknown, and no other evidence overrides it."
+  }
+}

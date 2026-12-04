@@ -1,0 +1,514 @@
+{
+    "check_type": "terraform",
+    "results": {
+        "passed_checks": [
+            {
+                "check_id": "CKV_AWS_227",
+                "bc_check_id": "BC_AWS_GENERAL_122",
+                "check_name": "Ensure KMS key is enabled",
+                "check_result": {
+                    "result": "PASSED",
+                    "evaluated_keys": [
+                        "is_enabled"
+                    ]
+                },
+                "code_block": [
+                    [
+                        20,
+                        "resource \"aws_kms_key\" \"target\" {\n"
+                    ],
+                    [
+                        21,
+                        "  description             = \"Benchmark volume key\"\n"
+                    ],
+                    [
+                        22,
+                        "  enable_key_rotation     = true\n"
+                    ],
+                    [
+                        23,
+                        "  deletion_window_in_days = 7\n"
+                    ],
+                    [
+                        24,
+                        "}\n"
+                    ]
+                ],
+                "file_path": "/main.tf",
+                "file_abs_path": "/input/main.tf",
+                "repo_file_path": "/input/main.tf",
+                "file_line_range": [
+                    20,
+                    24
+                ],
+                "resource": "aws_kms_key.target",
+                "evaluations": null,
+                "check_class": "checkov.terraform.checks.resource.aws.KMSKeyIsEnabled",
+                "fixed_definition": null,
+                "entity_tags": null,
+                "caller_file_path": null,
+                "caller_file_line_range": null,
+                "resource_address": null,
+                "severity": null,
+                "bc_category": null,
+                "benchmarks": null,
+                "description": null,
+                "short_description": null,
+                "vulnerability_details": null,
+                "connected_node": null,
+                "guideline": "https://docs.prismacloud.io/en/enterprise-edition/policy-reference/aws-policies/aws-general-policies/ensure-aws-key-management-service-kms-key-is-enabled",
+                "details": [],
+                "check_len": null,
+                "definition_context_file_path": "/input/main.tf"
+            },
+            {
+                "check_id": "CKV_AWS_7",
+                "bc_check_id": "BC_AWS_LOGGING_8",
+                "check_name": "Ensure rotation for customer created CMKs is enabled",
+                "check_result": {
+                    "result": "PASSED",
+                    "evaluated_keys": [
+                        "enable_key_rotation"
+                    ]
+                },
+                "code_block": [
+                    [
+                        20,
+                        "resource \"aws_kms_key\" \"target\" {\n"
+                    ],
+                    [
+                        21,
+                        "  description             = \"Benchmark volume key\"\n"
+                    ],
+                    [
+                        22,
+                        "  enable_key_rotation     = true\n"
+                    ],
+                    [
+                        23,
+                        "  deletion_window_in_days = 7\n"
+                    ],
+                    [
+                        24,
+                        "}\n"
+                    ]
+                ],
+                "file_path": "/main.tf",
+                "file_abs_path": "/input/main.tf",
+                "repo_file_path": "/input/main.tf",
+                "file_line_range": [
+                    20,
+                    24
+                ],
+                "resource": "aws_kms_key.target",
+                "evaluations": null,
+                "check_class": "checkov.terraform.checks.resource.aws.KMSRotation",
+                "fixed_definition": null,
+                "entity_tags": null,
+                "caller_file_path": null,
+                "caller_file_line_range": null,
+                "resource_address": null,
+                "severity": null,
+                "bc_category": null,
+                "benchmarks": null,
+                "description": null,
+                "short_description": null,
+                "vulnerability_details": null,
+                "connected_node": null,
+                "guideline": "https://docs.prismacloud.io/en/enterprise-edition/policy-reference/aws-policies/aws-logging-policies/logging-8",
+                "details": [],
+                "check_len": null,
+                "definition_context_file_path": "/input/main.tf"
+            },
+            {
+                "check_id": "CKV_AWS_33",
+                "bc_check_id": "BC_AWS_IAM_63",
+                "check_name": "Ensure KMS key policy does not contain wildcard (*) principal",
+                "check_result": {
+                    "result": "PASSED",
+                    "evaluated_keys": []
+                },
+                "code_block": [
+                    [
+                        20,
+                        "resource \"aws_kms_key\" \"target\" {\n"
+                    ],
+                    [
+                        21,
+                        "  description             = \"Benchmark volume key\"\n"
+                    ],
+                    [
+                        22,
+                        "  enable_key_rotation     = true\n"
+                    ],
+                    [
+                        23,
+                        "  deletion_window_in_days = 7\n"
+                    ],
+                    [
+                        24,
+                        "}\n"
+                    ]
+                ],
+                "file_path": "/main.tf",
+                "file_abs_path": "/input/main.tf",
+                "repo_file_path": "/input/main.tf",
+                "file_line_range": [
+                    20,
+                    24
+                ],
+                "resource": "aws_kms_key.target",
+                "evaluations": null,
+                "check_class": "checkov.terraform.checks.resource.aws.KMSKeyWildcardPrincipal",
+                "fixed_definition": null,
+                "entity_tags": null,
+                "caller_file_path": null,
+                "caller_file_line_range": null,
+                "resource_address": null,
+                "severity": null,
+                "bc_category": null,
+                "benchmarks": null,
+                "description": null,
+                "short_description": null,
+                "vulnerability_details": null,
+                "connected_node": null,
+                "guideline": "https://docs.prismacloud.io/en/enterprise-edition/policy-reference/aws-policies/aws-iam-policies/ensure-kms-key-policy-does-not-contain-wildcard-principal",
+                "details": [],
+                "check_len": null,
+                "definition_context_file_path": "/input/main.tf"
+            },
+            {
+                "check_id": "CKV_AWS_3",
+                "bc_check_id": "BC_AWS_GENERAL_3",
+                "check_name": "Ensure all data stored in the EBS is securely encrypted",
+                "check_result": {
+                    "result": "PASSED",
+                    "evaluated_keys": [
+                        "encrypted"
+                    ]
+                },
+                "code_block": [
+                    [
+                        26,
+                        "resource \"aws_ebs_volume\" \"target\" {\n"
+                    ],
+                    [
+                        27,
+                        "  availability_zone = \"eu-west-2a\"\n"
+                    ],
+                    [
+                        28,
+                        "  size              = 8\n"
+                    ],
+                    [
+                        29,
+                        "  encrypted         = var.research_mr_0\n"
+                    ],
+                    [
+                        30,
+                        "  kms_key_id        = aws_kms_key.target.arn\n"
+                    ],
+                    [
+                        31,
+                        "}\n"
+                    ]
+                ],
+                "file_path": "/main.tf",
+                "file_abs_path": "/input/main.tf",
+                "repo_file_path": "/input/main.tf",
+                "file_line_range": [
+                    26,
+                    31
+                ],
+                "resource": "aws_ebs_volume.target",
+                "evaluations": null,
+                "check_class": "checkov.terraform.checks.resource.aws.EBSEncryption",
+                "fixed_definition": null,
+                "entity_tags": null,
+                "caller_file_path": null,
+                "caller_file_line_range": null,
+                "resource_address": null,
+                "severity": null,
+                "bc_category": null,
+                "benchmarks": null,
+                "description": null,
+                "short_description": null,
+                "vulnerability_details": null,
+                "connected_node": null,
+                "guideline": "https://docs.prismacloud.io/en/enterprise-edition/policy-reference/aws-policies/aws-general-policies/general-3-encrypt-ebs-volume",
+                "details": [],
+                "check_len": null,
+                "definition_context_file_path": "/input/main.tf",
+                "breadcrumbs": {
+                    "encrypted": [
+                        {
+                            "type": "variable",
+                            "name": "research_mr_0",
+                            "path": "/input/research_mr_inputs.tf",
+                            "module_connection": false
+                        }
+                    ]
+                }
+            },
+            {
+                "check_id": "CKV_AWS_189",
+                "bc_check_id": "BC_AWS_GENERAL_109",
+                "check_name": "Ensure EBS Volume is encrypted by KMS using a customer managed Key (CMK)",
+                "check_result": {
+                    "result": "PASSED",
+                    "evaluated_keys": [
+                        "kms_key_id"
+                    ]
+                },
+                "code_block": [
+                    [
+                        26,
+                        "resource \"aws_ebs_volume\" \"target\" {\n"
+                    ],
+                    [
+                        27,
+                        "  availability_zone = \"eu-west-2a\"\n"
+                    ],
+                    [
+                        28,
+                        "  size              = 8\n"
+                    ],
+                    [
+                        29,
+                        "  encrypted         = var.research_mr_0\n"
+                    ],
+                    [
+                        30,
+                        "  kms_key_id        = aws_kms_key.target.arn\n"
+                    ],
+                    [
+                        31,
+                        "}\n"
+                    ]
+                ],
+                "file_path": "/main.tf",
+                "file_abs_path": "/input/main.tf",
+                "repo_file_path": "/input/main.tf",
+                "file_line_range": [
+                    26,
+                    31
+                ],
+                "resource": "aws_ebs_volume.target",
+                "evaluations": null,
+                "check_class": "checkov.terraform.checks.resource.aws.EBSVolumeEncryptedWithCMK",
+                "fixed_definition": null,
+                "entity_tags": null,
+                "caller_file_path": null,
+                "caller_file_line_range": null,
+                "resource_address": null,
+                "severity": null,
+                "bc_category": null,
+                "benchmarks": null,
+                "description": null,
+                "short_description": null,
+                "vulnerability_details": null,
+                "connected_node": null,
+                "guideline": "https://docs.prismacloud.io/en/enterprise-edition/policy-reference/aws-policies/aws-general-policies/bc-aws-general-109",
+                "details": [],
+                "check_len": null,
+                "definition_context_file_path": "/input/main.tf",
+                "breadcrumbs": {
+                    "encrypted": [
+                        {
+                            "type": "variable",
+                            "name": "research_mr_0",
+                            "path": "/input/research_mr_inputs.tf",
+                            "module_connection": false
+                        }
+                    ]
+                }
+            },
+            {
+                "check_id": "CKV2_AWS_2",
+                "bc_check_id": "BC_AWS_GENERAL_60",
+                "check_name": "Ensure that only encrypted EBS volumes are attached to EC2 instances",
+                "check_result": {
+                    "result": "PASSED",
+                    "entity": {
+                        "aws_ebs_volume": {
+                            "target": {
+                                "__end_line__": 31,
+                                "__start_line__": 26,
+                                "availability_zone": [
+                                    "eu-west-2a"
+                                ],
+                                "encrypted": [
+                                    true
+                                ],
+                                "kms_key_id": [
+                                    "aws_kms_key.target.arn"
+                                ],
+                                "size": [
+                                    8
+                                ],
+                                "__address__": "aws_ebs_volume.target"
+                            }
+                        }
+                    },
+                    "evaluated_keys": [
+                        "resource_type",
+                        "encrypted"
+                    ]
+                },
+                "code_block": [
+                    [
+                        26,
+                        "resource \"aws_ebs_volume\" \"target\" {\n"
+                    ],
+                    [
+                        27,
+                        "  availability_zone = \"eu-west-2a\"\n"
+                    ],
+                    [
+                        28,
+                        "  size              = 8\n"
+                    ],
+                    [
+                        29,
+                        "  encrypted         = var.research_mr_0\n"
+                    ],
+                    [
+                        30,
+                        "  kms_key_id        = aws_kms_key.target.arn\n"
+                    ],
+                    [
+                        31,
+                        "}\n"
+                    ]
+                ],
+                "file_path": "/main.tf",
+                "file_abs_path": "/input/main.tf",
+                "repo_file_path": "/input/main.tf",
+                "file_line_range": [
+                    26,
+                    31
+                ],
+                "resource": "aws_ebs_volume.target",
+                "evaluations": null,
+                "check_class": "checkov.common.graph.checks_infra.base_check",
+                "fixed_definition": null,
+                "entity_tags": null,
+                "caller_file_path": null,
+                "caller_file_line_range": null,
+                "resource_address": null,
+                "severity": null,
+                "bc_category": null,
+                "benchmarks": null,
+                "description": null,
+                "short_description": null,
+                "vulnerability_details": null,
+                "connected_node": null,
+                "guideline": "https://docs.prismacloud.io/en/enterprise-edition/policy-reference/aws-policies/aws-general-policies/ensure-that-only-encrypted-ebs-volumes-are-attached-to-ec2-instances",
+                "details": [],
+                "check_len": null,
+                "definition_context_file_path": "/input/main.tf",
+                "breadcrumbs": {
+                    "encrypted": [
+                        {
+                            "type": "variable",
+                            "name": "research_mr_0",
+                            "path": "/input/research_mr_inputs.tf",
+                            "module_connection": false
+                        }
+                    ]
+                }
+            }
+        ],
+        "failed_checks": [
+            {
+                "check_id": "CKV2_AWS_64",
+                "bc_check_id": "BC_AWS_IAM_76",
+                "check_name": "Ensure KMS key Policy is defined",
+                "check_result": {
+                    "result": "FAILED",
+                    "entity": {
+                        "aws_kms_key": {
+                            "target": {
+                                "__end_line__": 24,
+                                "__start_line__": 20,
+                                "deletion_window_in_days": [
+                                    7
+                                ],
+                                "description": [
+                                    "Benchmark volume key"
+                                ],
+                                "enable_key_rotation": [
+                                    true
+                                ],
+                                "__address__": "aws_kms_key.target"
+                            }
+                        }
+                    },
+                    "evaluated_keys": [
+                        "policy",
+                        "resource_type"
+                    ]
+                },
+                "code_block": [
+                    [
+                        20,
+                        "resource \"aws_kms_key\" \"target\" {\n"
+                    ],
+                    [
+                        21,
+                        "  description             = \"Benchmark volume key\"\n"
+                    ],
+                    [
+                        22,
+                        "  enable_key_rotation     = true\n"
+                    ],
+                    [
+                        23,
+                        "  deletion_window_in_days = 7\n"
+                    ],
+                    [
+                        24,
+                        "}\n"
+                    ]
+                ],
+                "file_path": "/main.tf",
+                "file_abs_path": "/input/main.tf",
+                "repo_file_path": "/input/main.tf",
+                "file_line_range": [
+                    20,
+                    24
+                ],
+                "resource": "aws_kms_key.target",
+                "evaluations": null,
+                "check_class": "checkov.common.graph.checks_infra.base_check",
+                "fixed_definition": null,
+                "entity_tags": null,
+                "caller_file_path": null,
+                "caller_file_line_range": null,
+                "resource_address": null,
+                "severity": null,
+                "bc_category": null,
+                "benchmarks": null,
+                "description": null,
+                "short_description": null,
+                "vulnerability_details": null,
+                "connected_node": null,
+                "guideline": "https://docs.prismacloud.io/en/enterprise-edition/policy-reference/aws-policies/aws-iam-policies/bc-aws-2-64",
+                "details": [],
+                "check_len": null,
+                "definition_context_file_path": "/input/main.tf"
+            }
+        ],
+        "skipped_checks": [],
+        "parsing_errors": []
+    },
+    "summary": {
+        "passed": 6,
+        "failed": 1,
+        "skipped": 0,
+        "parsing_errors": 0,
+        "resource_count": 2,
+        "checkov_version": "3.4.11"
+    },
+    "url": "Add an api key '--bc-api-key <api-key>' to see more detailed insights via https://bridgecrew.cloud"
+}

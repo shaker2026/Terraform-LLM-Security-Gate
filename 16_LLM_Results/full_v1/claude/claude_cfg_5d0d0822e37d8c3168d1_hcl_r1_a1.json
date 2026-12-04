@@ -1,0 +1,64 @@
+{
+  "job_id": "claude_cfg_5d0d0822e37d8c3168d1_hcl_r1",
+  "attempt": 1,
+  "provider": "claude",
+  "input_id": "cfg_5d0d0822e37d8c3168d1",
+  "representation": "hcl",
+  "repetition": 1,
+  "requested_model": "claude-haiku-5-5",
+  "prompt_sha256": "7ad5f7f29603ac40be186291d491495621f0aa65dd097aa97b8d5f1fbf4c2c3e",
+  "accounted_usd": 0.00023930000000000002,
+  "status": "COMPLETED",
+  "utc": "2026-12-02T17:32:30.297328+00:00",
+  "raw_response": {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011ChdJHz6LeDoqY9Gpz6spg",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "thinking",
+        "thinking": "",
+        "signature": "CAQS9ggKEAgUGAI4AUIIdGhpbmtpbmcSDFWUurp9D+B6N1gXihoMilPYHPDzL31inkygIjCoye9XqflBzejWWUnJOJJtvLbgPlol9LqtETIH0hQJsyF66lRHnf1TwbRDvBdTYgwqkwgAihr8F5Zruqjab/W4Q0gMfK9jzKdy/ZX73cy0f9ImuRQ/7whobPPdMcttworwZovuSpJUIZFRxNVn3Xz3FAHHTHUMCTtR2NrU/1HK4/s258DDINAdbf9EPl6GYhMnhIi7tUz2Fv2gnDS4yEbwuVStoFjvXC7txgg5pfD5qsNx3FX9Mnri3tC5XosKX0FN/kE4dEq9SLBs1UwyBhvAiQVaD4KyNBgQxQCcxMvAt9xXlDWQuw6ni44NQ3Ocg8e+Mwjc8qIm1BGIf0+BnO8a28e9vDCl2J/lOZ2NTA3Oa6wdlr0qD5DlP7w6owqhqcQXQmBhBBb6Ycdw/nLFFmRI5gTFMR78nqY3lGB/AIOTrNlis9Ik+N72Q67mH+Qg2Sol+htp9W0TWSEYCHhF1vSaLklohg133iV+FqQvrPwjEbTA68oiKJ2e7pU8Oy2ax/v7oQGBUYYJInoqxTCLnGE+60yfJP63fG8T+t6NvbX7krxNJbywP5a1VcvSRQckXohghkKZbEZD4T7cwf2hnhruAKegLWC4Vf3kIJs5FBuPNn0ikjg2+kQaCYbb/YnpS9G4vLTclL+XWJ+wjk2DoatLgtweEAm1kbXA4t9NU9wzx77xj/Kxp191BwVw30GPht6+6FoE6oquatNWXvWDszflQXW7IxnB6rj+Uhr4GVQD7wAuAP7eCXuV8Z+nfptJrnInF3vU+xmTfGLOLtEINcNh7J0ct0rL+Sv8uC9y0G2zPuCk8loUDBLxk2kY4yzTOyvSZEYGaMaLkKQzWw0bG8h0CeOlCcauDegLZioUgHzniU98PDlnAFOBBaDfPNpArpUBvMUlJddKn8rAmRQoYoFZJZ9dhmWoI5lDLCfQ1q8euRW5UI2+QK1qaMqnA4m4nHMyOw0nWikxu7phFLTho1Tx7tFmN1RbyJb5sXcX4weEg1d6g2OH+erqGLV4P6FNgMpkofxLtQNMWpxoMbRIakdiCLDND2/X7R7w5hy4mo5fQ/pOl+GhkpPCtHpJe68GBFYGtQacuev1XWDcxap4qkrYLe+i9+aUtt3jYRSkDksRmcv3mMeyqOpGXC2RPim1nEMIOcdqjyolEVdm94DMP+36gcpd6DXQXhvNHF1pE0cq6lDq5kb6Xri5mRl4bAi6vurGUYpzjM9SBc5Fsk/MSNprrShTB4lkNi2XL+EQi+8Doh0AfffsJqxJtj6h/HDywCDK3bY/tDFZ12sAHeuNpG2vzvxf3aEt9dwl+3CSAC29btYa8WMUhfDxOXxGYlb4MmjRgAwcxRyRLnvQeyQB5rha/KlHc1G46Ha617yMe7eJGpLzruLBC/q8JpxDtjV8H/1t45FFSm6ROFjT5EG/iRXhhpFlIfGxQHEYHad+kDRZv/5ubX4ToBgB"
+      },
+      {
+        "type": "text",
+        "text": "{\"verdict\":\"FAIL\",\"resource_address\":\"aws_vpc.target\",\"property\":\"aws_flow_log\",\"observed_value\":null,\"explanation\":\"aws_vpc.target is defined, but no aws_flow_log resource referencing its ID (aws_vpc.target.id) appears in the supplied files, so no planned flow log is associated with the target VPC.\"}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 688,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 341,
+      "output_tokens_details": {
+        "thinking_tokens": 220
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  },
+  "latency_seconds": 2.047366299899295,
+  "input_tokens": 688,
+  "output_tokens": 341,
+  "returned_model": "claude-haiku-5-5",
+  "estimated_usd": 0.00023930000000000002,
+  "response_text": "{\"verdict\":\"FAIL\",\"resource_address\":\"aws_vpc.target\",\"property\":\"aws_flow_log\",\"observed_value\":null,\"explanation\":\"aws_vpc.target is defined, but no aws_flow_log resource referencing its ID (aws_vpc.target.id) appears in the supplied files, so no planned flow log is associated with the target VPC.\"}",
+  "verdict": {
+    "verdict": "FAIL",
+    "resource_address": "aws_vpc.target",
+    "property": "aws_flow_log",
+    "observed_value": null,
+    "explanation": "aws_vpc.target is defined, but no aws_flow_log resource referencing its ID (aws_vpc.target.id) appears in the supplied files, so no planned flow log is associated with the target VPC."
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "job_id": "claude_cfg_e1e5762d30459b7115ac_resolved_r1",
+  "attempt": 1,
+  "provider": "claude",
+  "input_id": "cfg_e1e5762d30459b7115ac",
+  "representation": "resolved",
+  "repetition": 1,
+  "requested_model": "claude-haiku-5-5",
+  "prompt_sha256": "89e22d133599d8c62a4df28bd33ed95982dfdc1212080f15c23aa2d52ceb29ca",
+  "accounted_usd": 0.0003701,
+  "status": "COMPLETED",
+  "utc": "2026-12-02T16:43:20.752547+00:00",
+  "raw_response": {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011ChdEYZRyKqV87ySfv8xQW",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "thinking",
+        "thinking": "",
+        "signature": "CAQSmggKEAgUGAI4AUIIdGhpbmtpbmcSDD/RGZ6bzOMAQn6RtRoM8HpbjNG+IGxXRkfsIjC1wUXrSGiO1xkJMTS3YX1Bgp0aPBRIUDh2XkTFoMacyTvuxty+ErK0VrpSeEYWdKwqtwfbfX+9XHfPz1gIC4jpvSu79iGcaGy5O0V2xQKYqHjqXP80DN58duGyEV4tkpGpoN5ORqx9I45E1UHWx7piUAH3T6xTQeSr622wRJUXkyi3AWm5HCdiL0Rz6axDvi2z/rYZejID9h+VB8nEcthquUZtKmRITfqURAv7PglPduTHvZoq5c1CEysrs+11UHbpG70aviQrJglYrdKmnPiFlj/OOS+55Ydl1DbbbXIBMGMSxB4iiEVVAg5++QgEBCv5OIaKLsjEKjiELGUgaeDPvE/sHD0WbhRYWn0jYxDQEAxI06OsMpJgzqjanzfCURdwSKB9TaNuC0jgYu/PxOIFLpVuXlkS7VnRCSw6umU+CEP4Go/GLJdtZasVZ/8kyWwM/hTIaXm7K/MR8RmPWCVtec5ZkK77O0ZNJtYexFuj9UJWDQf/X3byigDUht94R3qRRsa2qKwizB6qY+qYSOTDsieA5YKkWeOqQw39lbtY1L95EQZp4su0gfPmQwGJnVHrdpTVlkS2BHzkTHo3cr5CinTHWQPbGfrlQv6kxZJN5uc4PP33onr97Jq+TVFEEAuGF6t77Bn4dyqWAtS/ENDaLlC/JVp1HZS3U2jjgMY5VYxqxWoiCIgxB+sEaSb+7AZenwoJSjp8Ju3OuVmGep82fqrBzJcw+dJD107LP3WwYKKvcS92znYm+zFFulKRJurF8DOK/3lJxLM32o6WE8KTtRpmfYD17frSaDLJKI25cI4IYNBAlnH4fs8Qp755wk2QfsEAYJwadXcD0ph3P+IzmLWlcLlMCEtp6F3aUpbE+QmQ4EKr24OzxuvWVOs3MSWagdmDPEJd5Na0sGoEmDovPAWZ2AVWnCwLqjQz0trZUTr1SJNE1XmYNAFQ3Sue3bKE+3J64BmwZNC1MsoxWceRdtggffS+vpZZOl5aHWZM+s6PUJ2AYhAgQmx2YwFxCooUmDKHqjoJDsC9oM6bLg4dmtVIQ8Hh1DLREUziWHXcX2YaAxaTM4V3MkVF/tSlImwj27AdsShYV7WYH59kmOUuVD3IdqwTAZdHp1LBcd02mDGUobVySqk738rRzN1vIvucpbSRfDdqLhQ5p0+2j2UfVV7cOqmLeIZ2w9bfbSlgRkswK54qQtYlB4eoqhaVuprto74KDWpBmSbcfoHlXILGPzLpDGNtxhPHc3Gr8yaxIT7eO9vQE1mk8Tjb6LX0Mz7lOWycYiqj6gCa7aFsOBrWteaVk0xehQbVHXrWYpfIesymdZeRdm9658QYAQ=="
+      },
+      {
+        "type": "text",
+        "text": "{\"verdict\":\"FAIL\",\"resource_address\":\"aws_db_instance.target\",\"property\":\"storage_encrypted\",\"observed_value\":false,\"explanation\":\"The planned values set storage_encrypted to false, a known literal value, so the policy requiring storage_encrypted true is violated. The separate aws_kms_key.target is not linked to this instance by any supplied reference, and kms_key_id is unknown, so it does not change the result.\"}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 2176,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 305,
+      "output_tokens_details": {
+        "thinking_tokens": 162
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  },
+  "latency_seconds": 1.7109016999602318,
+  "input_tokens": 2176,
+  "output_tokens": 305,
+  "returned_model": "claude-haiku-5-5",
+  "estimated_usd": 0.0003701,
+  "response_text": "{\"verdict\":\"FAIL\",\"resource_address\":\"aws_db_instance.target\",\"property\":\"storage_encrypted\",\"observed_value\":false,\"explanation\":\"The planned values set storage_encrypted to false, a known literal value, so the policy requiring storage_encrypted true is violated. The separate aws_kms_key.target is not linked to this instance by any supplied reference, and kms_key_id is unknown, so it does not change the result.\"}",
+  "verdict": {
+    "verdict": "FAIL",
+    "resource_address": "aws_db_instance.target",
+    "property": "storage_encrypted",
+    "observed_value": false,
+    "explanation": "The planned values set storage_encrypted to false, a known literal value, so the policy requiring storage_encrypted true is violated. The separate aws_kms_key.target is not linked to this instance by any supplied reference, and kms_key_id is unknown, so it does not change the result."
+  }
+}

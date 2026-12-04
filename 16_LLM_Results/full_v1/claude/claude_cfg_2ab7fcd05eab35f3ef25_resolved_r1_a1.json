@@ -1,0 +1,64 @@
+{
+  "job_id": "claude_cfg_2ab7fcd05eab35f3ef25_resolved_r1",
+  "attempt": 1,
+  "provider": "claude",
+  "input_id": "cfg_2ab7fcd05eab35f3ef25",
+  "representation": "resolved",
+  "repetition": 1,
+  "requested_model": "claude-haiku-5-5",
+  "prompt_sha256": "8b39598e4ef673840cb2d8155baa1c496a5babc27318317b88f344e37f365c43",
+  "accounted_usd": 0.000262,
+  "status": "COMPLETED",
+  "utc": "2026-12-02T18:09:06.136783+00:00",
+  "raw_response": {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011ChdM5rUiHwFYKgaWjxAA8",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "thinking",
+        "thinking": "",
+        "signature": "CAQSrAcKEAgUGAI4AUIIdGhpbmtpbmcSDFnfufG3Swo9vYo0UhoMsSZ9hKd2VBEmDZipIjBb9Q+efwRi2tEFflsg3/oocQchf551aUfHh4K4pYq/lBzL38iePpRFNOjuf/dN6tAqyQaHxnnjXYye3QtMCs0pC2mupQaBhCUFla4kk3apoh5hDVcCviyjV9hkXdhDo6MjslNbhCgVNcUL9yfiWgEOzncF9WD2Uq2e+4obXSC5QS/ROPm2eOBhPuxFx6l8PwzlLdRV2q6BELrtLitajDecCj6ueOy2g1e9HxvIULIDsSzi1QJ6yBMPP8iYOyHWAS3exO/QhFFZvEXyJiT8KKB8rHWzdOhWiPlpta5u3+krXRREz6iSeG8n3MvsHZnaSW+meCFX3h6bxP+Lts/anN9ofNPmJJ/5GLj2uL6eNjll5cmUfj6FU1bgS/+OTW3b1yGtUvdtWglSpHVIa6rhKfT1ZkFC/sobKchJhn4wYNOpHOMFB6y+yHsyWzycPEjcpGItLzHyjCmQX7VZ4Wjy69d6pMWPOnFPr5B+qJcyGEw7eAgaY7HeRRh7XF2YhOqKeqcih9Xiw/Kqtt9Q8Gt5ujsZyA0yjwl+r9RMABOhqhMOTUgY+s4TLmsRofldjAW4Yqc49rUZuZ6dZPbO7EwqxKA8KdEK1QYttJ1SLMheMDO9uuZVz3OJnedpFo5lyJl5VGiLTqRuOrFdxJyWFQ/H7a3k9MSvCcf1QyaWQmHoutJ0YmR2s3/f5bjc5nuw8GH2V5fuI1lQMQyZLs+K1jCNiDjjMvW+2LFhrlXOTE3new72XeyYjaYgkpIRYANeQj09xode1CMsp08Gq5jAyifEKd67Wts9OcpASNC0gpcF5yX5nJIMYc3tTgrR3sICUepc155jxGsiPM37TTNsM9or/G9Upoo8JMBoWTtEi7Rw/n32d++FHo3Zbzpe0lPUeJo2qxQk9pSEN/TT6CcXAHC7UXeMR6qk97fbmL9BqXXBwVgUHYSutWeOd4M7+q4a5bSr333R2UR79tUkBWbVDlh9rMnj5zkyIlZIHotvRQmy6bveJlq43V0HD+6YSaxbJb2bZQzhXEp7bmlokcSfByWRegemhlJWl1fP5RY4BcnMdj/AYv5YT56W53XKxuKIx7h8YpeZwjQ07h3/v4pALiHWaNjRh+mfPS8I0tYVtiCX5dB69EMTH5tK8qL73PiAftxRPXvZuswp/Oh62WWZeyX8siKW+dhefg+oL1QeE+VUGAE="
+      },
+      {
+        "type": "text",
+        "text": "{\"verdict\": \"FAIL\", \"resource_address\": \"aws_api_gateway_method.target\", \"property\": \"authorization\", \"observed_value\": \"NONE\", \"explanation\": \"The method's authorization is literally NONE, not AWS_IAM, so the required IAM authorization is not configured. No unknown mask overrides this value.\"}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 1440,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 236,
+      "output_tokens_details": {
+        "thinking_tokens": 128
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  },
+  "latency_seconds": 1.3939296000171453,
+  "input_tokens": 1440,
+  "output_tokens": 236,
+  "returned_model": "claude-haiku-5-5",
+  "estimated_usd": 0.000262,
+  "response_text": "{\"verdict\": \"FAIL\", \"resource_address\": \"aws_api_gateway_method.target\", \"property\": \"authorization\", \"observed_value\": \"NONE\", \"explanation\": \"The method's authorization is literally NONE, not AWS_IAM, so the required IAM authorization is not configured. No unknown mask overrides this value.\"}",
+  "verdict": {
+    "verdict": "FAIL",
+    "resource_address": "aws_api_gateway_method.target",
+    "property": "authorization",
+    "observed_value": "NONE",
+    "explanation": "The method's authorization is literally NONE, not AWS_IAM, so the required IAM authorization is not configured. No unknown mask overrides this value."
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "job_id": "claude_cfg_242c3bdb8ed75650db8a_resolved_r3",
+  "attempt": 1,
+  "provider": "claude",
+  "input_id": "cfg_242c3bdb8ed75650db8a",
+  "representation": "resolved",
+  "repetition": 3,
+  "requested_model": "claude-haiku-5-5",
+  "prompt_sha256": "8ca84119a70d2ec818824b62f7bc5270135331440ce92568648265eb13c817fc",
+  "accounted_usd": 0.00037380000000000003,
+  "status": "COMPLETED",
+  "utc": "2026-12-02T17:49:55.940245+00:00",
+  "raw_response": {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011ChdKd4fot9xc1RwWRwYrm",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "thinking",
+        "thinking": "",
+        "signature": "CAQS6wgKEAgUGAI4AUIIdGhpbmtpbmcSDMJLi/WALCcwcuMyaRoMNH1cd9szH1Z+F3GBIjDOYqA6opjyVn3/ZqpmmIBT+/mnNnh5atxE5X3ifWX+bU5BEoABdjg/D+Gn/3GWWlQqiAhQgGQpA4rLivULhy3ijxasw8CBrYqSIOwyL4ndMRa3EWz7a8AkVl9rwJfh+km9NkpYOE9pe+hfgsbF9q0/d9SfMjeUV6MPOV1gHQ8+cgTesj/uVFni8Fa42nkQ36EN+1+VRDcBRcmSdT7UhrOZde0oUuslOVlw4paRbbX+bXIOawzIdGot7eUM9eZ+hYsSSDvmqpDK8fOxmw92bAI3mX7JcnDotBBLGUHPGATh7cNFHq1BalmrhKfQHWSGC7PZREVAHNuDdn+8BNiPlWiYr25av0WGeFIUZJyXjDJs0OyYIRI0r1aV3fQk29OTCm1BWrJ3hbYW8EpHGqhRZmqFLL+K7CQ9hRsmsqMuhtzaibzAIYqwkNNpg20I5jxTittDxybE37o40LEhQRf3of9dQFAGyP5A7cSk3SuZHeC6FM5NNoNb9jD+o+JiJyGEtzQpn2zubor6dRrsxvSz6wiZcL33SyRFGSfBxtKSk0OsD7HUlod8vo43JRlypzWlWPIIUWmtNAHk/fUhaoxXpt0E/rjZzhYVK1lV0IcT6dYasyJCKCHgNahke6qqaKINJL1oK3IQ9isfpQ4Qyt3ii5r3EJEZwa97gIrUcUeVbODjuY6WFMMulfOJtqFNUIv3XnczVGLtxorYV4pa9xAbpGMXWhbF2QsSylr1QJzxnaKuzFzZ+4z0HKijLraF/kWTOYZfVy20sUHtbENygSbZwZHs2GluGaostkjllXTrlo1zwPyRly3XwVjOkyS4MmtzZTRLAD8QIqxSm3V7+uOXqihqe7jlYfz/4iGOTyrrP3nt1sTnBTZeUwrkInwg4IcRAn8xYzR2QfFmRm30MUMzp2pRLefr7xtEhZbxjlNAPhWkF/yeHJ1r+MfwYnhWQnS09QcHciR0RaUP7TsKUgUKNvJrLEL6DXcqc+mjq+Oj4JtJa7+VAeogerjGtCCJ6yHwRWOFfcPV7m8rH0S82qBnVwj0/0UDXTutelP/JUnwxnBQ4egMDldsCYm6MIbKrX1MLflVJJ9uzUfTydLsI1NE2Tyh2V3KythjwBQy3kk8z44W7Ci4oIY30qUlKrSeXr1Pw42trt9fFRYE5jzwZic9UWO9rdxToxgkm27cNztJnOgoHggkO6Mtq4bRpI35dwfzah4n+L6z1gWyGoAFqDHCsytAqLBGcJB6IlIPEyowWkgIvNWNFSKEMYHBwtpSpqrIAlLHFYHboeKuGF6FzFlgHX56TgUyunR8gNLp5TyfJiNswDLydn80TWHU/TaDjUaV6xnU8EY15QMTpdQnyVfXAbIcYjBrL5dOpc2wxqg6r9dWYrNAAIi30G7gK5m0sUdoht3IQcE3WbLPvcHykRwBvA3UHuMR1NJVd0kmdTkYAQ=="
+      },
+      {
+        "type": "text",
+        "text": "{\"verdict\":\"PASS\",\"resource_address\":\"aws_flow_log.target\",\"property\":\"vpc_id\",\"observed_value\":\"aws_vpc.target.id\",\"explanation\":\"aws_flow_log.target has a direct resource reference for vpc_id to aws_vpc.target.id, which the policy accepts as evidence of intended association with the target VPC. This is planned configuration, not runtime delivery verification.\"}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 2088,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 330,
+      "output_tokens_details": {
+        "thinking_tokens": 194
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  },
+  "latency_seconds": 1.7577655999921262,
+  "input_tokens": 2088,
+  "output_tokens": 330,
+  "returned_model": "claude-haiku-5-5",
+  "estimated_usd": 0.00037380000000000003,
+  "response_text": "{\"verdict\":\"PASS\",\"resource_address\":\"aws_flow_log.target\",\"property\":\"vpc_id\",\"observed_value\":\"aws_vpc.target.id\",\"explanation\":\"aws_flow_log.target has a direct resource reference for vpc_id to aws_vpc.target.id, which the policy accepts as evidence of intended association with the target VPC. This is planned configuration, not runtime delivery verification.\"}",
+  "verdict": {
+    "verdict": "PASS",
+    "resource_address": "aws_flow_log.target",
+    "property": "vpc_id",
+    "observed_value": "aws_vpc.target.id",
+    "explanation": "aws_flow_log.target has a direct resource reference for vpc_id to aws_vpc.target.id, which the policy accepts as evidence of intended association with the target VPC. This is planned configuration, not runtime delivery verification."
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "job_id": "claude_cfg_ddc8eeda7b00363f3528_resolved_r2",
+  "attempt": 1,
+  "provider": "claude",
+  "input_id": "cfg_ddc8eeda7b00363f3528",
+  "representation": "resolved",
+  "repetition": 2,
+  "requested_model": "claude-haiku-5-5",
+  "prompt_sha256": "8d025e3b650c66ef07f27a483ed2ffe1ae41bff3fa59f24325af2c177852269b",
+  "accounted_usd": 0.0002564,
+  "status": "COMPLETED",
+  "utc": "2026-12-02T16:52:21.027729+00:00",
+  "raw_response": {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011ChdFEPMbzneh361fmbEhe",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"verdict\":\"PASS\",\"resource_address\":\"aws_cloudtrail.target\",\"property\":\"enable_log_file_validation\",\"observed_value\":true,\"explanation\":\"aws_cloudtrail.target has enable_log_file_validation set to literal true in values, with no unknown mask on that property, satisfying the policy requiring log file validation to be enabled.\"}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 1974,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 118,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  },
+  "latency_seconds": 0.9320573001168668,
+  "input_tokens": 1974,
+  "output_tokens": 118,
+  "returned_model": "claude-haiku-5-5",
+  "estimated_usd": 0.0002564,
+  "response_text": "{\"verdict\":\"PASS\",\"resource_address\":\"aws_cloudtrail.target\",\"property\":\"enable_log_file_validation\",\"observed_value\":true,\"explanation\":\"aws_cloudtrail.target has enable_log_file_validation set to literal true in values, with no unknown mask on that property, satisfying the policy requiring log file validation to be enabled.\"}",
+  "verdict": {
+    "verdict": "PASS",
+    "resource_address": "aws_cloudtrail.target",
+    "property": "enable_log_file_validation",
+    "observed_value": true,
+    "explanation": "aws_cloudtrail.target has enable_log_file_validation set to literal true in values, with no unknown mask on that property, satisfying the policy requiring log file validation to be enabled."
+  }
+}

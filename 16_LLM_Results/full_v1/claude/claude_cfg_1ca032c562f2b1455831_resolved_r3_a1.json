@@ -1,0 +1,69 @@
+{
+  "job_id": "claude_cfg_1ca032c562f2b1455831_resolved_r3",
+  "attempt": 1,
+  "provider": "claude",
+  "input_id": "cfg_1ca032c562f2b1455831",
+  "representation": "resolved",
+  "repetition": 3,
+  "requested_model": "claude-haiku-5-5",
+  "prompt_sha256": "9baca5d68486e6aa4a5d7566ee332815d69f81e20a27ef7ed2293955592ba317",
+  "accounted_usd": 0.0003407,
+  "status": "COMPLETED",
+  "utc": "2026-12-02T16:50:40.393186+00:00",
+  "raw_response": {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011ChdF6yLJ8zihf22X2awEB",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "thinking",
+        "thinking": "",
+        "signature": "CAQSzAkKEAgUGAI4AUIIdGhpbmtpbmcSDOyTVIvHpuzBxOHagRoM4uLYXVSj844gYMKfIjAH8QC6u8/t8drq0ocSAcXEe6hUFEnqGigQ2AlBNfyGpZm0YTVpsSg5F9d7k4r4ipQq6QjTSFMmhT9FFAZfJS37RiH56D3/VhinhYXWfPjHSzzHr7kB7mVmY/SxHkkPw2+yhfnHxYCNcXLlIMCoFWrVIEkrv+ecGjrc6MCifEFMhbncKkqwifQqEx+VtRa1tHOzhZ9HTGN1rz4O7oc9FlGy7teLoFMYYPRNKRLR7Ab1ZqR9iRkRz4ySBIJilXpCBi8h24tnPUKpOEk+azjAJHSHJXgvDh76c4qBNjd6Bk5Kv2TqcLbxbnrhM8UYlXF9hQfyhx6biqI2Jgr+IwvM0t62lD1/sYMeNk1AeIUmtw8AMGwLj/I1pq6X/cwWmCIINLWdIOOujnIW8p3awbFpg0T77Wv80QjfJHFXbHBKcqPspeAbCwslrHiVOAgv0uPa0xlmY8x/Qsue8Dx/u3TkxVrLS09Ajwsmd7ajnKaEuHL2hgnR2aOyWH6IHAQkVFTKdl36s1bYjk6Z85iSeNjwq9ADtzzpg9+sIZshuz5vwUkw+Fpwt2ExmlVqR8xqVFyPm1TGEQD4ZcR4LGuc1UdeDy7Naf/sgXeSHKmZi3qTNbzy9M5JI2R1iXV/C5J1X8d8DpQQttghtoBNaqwZMWaLH5JgbXD+PQ8TebxKqR1QkLnbRT9RkLeDAByLgaNNWyIH/1alY7kAwzyKKU87qHPtf+fa7D9qw1CWgvcr/A0w54ktBgLnQUn+JKknW/DvApTEbggWkjZwIyek29/hWKzAj/56axO2UuXSL0SvYRyYrqST654ULvCncfRP6jH4YrRK19b0J7ez9sxKCPf46AKM2KK83XXVToXX+tF+jjrv8iitfhKVgCYQXmp8GOIVhzIv4cSrUKb4zlPwOIpw1BYI3GcT3tZkrlb3SpYKnEGiw+RxIeqVEQAM8e9p/GzOB8B8fkzNivgEkbtKM4WJBIX31MMZaowUABWyD95MudXYANuOh6Mb69/s/uFvoVGXbZHAG07SmmD8D1KrdHy+/ropmL57O9o40xQSU++BqZdvBZT3r8p28I4gaeLkxkmIdrZDGdU2PzNrbeDu52Jdrv9Gh/30r9l+Tr2WmUI68HyTvnY9l77TO5Cg3EffP7qeamTPJ1apx78Uae7mwicLXHo2+yGX2qUxBg2eUAcYIamPDooEKop4kkTQ4EypbHnY4G69H8oDipkgbZn5cxwi71N5E7BliXbcH4Yrq4zicDRxVP8hXKifqRdb+WFPgndcMgdvcgBC6YDRX469wgS/pABB5WbjWvjJ48uY5iJ0r1xXRCKz4+2HFeavk0dgpfClvnOlcdbYPrb71XGTJtTVeEp7I3Ih4RrTf06Zq49wx1tP/ZJm8CehqTbnLw15mT4+kAM38IGM55tn9oB+JGfK4ZrJskNvrp0dqACLR7Pb5eQGti7zql4u0Ndt9L2DwM0+1qX++Tlj2IkF0WBw7XwKDmG15REGD+TAindLBNuuPTYGSmHuULMIEgmpXy/wSjTdXE3DAZ/T0QZbNt5hbjVM4PC8eBkpV0krdzPA4K9e66rzGAE="
+      },
+      {
+        "type": "text",
+        "text": "{\"verdict\":\"PASS\",\"resource_address\":\"aws_s3_bucket_public_access_block.target\",\"property\":\"block_public_acls, block_public_policy, ignore_public_acls, restrict_public_buckets\",\"observed_value\":{\"block_public_acls\":true,\"block_public_policy\":true,\"ignore_public_acls\":true,\"restrict_public_buckets\":true},\"explanation\":\"All four S3 public access block flags are literally set to true in values. None of the four flags appears in after_unknown, so the literal values are not masked. The block resource references aws_s3_bucket.target through bucket, which supports the association with that bucket. Only the four flags were assessed.\"}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 1262,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 429,
+      "output_tokens_details": {
+        "thinking_tokens": 211
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  },
+  "latency_seconds": 2.103596600005403,
+  "input_tokens": 1262,
+  "output_tokens": 429,
+  "returned_model": "claude-haiku-5-5",
+  "estimated_usd": 0.0003407,
+  "response_text": "{\"verdict\":\"PASS\",\"resource_address\":\"aws_s3_bucket_public_access_block.target\",\"property\":\"block_public_acls, block_public_policy, ignore_public_acls, restrict_public_buckets\",\"observed_value\":{\"block_public_acls\":true,\"block_public_policy\":true,\"ignore_public_acls\":true,\"restrict_public_buckets\":true},\"explanation\":\"All four S3 public access block flags are literally set to true in values. None of the four flags appears in after_unknown, so the literal values are not masked. The block resource references aws_s3_bucket.target through bucket, which supports the association with that bucket. Only the four flags were assessed.\"}",
+  "verdict": {
+    "verdict": "PASS",
+    "resource_address": "aws_s3_bucket_public_access_block.target",
+    "property": "block_public_acls, block_public_policy, ignore_public_acls, restrict_public_buckets",
+    "observed_value": {
+      "block_public_acls": true,
+      "block_public_policy": true,
+      "ignore_public_acls": true,
+      "restrict_public_buckets": true
+    },
+    "explanation": "All four S3 public access block flags are literally set to true in values. None of the four flags appears in after_unknown, so the literal values are not masked. The block resource references aws_s3_bucket.target through bucket, which supports the association with that bucket. Only the four flags were assessed."
+  }
+}

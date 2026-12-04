@@ -1,0 +1,61 @@
+{
+  "provider": "claude",
+  "input_id": "cfg_ce7d87be642da60ce429",
+  "representation": "hcl",
+  "requested_model": "claude-haiku-5-5",
+  "prompt_sha256": "11fec9440a5068cb440b7e846c6447f1ca080b75bb8a0e8809fdd2e9924e9e8e",
+  "accounted_usd": 0.00020219999999999998,
+  "status": "COMPLETED",
+  "utc": "2026-12-02T15:45:48.060724+00:00",
+  "raw_response": {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011ChdAA463ZbaM61SeQetf7",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "thinking",
+        "thinking": "",
+        "signature": "CAQSmgcKEAgUGAI4AUIIdGhpbmtpbmcSDMKa/J0n7+gM+gykUxoMlr28WGhmfyEio0BNIjAiQkatcIcNM8uDB29lcZryKSfNsWtulNBSmwMPhOvQsd5yRJcA2p8WBkwvqG9USbsqtwaV+TWTgRal4JGfiyoWGicT1CmysHL62PFxmy8qmkxwwDEunTN/tDyysMVst2WMIS43bdhs8nQLCCrDyGoFcML76K2meYSmVjqoTI9ubhf2mUQDZ5hUWXzrVRuAEKESCHHIFcV4HyjJDDv9DYm18N6xOTis5xgGqyHtO0cwwzvYmZViiDpbAW7wZzlv8ZbjyQvmgg1WFFAPy78ThrIk/07TZckR+SOCzsiuAAYosVnonwCDljTRWZ36542CVcGcow3sDom8Qe1rjLjJzI4/tBabKcGXnbSTdZdvv9raB5+Qc4Mafatm8jiusqcaCwaH3eX9/wGnVL5uhSSVEjiFoS9C0BnevkXeW0LYaOcl/+wdvWse9YNTTBxiMnuf0cems9/I0yekixZYpP7e8jU+gDs3Qv6awflcoDKR5mzoufrRxoTLcCNaeBHtPbM+j5Se7qxF6SSmEPltcgICP1SzrFkil0lGVNAaWP3huQuxd0SWEBgT+Q2I8aYUi/L71/PVoISR+38/hQOjRskWsH2Ioz5yV12hQgtYvuCPOxIYmFXTKhQXTHDRYVmtHLMiVofQjhbGul+p9vJsi+U2Zhx8HoVPq3T97dF1GZCv+V4nJ3h6rQj2v9ncRkASGhL7SiuVZmyP6XOsZw7m4RkGS4dBiPFGtFe4AtETFCY1O0uzBDDJZtw4Q4UdNLt5DJWjGsyHJ29d1Wh9vYWjlFZmz6fwvpZFXau5tPJb03/PFKv2zewKDUOMpeZr2cnuerIU0IB0smjTHBNm3sAn+caKdc2C4C+CS8pszVoXf2UkIBVbpTCFVS0nzyvgqHOPCpYCKiYt4GQDrIbCrhhZUUkgOSjByJi4wcc7pv8wXxLmWrspaFnKSS3CHqm87ZTTGb/Fv3LgQKj+HttNAdPkbA3O8F0Wt2/7IbT87d1/RrKddGXdmtEnCdw1J3TSQEMmglSX93djs8eOO7qoOd8uEwUQUeJmaHK4foCVEEYVC6dJ/oGMU7eJBN6kVHtrsADOuOqBQbR1zPx2WTlyA7gayzUEJBXx2ih+/l/57ldM31ANPqPviBjAV6Iv1GNaRmT9PXe6eO1nzjAOkDs8vgjSGAE="
+      },
+      {
+        "type": "text",
+        "text": "{\"verdict\":\"FAIL\",\"resource_address\":\"aws_cloudtrail.target\",\"property\":\"kms_key_id\",\"observed_value\":null,\"explanation\":\"The aws_cloudtrail resource does not set kms_key_id and has no reference to a KMS key, so the explicit CloudTrail KMS key requirement is not met.\"}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 792,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 246,
+      "output_tokens_details": {
+        "thinking_tokens": 135
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  },
+  "latency_seconds": 1.396559399785474,
+  "input_tokens": 792,
+  "output_tokens": 246,
+  "returned_model": "claude-haiku-5-5",
+  "estimated_usd": 0.00020219999999999998,
+  "response_text": "{\"verdict\":\"FAIL\",\"resource_address\":\"aws_cloudtrail.target\",\"property\":\"kms_key_id\",\"observed_value\":null,\"explanation\":\"The aws_cloudtrail resource does not set kms_key_id and has no reference to a KMS key, so the explicit CloudTrail KMS key requirement is not met.\"}",
+  "verdict": {
+    "verdict": "FAIL",
+    "resource_address": "aws_cloudtrail.target",
+    "property": "kms_key_id",
+    "observed_value": null,
+    "explanation": "The aws_cloudtrail resource does not set kms_key_id and has no reference to a KMS key, so the explicit CloudTrail KMS key requirement is not met."
+  }
+}

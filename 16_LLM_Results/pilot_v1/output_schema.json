@@ -1,0 +1,30 @@
+{
+  "type": "object",
+  "properties": {
+    "verdict": {
+      "enum": [
+        "PASS",
+        "FAIL",
+        "UNKNOWN"
+      ]
+    },
+    "resource_address": {
+      "type": "string"
+    },
+    "property": {
+      "type": "string"
+    },
+    "observed_value": {},
+    "explanation": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "verdict",
+    "resource_address",
+    "property",
+    "observed_value",
+    "explanation"
+  ],
+  "additionalProperties": false
+}

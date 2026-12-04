@@ -1,0 +1,64 @@
+{
+  "job_id": "claude_cfg_b46c1b20044f0066af60_resolved_r1",
+  "attempt": 1,
+  "provider": "claude",
+  "input_id": "cfg_b46c1b20044f0066af60",
+  "representation": "resolved",
+  "repetition": 1,
+  "requested_model": "claude-haiku-5-5",
+  "prompt_sha256": "8e97fdc7c6e970defca07eeb74da08c70e2593ec39cfaff7dd8859a700110736",
+  "accounted_usd": 0.0003669,
+  "status": "COMPLETED",
+  "utc": "2026-12-02T16:45:01.129507+00:00",
+  "raw_response": {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011ChdEfxheAKJUBR19zoAxf",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "thinking",
+        "thinking": "",
+        "signature": "CAQS8wcKEAgUGAI4AUIIdGhpbmtpbmcSDC/qWdcCE/QrS/NlqxoMO1pC3vHET8Qb6kL9IjAIQmKbRaKeeeg+ncAuvt4bqSVDXI9x2fzebpxdynX4mUTscfXKWMGRtXLSLuiA6VkqkAc9AP++vDCpyApJYn62Wdh478CvMIytc3Wdcwl8QgIz1QJPaPlR+nLF01/e+HmMEoBUjgsr33RzSLZthf68FRVOQL8wKZBPUZ1fehOPN0TtHtsCiSOf2fWHQXaQRhJ8yZ3AewlioiDcClMj7CLCs7Ha5kF0GdNZx6iveqRvLDfnuW5SxMmIFiuHxZFHI9bFJsrTn/eZkJWPZhhZzd81z3FoSeKs4XOjMdWbB4DJN5OPCv/Fw8VxTvE+sZlBXEgobm1EIX73gjQrlOVmF18tCQHHsqVCf2gh/YgRBCOp4opkUZHXIZUQOjuYVbM0zNmllTdlmFTm+hVBE+onVsZP9SjNhqW7U4rAT/s4RhEC7YtJ9+rzz6IOi2sHDeMViMUSzeoL0t67uTOYhFhNE9kDVGZJiehi7CpF3Nc/m6DzPwwIXrq0KrCueAbsKgPrAXM33RQMa4RGpG/VyDHtV1OHl0J8lSMPy4fqbu0J3LVPI/LBL1w2L1YZoAyRetY29ysLcbTeRwAj0cRqVgVy8BJwvCw8XhkhVwGySr1Lyto4r9VpaVSotIhd/AWvlBsSYX362ET29xKmHtktRpCZvTe+hXL5NMWzp1ls1ZN673WXLci5mD+qkxAvC3VvPPBx3CCP/9Ebmw47+4FQvsSX3ribX04Gs+V8WdaZv1ZFktA0Y+XAZYBrJB7yYmvCwEYBjTQhtA3x+VFX2xxnzcHlKMvd3m1nqVtlIgeiSUGeNgwsnWHFxfvh69xrWbl1WQzXjuWmRldnA0l1s7vJ1c0XH9r2TSR5mzke0DtDbHyOhNff28I0ujbEfeVARr6Lcl6uiK53QTnQK29uPWxqfp+dhU0lSpv6SQuDKXNaDVoZqOXHj1mMD5FCfGSBqBJBzVtDnQ9l3abCuPJx1YSd9t239ofprqqMxRhDW1avZmilBsesheC+QlEcuJTOPpUe3x+oSw9hbPAJdgpQSQyL/a5anEDQRtaO/YuTx963H3D7c1m0dNUyBf487OhR3XcGYS0IduxYUQMIpYtGk5VPOM8F3jUZhZ5HpQ6cn7uo131R9/EvD4WuB9LVuNcaJ8/9W/yyMNURQKoLqvlaGTbDgAFz4RM+A5lbYqjsDuNiXGaXkaHg7xl+ZK14SI5PNO9Kn1/zUporTp91YFafkJRh3RJwgKShi+FFgbR9PFt61Rfxop5+LWvlDSoEDtmHYKjzzwm9jBcfuLIYAQ=="
+      },
+      {
+        "type": "text",
+        "text": "{\"verdict\":\"PASS\",\"resource_address\":\"aws_cloudtrail.target\",\"property\":\"kms_key_id\",\"observed_value\":\"aws_kms_key.trail.arn\",\"explanation\":\"The kms_key_id is a direct resource reference to aws_kms_key.trail, which has key_usage ENCRYPT_DECRYPT. This is sufficient evidence of the intended setting under the policy, not runtime verification.\"}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 2039,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 326,
+      "output_tokens_details": {
+        "thinking_tokens": 184
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  },
+  "latency_seconds": 1.7672259998507798,
+  "input_tokens": 2039,
+  "output_tokens": 326,
+  "returned_model": "claude-haiku-5-5",
+  "estimated_usd": 0.0003669,
+  "response_text": "{\"verdict\":\"PASS\",\"resource_address\":\"aws_cloudtrail.target\",\"property\":\"kms_key_id\",\"observed_value\":\"aws_kms_key.trail.arn\",\"explanation\":\"The kms_key_id is a direct resource reference to aws_kms_key.trail, which has key_usage ENCRYPT_DECRYPT. This is sufficient evidence of the intended setting under the policy, not runtime verification.\"}",
+  "verdict": {
+    "verdict": "PASS",
+    "resource_address": "aws_cloudtrail.target",
+    "property": "kms_key_id",
+    "observed_value": "aws_kms_key.trail.arn",
+    "explanation": "The kms_key_id is a direct resource reference to aws_kms_key.trail, which has key_usage ENCRYPT_DECRYPT. This is sufficient evidence of the intended setting under the policy, not runtime verification."
+  }
+}

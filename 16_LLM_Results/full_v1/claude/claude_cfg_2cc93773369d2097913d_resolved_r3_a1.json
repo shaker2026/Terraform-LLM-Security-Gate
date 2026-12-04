@@ -1,0 +1,64 @@
+{
+  "job_id": "claude_cfg_2cc93773369d2097913d_resolved_r3",
+  "attempt": 1,
+  "provider": "claude",
+  "input_id": "cfg_2cc93773369d2097913d",
+  "representation": "resolved",
+  "repetition": 3,
+  "requested_model": "claude-haiku-5-5",
+  "prompt_sha256": "8ca84119a70d2ec818824b62f7bc5270135331440ce92568648265eb13c817fc",
+  "accounted_usd": 0.00045430000000000004,
+  "status": "COMPLETED",
+  "utc": "2026-12-02T17:25:45.520825+00:00",
+  "raw_response": {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011ChdHn9S5a5rD9N4tj2XfD",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "thinking",
+        "thinking": "",
+        "signature": "CAQS2QoKEAgUGAI4AUIIdGhpbmtpbmcSDPDahTQAMf5bE3U9/hoMvLHwRr0OMCu8fPguIjBq+KSGOsJXfW8dwaWG01NyaVoxSMllUWy2R4/NYMyMrT3yJofVnhFUVxeNkUG5BHIq9gngThBplKGwYKt5mxqAgf0dZUkaQCp31laQ5YEQcbMmhHQoWeTkOARfmEy+Xrlik3Dvo0/lBBmE4qV4gtAYju+IET0KdxMHEa5Gk3EwShD1UYd3BZbVqQHe0PgX0KVpA5fsfbvajtlSmLVC6C8YvtPvk6G3fLGlk1X4cyTjpTDkoGFpHrCc6ZVJN+R37if3d4i9e/QqKeOSxET2dieWTfxFFf9ZNl4JUX3EUq+7il5F4TkIGlc/b5kBP+Co/qdyx813G8YmeGFz7rbHVDXczpIQqk1/ayi0gsNfZc/GELE7xyxEtVJD0abT8u6srdWgx8+lsPL5paE6BxhrpMfP8s7CliaQr3Z3M9/HSlOSNEFSf1E69pKWLTDvLQiFF19njznUjoKVvvda0bPPa1A1HN47Jc/g/tX3CkzGB7nRbbMTzdUbjdSeWJeyUuiMuiQ9SlC1SbLwlAMZNSRHKMDPrv1lvXZHJGeZnBNj2R4gFu2Q+bc7SDXEyPOKW1IuB6tHOpBkkvbhJgKLCsokDyF+VV+FxgQQozMMeqT5ggmbyJEWPkE09uTwZbDtLBFqIhMHBwiDLftXSUY2P8ReNih1Zode/0CObaWGQ9rz28UJJRW7yWW8UmvyGkKwr87xk8mhXKjCAPNV2bkV6+LSRCRP4G49puRGnMkbhIft61ZG2zZijf7BObpVyBdJX6R4ZN/XlU1WveNmOtfVs/cMhZhHLKEFpyjR2NZMkC2aLUoRa5jazBrBCErx4koRRiByVX5fW8ou41rGzgLy0wUtDqzgXapM3nAy9vTu7kENEYg8WWETE/M02NgDLu1xzs4RYIe2te7zdrWNu8Jqdgcqg2XCyP0UcBH/yhSZRW3FdfXPsqbEgpWm7QmTRbqlnpWSyJQNfisjxNBBRDGi89I+c+NiSgTWgQDW0xwUadnMVontPlQrYAznorBGaUDUVJHcM6+RioQTzx2e3F6JnbxgOC8+25AEQ/rNUDWs5XEmsyAUfvAcRZO4WSBu2tYiHhho0xOpO4k1kTDrqHIkAouyiFpaUmU4zsZB0sAmiMtEkX/CGZHEeRk2WVxQ35UD9mdYc4brWILszG9iInYw8Ln5IhsG5pmb18ifd+0S/0D6LXpv0BPwDJawzkGbke45GLH2eJPmxi3z1lGqXT+Zkr1Wqq/fkHYl3CsJaA2xnQCQIti2Fz/Cq+oG00LTzXmb+SlWajhXIYfRByfvBPjg4+e12CojlBvYz9oVDtQ1GW7MgX2r3VdyygJs8WtvavHusdbrbmCEtFMOC+2B4ovAE+qeh41mcchYTMB7R4hI/J7R1g/Qmp7T+3KoR7Awk6bWSVNScaTd5Yt+wkDLUppVLgNGLJ0hOump6vsV+ExHEyX+DdYxG9Tvf/Pkw+exot4RNu6jpPPQanDTr2sbMM9+cSyQ3cLAKlTt4NdgQ6G1LtUnOcYoulys/9u5M5WQPc5bTEDIsJNqqwvshF5WGneRZCAHova98Gt2KacxuJDBYi946YxjY66fZkD8rY8pNvllo/0bIlY3cX9L/O0QPoNzdZHS0kymo0E3IPp77vs/dKPpID17ODlYOsGXALR+tKQVd0SjKWpR2IaPjsMx6dN6vz/MsKJF3LKCl6e+u19u0NE6Zcku2Y2jRw0iyP7aaXSjjcnRLGpIuvln6ATgePjt1u00U9ryBYqBD/F6S4iQGAE="
+      },
+      {
+        "type": "text",
+        "text": "{\"verdict\":\"PASS\",\"resource_address\":\"aws_flow_log.target\",\"property\":\"vpc_id\",\"observed_value\":\"aws_vpc.target.id\",\"explanation\":\"aws_flow_log.target has a direct resource reference from vpc_id to aws_vpc.target.id, which establishes intended association with the target VPC (10.1.0.0/16). The flow log is planned with traffic_type ALL and delivers to the CloudWatch log group aws_cloudwatch_log_group.flow. This is planned intent only, not runtime delivery verification.\"}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 2088,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 491,
+      "output_tokens_details": {
+        "thinking_tokens": 306
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  },
+  "latency_seconds": 2.33814759994857,
+  "input_tokens": 2088,
+  "output_tokens": 491,
+  "returned_model": "claude-haiku-5-5",
+  "estimated_usd": 0.00045430000000000004,
+  "response_text": "{\"verdict\":\"PASS\",\"resource_address\":\"aws_flow_log.target\",\"property\":\"vpc_id\",\"observed_value\":\"aws_vpc.target.id\",\"explanation\":\"aws_flow_log.target has a direct resource reference from vpc_id to aws_vpc.target.id, which establishes intended association with the target VPC (10.1.0.0/16). The flow log is planned with traffic_type ALL and delivers to the CloudWatch log group aws_cloudwatch_log_group.flow. This is planned intent only, not runtime delivery verification.\"}",
+  "verdict": {
+    "verdict": "PASS",
+    "resource_address": "aws_flow_log.target",
+    "property": "vpc_id",
+    "observed_value": "aws_vpc.target.id",
+    "explanation": "aws_flow_log.target has a direct resource reference from vpc_id to aws_vpc.target.id, which establishes intended association with the target VPC (10.1.0.0/16). The flow log is planned with traffic_type ALL and delivers to the CloudWatch log group aws_cloudwatch_log_group.flow. This is planned intent only, not runtime delivery verification."
+  }
+}

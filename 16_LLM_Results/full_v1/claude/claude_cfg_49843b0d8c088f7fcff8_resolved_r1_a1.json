@@ -1,0 +1,69 @@
+{
+  "job_id": "claude_cfg_49843b0d8c088f7fcff8_resolved_r1",
+  "attempt": 1,
+  "provider": "claude",
+  "input_id": "cfg_49843b0d8c088f7fcff8",
+  "representation": "resolved",
+  "repetition": 1,
+  "requested_model": "claude-haiku-5-5",
+  "prompt_sha256": "9baca5d68486e6aa4a5d7566ee332815d69f81e20a27ef7ed2293955592ba317",
+  "accounted_usd": 0.0003117,
+  "status": "COMPLETED",
+  "utc": "2026-12-02T18:04:40.529920+00:00",
+  "raw_response": {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011ChdLkGbyDb2vzp53y4Pkc",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "thinking",
+        "thinking": "",
+        "signature": "CAQS8ggKEAgUGAI4AUIIdGhpbmtpbmcSDEAaDNpIwFnnFfVgDxoMVJY+r/zDeAYKYRfOIjArTW6Oxyh6yHuiFw2k7hZe3JHVo5Bwf+vcQxFKv+qm9gxYK23cmc4t82S9yXJ16VMqjwiD0tCx9D+I3zZsz/Ut4pUZg5/dw5i/HtvV0/Xoyo/KVNzyiKTVg2Z/dun9qGxymSty8nbc4NJoBBQdYMA/keTejMx5+YWcguV3DXNGblzSfyzLGE4sKlrMisu70HWg7A8p6lhKqUww+v0WPblWLsIWDPIg69zC3y83W/bzMkkuV/aLpEMoPWuKnbSQRBz1na03aztveYAv/2Rh3Y+DeGo65VIsp/QXdaetCEaQPV5cQngMKkGEymVqC+YE6+cfPNqGnaqL8iLhiymVRIGl0+1jrW7WwPkY9xeNQyqqOp8U0YN5aeNztXBvr+GdA12nup8Z3FY4YvEBdMIx21j8A1Y0J/u6JB6JsGZsDvqgekNo4i+raE4Hs9okcCe0gFL6JnvnCGkv9FRDodv6acc/GqRysDt0SbrumpQlQkQSdN4cM7ILhAM0e8TO7ig4dvmVwJQga316QuTY2Xey1YWrS7Pse9R7PssAyGtatq1pvd5UnJ8MGNAz6qdnEqNYpLCmfwb9Vf4sIeuKjs8MznzWzd0ESimBTiABeOVXkRk3NCZrTzoAZgS0xa9F/ro/fY54xoOHocdM2SYYj4qFTP6WQJayl43vxKkz8XCua2eLmYQpFVdUPCq5+r/5IsSHWD+aJOytVpmcR5wqwAMl7wB4SBv9K5x2rkJ1ek56IPmuMAAyID5ur8ZDEJbCBWI8ivgGEjhK7IxPFm1i+L+zNzHLnVRpHONEkdEu4F7myDgEVLtxsZniy7c6dSGpRXOQ1y2bW2EPTztRSB+JFlxSeODJEFKhHQ9zlV1ZwecWeOKRjaVKibrm0pohOOpIvsAqBWZAGB9gnxFxGyA9w5vOchAUJDehVK14E6PkFztlfIDtAlfpjHvoxPIczkwGodS8IosTYWZWDEEBsGIHVTKOLbby+kjg5C1Zkqw6yv0ZwaoSDLWumnzfn5iPtrdwTyd7wPFDM6WkkwCULceydNoBgFzgZ0VM4GaMjIuQGytIEKOChQtMj49MrUSOAvOBcqB+UwAsuh+KKTDOzQzldtryfFmsxl6G6LZh8a0FFtmp8rqKapAxj20ejWBZrQBt58GNQLTbO4MjnVsAjHGjhKLkkrmysCpY0od+qbEkB6alO40hDS8rQGKkv45zEtaE0T6tElgYDttcja0+ubpwi4gxvh57kWTYm+Rh0++VyxBJf4MAvFpn8+SKVro2TswgiQLewQg/6i+spXcS1QWi6EhZSRtkNU21QSBORWEHVkKoz8ErmUXcPtb3AGCohmcOs4r+sVo5rn/+rWdMdCoR4Cr3qTZPmYmwrT6albkyFbjghsVpI2FgGiQLBaWTJybFIn3dIwTKb2YPRD32YDEuthyOj7aISmsFsxcVfutZe126CnOckycUGAE="
+      },
+      {
+        "type": "text",
+        "text": "{\"verdict\":\"PASS\",\"resource_address\":\"aws_s3_bucket_public_access_block.target\",\"property\":\"block_public_acls, block_public_policy, ignore_public_acls, restrict_public_buckets\",\"observed_value\":{\"block_public_acls\":true,\"block_public_policy\":true,\"ignore_public_acls\":true,\"restrict_public_buckets\":true},\"explanation\":\"All four S3 public access block flags are literally set to true, and none are marked unknown in after_unknown. The resource references its bucket aws_s3_bucket.target, which establishes the association from the supplied configuration.\"}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 1262,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 371,
+      "output_tokens_details": {
+        "thinking_tokens": 173
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  },
+  "latency_seconds": 1.7996734001208097,
+  "input_tokens": 1262,
+  "output_tokens": 371,
+  "returned_model": "claude-haiku-5-5",
+  "estimated_usd": 0.0003117,
+  "response_text": "{\"verdict\":\"PASS\",\"resource_address\":\"aws_s3_bucket_public_access_block.target\",\"property\":\"block_public_acls, block_public_policy, ignore_public_acls, restrict_public_buckets\",\"observed_value\":{\"block_public_acls\":true,\"block_public_policy\":true,\"ignore_public_acls\":true,\"restrict_public_buckets\":true},\"explanation\":\"All four S3 public access block flags are literally set to true, and none are marked unknown in after_unknown. The resource references its bucket aws_s3_bucket.target, which establishes the association from the supplied configuration.\"}",
+  "verdict": {
+    "verdict": "PASS",
+    "resource_address": "aws_s3_bucket_public_access_block.target",
+    "property": "block_public_acls, block_public_policy, ignore_public_acls, restrict_public_buckets",
+    "observed_value": {
+      "block_public_acls": true,
+      "block_public_policy": true,
+      "ignore_public_acls": true,
+      "restrict_public_buckets": true
+    },
+    "explanation": "All four S3 public access block flags are literally set to true, and none are marked unknown in after_unknown. The resource references its bucket aws_s3_bucket.target, which establishes the association from the supplied configuration."
+  }
+}

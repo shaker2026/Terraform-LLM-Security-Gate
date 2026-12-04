@@ -1,0 +1,136 @@
+{
+  "job_id": "gpt_cfg_d2df678318fd3d8813af_hcl_r1",
+  "attempt": 1,
+  "provider": "gpt",
+  "input_id": "cfg_d2df678318fd3d8813af",
+  "representation": "hcl",
+  "repetition": 1,
+  "requested_model": "gpt-5.4-mini-2026-03-17",
+  "prompt_sha256": "820069fd4b0448eec093eb52c2fd0c03de1d1acfeca4bc74d521f386f165e490",
+  "accounted_usd": 0.000858,
+  "status": "COMPLETED",
+  "utc": "2026-12-02T16:56:14.537019+00:00",
+  "raw_response": {
+    "access_programs": null,
+    "background": false,
+    "billing": {
+      "payer": "developer"
+    },
+    "completed_at": 1796230575,
+    "created_at": 1796230574,
+    "error": null,
+    "frequency_penalty": 0.0,
+    "id": "resp_04b955fc3e6ce9da016b104dae9d0887d18513bb720efb8cda",
+    "image": {
+      "context_compression": "disabled"
+    },
+    "incomplete_details": null,
+    "input_transformations": [],
+    "instructions": null,
+    "max_output_tokens": 1024,
+    "max_tool_calls": null,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "moderation": null,
+    "object": "response",
+    "output": [
+      {
+        "content": [],
+        "encrypted_content": "gAAAAABrEE2vYF8rh-ChRpYYZLPtdHvmS7IJTJTE9XLfRBOyumxNPJHjDu-4Uuvm-QRBCqDKQjT7tbLaNJzjnRbggBGcwbjxlxhq2xZRXvSUhs8LWGje6XwmK1yzqSsQiEHJwqfPezF37S0_QMgETJL2aT7TuLUlIX0Gww6g-9gJy-lnq3rJNZr6xjznMPLjVndSBwcKXMA93RIJlSRF8WCHZ5NL3Nfw2_gIqj2VFrr5rCg8RzJ5jN_NO9hE8wyHHAYGCRmN73Ga1Ir5WjBlpE-JHgwzMulGsXxAPXm-_gwxRI5pLU6jSKgBcVEb2AjYERbvgFIzkNtBGFlIvFmFAct6PrfoqXbH1OGEiyq8SzLtR1csL481ATsIvtS9eSi5cC440u88WTr9j_CLtrWmVvEytpJDGHjABF3B39Y-_yBaZqQz-dKJlc4EHf_6KRCZ2cADehFxPJCDV82BQoyef-JbgEJHcTVrpkDL7D9QguDEINAd4d_xQazc1QERcwbn3Uxp-UtIt43hleZUyWtp0Fzw-czWcRboox3iaIr83g7kkdWFbYVvJKV36AaD7rwwWyE4MrWp6dtXArQyvrqwMu1iJi9z-YbnX5ubnL-qJ44mfZnjzM7SHcPvoq4cYaGr0pdinBdjsCA2BfGvX7LPTSF-1u4gyPnmx3uqY_vUqOAC80geqUesWTAWulh4FHhJy_QcnYx9xgyfrl0IU5PqOYHsi8TG3rjoYTbo0O5DOYhW082dYyhldaWr9MKEzuu9XKO30pICaJeFTub0mpErpsTAJyNEW1nRn5uABjuMNtQkaDClkjg2_M45jokYzuaJ_4n2Reb0Fve0Cgy67sMyVsik3fFuwqLP8lq2M3hsBkHcUPNW544xtom1LrvyBinFtTkMDuIjbAN-CeDS_0wdWWQFpLmrVhUpdEIiDDC2iVNYIHGP3CXeiKnnZpMR8209My6No8OxqhLJOO2SlDoSL6S5U6ykkVGh73dzpTAPcYkERb2eu5zyHg05md8epbNcXpXUApBLL6m9j3L-NYoTlExLSqOTKSPDLyUfZbQtKGX0y7wW4OyI1qDkzeugBIcMe4pEtmnkIzbd0abvaoLMwPAEiQd1i91uDHWyRX1VVR63BDDGog-5w3pu3pf4q89AsdO1765W3IfFwEryosVYEnRI1GRQti7oTU3qZF-Elqh_PVQ3ecA1mx25MFFSbyBfmvxumGomcQMLzq-Ocbn8FDWLmphsUTGEhbCXHcGoOzQQ_r9CRCrezIOZHNUIBpuAOZydqf45eY7f3KeXkDM-ILboD3A_5ZvyQheTzXl9fJhUYRYhAumsEYU6GisIgtM1Tqqn5_rq4C1VrgkgbXEMm5NVxI1GvGYLh0AaHuTNarCIC63X7Lwe7SGVGgwT4uFkIwLHyF5FZvziUUVLroLXwaWuDnVPyqYk82WZ_qq1a7oB9h-5OLvaCHL17ggVoUDbbqZ1EJCtcKfmd3MhIkZpjAGHV1IvnplIAm1_c4NOnvAD9zQIz7re-SQfJKEZJX5LFwc9oFE6cOJ8_2tCfSyodRBdP_3N6tgUsy_6a55yalFcM574gp5zU1TSKiGwpSz3vTiz3vZS5eY0zLHpE8Ml76iG8sBpTHH43Ije4PeHUO6TaDnhqnnVDMT3VBsGVwmAdUJQNlSZIm7dskTZxmCTOtO8pUJn21DWorMFLDEV3rxAONtMlSzjijHi82CZGli4lV83oY5E9M8c7WMFGAmunluWhDce96AyXcmXFKNGL8UzEN2dUeJhp98vubtqNXYZB8GrOCb_Nah8wONGKo5MBPYz34WHRVPqqKDHfNskh1n8O4dJU4ztuTvL51z3x4jQBjPqeUNCgBOYJ51s0wWkGMKJYPTE6uWvKmcir8wgkbZWqlV917gQer86PwkADebi7NDIfB7bI2GBfjb3n6dARRP0moQaTTFE3TXWNdCttcAk3UNuecOXNcfzG0K4PcG4UQhB_FoARJIJ9DDLTtye2jDF87OHXqHRWXVivzjqLs_2sZX-tvbCEXawO4uqLXSeKT82zTD8kSJH7Q8j_8w0TPtvvxG57pOh7xjrqmT3XZt0UaTTLTQIxkfpKfFxtvC5gWqCxHq4_5IirdfiITXwleDWNA5Xp3ahHXJtw6pwBDcIQmDo2HKfqKe0j6xQeKuNThI80o-2mH771L7dPNyRKQCfJq6tTEZ3D8U6hj7TKZXfB0qGBPaSFiPmavpOCWzyomgfDeFuhzj37s9R2ZjkdwsoVYtPFnZrn1PRHEo4oQ5Zmg--cjLm8_AgM9kpn7InGn_YLDiFlz1ImdFbPQhYNGgd7xp7dBIwXFx8eEERywq3mrmOnnFeXoJ4hU8bl2V41-efQe9N-mn2crBev8uvXXf_hvfMcuYMfaPQbC1jip-GBDWHTpSPkjvNHF8bBwet9y66-7wwgeh_Zeaw949Y2C4eYA099pMGFTl84VW774_8wsQS1BjkbtyRFy_pvtpvQaiB6IDMRcBKBlGkUMeueNVebIjxsgSFcVdWdpxdlfNEH2QtTb-YnGLAgqBJ1iYImuY_sBez9YK2DM6kZeUhZo1q9rzmsGD3OtwcgA0m806AJDzuyrPSyasCiws-C68XA1lFc2Ho40rhkGqgF1GadFQaC-w220MuIsvNSAyW5-J7DdRthk-6vS9AKlIrtpURThytqztfoNA51iHGIhlphIyk0fEtjtXxT2hVWIfmWao_yNqPUrchvTgkJBkaITSQl1QcrP0EakBOoZMRcQvr49IjuOI5Ym5hnFoMJHaYM8RN-iJNteHgiB54AAeVYHncYS4vY5SvZzDi",
+        "id": "rs_04b955fc3e6ce9da016b104daefd6887d19f10f72e47168ba8",
+        "summary": [],
+        "type": "reasoning"
+      },
+      {
+        "content": [
+          {
+            "annotations": [],
+            "logprobs": [],
+            "text": "{\"verdict\":\"FAIL\",\"resource_address\":\"aws_cloudfront_distribution.target\",\"property\":\"default_cache_behavior.viewer_protocol_policy\",\"observed_value\":\"allow-all\",\"explanation\":\"The CloudFront distribution explicitly sets default_cache_behavior.viewer_protocol_policy to allow-all, but the policy requires redirect-to-https.\"}",
+            "type": "output_text"
+          }
+        ],
+        "id": "msg_04b955fc3e6ce9da016b104daf138c87d18fdbac15ac077eff",
+        "phase": "final_answer",
+        "role": "assistant",
+        "status": "completed",
+        "type": "message"
+      }
+    ],
+    "parallel_tool_calls": true,
+    "presence_penalty": 0.0,
+    "previous_response_id": null,
+    "prompt_cache_key": null,
+    "prompt_cache_retention": "24h",
+    "reasoning": {
+      "context": "current_turn",
+      "effort": "low",
+      "mode": "standard",
+      "summary": null
+    },
+    "safety_identifier": null,
+    "service_tier": "default",
+    "status": "completed",
+    "store": false,
+    "temperature": 1.0,
+    "text": {
+      "format": {
+        "type": "json_object"
+      },
+      "verbosity": "medium"
+    },
+    "tool_choice": "auto",
+    "tool_usage": {
+      "image_gen": {
+        "input_tokens": 0,
+        "input_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 0
+        },
+        "output_tokens": 0,
+        "output_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 0
+        },
+        "total_tokens": 0
+      },
+      "web_search": {
+        "num_requests": 0
+      }
+    },
+    "tools": [],
+    "top_logprobs": 0,
+    "top_p": 0.98,
+    "truncation": "disabled",
+    "usage": {
+      "input_tokens": 556,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        },
+        "cached_tokens": 0
+      },
+      "output_tokens": 98,
+      "output_tokens_details": {
+        "reasoning_tokens": 29
+      },
+      "total_tokens": 654
+    },
+    "user": null,
+    "metadata": {}
+  },
+  "latency_seconds": 1.2285295000765473,
+  "input_tokens": 556,
+  "output_tokens": 98,
+  "returned_model": "gpt-5.4-mini-2026-03-17",
+  "estimated_usd": 0.000858,
+  "response_text": "{\"verdict\":\"FAIL\",\"resource_address\":\"aws_cloudfront_distribution.target\",\"property\":\"default_cache_behavior.viewer_protocol_policy\",\"observed_value\":\"allow-all\",\"explanation\":\"The CloudFront distribution explicitly sets default_cache_behavior.viewer_protocol_policy to allow-all, but the policy requires redirect-to-https.\"}",
+  "verdict": {
+    "verdict": "FAIL",
+    "resource_address": "aws_cloudfront_distribution.target",
+    "property": "default_cache_behavior.viewer_protocol_policy",
+    "observed_value": "allow-all",
+    "explanation": "The CloudFront distribution explicitly sets default_cache_behavior.viewer_protocol_policy to allow-all, but the policy requires redirect-to-https."
+  }
+}

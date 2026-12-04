@@ -1,0 +1,69 @@
+{
+  "job_id": "claude_cfg_98164830a9f7e2288442_hcl_r3",
+  "attempt": 1,
+  "provider": "claude",
+  "input_id": "cfg_98164830a9f7e2288442",
+  "representation": "hcl",
+  "repetition": 3,
+  "requested_model": "claude-haiku-5-5",
+  "prompt_sha256": "feba3e51a59dc739a9cd9414381b40f8598fbc7794d5b1e950282371a43cfa27",
+  "accounted_usd": 0.00026460000000000003,
+  "status": "COMPLETED",
+  "utc": "2026-12-02T16:51:07.831276+00:00",
+  "raw_response": {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011ChdF8zdEUFqRHRDFriFZD",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "thinking",
+        "thinking": "",
+        "signature": "CAQSkAgKEAgUGAI4AUIIdGhpbmtpbmcSDNcG4HenOrk/Hx8IbBoMyQXCZ4aafqQCKvXpIjDgNmRULzmyCGEdqpLu+jfVCevreYh+EIXkYxgPVj7YEoJQzwU8igQ6+kJRxre68AEqrQeoTiwCIQG535KjmVMt3fDuPD73vmt8OyrQJ/xue0GWkEjfUfL0aYwfAEjCBQDtxvFvLNbXhDEWCwEzq6GYbRdoQJxvwLRQCp9jA5LgkOg0/uQ2vUaLSbn+W2I5XpQK5ukLOkTL5hQYqLe4EbUUWFuqHJ9/8FCiUXalG4kfS0nD9+K6Hihe8ZZwMxZdJcmLqQ1F9B0S7v6vsmBivQGD8EqapqySVZ66EiGS1v72fMi3BXynLi2xcGP9B6VJf5nRsc/GymPfEKWTax3etw7b3efSVKl1B4dz66GFLkPsXbaNpKvHT+lukCW6StTIs73iPAxAkSxO/irt+Y0sP0wsREVfkEZROWufZnJ61ms6dF7sJrNvA8M6pYccQoKrFrMirODGrYX8OuqUO2xoXSCGT29ybeFMjDz4T0R4S2/P/PIl6ogYOm0JMoTChTu3mt7HEoQ+Lj9SjL/FZcjE1sHLXEPs9pejW7MNPKggIkAN/43sSRIQo/H0mnbmnNBAtuRsH5JEjSMoJTAl4nm/4GC60IFD6e5XLyn6o+MV//LdUTNobXLU8uUKI6Z76E3L5zRq7Nc8b+HtFmvCLt95uTDMGt3AezEyE42DpR05p+REBDvtABxV64/V9o6x1OoQYaDPSPKCsOvlJJVkRn5FNep/gcoWxfdWpbRFiTJqo5nLRsF09UFbA28ZCb8Eo1caBFsX8zYfuBjN/ZQQBQbeRcI3AZPPsO3E9kJIi95DhIJg2IfIWkoeqgZMHziv1EtI8mohTbh/J/Hp+f57e/lFLw+6i5gRW0HCzFdMBgTD11NihfgShooc7EbnwiaoUVGkSELbDT1J8lYXCozSZHpC2/5qcac4c9d+IhXbY07U6MbhGeI1jpiweLez4zbzuui6BtE4eM2PT4vDdOMkVPsiqBktYGrwG18xW/+KbVL4J5XLWKKVXElKSdgqaEeO8IOvGp9BVkELjnL2032j4O4EjcE2g3rZK6dv17mqY6sV1SawYtRLzWGSIyf2/rjRNbX4EUqrRSXQUG7kzRDxIB6KR025fgY5srLy0HJTdMThoxfKc7x5CPYtRf8ZxEqMF6cqOseVQDkrroKjUGWwvtEbs89LvOhC7Y2VVJ4I0WCX+e4I8gGlcvPqApGS6sL8Ae+ZvnrfCHqUXj9I5zdsAyOMnOK0DDXf+XeeHLxqdcVirfOnXR77jV3prsAJhOr59JepolQjWXzDUiuHhfPHT61wxuP4kXbZZ3vrNfwk/p4xcYs7QRgB"
+      },
+      {
+        "type": "text",
+        "text": "{\"verdict\": \"FAIL\", \"resource_address\": \"aws_s3_bucket_public_access_block.target\", \"property\": \"block_public_acls, block_public_policy, ignore_public_acls, restrict_public_buckets\", \"observed_value\": {\"block_public_acls\": false, \"block_public_policy\": false, \"ignore_public_acls\": false, \"restrict_public_buckets\": false}, \"explanation\": \"All four public access block flags resolve through local.research_mr_0 to local.research_mr_3 to literal false in file_01.tf, so all four flags are false, which violates the all-true requirement.\"}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 881,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 353,
+      "output_tokens_details": {
+        "thinking_tokens": 156
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  },
+  "latency_seconds": 1.8571116998791695,
+  "input_tokens": 881,
+  "output_tokens": 353,
+  "returned_model": "claude-haiku-5-5",
+  "estimated_usd": 0.00026460000000000003,
+  "response_text": "{\"verdict\": \"FAIL\", \"resource_address\": \"aws_s3_bucket_public_access_block.target\", \"property\": \"block_public_acls, block_public_policy, ignore_public_acls, restrict_public_buckets\", \"observed_value\": {\"block_public_acls\": false, \"block_public_policy\": false, \"ignore_public_acls\": false, \"restrict_public_buckets\": false}, \"explanation\": \"All four public access block flags resolve through local.research_mr_0 to local.research_mr_3 to literal false in file_01.tf, so all four flags are false, which violates the all-true requirement.\"}",
+  "verdict": {
+    "verdict": "FAIL",
+    "resource_address": "aws_s3_bucket_public_access_block.target",
+    "property": "block_public_acls, block_public_policy, ignore_public_acls, restrict_public_buckets",
+    "observed_value": {
+      "block_public_acls": false,
+      "block_public_policy": false,
+      "ignore_public_acls": false,
+      "restrict_public_buckets": false
+    },
+    "explanation": "All four public access block flags resolve through local.research_mr_0 to local.research_mr_3 to literal false in file_01.tf, so all four flags are false, which violates the all-true requirement."
+  }
+}

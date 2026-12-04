@@ -1,0 +1,64 @@
+{
+  "job_id": "claude_cfg_d47cd8c526dd49025f84_hcl_r1",
+  "attempt": 1,
+  "provider": "claude",
+  "input_id": "cfg_d47cd8c526dd49025f84",
+  "representation": "hcl",
+  "repetition": 1,
+  "requested_model": "claude-haiku-5-5",
+  "prompt_sha256": "b0c76fbba42073d09c7a351e3eb1022f678864d18fde8cd257936da5f52f3bd3",
+  "accounted_usd": 0.0002197,
+  "status": "COMPLETED",
+  "utc": "2026-12-02T16:30:11.697814+00:00",
+  "raw_response": {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011ChdDYPvrHuXJjDf7euj8W",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "thinking",
+        "thinking": "",
+        "signature": "CAQSmAgKEAgUGAI4AUIIdGhpbmtpbmcSDAFf3sQPq03sqM6eJxoM2Q+G03DoXi9FtW+wIjBYjd4i7ulhKgZOdB5ddwIEph+esZk0Of7ol4nNV1zO8b8gQ1+17vqmNvw1LGEqOoEqtQd9oNjyvmLUdWKp+ko+ZSjRQGqdrSMPzDCJUf6/SF93J4q/SayxgOhXSaHYdcUcUREtiPmeYd5omT/VGo+HNj5IS38r7fNoY369mBfP25Z8JgNMabPH2B8bK8FBwx3G08nrdr/b1A4jNOUOvRHoatASZ1Hex/Y0k4HqpKfjsJfYxC1OThEpJ4DH1i9IGhiCLjPKxlfYs0y7fC3DD5K7DFIO4gAHy3a7LgY11yUWaoviMy5QE+Darih7h80bdUXCHYzO2TFdTNxfKlWuwo5rS9bjbySbycRn5iQDGxuQA/jCr6tRVyNrtXNRvGaLxEoku2yu0sHhdvnmOaZ+FThTscQu0Ym9kf/jhx8yEvrVtBqyOaqJzg5GCroBCeOsTIUvcVuAM68kahG02BIRF4mM67mU5/bp4+RdTYoH8RRsrN30YVKUvso3vqFzLcEE0TX70QFPh4ULRGaM9CVws7BEnC0DQ0EJZYOmP+hRTThKwp270VnVbbFr0kMlkXm/aSyMUtAzbJM3hFJUJ6UUHIoqjGX+khhMOYYDPmDKLVFCI18JbLlMFdA3xfvrOmDrz/b399xMRXmta/US45AMS/kEFlfAZ6sbgyq3kHIOrpotww2rJn3a99nfvJtKlCcqMeTch/k5OdN3bGn7dMs7IT4iugT41d/1zq+D3B5mk3TjUPJZg3GGH2bzECpl1/NQPZkHi69aMeDwJEhVD2zgBMlO6STHivGYkeGkJXUT6+4YyHOa9EtqrxW0A3MZlNBYzKC/UvG1M8KMvaH+eg40IGbUnq+1vUypG836iEb0H7ccSeT+SG9XjRRCL1mpUPnJ/l2N3SolzI02sC8UHLGxvoEykezNTeCbloE1Fq2Y+wyhc1fM3DmFoywEa6xkn7fLPjIH91W6zGJQVq8Ptfl9AFy97d+CnTuAvRfyJWCOaLBM3hAt5PSYIBY38A0zsp6mzVGCvxBYzvGHTrHZVUcb8p78HEPI6Rz1AIMJk8ynPgpIM6AjI/o1ffzrIr+C0/6vpQVxeXvzcP98eJDekIwNh5B867z2UHMEE73pxIhvJK2xkB1IMRaK1vsLr8KaCsWwdNGEwNyIDsagnzggl6t9sZaQIQWXNJzfsAN90KzZocwis+A5rU7WXet8qQcBNHREhagZtL3L0yEweQ4W/qztIX3FMDVOwjOg9o1k7gGnbhqbhxT4NTNiTjGPZF6Y7SldbwQQDdZuIuNTj7VFhLQ0q56Hy8eIKxNV8omILLozOZEFJCbiMvgj+OY3GAE="
+      },
+      {
+        "type": "text",
+        "text": "{\"verdict\":\"PASS\",\"resource_address\":\"aws_cloudtrail.target\",\"property\":\"is_multi_region_trail\",\"observed_value\":true,\"explanation\":\"The attribute is set to the expression 'true ? true : false', which statically resolves to true, satisfying the policy. No unknown masks or variable dependencies affect this value.\"}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 817,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 276,
+      "output_tokens_details": {
+        "thinking_tokens": 164
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  },
+  "latency_seconds": 1.6431638998910785,
+  "input_tokens": 817,
+  "output_tokens": 276,
+  "returned_model": "claude-haiku-5-5",
+  "estimated_usd": 0.0002197,
+  "response_text": "{\"verdict\":\"PASS\",\"resource_address\":\"aws_cloudtrail.target\",\"property\":\"is_multi_region_trail\",\"observed_value\":true,\"explanation\":\"The attribute is set to the expression 'true ? true : false', which statically resolves to true, satisfying the policy. No unknown masks or variable dependencies affect this value.\"}",
+  "verdict": {
+    "verdict": "PASS",
+    "resource_address": "aws_cloudtrail.target",
+    "property": "is_multi_region_trail",
+    "observed_value": true,
+    "explanation": "The attribute is set to the expression 'true ? true : false', which statically resolves to true, satisfying the policy. No unknown masks or variable dependencies affect this value."
+  }
+}

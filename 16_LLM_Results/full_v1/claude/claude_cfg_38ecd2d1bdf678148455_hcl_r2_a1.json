@@ -1,0 +1,64 @@
+{
+  "job_id": "claude_cfg_38ecd2d1bdf678148455_hcl_r2",
+  "attempt": 1,
+  "provider": "claude",
+  "input_id": "cfg_38ecd2d1bdf678148455",
+  "representation": "hcl",
+  "repetition": 2,
+  "requested_model": "claude-haiku-5-5",
+  "prompt_sha256": "8caf6ac6ff7e831927f7b7a80fc71ef00ff1b1615192b29692b154ede6935ff6",
+  "accounted_usd": 0.0002053,
+  "status": "COMPLETED",
+  "utc": "2026-12-02T17:57:57.025762+00:00",
+  "raw_response": {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011ChdLEXkDEmxj77Fx5hsFb",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "thinking",
+        "thinking": "",
+        "signature": "CAQS0gcKEAgUGAI4AUIIdGhpbmtpbmcSDABunJ55Q4PuSP0SgRoMltGWzTtNPCVTs/7YIjBe723+5FTQnxkR3qwb/7sAeygzzccANaqnLRjdO0Odfc/zqxVGrkgldEhh3JgC+uAq7wawPOcVgMC0o1+i3/cxfHWDLKyy6oy/djo/gXRlpCb/DesX4X1YqURKFjWKAS9EMPLEzhs48giZ6JEp7RwsJjs9SFi0F+92kwicCJQEsKTMFbRby/VmOhkv1ey575YyIht4jpgVfJ+YIAElT+8dY6mstyBTwQXoK6xpLd+gHw/KRha44fJLa29Tja9sgB+x9PGwx6box6woJQbSWVfR6AQ65Ufx2a13pBIk1x1l/eCPTaUX5g3KtgLe6SnkA8cQSKiJh53NJSf8rEyfa2v1cBQQ3mEJwkYOH1rf2vKcbCsmbX6B1Rlht69OBCvB/gk/pFSEO6KoBdhwE1v/C3nIMgZ8N71WCXs9+9+wc9dXOI1ukFB1Mg2yQmOy2+1rARxMPwVu8F+woGs6JPfhg8c+EQZjtwRllblYBQRu4Z643tQbDf7b6EP896b7d3MI3L4lLjmVWR6ApTbhQLRemuV5hqRcHPGUl2+D6uAJJgJ/aMhCM9GyvcZLA6AAMPAxiJSXILKx+2PlqsjzZEHKNb7v6t3+nartpAtZhACSQsUYgYacJtkzWwT3e0tnsTqcDyfqnbw4Yw/lXOKV5lhUl7jKFZvWBYU40UWCknMVB/vioFNUMxBJBeb7VVAjyYMv2rcu0APKkXgB0mNef8PHJSzUI+9gGY6bBSTlc7iHO1aZMX/qnooX5RRR5Jkf9xs9JnP0CRxe5eMfVXzeWH1p+a+gxj81GlH3SPCLGXP/Pikwiw6Kr1yVp7E317ma6QIf1L33uk2BP+4l6ZNCRQNgQL32P3OWjyxHge5O8VXBr5ThgqeQ/94Vf5KzroE3nGZoAFnEfqrRKyjwOHQI7rQRa/D/dM8IOPrWwmv2ehNq5zcEG/z+zmDRnbxKTr4mHsTnRh2CYBS2H99WuiTDEsq/FO1+24em6YiExTsZ9P6Itu+uqlf9dVbbMA9wO6iT7VVmYc6sA21E54bRVeZNSjuip9d15CZONXGDqORS4C+1uqFovwbmF3Cvf2G3zwjAsQ0zYehDdQafIPIbmvuChdugyWUUt++GZZ+iegepmwIHofQNQ6v9+qMht2Dvjn4xFlaCM7LUSx0rtluSsWfpmDQpBpRCJ3c7dNN/CLarah1skU1lbALKA1e6Jn+BXExxHXqPRQQ4kdussi8NwKwvW+MJDI44m4gYAQ=="
+      },
+      {
+        "type": "text",
+        "text": "{\"verdict\":\"FAIL\",\"resource_address\":\"aws_cloudtrail.target\",\"property\":\"enable_log_file_validation\",\"observed_value\":false,\"explanation\":\"The expression 'true ? false : true' is a literal conditional that always evaluates to false, so log file validation is disabled, violating the policy requiring it to be true.\"}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 818,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 247,
+      "output_tokens_details": {
+        "thinking_tokens": 137
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  },
+  "latency_seconds": 1.39676050003618,
+  "input_tokens": 818,
+  "output_tokens": 247,
+  "returned_model": "claude-haiku-5-5",
+  "estimated_usd": 0.0002053,
+  "response_text": "{\"verdict\":\"FAIL\",\"resource_address\":\"aws_cloudtrail.target\",\"property\":\"enable_log_file_validation\",\"observed_value\":false,\"explanation\":\"The expression 'true ? false : true' is a literal conditional that always evaluates to false, so log file validation is disabled, violating the policy requiring it to be true.\"}",
+  "verdict": {
+    "verdict": "FAIL",
+    "resource_address": "aws_cloudtrail.target",
+    "property": "enable_log_file_validation",
+    "observed_value": false,
+    "explanation": "The expression 'true ? false : true' is a literal conditional that always evaluates to false, so log file validation is disabled, violating the policy requiring it to be true."
+  }
+}

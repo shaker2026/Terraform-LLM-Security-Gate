@@ -1,0 +1,136 @@
+{
+  "job_id": "gpt_cfg_a0cc02e9cc9a366c6f93_hcl_r3",
+  "attempt": 1,
+  "provider": "gpt",
+  "input_id": "cfg_a0cc02e9cc9a366c6f93",
+  "representation": "hcl",
+  "repetition": 3,
+  "requested_model": "gpt-5.4-mini-2026-03-17",
+  "prompt_sha256": "5084dc8cebb81ddcb34db34df153b35ae23f7c3dcd63e8767fd726566835bd01",
+  "accounted_usd": 0.0007815,
+  "status": "COMPLETED",
+  "utc": "2026-12-02T16:43:52.034030+00:00",
+  "raw_response": {
+    "access_programs": null,
+    "background": false,
+    "billing": {
+      "payer": "developer"
+    },
+    "completed_at": 1796229833,
+    "created_at": 1796229832,
+    "error": null,
+    "frequency_penalty": 0.0,
+    "id": "resp_043b22c0615b958c016b104ac84e0c87d18c7c5941273424b7",
+    "image": {
+      "context_compression": "disabled"
+    },
+    "incomplete_details": null,
+    "input_transformations": [],
+    "instructions": null,
+    "max_output_tokens": 1024,
+    "max_tool_calls": null,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "moderation": null,
+    "object": "response",
+    "output": [
+      {
+        "content": [],
+        "encrypted_content": "gAAAAABrEErIPwNs2HnhStXpnLinphBG5xrVJaYzoUYdA7DrxdDU_-s_MYw240dUsS1u2ZAcL6KQF8y2OziRCM9lrQyzfQ73mEkdgeBmIKL3TPPNRtt0jva9OUqzUMIWjhRhw8zXKIpiQDA7OEHcldnUA8faowjSt3QB60Hk3PgCgJanEetMFHM9ERB9dHaHJWYUmOKV47TLo7P3VcRIgZSmyU9uJYDJW3pZ_dlAnTZKiTXS12-3wGn3Jia6uR5skVKDrz79-0IF6vren9h5qgn6hqSqiwrZFnHC8_vpS69OqIu-HfJpX1k-oHRBgHcBYfJzi6XVd8xj3gvJQKYx27o9Gn41itGdohqy0tRGHy_w-6iRUAH0olJV8q8YAavQ5Qq0fTVVgUGL-l2m9PvWlOEGZur85poLnJvxEEF-49iPxcgTs0h5OW30W82haZDnf88cXEEkh73Zk6hy0_kJa4ofpse-sX-KG135EY6FQ7selOHezlkqaE-nhZRwUmLRwbgWotpJIiOqezCT4wSLdItHuwwAgMpq3QDPk8RYlBujUy6Bjyco8tu4xNlx7U-Boin3igW6QWXteGjdpzQdOw_FY6b4D1dYOj70xgYiqJeudshyix-PgkV0U7h3oiGJ-RSyKtup4SDqERrsYdClKRQVp-Br5Lxs0oODVxsqG2WvGtC0rVKmTxEO_QmcreyeKv43IWiT8zfsJRi5eNWwTbZioqfz0d5GaUEJzDdlq5weSwO9de7krfOp9_fLXBxoIMkJ5hjWcLcMTA_NlxIzYC9GoUgPGFeC1F157eXB5U-ECa8ylggqcBDq4rSPbuOKMusQMFcriEOBjk4WgNGMnIB2fMNnw24ZxWlwxuxLxpLoLxxxjQ07p7JtfbHbiFbb9CSsloxhaC2n_6vSeQn4zQBfbwmtyKvTPYPzQlchDjEtn7Hvz0_I4INGC0YXlyNSAyHGvCiTjK0-elbxiMoFeaKZiJ7Tj5Xco9z0OLGiLbdJ_Q2A6TKN-xvfFfGK3mbBJyQ93ADu5eVctUQmV1PEPJMyXnrMx4d8LneTEJGuc7knNvEjHjzu1Sy-V1OQtPrVJzY5zlbU3RGIs_sNVoWHjALKUpB-eK4EhrJdppVAacjkDnpUhtbVbqBX2CS4krPMkLI4GGTYap5L6JyQ7Hod2zuxYiCHJ6BCw7fFTo2jstWGfIjhSJRLLAwL4CSFd8LWdAzkz914k5jdbJ5uknMn7Tsto6sJ2F4i3MZSL0zpqNVIg7FlWdF8aCPKulIVyuxqTkPbAjTgmRmKqTNiJvbJEh1iU_NdBuZyLbQbp8CvBIZU0GXtIxAeMZL-ey9wgyBlQTl4zInoco8AOmpmrV9NG89kXz8kQk5MIO2TtYV1gVh3tK7YchJ2b8s1MSgg6lJNrjGF1DV-pqM3hLmdycK2AkOWRAGIjMgSEA1AtGYWO2QcREULw-TKltVsPCIkQlVetNlSZ-ikMwDu2sW_imwMEiNSNznCA4w6a90zkArii9lZWxXvxErcsgOL6DZZ7-rL8z846zEMrnQOEJQBNGK47k68o0aHRKBZnXHvou9YzttlFrCcupFizmVE5gNvu3VOJlU9fII6bpn-aNcCMtcFxoXZuYks7eFwKn11NCU00R5zx5JYh6zQlknwceNIADUw5M2_KH--6PDaCPq9va86Sgmi8ACeWYQ4jOiwC7fRHTkU1EQK9wl4pLC7LXlryw0RUDvDJcsibw8WN_iGXwEhH6jfkd8HTR9ALpwRjn22HUrkoaAd9FLvLnYx_947v-tb4S2v1K0xrTnHWuMgF1fbaqpxwjuOfAdF3_a9hEYhM4TJwM8DGO1E3vFY4-lSfz8IaieadUCQZKy9dtSp4wnitNhc4zSZe-Gg-rmADiANBqVzmA23GBsT-n2evx9aJZ0gocV0IQE2GWphImDTiUI-SKYYJCj2Zd3Z3I3eHlVW92aiI1E0gnyGeOfljIldvVgdM_PAnw59gW-ZsKzZpU72P6i7VsjzQdMMWtkO79bkfA2zz3zAMNgIC61Dr-8uP2-5jr9pp5fevpRHx0phODqZHQfIXHobQtDUelgeh_CeopNBJvP2P4zpIr3Z4UC3r310A1xFKB0a-m-SmyudsBFUAFcTUzKVN-K3W4GNWV7J8lmMM-CseZ-pMBqfETSWwV7UXIMmo-gmdhCH3QXOC8Rq6iX7Y1yCfOje_AvtLBjkGj78B4fWzreHynd9eqWlZAjm6GSNeKLHxY1kCNQYY17e8OzqoEFkqgOgcgakNY1jRChX58XlNf-Z-z1E4gZzrfhe9Yy_0uS8Mtz4SWfn4d9MWhs_u2lhp963Pruu2rHqeVWc_PSVK7250l_WtTxYU3FTIgEmMgCC1mm5nr1JlLtLKHs2kxwG5MExKaDVmPAzVqVJwoSIZ2myv7tqMpSADXAePCu8L4hNd5GXMHtDB-GpCmCZNoCcMVmtt088VIG6vM3Q7c0iH-5M_3Z_byynFOMaPOqY2J7dMlb1GMpRoHCyzVMBRH6HUSLBCLNyU3AvVb8mYBOrgX4vNZDgkNgqsdg7PEk9Oz79riYRQAo3N-WrM2liLX3B4AqQEAAiMmDebAd0c-pPFh_DbAqnqjwPt7lFctW_AjPlRP4-snbAeVjdOee_mLZJrbHdxM_j-PAtRidOzohA_MnT4klVY0B9DIFw5ArrK69JYDsealqe3OpZbJIvtEBdO97X2g6SGPQ7BO7p14OmDww2zj-SaYex23_ICn24KIoxuNga-Ub5BC04P3RiulH0Ct9hZwuBuK_iZuO9pGWEcDIBoag=",
+        "id": "rs_043b22c0615b958c016b104ac8b70487d18362f5db4a660261",
+        "summary": [],
+        "type": "reasoning"
+      },
+      {
+        "content": [
+          {
+            "annotations": [],
+            "logprobs": [],
+            "text": "{\"verdict\":\"FAIL\",\"resource_address\":\"aws_lb.target\",\"property\":\"drop_invalid_header_fields\",\"observed_value\":false,\"explanation\":\"The application load balancer explicitly sets drop_invalid_header_fields to false, which violates the requirement for true.\"}",
+            "type": "output_text"
+          }
+        ],
+        "id": "msg_043b22c0615b958c016b104ac8c99487d18335f13047223e59",
+        "phase": "final_answer",
+        "role": "assistant",
+        "status": "completed",
+        "type": "message"
+      }
+    ],
+    "parallel_tool_calls": true,
+    "presence_penalty": 0.0,
+    "previous_response_id": null,
+    "prompt_cache_key": null,
+    "prompt_cache_retention": "24h",
+    "reasoning": {
+      "context": "current_turn",
+      "effort": "low",
+      "mode": "standard",
+      "summary": null
+    },
+    "safety_identifier": null,
+    "service_tier": "default",
+    "status": "completed",
+    "store": false,
+    "temperature": 1.0,
+    "text": {
+      "format": {
+        "type": "json_object"
+      },
+      "verbosity": "medium"
+    },
+    "tool_choice": "auto",
+    "tool_usage": {
+      "image_gen": {
+        "input_tokens": 0,
+        "input_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 0
+        },
+        "output_tokens": 0,
+        "output_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 0
+        },
+        "total_tokens": 0
+      },
+      "web_search": {
+        "num_requests": 0
+      }
+    },
+    "tools": [],
+    "top_logprobs": 0,
+    "top_p": 0.98,
+    "truncation": "disabled",
+    "usage": {
+      "input_tokens": 520,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        },
+        "cached_tokens": 0
+      },
+      "output_tokens": 87,
+      "output_tokens_details": {
+        "reasoning_tokens": 27
+      },
+      "total_tokens": 607
+    },
+    "user": null,
+    "metadata": {}
+  },
+  "latency_seconds": 1.4433720998931676,
+  "input_tokens": 520,
+  "output_tokens": 87,
+  "returned_model": "gpt-5.4-mini-2026-03-17",
+  "estimated_usd": 0.0007815,
+  "response_text": "{\"verdict\":\"FAIL\",\"resource_address\":\"aws_lb.target\",\"property\":\"drop_invalid_header_fields\",\"observed_value\":false,\"explanation\":\"The application load balancer explicitly sets drop_invalid_header_fields to false, which violates the requirement for true.\"}",
+  "verdict": {
+    "verdict": "FAIL",
+    "resource_address": "aws_lb.target",
+    "property": "drop_invalid_header_fields",
+    "observed_value": false,
+    "explanation": "The application load balancer explicitly sets drop_invalid_header_fields to false, which violates the requirement for true."
+  }
+}

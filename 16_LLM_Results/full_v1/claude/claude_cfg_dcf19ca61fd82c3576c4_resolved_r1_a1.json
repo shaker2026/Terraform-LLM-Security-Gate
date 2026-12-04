@@ -1,0 +1,64 @@
+{
+  "job_id": "claude_cfg_dcf19ca61fd82c3576c4_resolved_r1",
+  "attempt": 1,
+  "provider": "claude",
+  "input_id": "cfg_dcf19ca61fd82c3576c4",
+  "representation": "resolved",
+  "repetition": 1,
+  "requested_model": "claude-haiku-5-5",
+  "prompt_sha256": "63f0057861bc818688f505c14e9ecccc7ed03eb77899da9e4150ea28782494bf",
+  "accounted_usd": 0.00033580000000000003,
+  "status": "COMPLETED",
+  "utc": "2026-12-02T16:28:56.941771+00:00",
+  "raw_response": {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011ChdDStUAGUo7vp8Xeq5Kp",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "thinking",
+        "thinking": "",
+        "signature": "CAQSqQgKEAgUGAI4AUIIdGhpbmtpbmcSDACONWq1jfXPivjBpBoMzZTCJ8OMXalvNx27IjBwwe67fD20C5uiEQ1L6gn+JFNjdOnykVJGtL/07qhbJZ5gMRhlv5RUKZGLSSxrbt4qxgdBw9vLwW49VduNdx55gz0sYbjgl3qPQ4GbBcNoCk29J9kryf/GPJK/IpXfI108KKK15ZC00RKobv6UiBhaIXIK03sY0IWA/e3D8yLb00kWP5LuFzyIwkEZ9B3OrbIQWHYWxlBEBagJo/OliIavtyBzcNOcHY6gP7YPjvJwqY/p7X80pTFQH/BZSpp8cG5ZjMiTDG1OxjDyb2NZP10V22nCuzTSO7N81fGHU4VfyXiOahMq217AwCCMh5iqjXqQ1prAH7p3aM3UVQutOj7ZVV4F6E9OlLSskwMPXpynoDW9QdSnW5wxG5BTRmNhjhqU/sHtcR0v/pP00dm2J42OlSHtKoqKoAtppcxf6zCR9eGFd94ohmEiRsU31M8uhjDFZCINm1KOIkXcwgs8cyCuLk8+v0xdv8whGyHVwXP7U89GBYwJgM6eAStdY3sVuhcS0qrNbKcwBJucEdjZUhdvYfb48QajayAGcG+XnEhoNyTmpqGmvXEFdgHvuzyMKn4GxxOFmCDwKSoScGZRRYPxv71dVLgn/9mvdhDfMqhxElZcU7iYroXDcmC1FH1uI5eh0d+5LRuaXV3wa9gtY1jkW85G9fZ8I5byxzAxqyBy8lOWVqf4xPDhkZ7zQvE3cfTUvkWkZ0WwgjFajw2j7yOJYBr23JSf98SnrEeuDe4MbGOzZ5Q2cGXdWYEYZIXCoqGGUWzWHQ0R8PRHhpBKxDf/UNJbAOOzm9h50MnzFL1RXLUyrlng3rlqYcLlYOTpkqFlLw7yuu4DXYCjYa5g3MAQaAQfFjkX5CruFW5wrwIzr9MmZOpM4fJ1R/1UgmYlbtllTMSJ8IzODbpXHwyRvMQbhL+tA+C5zf6m9bojOiXEauP+VQ4QjYaq4+D/MH16b/EzSJUDU9AaCdrFClJ1qU0FZSPlIVcq+g5eR+jeFPnG5twQkOmLeKiUrtANIe79KYLaV0Nlb0xPh2x/3PEZdNPSHXlNTXWQPXhWgo780eG3XtbLzjW4ebAq6DvgGTAfO39tDCVUHhIIyPwj79uc74rP2/fYmEveOlFGsuhht9SvjAXdcEpynhGdAsF4y6mI2gvzTTbbAShiIt0ma5VXEmsoo31xvES2D4fh97iWrRqiwBbuMfEijIGAKwAI4uhCkdAbKman2t5p2TxAzjr5p/3KhS7Y8M9fNo0iXWHz4Jg8lahxvixL00mMBBGW3e78czdtg1sip1Od4REEwtvSC2Urg+HsjerUTDDGsf4UHw+V0ZgQj6jFax5uWq50J6sOzcGtVZidANMNZKcYAQ=="
+      },
+      {
+        "type": "text",
+        "text": "{\"verdict\":\"FAIL\",\"resource_address\":\"aws_instance.target\",\"property\":\"metadata_options.http_tokens\",\"observed_value\":\"optional\",\"explanation\":\"values.metadata_options[0].http_tokens is \\\"optional\\\", not \\\"required\\\". after_unknown does not mark http_tokens as unknown, so the literal value applies and the policy is violated.\"}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 1928,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 286,
+      "output_tokens_details": {
+        "thinking_tokens": 166
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  },
+  "latency_seconds": 1.692617000080645,
+  "input_tokens": 1928,
+  "output_tokens": 286,
+  "returned_model": "claude-haiku-5-5",
+  "estimated_usd": 0.00033580000000000003,
+  "response_text": "{\"verdict\":\"FAIL\",\"resource_address\":\"aws_instance.target\",\"property\":\"metadata_options.http_tokens\",\"observed_value\":\"optional\",\"explanation\":\"values.metadata_options[0].http_tokens is \\\"optional\\\", not \\\"required\\\". after_unknown does not mark http_tokens as unknown, so the literal value applies and the policy is violated.\"}",
+  "verdict": {
+    "verdict": "FAIL",
+    "resource_address": "aws_instance.target",
+    "property": "metadata_options.http_tokens",
+    "observed_value": "optional",
+    "explanation": "values.metadata_options[0].http_tokens is \"optional\", not \"required\". after_unknown does not mark http_tokens as unknown, so the literal value applies and the policy is violated."
+  }
+}

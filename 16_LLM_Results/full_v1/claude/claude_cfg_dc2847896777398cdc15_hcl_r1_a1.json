@@ -1,0 +1,64 @@
+{
+  "job_id": "claude_cfg_dc2847896777398cdc15_hcl_r1",
+  "attempt": 1,
+  "provider": "claude",
+  "input_id": "cfg_dc2847896777398cdc15",
+  "representation": "hcl",
+  "repetition": 1,
+  "requested_model": "claude-haiku-5-5",
+  "prompt_sha256": "52f5bd8b1f2bc2fcb2ece8c36cdd8eca944fed75737a582336ae784d49029c16",
+  "accounted_usd": 0.00023110000000000003,
+  "status": "COMPLETED",
+  "utc": "2026-12-02T17:40:26.106915+00:00",
+  "raw_response": {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011ChdJu4TVPAuzb5CW7NsqF",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "thinking",
+        "thinking": "",
+        "signature": "CAQSsAkKEAgUGAI4AUIIdGhpbmtpbmcSDF6WASQrMxZ+b5vQYxoMZkm9hldAoXqEMJJkIjAEsQZIf0HmvrtMDshEPXNtlI9PQ21CsAc9OWvo/J0NF+VyePkhJ74ht7gF8p0RbwYqzQhdeniFeTJETl1LXuZyDaH/PdJu+yvmSSsUXyD+tlx6kEMkfq/k96F58xZ7L4slq63lMtsftRsMRKW0QUr+cqCsGhAQiSs6ru2FnABaBNEV3Zkaph/mJ5fiV9OYy7mLUTkM9criNgwhPoP8/9tw9IrQe34BReVz3Y0tFdfxMgi8O2iF3iitYwPmRdQV+bPMQ9iusMJoZbc2/lb+W6kaeqARlEdHZvOPh4gGrqd0pboDgW4UbUb/FB2v3nSrDNsh2SOFH0Rm73Oa8+QA60ezFmUo6t12kOlD/nbI54V94AqxGwHkhzDzAUstXWzDRykc5xb5Qv4CAopumku1LsUkC5QmtwFflYopqW/hcnWTYx+nloly50BtU004ZyF/vidkufnL8STSXCo1dVk3/MOPiOOUIhI8FnQM2TRsJr0LX0sizgnaZOcQcSaMMdTP02y2AzfU0atQoDJN6iborig7qQ69cVf9ks+Kn7kKDJNloutQdwRM4i65qnvmxAbOmmeSNHen2MJLyOami8yJJguhpF9A+Arx+0eluT5kijlIgacA9mbn3nFEAzUEtOcmYHV3q8mlP3blOm2TEsptsrgO6uM3PuVvudqWgu+YvySftQZ2MR3KM/LUWovrh3i3PfTWIQCizsnTTK5N7zGI+IWoRALn8pj1Xkz5hgkQltylgBOzVKgI9dez+ZbXaNabZ8facW8rnTnAS3hKsAWs5f41AXgMb8ELHuThK9MMn9AFML20kGv74h31fpXwdsR6N6yPdIXyxyLrHepAFTr0GHljIS0oEqZIqpzG7E2H5ZRSConxSuc8qFoKwBAsbkEml0fXp+eZy3ltvcDyG7IaUgGH098iKpr63H94bIg5G6GsSR+9mke29DvReeFrVzWHGVeNDqN6HmERHEQ9LsF/w9TbHokmGH7O53OibRHY2Uo3p6dwiEg/A1a4lnVxbBmwi9nMel7Ygjzq8bFKSijSXtwuXRWBNR2R5V0f3rq3yaRAp0LEePJyAwpMoy1qud8YS1Qqz/xZBv644IH0U25ccf6uQy1AwZUIsxkJQyng7FwfaVpEyfHfCqTPmxk78hkrLgMRRC+3/GNpGMWJ6cBwExKdJ36OIHI3Ga4nvqkb1l3LJPSzNd/KA9Q7QwE2lJ6IvYTbfEg0/tqy+kk3PynyBrryi02aFw0vuuQL9p3ZXRFXUe6YbWLb3ksfA6njphhdJUynAJajeR4TI+F6FrncElrJRkkOvtHxjihX4xqvb5+r7wgqiLxuYXSYTjqCZtocfyJPgx5c7h4tAnEufD3Jljuu++1cWnnIbITzI4bj4qtR1igqsbOlckR973uEmldM+nQ/X57NI84vu83zfWtolDfZYSki+DJKm1v7Qwh79yEe8TD3XoJddSPrQB15DkrRzGfghFpns+/jHwIxzjlXEQZZ8P4/vGeS3yRPpXmXOmMMEGCIyE1y8aFILHEMAGkRAqkYAQ=="
+      },
+      {
+        "type": "text",
+        "text": "{\"verdict\":\"PASS\",\"resource_address\":\"aws_ecr_repository.target\",\"property\":\"image_scanning_configuration.scan_on_push\",\"observed_value\":true,\"explanation\":\"The scan_on_push expression 'true ? true : false' has a literal condition and resolves to true, so the ECR repository's image scanning on push is enabled as required.\"}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 681,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 326,
+      "output_tokens_details": {
+        "thinking_tokens": 209
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  },
+  "latency_seconds": 1.766831000102684,
+  "input_tokens": 681,
+  "output_tokens": 326,
+  "returned_model": "claude-haiku-5-5",
+  "estimated_usd": 0.00023110000000000003,
+  "response_text": "{\"verdict\":\"PASS\",\"resource_address\":\"aws_ecr_repository.target\",\"property\":\"image_scanning_configuration.scan_on_push\",\"observed_value\":true,\"explanation\":\"The scan_on_push expression 'true ? true : false' has a literal condition and resolves to true, so the ECR repository's image scanning on push is enabled as required.\"}",
+  "verdict": {
+    "verdict": "PASS",
+    "resource_address": "aws_ecr_repository.target",
+    "property": "image_scanning_configuration.scan_on_push",
+    "observed_value": true,
+    "explanation": "The scan_on_push expression 'true ? true : false' has a literal condition and resolves to true, so the ECR repository's image scanning on push is enabled as required."
+  }
+}

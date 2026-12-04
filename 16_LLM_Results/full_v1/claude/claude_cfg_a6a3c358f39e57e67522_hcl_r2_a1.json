@@ -1,0 +1,64 @@
+{
+  "job_id": "claude_cfg_a6a3c358f39e57e67522_hcl_r2",
+  "attempt": 1,
+  "provider": "claude",
+  "input_id": "cfg_a6a3c358f39e57e67522",
+  "representation": "hcl",
+  "repetition": 2,
+  "requested_model": "claude-haiku-5-5",
+  "prompt_sha256": "414db1d929f0c200430d136baa4e30602bdd2845440704409651c2b42695d2d2",
+  "accounted_usd": 0.0002145,
+  "status": "COMPLETED",
+  "utc": "2026-12-02T16:43:37.191056+00:00",
+  "raw_response": {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011ChdEZmoPChi3VeA6KCqE4",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "thinking",
+        "thinking": "",
+        "signature": "CAQS3wYKEAgUGAI4AUIIdGhpbmtpbmcSDDZeHiPe5Vju1F8huBoMKhM/q3omDp6Vu4gRIjA+xBXhHbqGGuGagsA++j5DNRa4HWjKGZOzjxwxlFumgeccQfP8L7swLREAp2NDCqsq/AVoDq2LH8BYdtUOrQS/mbPxjPlh8AViNF0gxXbvqKO6vLeJWorKfpt9P5yjanzyiWotEg7Eph55+0Vip+MEGMZxHE9wUPkQAnkA0/naNeyRDn8SZQXX2798OZ+563N4npJxX4eQ7uStPfPV/0FhXKssVkGeVkZNxUkKiAaqcd1wrv4aPUaeanWKEvsmqTvCYB9iLsHIiaJX0VX11EPWj3nug9yLXjNqxvKoCDX828WqXhgGhOYubskg4gbpM+8MK7omxjeJYZYSpPhuscB0xUHmTbGwdpUEPPC4p2RZEVVD9IWlPFVLs6ECcwFf32yK7MZREW4BqPIZBL8pQfz+VDtJDGjyOJFzkZAfcDEBxFSjKkYu4KZAZ1br9RbBpNCSGOxIXdqVOlxon0Mou0EBI3z3+paJN4wpNilX5HtfpZfuLud7d8SiQ0OifOD+rZSq2krBuzfj8MnOChOME4ieMWGRoufv11pfv1Slpwkop1YaU3d6hK2zAxegUiG9UyQfqHBhM2dNq4+VCOfgykDc3y1bW9DyXnORZyiaDtTjoZvQCReVINSrPh3WxkCwfW4T969gGL8NuH6av/9zdtdWTvNujetO/ghudxW5Ink5dG5zrTOHC1MmcyqHXV6ExuMa6BOJwtkzipgR1kifHipDCsq8U1u9x8y1vOl8ZIpxmft+h8sQwbedKiQGufxURQBv1yn4wO4Av6vgYSaSzXs8TcPPIBTFUZ2PIGDge76RVExJKSuI+I2FBo10igKYlRgRVuov+WPHWOdnW4I/7lw3uW3RhedQlLLNKfqT4WQLID5DI/6zAFdRA9/6VlqHODayLzN2Daha2v8V9ZYk7h0xJyFuC5aHj+9i3xU3CVWi4bc44m4PKLhBSEtmYVfVq20ZDiUZpqYPH2QtXpdk69mXSUBRKl4c/OWZ4mZhgKBnUjQzhLO/qs5e9KmDea5d+fKwpk/QRmqRYUX095A3WYtfizBXBt8B7elDE5IUXbHQadAT1JRUa+MfSmSC1LKxwxgB"
+      },
+      {
+        "type": "text",
+        "text": "{\"verdict\":\"PASS\",\"resource_address\":\"aws_api_gateway_method.target\",\"property\":\"authorization\",\"observed_value\":\"AWS_IAM\",\"explanation\":\"The authorization argument references local.research_mr_0_next, which resolves through local.research_mr_0 to the literal \\\"AWS_IAM\\\", so the method is configured with AWS_IAM rather than NONE. This is based on static HCL resolution only, not runtime verification.\"}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 880,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 253,
+      "output_tokens_details": {
+        "thinking_tokens": 106
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  },
+  "latency_seconds": 1.493627700023353,
+  "input_tokens": 880,
+  "output_tokens": 253,
+  "returned_model": "claude-haiku-5-5",
+  "estimated_usd": 0.0002145,
+  "response_text": "{\"verdict\":\"PASS\",\"resource_address\":\"aws_api_gateway_method.target\",\"property\":\"authorization\",\"observed_value\":\"AWS_IAM\",\"explanation\":\"The authorization argument references local.research_mr_0_next, which resolves through local.research_mr_0 to the literal \\\"AWS_IAM\\\", so the method is configured with AWS_IAM rather than NONE. This is based on static HCL resolution only, not runtime verification.\"}",
+  "verdict": {
+    "verdict": "PASS",
+    "resource_address": "aws_api_gateway_method.target",
+    "property": "authorization",
+    "observed_value": "AWS_IAM",
+    "explanation": "The authorization argument references local.research_mr_0_next, which resolves through local.research_mr_0 to the literal \"AWS_IAM\", so the method is configured with AWS_IAM rather than NONE. This is based on static HCL resolution only, not runtime verification."
+  }
+}

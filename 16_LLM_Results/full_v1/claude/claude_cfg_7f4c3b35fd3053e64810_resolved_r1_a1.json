@@ -1,0 +1,59 @@
+{
+  "job_id": "claude_cfg_7f4c3b35fd3053e64810_resolved_r1",
+  "attempt": 1,
+  "provider": "claude",
+  "input_id": "cfg_7f4c3b35fd3053e64810",
+  "representation": "resolved",
+  "repetition": 1,
+  "requested_model": "claude-haiku-5-5",
+  "prompt_sha256": "092fc8bf15d0b7e09984bc472513d7d3df2aa5441bdc35317644689a5e0a7a94",
+  "accounted_usd": 0.00013340000000000002,
+  "status": "COMPLETED",
+  "utc": "2026-12-02T17:48:44.470450+00:00",
+  "raw_response": {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011ChdKXoHDbvzwcycZrKwMD",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"verdict\":\"FAIL\",\"resource_address\":\"aws_kms_key.target\",\"property\":\"enable_key_rotation\",\"observed_value\":false,\"explanation\":\"The aws_kms_key.target resource sets enable_key_rotation to false, while the policy requires it to be true. The value is literal and not masked by an unknown flag (after_unknown does not include enable_key_rotation).\"}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 699,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 127,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  },
+  "latency_seconds": 0.9416182998102158,
+  "input_tokens": 699,
+  "output_tokens": 127,
+  "returned_model": "claude-haiku-5-5",
+  "estimated_usd": 0.00013340000000000002,
+  "response_text": "{\"verdict\":\"FAIL\",\"resource_address\":\"aws_kms_key.target\",\"property\":\"enable_key_rotation\",\"observed_value\":false,\"explanation\":\"The aws_kms_key.target resource sets enable_key_rotation to false, while the policy requires it to be true. The value is literal and not masked by an unknown flag (after_unknown does not include enable_key_rotation).\"}",
+  "verdict": {
+    "verdict": "FAIL",
+    "resource_address": "aws_kms_key.target",
+    "property": "enable_key_rotation",
+    "observed_value": false,
+    "explanation": "The aws_kms_key.target resource sets enable_key_rotation to false, while the policy requires it to be true. The value is literal and not masked by an unknown flag (after_unknown does not include enable_key_rotation)."
+  }
+}

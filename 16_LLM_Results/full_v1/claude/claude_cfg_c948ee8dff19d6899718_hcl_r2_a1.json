@@ -1,0 +1,64 @@
+{
+  "job_id": "claude_cfg_c948ee8dff19d6899718_hcl_r2",
+  "attempt": 1,
+  "provider": "claude",
+  "input_id": "cfg_c948ee8dff19d6899718",
+  "representation": "hcl",
+  "repetition": 2,
+  "requested_model": "claude-haiku-5-5",
+  "prompt_sha256": "27741eede752e029cba0624c2e85b181860da5392e563edb2363ec314e380d4c",
+  "accounted_usd": 0.0002526,
+  "status": "COMPLETED",
+  "utc": "2026-12-02T16:36:25.329884+00:00",
+  "raw_response": {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011ChdE1wJz4KPaaScPoSfWQ",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "thinking",
+        "thinking": "",
+        "signature": "CAQSkwgKEAgUGAI4AUIIdGhpbmtpbmcSDMS4mRvptwk1yNthkhoMa7H0PDdqBqQJOy51IjD2qm963xFXEFIAjRdxMfektRk7Xn/Ja3mE+kVJsBM7/MqVNgvsewvFfEZZFmmsoeIqsAfBmRtA5Ttl1o7dIS/nbWWKB2mOA4cE2ik6IITbzd9C85X00Z/TQSd2WJZMW3PFGPoHvAKzBstiKeeHpj/9aCsVVbDuepNFXXgxYhrS2Gqna2OAG82DzOToBc11cg0TatuZ4XxMQW9UioVaVKT/mtvXMrkNorT48ZSOzAeu/C8uFu96lm33Y2wrWF7QLbCz8wNXvBZbfHK2whwhPVMqSUsvM7pijXsX8O+VGE6ZQEnh61klclKIMs/cJGDcE2nMSIHifpyhxaIwjn9+zSHFxfhVHzpfpo8F1gEKZpwNQxlMPhEV/OC0kgH/DLv2qeMQsq6yvWoK96LrTyGZuDu9EMPtZP0xfNi1GNvi+T4dyaYrwaI9CqjCiBJD/cNvS/6xpaBaWmBJqeniehZF8qEFYiAjA69LzJ6zJnPtL7PeQTfqRMO+vfUkjttHr3kbDWiNl1qeAi3YDCnyR0OZIaL0xMqBLUXsB4ZZRVKSOG3NwA0Pgg/gpE49WlpJvX56t4SdcQnQazWioyjmRE2afnXGV2Z+2+uvSsjD16DXvoHkdPFd7NEnIcBgz+vGspeDSkew4fLRTrtJBwDSagj7JIyCQTV05y8spz2qExFYFD155NqH/DBdANbIDEK/pTJdteUYv4u9w14LpeNfT/wXIUDA86l3/oFBphTt3XMWh5mPb3b9lXhniW3Ak1HqDfZWvHxm5H31nAz+2G/H/fOUpxJ+LlBgmtBbSrhShRSIOYhZD6Zr8p0Y9WiHvvMxZR5/hKW0Ds9T9ApckwrtcbFN/dQA+l7ZiMJu/qkTBpj8qD6QzcHarG3ALuLqieHriroC73o3Iu9bBO/ouV81LT/rNylFCUyly4CAZXLCMsBIbcC1GEOi8dqSsjSbAVaI5uN7mULnu2vylX1upmjbzscWNsT4O5xOOBPI8tlA8BNBn4lZ5plsWEVT9sqzUT9ai8FG+y84MgfOWQVyWGTA3mInCgWIVGu3UD5HDA5g/jYeXZ+e/2u8Rub418z7xZOaSDN09K6UoeMOX5uG66gHTbb6xOGIdkyV+VYb9kwFfvtPiO0YvXkrJAuIG1kN1gx7EMaaiemNA7rsSSRHkE6GDIh5ho8GwRhUjtb/5+ini0CbksOA09isylf3O1QVbPfULe09udak/eXpDTnpKqmeqDwfIfGW8DL2KwPlyoCBxbeFMIUbdtahgDO+MEAfqfCyn55I6xGI/NwWKmfMv+CqgT1XN4PsPYVzTid061m5oSUsvBL6dQh7eBgB"
+      },
+      {
+        "type": "text",
+        "text": "{\"verdict\":\"PASS\",\"resource_address\":\"aws_api_gateway_method.target\",\"property\":\"authorization\",\"observed_value\":\"AWS_IAM\",\"explanation\":\"The authorization expression is `true ? \\\"AWS_IAM\\\" : \\\"research_alternate\\\"`. The literal condition `true` selects \\\"AWS_IAM\\\", so the method's authorization resolves to AWS_IAM rather than NONE. Other settings are outside this policy and were not evaluated.\"}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 846,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 336,
+      "output_tokens_details": {
+        "thinking_tokens": 179
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  },
+  "latency_seconds": 1.8257011999376118,
+  "input_tokens": 846,
+  "output_tokens": 336,
+  "returned_model": "claude-haiku-5-5",
+  "estimated_usd": 0.0002526,
+  "response_text": "{\"verdict\":\"PASS\",\"resource_address\":\"aws_api_gateway_method.target\",\"property\":\"authorization\",\"observed_value\":\"AWS_IAM\",\"explanation\":\"The authorization expression is `true ? \\\"AWS_IAM\\\" : \\\"research_alternate\\\"`. The literal condition `true` selects \\\"AWS_IAM\\\", so the method's authorization resolves to AWS_IAM rather than NONE. Other settings are outside this policy and were not evaluated.\"}",
+  "verdict": {
+    "verdict": "PASS",
+    "resource_address": "aws_api_gateway_method.target",
+    "property": "authorization",
+    "observed_value": "AWS_IAM",
+    "explanation": "The authorization expression is `true ? \"AWS_IAM\" : \"research_alternate\"`. The literal condition `true` selects \"AWS_IAM\", so the method's authorization resolves to AWS_IAM rather than NONE. Other settings are outside this policy and were not evaluated."
+  }
+}

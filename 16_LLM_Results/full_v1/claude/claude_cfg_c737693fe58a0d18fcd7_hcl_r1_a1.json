@@ -1,0 +1,64 @@
+{
+  "job_id": "claude_cfg_c737693fe58a0d18fcd7_hcl_r1",
+  "attempt": 1,
+  "provider": "claude",
+  "input_id": "cfg_c737693fe58a0d18fcd7",
+  "representation": "hcl",
+  "repetition": 1,
+  "requested_model": "claude-haiku-5-5",
+  "prompt_sha256": "a8d7c7d6eb7093217b1419247f6817b586fd46943f20bf1e3e79825fd4af74de",
+  "accounted_usd": 0.0002424,
+  "status": "COMPLETED",
+  "utc": "2026-12-02T16:42:29.319529+00:00",
+  "raw_response": {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011ChdEUmc6M6EgHg9gGcs98",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "thinking",
+        "thinking": "",
+        "signature": "CAQS5wgKEAgUGAI4AUIIdGhpbmtpbmcSDJdHgvuK7H9V1kKmLBoMgLEroXGuC3B+Kt0eIjAqs5EYMngpfTU7MObWdIFyx4az1Ouw7TqGP/6lWmVdZlKBnO32Dxys8R3fFGjtxOEqhAhBaaRzSYx/b+gs8+3RUWUj8fBkzdaiOMzh/UGizW3ZN6+/BXI88MFvmFpJ0yZQolb3c1JynuccnZG4NsNWyGlnZ8xARV+jvsyBxzv+EtS4TDNWQWcA5BL/QNG7wT+V/JhLbZV3UhzTvSJ2Nze7+uaQo1vVU+r6azHevUsbhUb5mDW24o25RETJEh5tDoBejkuAIaUYLzU5p2pfcaG7T5DBajRGPqlXChkpsLTfy44hfk5DqPsTxJpf8ZjEIOPIfqv4X3jpzlVMpqTpnMeAWv/WZO62CN+ORm4bgN8SwABvI2S3i25p18XB3Y0IJYxLTG6updXjhRx7QxTSU+bYXBE3YnUjrlwOpHUAvv1fF9m0Oy3A6C4LTsYj2OYSf1Ng55RQpvP7sIoXXpDEuUypiuq+4GawhfPradOm2+gM98ucuZt2IiT3vpVleFF7SARG7RUHWP9oveUC1cUC14zce/tNjeByJsEs+nVanhKX0E2Z2K5WZdP2LM0JWilu0zeI5cjzgLsDo1qoranUMxaxi5c3kZ+sVeWSac6pab4ouypgIAmZT11swAOZkRm1xgOnFqLZ2c3gwECmRyn5R5ym+27YosrNzOqER+qNJ5u2fwAIoDW48yxrHlCDVOward66bxzC4PGGfEquQebR7/pNVMni47CZUbgMF0i23MIir3Aane20uDLLzn36Psoz5oEnyMSIeM4prRz0F1d9FnLzoFMMJ1Up2Th8MBZlH4YfgqMp9pCMVNwPvyluYyyWqdhyzC54VKET6mkkFxH7gAo8zUyRQY16qZulTloiPnTYm+pRyd50c/UOYmyasHk2UfQvLmlk4xUyJ8utCdVmEtaO9Fv+OAVB5G5y6fOJ0rpoGaPVa4hawj64brvYd/mlFX6fHdQQYAIsYY5j/ru0rUxuuDEW6D+WdmrIKOYd8HJnYySyD9tZXKetR7P0VMJ/OS0TtxUF5lnViizfmc2aW5wNfTJn/CM0YyocCf2YsGvRPxkgiygksWlD3fiRMvYdz9/evo78p4yGv4rIZllu/JZdXX+o19QyXxY3ezPUNnzQpRY5E2F7FX7wPNFCrz300QoC6pcC6cAZuW8gfQXpBlK62Jjf3/XB6ZVCFx8xh3cgkhqXWHgaD+tbSj8OoYPnUQ7ZZqAKRoeEIZZ0FQvTA++5PTYA1cxKJWJJZyrukNPrLpCzxaGzZIAQIMo5U9IH+WSPbY219FDJtpc7M4tbsdQ7aI7NLNncHVtBHmJGNWqGAHetmdM3LeJd7/n91Yjm9dCZmZN8MJON7DKtKBr3KbypoTwM0YiOdMC9nMUXR9YUERTd9S2tUGJrP/4IAgQZA/7XQgCBNVFq50HoRLZz84CFcT29dMoP2RgB"
+      },
+      {
+        "type": "text",
+        "text": "{\"verdict\":\"PASS\",\"resource_address\":\"aws_cloudtrail.target\",\"property\":\"is_multi_region_trail\",\"observed_value\":true,\"explanation\":\"is_multi_region_trail references var.research_mr_0, whose only supplied value is default = true with no override in the provided data, so the resolved value is true. This is based on the supplied files and does not verify runtime state.\"}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 844,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 316,
+      "output_tokens_details": {
+        "thinking_tokens": 191
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  },
+  "latency_seconds": 1.8633055998943746,
+  "input_tokens": 844,
+  "output_tokens": 316,
+  "returned_model": "claude-haiku-5-5",
+  "estimated_usd": 0.0002424,
+  "response_text": "{\"verdict\":\"PASS\",\"resource_address\":\"aws_cloudtrail.target\",\"property\":\"is_multi_region_trail\",\"observed_value\":true,\"explanation\":\"is_multi_region_trail references var.research_mr_0, whose only supplied value is default = true with no override in the provided data, so the resolved value is true. This is based on the supplied files and does not verify runtime state.\"}",
+  "verdict": {
+    "verdict": "PASS",
+    "resource_address": "aws_cloudtrail.target",
+    "property": "is_multi_region_trail",
+    "observed_value": true,
+    "explanation": "is_multi_region_trail references var.research_mr_0, whose only supplied value is default = true with no override in the provided data, so the resolved value is true. This is based on the supplied files and does not verify runtime state."
+  }
+}

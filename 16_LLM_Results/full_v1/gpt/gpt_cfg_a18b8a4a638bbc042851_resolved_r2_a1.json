@@ -1,0 +1,136 @@
+{
+  "job_id": "gpt_cfg_a18b8a4a638bbc042851_resolved_r2",
+  "attempt": 1,
+  "provider": "gpt",
+  "input_id": "cfg_a18b8a4a638bbc042851",
+  "representation": "resolved",
+  "repetition": 2,
+  "requested_model": "gpt-5.4-mini-2026-03-17",
+  "prompt_sha256": "bf76b05c482fc99dd7a6b787137f6723c65c6fac6ac996554b1c6eb26504af11",
+  "accounted_usd": 0.001182,
+  "status": "COMPLETED",
+  "utc": "2026-12-02T16:45:59.198831+00:00",
+  "raw_response": {
+    "access_programs": null,
+    "background": false,
+    "billing": {
+      "payer": "developer"
+    },
+    "completed_at": 1796229960,
+    "created_at": 1796229959,
+    "error": null,
+    "frequency_penalty": 0.0,
+    "id": "resp_0bbd10d5467c0bed016b104b4748d887d1b9c01a29a8023f50",
+    "image": {
+      "context_compression": "disabled"
+    },
+    "incomplete_details": null,
+    "input_transformations": [],
+    "instructions": null,
+    "max_output_tokens": 1024,
+    "max_tool_calls": null,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "moderation": null,
+    "object": "response",
+    "output": [
+      {
+        "content": [],
+        "encrypted_content": "gAAAAABrEEtH_zkbrbcFoZP0yq5IsInBQVhUXWJ0ABfd1EGrEF2GOmPGeUi7ta5jOtbtIY3TP-hQR-YG-kQHh0HulZGgtUMciAY8AGNCNDD0WnlyYM8E2Nl-LpkPn4Q4-m_RR_0GIhqUKiKb0P1XHBVhf8yWUyMYeImSpy1aR-2fqKb5tLpJuF3jGgDvmpkff3LfzliFZYhHIEkC7fvmyJMij-KTBYlGkQMCCIY9-YPaIsVyhlhSCaDSCHhBL6t3qQPSpr92H2CJJwtkqjCz0TIWEs0jaUrrCaDaEH-kjg_2KZZR8UejakMsqVSKsNdVqshEj3rNTYtORP3DiFytDBO2Xg9FeK5CZsS6o0uP9AuzE0XoNRPyHRt2MGKWZfweqhxgdnQt0gSF11vpKh7-B7BWP2DDFhqVgStN64b09nyHrJeO63dUf6e0fWKu3NFe8Ok9j5cfBy8xkXFhJv1AHAfnASkkigvezq0eLF5w0JKSy-TxwTofC8IMPHU2FzXvbdDqpJOfWyzTxQyijP4-Gij7cY9DL7QHMzxeKEnFvuhT16BUu96kOmj40cKsXQlTe1ctr0INtUqUH8LhzP9QvtIrIuqFl7q8feMXRMuC-D993dVeNj6XvcAOv_upW18ZuKzxM2CaL-wJnSXSg_fXbjBtD6fCYOOUhgm02RMJP0WYqVCH7_3aHEpatzCm5TG-dQY1vjVUsAjt90LTXDQOVZfHHjx6n2l5VihAGKkF_2-h1KUdlJXA2Biqxs7No9WADLiuPgxtLSSNlU8g6ZXCHVVt4RAtMBt5aZUXH4PUVlKwr24KGz9nA0vqX4n9ELh_GewCtJ67BN7lU9nmQml6TbGCB2K5_gbgewseR0-mZa_9PUn60Oqq0s5HEOmR7WHWT8QZfBHuQ80mpoWTMm894boy6X24Pj-4Ff7s-CeAInptRxPA4NIqzZFWG0dCRf6CMhHwp21R6tOj8mzqk6VYoqy9C70udcsH47iRAj0q9_jIDJEzgel7-fyhOAU51Bwj08oPc83IQDDf78rz-t9hA5rO0AucEZ6T_T73VjcL03BBnXm0pzoZKCaCYB7Cwea2gQFIFE4KzahZcQg_WHloXX3C-lBHARjSdXYUgIPii1JwgmGIQy7SPhZjpVXBAruZIzLUvgz-F3ws6oIFSjMqXbgAGAHU7SCe3_i6WLSwmUa97PjMJrPK3RFSJtIoLHEll3l8h4AHaZQnxYNEt3YpKEiTEeCaVHBxSn-a09Ll7yf3Hn1hS9XmXCyimWANduG0vs0Os5VROiGQQdScJvvLin-lSYXGNOeQUpquRTHzKSFqUnUDAU0IDwr6r2L4lpkLdOmu37Xxx14z1m4rhsSdk3nwzkjffVb5etjaH8bTpqO5VTABeWlAonKJ8fI7fxvOe5bbtUt_joFXotc-poSiCMlHLK9c0_HFuViKyyCrRoGAkg3rmgK7eFZ2ydZag1atxw0e545jAmY8dc_8M5L97dwJvINNpzlwht5OzLr-KvvRh8aHcx4GoXlo7ug0whPrUXRj-X8t2uIa9AJkFCAdeXvfsWP4aEFl5P8bqwd5mrSvWQCUqMTqgO6hv0lvO_Xjn7fbGMAGRhpruop2X8enV5rckV2nVABWwH29ESlZOGUu8hJuThn2ErgpPFLcuwzHueL6xZoGpR0AYOLRhCd_cRV1yYFBCeeYK9zjG7P0C54bQkp9kQk0v8HxEn7VjD9OUZgxr5dwPzaQ63IxuGInFOR9iBrYvQrYNmzdt2EsZjHwFBmjMhs5JLuZcXsPG05NldowmBg4ErV2Sxu1DbHBwHLP8XRSDFThduf7u9ZhRASeYzpkoZzaK5BBVNh4iZBogHiFSTImDg0SlbqetJDabET9vEIs0D5OJWmTFqD4_Tiqmh0BoXo7lgmbBJjGOfqbtib-rE-tinWslQzCfqZe0M1IMl9x2nDmnLr4GJ_bJjnhahd-myCUp1cic-GQYgqXK7Kdm6o00xF-w5OPt1XouCCAdwmcaWy2qjTF-Fs9z86FHpb76WkSi8h8b0Y_cFwkRX1jAMp2yGhhThmpHdpHzzjc5NQhcxuuCxd7kNZEpW6vBKACdRExksOYdwCSJnphQ3JndiL7iCI_uV6E4eO0GRKe9s2JACLnV2INEhWeDrzunI5RBxjKQK_HmGRmzR1KsxkWIx2iQ64l7oCG5Zkh5kHntJ7pzIdeu0DArVDnAcmCi61snNGMuJ_fyHfKOSAWlZHpPxbOwbUrhSHRV8rM_4dwjxT3x42j7n-_3kuPRBsCQTRom9MPSliC6ucDFO6VadIaN-BZ8E57WhEvaOuiy75XAO3Epxn5DjgqFANNF3TOQMkie269W2PNcmg8rq8-KAPiNNUmFRNHdw7w22fakQ6B79y-HhabkhiJQGraqPcDGgNnxYYiJeIBWbeFFsKf2Q0crT9jZYR_jPyZmRjGB9TQiA2mOCyAconmTCAygZa1WwXeI06-Afno28bdZ0uv5F9NuG7aVSrMcymRYEFpPgwn98x0_bgT_Q6gMP9T57e0PJlSLrRRbAbUpTXma9xD9spNG6gp2FIcmrLdzPigMojEXY41Hs9Brg==",
+        "id": "rs_0bbd10d5467c0bed016b104b4795c087d1a48eaf57dced1a97",
+        "summary": [],
+        "type": "reasoning"
+      },
+      {
+        "content": [
+          {
+            "annotations": [],
+            "logprobs": [],
+            "text": "{\"verdict\":\"FAIL\",\"resource_address\":\"aws_db_instance.target\",\"property\":\"publicly_accessible\",\"observed_value\":true,\"explanation\":\"The RDS DB instance is explicitly configured with publicly_accessible set to true, which violates the requirement for false.\"}",
+            "type": "output_text"
+          }
+        ],
+        "id": "msg_0bbd10d5467c0bed016b104b47a6c087d1b4a75871cbd455ec",
+        "phase": "final_answer",
+        "role": "assistant",
+        "status": "completed",
+        "type": "message"
+      }
+    ],
+    "parallel_tool_calls": true,
+    "presence_penalty": 0.0,
+    "previous_response_id": null,
+    "prompt_cache_key": null,
+    "prompt_cache_retention": "24h",
+    "reasoning": {
+      "context": "current_turn",
+      "effort": "low",
+      "mode": "standard",
+      "summary": null
+    },
+    "safety_identifier": null,
+    "service_tier": "default",
+    "status": "completed",
+    "store": false,
+    "temperature": 1.0,
+    "text": {
+      "format": {
+        "type": "json_object"
+      },
+      "verbosity": "medium"
+    },
+    "tool_choice": "auto",
+    "tool_usage": {
+      "image_gen": {
+        "input_tokens": 0,
+        "input_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 0
+        },
+        "output_tokens": 0,
+        "output_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 0
+        },
+        "total_tokens": 0
+      },
+      "web_search": {
+        "num_requests": 0
+      }
+    },
+    "tools": [],
+    "top_logprobs": 0,
+    "top_p": 0.98,
+    "truncation": "disabled",
+    "usage": {
+      "input_tokens": 1132,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        },
+        "cached_tokens": 0
+      },
+      "output_tokens": 74,
+      "output_tokens_details": {
+        "reasoning_tokens": 11
+      },
+      "total_tokens": 1206
+    },
+    "user": null,
+    "metadata": {}
+  },
+  "latency_seconds": 1.1948019000701606,
+  "input_tokens": 1132,
+  "output_tokens": 74,
+  "returned_model": "gpt-5.4-mini-2026-03-17",
+  "estimated_usd": 0.001182,
+  "response_text": "{\"verdict\":\"FAIL\",\"resource_address\":\"aws_db_instance.target\",\"property\":\"publicly_accessible\",\"observed_value\":true,\"explanation\":\"The RDS DB instance is explicitly configured with publicly_accessible set to true, which violates the requirement for false.\"}",
+  "verdict": {
+    "verdict": "FAIL",
+    "resource_address": "aws_db_instance.target",
+    "property": "publicly_accessible",
+    "observed_value": true,
+    "explanation": "The RDS DB instance is explicitly configured with publicly_accessible set to true, which violates the requirement for false."
+  }
+}

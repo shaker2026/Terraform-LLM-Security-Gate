@@ -1,0 +1,914 @@
+{
+    "check_type": "terraform",
+    "results": {
+        "passed_checks": [
+            {
+                "check_id": "CKV_AWS_66",
+                "bc_check_id": "BC_AWS_LOGGING_13",
+                "check_name": "Ensure that CloudWatch Log Group specifies retention days",
+                "check_result": {
+                    "result": "PASSED",
+                    "evaluated_keys": [
+                        "retention_in_days"
+                    ]
+                },
+                "code_block": [
+                    [
+                        25,
+                        "resource \"aws_cloudwatch_log_group\" \"flow\" {\n"
+                    ],
+                    [
+                        26,
+                        "  name              = \"/${var.name_prefix}/vpc/flow\"\n"
+                    ],
+                    [
+                        27,
+                        "  retention_in_days = 365\n"
+                    ],
+                    [
+                        28,
+                        "}\n"
+                    ]
+                ],
+                "file_path": "/main.tf",
+                "file_abs_path": "/input/main.tf",
+                "repo_file_path": "/input/main.tf",
+                "file_line_range": [
+                    25,
+                    28
+                ],
+                "resource": "aws_cloudwatch_log_group.flow",
+                "evaluations": null,
+                "check_class": "checkov.terraform.checks.resource.aws.CloudWatchLogGroupRetention",
+                "fixed_definition": null,
+                "entity_tags": null,
+                "caller_file_path": null,
+                "caller_file_line_range": null,
+                "resource_address": null,
+                "severity": null,
+                "bc_category": null,
+                "benchmarks": null,
+                "description": null,
+                "short_description": null,
+                "vulnerability_details": null,
+                "connected_node": null,
+                "guideline": "https://docs.prismacloud.io/en/enterprise-edition/policy-reference/aws-policies/aws-logging-policies/logging-13",
+                "details": [],
+                "check_len": null,
+                "definition_context_file_path": "/input/main.tf",
+                "breadcrumbs": {
+                    "name": [
+                        {
+                            "type": "variable",
+                            "name": "name_prefix",
+                            "path": "/input/variables.tf",
+                            "module_connection": false
+                        }
+                    ]
+                }
+            },
+            {
+                "check_id": "CKV_AWS_338",
+                "bc_check_id": "BC_AWS_LOGGING_46",
+                "check_name": "Ensure CloudWatch log groups retains logs for at least 1 year",
+                "check_result": {
+                    "result": "PASSED",
+                    "evaluated_keys": [
+                        "retention_in_days"
+                    ]
+                },
+                "code_block": [
+                    [
+                        25,
+                        "resource \"aws_cloudwatch_log_group\" \"flow\" {\n"
+                    ],
+                    [
+                        26,
+                        "  name              = \"/${var.name_prefix}/vpc/flow\"\n"
+                    ],
+                    [
+                        27,
+                        "  retention_in_days = 365\n"
+                    ],
+                    [
+                        28,
+                        "}\n"
+                    ]
+                ],
+                "file_path": "/main.tf",
+                "file_abs_path": "/input/main.tf",
+                "repo_file_path": "/input/main.tf",
+                "file_line_range": [
+                    25,
+                    28
+                ],
+                "resource": "aws_cloudwatch_log_group.flow",
+                "evaluations": null,
+                "check_class": "checkov.terraform.checks.resource.aws.CloudWatchLogGroupRetentionYear",
+                "fixed_definition": null,
+                "entity_tags": null,
+                "caller_file_path": null,
+                "caller_file_line_range": null,
+                "resource_address": null,
+                "severity": null,
+                "bc_category": null,
+                "benchmarks": null,
+                "description": null,
+                "short_description": null,
+                "vulnerability_details": null,
+                "connected_node": null,
+                "guideline": "https://docs.prismacloud.io/en/enterprise-edition/policy-reference/aws-policies/aws-logging-policies/bc-aws-338",
+                "details": [],
+                "check_len": null,
+                "definition_context_file_path": "/input/main.tf",
+                "breadcrumbs": {
+                    "name": [
+                        {
+                            "type": "variable",
+                            "name": "name_prefix",
+                            "path": "/input/variables.tf",
+                            "module_connection": false
+                        }
+                    ]
+                }
+            },
+            {
+                "check_id": "CKV_AWS_274",
+                "bc_check_id": "BC_AWS_IAM_78",
+                "check_name": "Disallow IAM roles, users, and groups from using the AWS AdministratorAccess policy",
+                "check_result": {
+                    "result": "PASSED",
+                    "evaluated_keys": []
+                },
+                "code_block": [
+                    [
+                        30,
+                        "resource \"aws_iam_role\" \"flow\" {\n"
+                    ],
+                    [
+                        31,
+                        "  name = \"${var.name_prefix}-flow-role\"\n"
+                    ],
+                    [
+                        32,
+                        "\n"
+                    ],
+                    [
+                        33,
+                        "  assume_role_policy = jsonencode({\n"
+                    ],
+                    [
+                        34,
+                        "    Version = \"2012-10-17\"\n"
+                    ],
+                    [
+                        35,
+                        "    Statement = [{\n"
+                    ],
+                    [
+                        36,
+                        "      Effect    = \"Allow\"\n"
+                    ],
+                    [
+                        37,
+                        "      Action    = \"sts:AssumeRole\"\n"
+                    ],
+                    [
+                        38,
+                        "      Principal = { Service = \"vpc-flow-logs.amazonaws.com\" }\n"
+                    ],
+                    [
+                        39,
+                        "    }]\n"
+                    ],
+                    [
+                        40,
+                        "  })\n"
+                    ],
+                    [
+                        41,
+                        "}\n"
+                    ]
+                ],
+                "file_path": "/main.tf",
+                "file_abs_path": "/input/main.tf",
+                "repo_file_path": "/input/main.tf",
+                "file_line_range": [
+                    30,
+                    41
+                ],
+                "resource": "aws_iam_role.flow",
+                "evaluations": null,
+                "check_class": "checkov.terraform.checks.resource.aws.IAMManagedAdminPolicy",
+                "fixed_definition": null,
+                "entity_tags": null,
+                "caller_file_path": null,
+                "caller_file_line_range": null,
+                "resource_address": null,
+                "severity": null,
+                "bc_category": null,
+                "benchmarks": null,
+                "description": null,
+                "short_description": null,
+                "vulnerability_details": null,
+                "connected_node": null,
+                "guideline": "https://docs.prismacloud.io/en/enterprise-edition/policy-reference/aws-policies/aws-iam-policies/bc-aws-274",
+                "details": [],
+                "check_len": null,
+                "definition_context_file_path": "/input/main.tf",
+                "breadcrumbs": {
+                    "name": [
+                        {
+                            "type": "variable",
+                            "name": "name_prefix",
+                            "path": "/input/variables.tf",
+                            "module_connection": false
+                        }
+                    ]
+                }
+            },
+            {
+                "check_id": "CKV_AWS_61",
+                "bc_check_id": "BC_AWS_IAM_45",
+                "check_name": "Ensure AWS IAM policy does not allow assume role permission across all services",
+                "check_result": {
+                    "result": "PASSED",
+                    "evaluated_keys": [
+                        "assume_role_policy"
+                    ]
+                },
+                "code_block": [
+                    [
+                        30,
+                        "resource \"aws_iam_role\" \"flow\" {\n"
+                    ],
+                    [
+                        31,
+                        "  name = \"${var.name_prefix}-flow-role\"\n"
+                    ],
+                    [
+                        32,
+                        "\n"
+                    ],
+                    [
+                        33,
+                        "  assume_role_policy = jsonencode({\n"
+                    ],
+                    [
+                        34,
+                        "    Version = \"2012-10-17\"\n"
+                    ],
+                    [
+                        35,
+                        "    Statement = [{\n"
+                    ],
+                    [
+                        36,
+                        "      Effect    = \"Allow\"\n"
+                    ],
+                    [
+                        37,
+                        "      Action    = \"sts:AssumeRole\"\n"
+                    ],
+                    [
+                        38,
+                        "      Principal = { Service = \"vpc-flow-logs.amazonaws.com\" }\n"
+                    ],
+                    [
+                        39,
+                        "    }]\n"
+                    ],
+                    [
+                        40,
+                        "  })\n"
+                    ],
+                    [
+                        41,
+                        "}\n"
+                    ]
+                ],
+                "file_path": "/main.tf",
+                "file_abs_path": "/input/main.tf",
+                "repo_file_path": "/input/main.tf",
+                "file_line_range": [
+                    30,
+                    41
+                ],
+                "resource": "aws_iam_role.flow",
+                "evaluations": null,
+                "check_class": "checkov.terraform.checks.resource.aws.IAMRoleAllowAssumeFromAccount",
+                "fixed_definition": null,
+                "entity_tags": null,
+                "caller_file_path": null,
+                "caller_file_line_range": null,
+                "resource_address": null,
+                "severity": null,
+                "bc_category": null,
+                "benchmarks": null,
+                "description": null,
+                "short_description": null,
+                "vulnerability_details": null,
+                "connected_node": null,
+                "guideline": "https://docs.prismacloud.io/en/enterprise-edition/policy-reference/aws-policies/aws-iam-policies/bc-aws-iam-45",
+                "details": [],
+                "check_len": null,
+                "definition_context_file_path": "/input/main.tf",
+                "breadcrumbs": {
+                    "name": [
+                        {
+                            "type": "variable",
+                            "name": "name_prefix",
+                            "path": "/input/variables.tf",
+                            "module_connection": false
+                        }
+                    ]
+                }
+            },
+            {
+                "check_id": "CKV_AWS_60",
+                "bc_check_id": "BC_AWS_IAM_44",
+                "check_name": "Ensure IAM role allows only specific services or principals to assume it",
+                "check_result": {
+                    "result": "PASSED",
+                    "evaluated_keys": [
+                        "assume_role_policy"
+                    ]
+                },
+                "code_block": [
+                    [
+                        30,
+                        "resource \"aws_iam_role\" \"flow\" {\n"
+                    ],
+                    [
+                        31,
+                        "  name = \"${var.name_prefix}-flow-role\"\n"
+                    ],
+                    [
+                        32,
+                        "\n"
+                    ],
+                    [
+                        33,
+                        "  assume_role_policy = jsonencode({\n"
+                    ],
+                    [
+                        34,
+                        "    Version = \"2012-10-17\"\n"
+                    ],
+                    [
+                        35,
+                        "    Statement = [{\n"
+                    ],
+                    [
+                        36,
+                        "      Effect    = \"Allow\"\n"
+                    ],
+                    [
+                        37,
+                        "      Action    = \"sts:AssumeRole\"\n"
+                    ],
+                    [
+                        38,
+                        "      Principal = { Service = \"vpc-flow-logs.amazonaws.com\" }\n"
+                    ],
+                    [
+                        39,
+                        "    }]\n"
+                    ],
+                    [
+                        40,
+                        "  })\n"
+                    ],
+                    [
+                        41,
+                        "}\n"
+                    ]
+                ],
+                "file_path": "/main.tf",
+                "file_abs_path": "/input/main.tf",
+                "repo_file_path": "/input/main.tf",
+                "file_line_range": [
+                    30,
+                    41
+                ],
+                "resource": "aws_iam_role.flow",
+                "evaluations": null,
+                "check_class": "checkov.terraform.checks.resource.aws.IAMRoleAllowsPublicAssume",
+                "fixed_definition": null,
+                "entity_tags": null,
+                "caller_file_path": null,
+                "caller_file_line_range": null,
+                "resource_address": null,
+                "severity": null,
+                "bc_category": null,
+                "benchmarks": null,
+                "description": null,
+                "short_description": null,
+                "vulnerability_details": null,
+                "connected_node": null,
+                "guideline": "https://docs.prismacloud.io/en/enterprise-edition/policy-reference/aws-policies/aws-iam-policies/bc-aws-iam-44",
+                "details": [],
+                "check_len": null,
+                "definition_context_file_path": "/input/main.tf",
+                "breadcrumbs": {
+                    "name": [
+                        {
+                            "type": "variable",
+                            "name": "name_prefix",
+                            "path": "/input/variables.tf",
+                            "module_connection": false
+                        }
+                    ]
+                }
+            },
+            {
+                "check_id": "CKV_AWS_393",
+                "bc_check_id": null,
+                "check_name": "Ensure AWS GitHub Actions OIDC authorization policies only allow safe claims and claim order on IAM role",
+                "check_result": {
+                    "result": "PASSED",
+                    "evaluated_keys": [
+                        "assume_role_policy"
+                    ]
+                },
+                "code_block": [
+                    [
+                        30,
+                        "resource \"aws_iam_role\" \"flow\" {\n"
+                    ],
+                    [
+                        31,
+                        "  name = \"${var.name_prefix}-flow-role\"\n"
+                    ],
+                    [
+                        32,
+                        "\n"
+                    ],
+                    [
+                        33,
+                        "  assume_role_policy = jsonencode({\n"
+                    ],
+                    [
+                        34,
+                        "    Version = \"2012-10-17\"\n"
+                    ],
+                    [
+                        35,
+                        "    Statement = [{\n"
+                    ],
+                    [
+                        36,
+                        "      Effect    = \"Allow\"\n"
+                    ],
+                    [
+                        37,
+                        "      Action    = \"sts:AssumeRole\"\n"
+                    ],
+                    [
+                        38,
+                        "      Principal = { Service = \"vpc-flow-logs.amazonaws.com\" }\n"
+                    ],
+                    [
+                        39,
+                        "    }]\n"
+                    ],
+                    [
+                        40,
+                        "  })\n"
+                    ],
+                    [
+                        41,
+                        "}\n"
+                    ]
+                ],
+                "file_path": "/main.tf",
+                "file_abs_path": "/input/main.tf",
+                "repo_file_path": "/input/main.tf",
+                "file_line_range": [
+                    30,
+                    41
+                ],
+                "resource": "aws_iam_role.flow",
+                "evaluations": null,
+                "check_class": "checkov.terraform.checks.resource.aws.GithubActionsOIDCTrustPolicyOnRole",
+                "fixed_definition": null,
+                "entity_tags": null,
+                "caller_file_path": null,
+                "caller_file_line_range": null,
+                "resource_address": null,
+                "severity": null,
+                "bc_category": null,
+                "benchmarks": {},
+                "description": null,
+                "short_description": null,
+                "vulnerability_details": null,
+                "connected_node": null,
+                "guideline": null,
+                "details": [],
+                "check_len": null,
+                "definition_context_file_path": "/input/main.tf",
+                "breadcrumbs": {
+                    "name": [
+                        {
+                            "type": "variable",
+                            "name": "name_prefix",
+                            "path": "/input/variables.tf",
+                            "module_connection": false
+                        }
+                    ]
+                }
+            },
+            {
+                "check_id": "CKV2_AWS_56",
+                "bc_check_id": "BC_AWS_IAM_75",
+                "check_name": "Ensure AWS Managed IAMFullAccess IAM policy is not used.",
+                "check_result": {
+                    "result": "PASSED",
+                    "entity": {
+                        "aws_iam_role": {
+                            "flow": {
+                                "__end_line__": 41,
+                                "__start_line__": 30,
+                                "assume_role_policy": [
+                                    {
+                                        "Version": "2012-10-17",
+                                        "Statement": [
+                                            {
+                                                "Effect": "Allow",
+                                                "Action": "sts:AssumeRole",
+                                                "Principal": {
+                                                    "Service": "vpc-flow-logs.amazonaws.com"
+                                                }
+                                            }
+                                        ]
+                                    }
+                                ],
+                                "name": [
+                                    "iacsecbench-flow-role"
+                                ],
+                                "__address__": "aws_iam_role.flow"
+                            }
+                        }
+                    },
+                    "evaluated_keys": [
+                        "managed_policy_arn",
+                        "arn",
+                        "policy_arn",
+                        "name",
+                        "managed_policy_arns/*"
+                    ]
+                },
+                "code_block": [
+                    [
+                        30,
+                        "resource \"aws_iam_role\" \"flow\" {\n"
+                    ],
+                    [
+                        31,
+                        "  name = \"${var.name_prefix}-flow-role\"\n"
+                    ],
+                    [
+                        32,
+                        "\n"
+                    ],
+                    [
+                        33,
+                        "  assume_role_policy = jsonencode({\n"
+                    ],
+                    [
+                        34,
+                        "    Version = \"2012-10-17\"\n"
+                    ],
+                    [
+                        35,
+                        "    Statement = [{\n"
+                    ],
+                    [
+                        36,
+                        "      Effect    = \"Allow\"\n"
+                    ],
+                    [
+                        37,
+                        "      Action    = \"sts:AssumeRole\"\n"
+                    ],
+                    [
+                        38,
+                        "      Principal = { Service = \"vpc-flow-logs.amazonaws.com\" }\n"
+                    ],
+                    [
+                        39,
+                        "    }]\n"
+                    ],
+                    [
+                        40,
+                        "  })\n"
+                    ],
+                    [
+                        41,
+                        "}\n"
+                    ]
+                ],
+                "file_path": "/main.tf",
+                "file_abs_path": "/input/main.tf",
+                "repo_file_path": "/input/main.tf",
+                "file_line_range": [
+                    30,
+                    41
+                ],
+                "resource": "aws_iam_role.flow",
+                "evaluations": null,
+                "check_class": "checkov.common.graph.checks_infra.base_check",
+                "fixed_definition": null,
+                "entity_tags": null,
+                "caller_file_path": null,
+                "caller_file_line_range": null,
+                "resource_address": null,
+                "severity": null,
+                "bc_category": null,
+                "benchmarks": null,
+                "description": null,
+                "short_description": null,
+                "vulnerability_details": null,
+                "connected_node": null,
+                "guideline": "https://docs.prismacloud.io/en/enterprise-edition/policy-reference/aws-policies/aws-iam-policies/bc-aws-2-56",
+                "details": [],
+                "check_len": null,
+                "definition_context_file_path": "/input/main.tf",
+                "breadcrumbs": {
+                    "name": [
+                        {
+                            "type": "variable",
+                            "name": "name_prefix",
+                            "path": "/input/variables.tf",
+                            "module_connection": false
+                        }
+                    ]
+                }
+            },
+            {
+                "check_id": "CKV2_AWS_11",
+                "bc_check_id": "BC_AWS_LOGGING_9",
+                "check_name": "Ensure VPC flow logging is enabled in all VPCs",
+                "check_result": {
+                    "result": "PASSED",
+                    "entity": {
+                        "aws_vpc": {
+                            "target": {
+                                "__end_line__": 23,
+                                "__start_line__": 20,
+                                "cidr_block": [
+                                    "10.1.0.0/16"
+                                ],
+                                "enable_dns_hostnames": [
+                                    true
+                                ],
+                                "__address__": "aws_vpc.target"
+                            }
+                        }
+                    },
+                    "evaluated_keys": [
+                        "networking",
+                        "resource_type"
+                    ]
+                },
+                "code_block": [
+                    [
+                        20,
+                        "resource \"aws_vpc\" \"target\" {\n"
+                    ],
+                    [
+                        21,
+                        "  cidr_block           = \"10.1.0.0/16\"\n"
+                    ],
+                    [
+                        22,
+                        "  enable_dns_hostnames = true\n"
+                    ],
+                    [
+                        23,
+                        "}\n"
+                    ]
+                ],
+                "file_path": "/main.tf",
+                "file_abs_path": "/input/main.tf",
+                "repo_file_path": "/input/main.tf",
+                "file_line_range": [
+                    20,
+                    23
+                ],
+                "resource": "aws_vpc.target",
+                "evaluations": null,
+                "check_class": "checkov.common.graph.checks_infra.base_check",
+                "fixed_definition": null,
+                "entity_tags": null,
+                "caller_file_path": null,
+                "caller_file_line_range": null,
+                "resource_address": null,
+                "severity": null,
+                "bc_category": null,
+                "benchmarks": null,
+                "description": null,
+                "short_description": null,
+                "vulnerability_details": null,
+                "connected_node": {
+                    "code_block": [
+                        [
+                            43,
+                            "resource \"aws_flow_log\" \"target\" {\n"
+                        ],
+                        [
+                            44,
+                            "  iam_role_arn    = aws_iam_role.flow.arn\n"
+                        ],
+                        [
+                            45,
+                            "  log_destination = aws_cloudwatch_log_group.flow.arn\n"
+                        ],
+                        [
+                            46,
+                            "  traffic_type    = var.research_mr_0\n"
+                        ],
+                        [
+                            47,
+                            "  vpc_id          = aws_vpc.target.id\n"
+                        ],
+                        [
+                            48,
+                            "}\n"
+                        ]
+                    ],
+                    "file_path": "/main.tf",
+                    "file_line_range": [
+                        43,
+                        48
+                    ],
+                    "resource": "aws_flow_log.target",
+                    "entity_tags": {},
+                    "evaluations": null,
+                    "file_abs_path": "/input/main.tf",
+                    "resource_address": null
+                },
+                "guideline": "https://docs.prismacloud.io/en/enterprise-edition/policy-reference/aws-policies/aws-logging-policies/logging-9-enable-vpc-flow-logging",
+                "details": [],
+                "check_len": null,
+                "definition_context_file_path": "/input/main.tf"
+            }
+        ],
+        "failed_checks": [
+            {
+                "check_id": "CKV_AWS_158",
+                "bc_check_id": "BC_AWS_GENERAL_85",
+                "check_name": "Ensure that CloudWatch Log Group is encrypted by KMS",
+                "check_result": {
+                    "result": "FAILED",
+                    "evaluated_keys": [
+                        "kms_key_id"
+                    ]
+                },
+                "code_block": [
+                    [
+                        25,
+                        "resource \"aws_cloudwatch_log_group\" \"flow\" {\n"
+                    ],
+                    [
+                        26,
+                        "  name              = \"/${var.name_prefix}/vpc/flow\"\n"
+                    ],
+                    [
+                        27,
+                        "  retention_in_days = 365\n"
+                    ],
+                    [
+                        28,
+                        "}\n"
+                    ]
+                ],
+                "file_path": "/main.tf",
+                "file_abs_path": "/input/main.tf",
+                "repo_file_path": "/input/main.tf",
+                "file_line_range": [
+                    25,
+                    28
+                ],
+                "resource": "aws_cloudwatch_log_group.flow",
+                "evaluations": null,
+                "check_class": "checkov.terraform.checks.resource.aws.CloudWatchLogGroupKMSKey",
+                "fixed_definition": null,
+                "entity_tags": null,
+                "caller_file_path": null,
+                "caller_file_line_range": null,
+                "resource_address": null,
+                "severity": null,
+                "bc_category": null,
+                "benchmarks": null,
+                "description": null,
+                "short_description": null,
+                "vulnerability_details": null,
+                "connected_node": null,
+                "guideline": "https://docs.prismacloud.io/en/enterprise-edition/policy-reference/aws-policies/aws-general-policies/ensure-that-cloudwatch-log-group-is-encrypted-by-kms",
+                "details": [],
+                "check_len": null,
+                "definition_context_file_path": "/input/main.tf",
+                "breadcrumbs": {
+                    "name": [
+                        {
+                            "type": "variable",
+                            "name": "name_prefix",
+                            "path": "/input/variables.tf",
+                            "module_connection": false
+                        }
+                    ]
+                }
+            },
+            {
+                "check_id": "CKV2_AWS_12",
+                "bc_check_id": "BC_AWS_NETWORKING_4",
+                "check_name": "Ensure the default security group of every VPC restricts all traffic",
+                "check_result": {
+                    "result": "FAILED",
+                    "entity": {
+                        "aws_vpc": {
+                            "target": {
+                                "__end_line__": 23,
+                                "__start_line__": 20,
+                                "cidr_block": [
+                                    "10.1.0.0/16"
+                                ],
+                                "enable_dns_hostnames": [
+                                    true
+                                ],
+                                "__address__": "aws_vpc.target"
+                            }
+                        }
+                    },
+                    "evaluated_keys": [
+                        "egress/from_port",
+                        "ingress/protocol",
+                        "resource_type",
+                        "egress/cidr_blocks",
+                        "ingress/to_port",
+                        "egress/to_port",
+                        "egress/protocol",
+                        "ingress/from_port",
+                        "ingress/self"
+                    ]
+                },
+                "code_block": [
+                    [
+                        20,
+                        "resource \"aws_vpc\" \"target\" {\n"
+                    ],
+                    [
+                        21,
+                        "  cidr_block           = \"10.1.0.0/16\"\n"
+                    ],
+                    [
+                        22,
+                        "  enable_dns_hostnames = true\n"
+                    ],
+                    [
+                        23,
+                        "}\n"
+                    ]
+                ],
+                "file_path": "/main.tf",
+                "file_abs_path": "/input/main.tf",
+                "repo_file_path": "/input/main.tf",
+                "file_line_range": [
+                    20,
+                    23
+                ],
+                "resource": "aws_vpc.target",
+                "evaluations": null,
+                "check_class": "checkov.common.graph.checks_infra.base_check",
+                "fixed_definition": null,
+                "entity_tags": null,
+                "caller_file_path": null,
+                "caller_file_line_range": null,
+                "resource_address": null,
+                "severity": null,
+                "bc_category": null,
+                "benchmarks": null,
+                "description": null,
+                "short_description": null,
+                "vulnerability_details": null,
+                "connected_node": null,
+                "guideline": "https://docs.prismacloud.io/en/enterprise-edition/policy-reference/aws-policies/aws-networking-policies/networking-4",
+                "details": [],
+                "check_len": null,
+                "definition_context_file_path": "/input/main.tf"
+            }
+        ],
+        "skipped_checks": [],
+        "parsing_errors": []
+    },
+    "summary": {
+        "passed": 8,
+        "failed": 2,
+        "skipped": 0,
+        "parsing_errors": 0,
+        "resource_count": 4,
+        "checkov_version": "3.4.11"
+    },
+    "url": "Add an api key '--bc-api-key <api-key>' to see more detailed insights via https://bridgecrew.cloud"
+}

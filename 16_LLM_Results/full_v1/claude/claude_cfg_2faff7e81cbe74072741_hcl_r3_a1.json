@@ -1,0 +1,64 @@
+{
+  "job_id": "claude_cfg_2faff7e81cbe74072741_hcl_r3",
+  "attempt": 1,
+  "provider": "claude",
+  "input_id": "cfg_2faff7e81cbe74072741",
+  "representation": "hcl",
+  "repetition": 3,
+  "requested_model": "claude-haiku-5-5",
+  "prompt_sha256": "af774597c14537f733add2b075996e754fa5e2eb4e183d73f4160d97c67911d1",
+  "accounted_usd": 0.00018510000000000003,
+  "status": "COMPLETED",
+  "utc": "2026-12-02T17:36:41.531533+00:00",
+  "raw_response": {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011ChdJcWAaroPtGiiTUcRmR",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "thinking",
+        "thinking": "",
+        "signature": "CAQSwAYKEAgUGAI4AUIIdGhpbmtpbmcSDIBc3uTGZFB6TvhQ/xoMEOhyFx057gVBoR9lIjAOMEY04OOEvSXMQA9xVyfnjUO8/eCpbHx3F70atjvBnb9fDu3ra2FVDSvy78u3GzUq3QVwa0NiigaNeyWxuZVFbN88NAfJY6WuZSYuf0AyCVZR40bDsolNLbBxwxvIpdJcG9pcAqICK/NClsKJsZLfLCaTGhd1FZm5kXwnyUO72ypxHQ//crZBg+Zn8q5T5m6D7fx7OVX8pD5MJZtwk74ePIAFF7/EUVB+YIK+KnCH+HxmVUnOmqNQneDQ/R1gXat2ug5dZJhIlcIFsVxXErBg4SgyxkHYkD3hpSW1BcwFxNl/to3Mos8tLGZRxOheVAozfxfL2fSkDRNUf0kFM7pznT0eqK4Xixl4U9F90UaW4hWmX18s3S4tHL3MtA/W21KBXq1RuQFRV+oFIR5jiuCGXyuWIIiyFHaShX7Ai3nS7nrJeQ7a4beIEKZwNdfdMVsAT54Slp57DlEhTBf6dzZ87VqKZ6IwFKMwtYp8r7Kwhg/kBXeONywpgsi5yCFCrsfjhZ6YlLP+ZGaZE6IiukjNESk8A9+fBgqrXHXRs9KDBnG9jeU0hyQqV9AwDUWG907UVuR3v0P132Lfq6UH1PNzc06uYHjqeLl0eYCAC1B2T9isX3VQH/v4wFK3dkm9KoljQ5lmee9Yc+3YNlfniJbkOUuCd6Ixu4DefWUi+f9G0O3wroaFV13w9CsSH9H/y8EPcGj5W647/bzD2dUhhqNi4SHzkSCuFKe5GG4hqFeLd/dxtZ3Utt53WhqAqaFDy43DJJevEgBEHjTDYTFLxaI9YPEAEnB50uqI73g00GpwzbAIzRHvyZYt8yOOEiH45YJeB6MU//lulJ76y0CrD1JPHsj8i8o+aRtDOxs6afKmt4a9yYRtmEuJa59yskRtIyP8YuSEwWmUj2cJZqo0wg8e1/Cgz8sfRDnnhqsNUBOoE8ObVMa+WHatO509lh49PgVBdYlWyecLeT4UY76AJCVBwSnMyFhiN+0EkpTW6Gua5PKp/iuSOQ1ZuoQaJHiCZQRCNgYYJTbPM8WGXJGl+gkAGAE="
+      },
+      {
+        "type": "text",
+        "text": "{\"verdict\":\"PASS\",\"resource_address\":\"aws_db_instance.target\",\"property\":\"storage_encrypted\",\"observed_value\":true,\"explanation\":\"storage_encrypted references local.research_mr_0_next, which resolves to local.research_mr_0 = true, so the RDS instance is configured with storage encryption enabled.\"}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 846,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 201,
+      "output_tokens_details": {
+        "thinking_tokens": 91
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  },
+  "latency_seconds": 1.148736499948427,
+  "input_tokens": 846,
+  "output_tokens": 201,
+  "returned_model": "claude-haiku-5-5",
+  "estimated_usd": 0.00018510000000000003,
+  "response_text": "{\"verdict\":\"PASS\",\"resource_address\":\"aws_db_instance.target\",\"property\":\"storage_encrypted\",\"observed_value\":true,\"explanation\":\"storage_encrypted references local.research_mr_0_next, which resolves to local.research_mr_0 = true, so the RDS instance is configured with storage encryption enabled.\"}",
+  "verdict": {
+    "verdict": "PASS",
+    "resource_address": "aws_db_instance.target",
+    "property": "storage_encrypted",
+    "observed_value": true,
+    "explanation": "storage_encrypted references local.research_mr_0_next, which resolves to local.research_mr_0 = true, so the RDS instance is configured with storage encryption enabled."
+  }
+}

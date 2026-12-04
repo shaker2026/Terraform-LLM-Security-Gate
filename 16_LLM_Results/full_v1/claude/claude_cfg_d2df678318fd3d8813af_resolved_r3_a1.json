@@ -1,0 +1,64 @@
+{
+  "job_id": "claude_cfg_d2df678318fd3d8813af_resolved_r3",
+  "attempt": 1,
+  "provider": "claude",
+  "input_id": "cfg_d2df678318fd3d8813af",
+  "representation": "resolved",
+  "repetition": 3,
+  "requested_model": "claude-haiku-5-5",
+  "prompt_sha256": "0c6f23171f729b0953681a0caab8437c8f38dab62117d72eb087757cbe93b6f4",
+  "accounted_usd": 0.00046269999999999997,
+  "status": "COMPLETED",
+  "utc": "2026-12-02T16:30:58.924814+00:00",
+  "raw_response": {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011ChdDbswfUz4bX7avsQNxy",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "thinking",
+        "thinking": "",
+        "signature": "CAQSuggKEAgUGAI4AUIIdGhpbmtpbmcSDPw0CCdnZP41vdUSrxoMbLY2YvzWZi3PIV/JIjDe712acwLxjBMP2gYZiaZyijOQhiQpYoY8uMsj5K2F7lRI/BKDcg4K9QctdcQMHI0q1wfLYci4CQVsbvu7cp9x8BIZ87Gez7XFP/W2OHNAO4fR5/63SBiHdqOTlgyjgzFXMm1KtwU3D8Ixxt7g8Rc6A3se6h8o8eSk1MLm138l/AoxzBfN1GK87t4o9aQnqdmdUdb9l5BVarwGH4BHO8aCMtiB4jr8YPeEGcI/jRzkrOLTKehaaVj/sItvVViTkbi3S9aeMXHunpLZ2fZvi4HMyAdpXW0nOUwkxnroWw/fqH+tKIvYwbI1GX1wjbVxmPVcJ3GahwvsScKuzH3k5S9PWqNI5nzEejPu/hDfaSYaaTJAW4z+4PTalfpESjJcRKL3YvdqPGgox15oYwzQcwVj9+8p6TVZg2tbEOgzer8AdcGf3gpkjKnNJfbKgRugMaKvv+LPQ1MrwxxFUTHBoFqQPYHRCF4jyYKLi/eXlEXqIqeCx7l+8cC6iFbIZ0tF3IodViu4EYaA2usL5XsRsubP7MpUoyiGihbDfRv/Pq+mbh0f5cWNfwlgMA8m+vCc7278HmWQv2gHuGoXsIoIB7NIqkH1TSjKlMaNsX2htPc/JjL8Z6YyG2vD98N0z9FFlb7IRsc6/nf4G2LWhfVrmqmOyexOPWzmdyKpPafaG+5KJd7fGmCpCr50AKyjvJZ7gymK7eE10ZxmkHu5jWisAtomiiJG7urpkEbmPqZL2/mVTI+Cl+b39TKGG3vETT/xvVrVL5aUDhhcsvrdH9S/6c2qr//ef+DpD2nkeBLVSMB7ObCX2JMoc0UN5+zMEfmFPB6jvPBF/7Erkr4cFgfQA7hKC6Cvw1HpGiVtIBVRZMizSd2LZy0XJ5XA61NBbbtgdFQIatnRpLgKtXamfupbnUE7U/uyhRGFbtZCeZfSfzipCkSQcWy8NXwhfizzd1tflW/azMFlpIZw+xT0YddojpCoJEbg3Sx35s0otbF/0ddlR7fBUrGtcy3/4hRuYYRy5W1KdPBnufyCWBW1mWILEsG5yhLVrjNgCvNfoc21PqULyPN0mVIesTOSDJv1o+xMUYQjwUB5v4K2ujF1/va2zjudyAx0hFXrFyinXBXlIE8tkAiCV3M8lBcY1+K33qe5LDykIRmi/YQa+qHKI86DaqBLPwPmNYxB5KBfaR942+J8RmrV8wSmHQ9uBkLNMqmyyRRVIC2pTnmYXSJKtL3iPO+oWhtZlSqwZX8+Hh3rPNCC7XIRG03FCSD+zJFaL/9vFPUPUGxlHdtaQcnX8ybD/KbiNE0sFUoRfqsXiC8ur9fLvZUTvtzTCC6RIOqnswXgSnlJORqbpDIPq+tY4+2KqzfgPG26TJ6paiyi/BgB"
+      },
+      {
+        "type": "text",
+        "text": "{\"verdict\":\"FAIL\",\"resource_address\":\"aws_cloudfront_distribution.target\",\"property\":\"default_cache_behavior.viewer_protocol_policy\",\"observed_value\":\"allow-all\",\"explanation\":\"The default_cache_behavior in values sets viewer_protocol_policy to allow-all, not redirect-to-https. The value is literal and not marked unknown in after_unknown or planned_sensitive, so the policy is violated.\"}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 2907,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 344,
+      "output_tokens_details": {
+        "thinking_tokens": 196
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  },
+  "latency_seconds": 1.7556589997839183,
+  "input_tokens": 2907,
+  "output_tokens": 344,
+  "returned_model": "claude-haiku-5-5",
+  "estimated_usd": 0.00046269999999999997,
+  "response_text": "{\"verdict\":\"FAIL\",\"resource_address\":\"aws_cloudfront_distribution.target\",\"property\":\"default_cache_behavior.viewer_protocol_policy\",\"observed_value\":\"allow-all\",\"explanation\":\"The default_cache_behavior in values sets viewer_protocol_policy to allow-all, not redirect-to-https. The value is literal and not marked unknown in after_unknown or planned_sensitive, so the policy is violated.\"}",
+  "verdict": {
+    "verdict": "FAIL",
+    "resource_address": "aws_cloudfront_distribution.target",
+    "property": "default_cache_behavior.viewer_protocol_policy",
+    "observed_value": "allow-all",
+    "explanation": "The default_cache_behavior in values sets viewer_protocol_policy to allow-all, not redirect-to-https. The value is literal and not marked unknown in after_unknown or planned_sensitive, so the policy is violated."
+  }
+}

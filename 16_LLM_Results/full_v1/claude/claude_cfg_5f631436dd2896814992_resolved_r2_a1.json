@@ -1,0 +1,64 @@
+{
+  "job_id": "claude_cfg_5f631436dd2896814992_resolved_r2",
+  "attempt": 1,
+  "provider": "claude",
+  "input_id": "cfg_5f631436dd2896814992",
+  "representation": "resolved",
+  "repetition": 2,
+  "requested_model": "claude-haiku-5-5",
+  "prompt_sha256": "63f0057861bc818688f505c14e9ecccc7ed03eb77899da9e4150ea28782494bf",
+  "accounted_usd": 0.0003418,
+  "status": "COMPLETED",
+  "utc": "2026-12-02T17:47:00.065808+00:00",
+  "raw_response": {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011ChdKQ6mhmTQMJnU8SKxGZ",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "thinking",
+        "thinking": "",
+        "signature": "CAQSpggKEAgUGAI4AUIIdGhpbmtpbmcSDFZaj47O5GvQ3eRB9RoMl603quzcP5WE8Gg7IjDXuHdIWLaojhHijlH/e3cRpe7VKwk5xnyFvCwZx6ic4OGtfL7hr5rfaJj5Y4QmB4cqwweEKUx7Z8Lvfvv89oFDNBxNIWlp0ek96NM3iK8hCDbbGI+MwWA/4SVfyXdWM93YZn1A/8uij9fQnULJbIQfnYt/9djx4IGf6bKHoWFXlo0CpNifW1HpiZxmJjbWNjcu9+bCzWBkdwaGrNVLFI3w4PiFwvOvFi0g8F4uAgHB43RVqZV6urZp+fcywVQR7mHhY5a4/+ePjDUUwjp+e3l/34lChrUfhe1UHZaXKvSzksZqbek0iZgbO98yxxtQbiugYfONYgb3GXDl4pkkZJyLycraH/txGbrZHcmCT1XAekDNTfWR/tqwZgqvPezDikTKaHe6T6Yemr60VwGGLpKTW9kT8IypsKVt7QuYO6rcLRUFqFY6im8p2Aq9IXfqMk8rdkIDqarpSWX++kdFxTbR9+lJE3NTz06gSkobJ2DSD2upNwNkpbOCjaMrxJhFgr0pCwAxSCxVdAg/DKV2Jwx4eKPvbmAQEXzu+ou6n3n5bWo3n/sSEWB3akj8SLg3MLZT0wmEjKmzNdntZZ0S2XPmXKpf8jLc9iZZsHoNcS00BpsM2fZOJ+3/CmMtPybRZ98k3h2hwQARn20P3bJYpuTDBmTdI8Y4q7jOJNBOr5spxPaJRMKil9xVlXyhfqk4Sk8nD66kRmOcvog7Jx2QLhSdBg/XQJgX7C3nnTBPvKmlrFPVvvpbn14S8TNirUQ5n9D3hw4nQLEwzw21KtN9TSBgFijSMU2PfU9HDag0iXxPv4JYNy9tByNpD5HolqYnw667Y2tkrRKlkDrkIvLjBmvUe4Jp0i+OWo3Zmt1vPuiWj9Qwa2CMvmjIPg7HRWsWJoAhQ03hvFEE6K3KAVgHucs99/xuINZsi4GkN6+u7giDN/nrS7/O6OUf6EgneZY1WIy1Alkg0o4BTSzJHXjofoQQ+rpidOEBP+0fd7seKyOYfrrvUO0vZPZit6S+S2loggS7qjYa8OEJR//74oHBN3tBTcVDycgLMdWpKzn/TMZX3klftr6+SFhV/DARghzTSSQuAolC/niPFwGUkwUAa9N9qhmoDV4V0FuLewJld3vfGpSZUFOK4mjsJH/14K8snK2GfawyUWIvdUOHi5xyTo14Ri5I3A5f6qFn6lkk/JqKoDSEDgkBEWzAimZy9HquIEHN9vp905jK3Bd4Xuj3B8h+10ZnOEW3PrP4Xxctim/BNWAyoHFgGWbyixC403/Bqj+3OR2Mb3vZfzcZ2KrHkEb/RZCnpj1l6i6CiS+NB439CWBQSTbD8H1Ao5jAd0D6JGZC2rtbcK0YAQ=="
+      },
+      {
+        "type": "text",
+        "text": "{\"verdict\": \"FAIL\", \"resource_address\": \"aws_instance.target\", \"property\": \"metadata_options.http_tokens\", \"observed_value\": \"optional\", \"explanation\": \"The planned values set metadata_options[0].http_tokens to \\\"optional\\\", not \\\"required\\\". The after_unknown mask does not mark http_tokens as unknown, so the literal value applies and the policy is violated.\"}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 1928,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 298,
+      "output_tokens_details": {
+        "thinking_tokens": 168
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  },
+  "latency_seconds": 1.6038728000130504,
+  "input_tokens": 1928,
+  "output_tokens": 298,
+  "returned_model": "claude-haiku-5-5",
+  "estimated_usd": 0.0003418,
+  "response_text": "{\"verdict\": \"FAIL\", \"resource_address\": \"aws_instance.target\", \"property\": \"metadata_options.http_tokens\", \"observed_value\": \"optional\", \"explanation\": \"The planned values set metadata_options[0].http_tokens to \\\"optional\\\", not \\\"required\\\". The after_unknown mask does not mark http_tokens as unknown, so the literal value applies and the policy is violated.\"}",
+  "verdict": {
+    "verdict": "FAIL",
+    "resource_address": "aws_instance.target",
+    "property": "metadata_options.http_tokens",
+    "observed_value": "optional",
+    "explanation": "The planned values set metadata_options[0].http_tokens to \"optional\", not \"required\". The after_unknown mask does not mark http_tokens as unknown, so the literal value applies and the policy is violated."
+  }
+}

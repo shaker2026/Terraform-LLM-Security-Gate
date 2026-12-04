@@ -1,0 +1,64 @@
+{
+  "job_id": "claude_cfg_367ebbc2edfc7ee3fe05_hcl_r2",
+  "attempt": 1,
+  "provider": "claude",
+  "input_id": "cfg_367ebbc2edfc7ee3fe05",
+  "representation": "hcl",
+  "repetition": 2,
+  "requested_model": "claude-haiku-5-5",
+  "prompt_sha256": "a196df0e6346a550b788fa6decf0b7acbba1f94fbd1740a6038ca405fa77cb02",
+  "accounted_usd": 0.00023260000000000002,
+  "status": "COMPLETED",
+  "utc": "2026-12-02T17:20:25.469471+00:00",
+  "raw_response": {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011ChdHNZCe5jD7wpENeAzMd",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "thinking",
+        "thinking": "",
+        "signature": "CAQS2wgKEAgUGAI4AUIIdGhpbmtpbmcSDAMuf3TbNjb4PDwDyRoMiM4vTTadF5/5Wy1NIjDNA/uYILoKhvVZG+N9r/0rbOGidPDdHZCQY0y7VT0poFKwCHfohpUxAkyXjHPFlIEq+AfMhFH9WdR3Zq91OrmLENBKNlZZXgbFiUBpwBCge01qbkwHdb5CxiUp6MQVdsWEF9gbInO8UPGJytxe4loSJbCWslCWv2jPZNrmB6eLnNM9jqySCclGQn1qnN2WSwKs5iAkjxlec5LIxIoXciObiEwWSjnX9krYvHwf7wNdmbEy+iaLx/V0TCzqQTWNlp8JDVopim9niKEbJZq+gKYNHvrSKVKwRrKul6/xlm+m0ahkhmFtK88aBIllc2ajbbXpcd/2SNI1r74z1RWCPO20HP5Q1U+CBwQRkQQKJ9vVFJO8AxRCFajJiwpsY8bky5tytZqC1n4cIwwoebBUWeqi4uvh90MeMtY9aGkenZRIVnLawOraXRpC6YCoKU3HJtxtedHSsiJrI/2kW158NnKm4dc6VoUu/j658kr97Ldqo93YPM2gMiGb0ig52EyYYZafByjO2BW3xTJRbZw+u58FZ7sgBDULwb9ZS1jnKt744vVn0lysO0e//1qkX5/IXD0wGbjvbKTvCiMs2P8fdASyfJslRcA9MEcI6TRIEMbFwhn3Do/2tbgt+VHkbEqRoxvfWzAqYVlyBikdMYt/PGfKHZ9LLS6eoeIkrOye3rASya06/Ht2mHTe1e7nf2ftLC2fJSoDOgl3fztZEyBkUn8otAb52egG5kAPE5Wx7b8RZvztdqfX8nNYanPWJzh6yOhTPT1wwpX2hDGAT71GPUJq1V1WrcyRnZgg5ldZD+wk666RaLV2Z7rbI+4FHWNOysK477e8lrfVdQOoBlFsw4lb8xRYh/w0LH9kFJTuleqhcO2rJdrUfVJaWAxRSLLQNAQrxV13tGtQfI8ly/oMNNZ7N96FTMdqkbRQJD9kwZQ6OSKAGHiTgWukL0jZpYKwkLqVGSKtkoeC/5OwIlA1UgtrVZqYg5BC4aF8t+vEo44Xqp80sFpaGzNJSnXU/VY52iOBvsDMFdIbQDqkrwEFdYjs+BcRIJhg6SNHvQfIMRmjXb4eK093tCe2hfa1sNHQVzmJTgwpUrwZTeIGz3YyYAxJkU/y5Ua7GXavECrg95UwU4FSGUSz/lxK3acVSW2hGTqv9y1mTHjFjkDA6rIaN1cyQ4zf/qwlLK6o2muxu4rqBtWhY1DpPxI38Kmhe30Vmqq8QV4gIPKOYrTnzNE/kYOI12WxXrUOSAbZcf3iVQe6eBFn0zRDZd4LO65TxbGIrCpd4UsvLYBnmtSC2r40VdgUJlFjLR9utRZk6xL2Yif7Ogg8ZFrD7ut7hK7RdkoiXY6HGTN2NRqgvoI4pBz7Tkjd7RKd0o64VTAaXEbdsktuqMJcgZd3KzufO2p5baJUNpwepJxuRIcspORNdBgB"
+      },
+      {
+        "type": "text",
+        "text": "{\"verdict\":\"FAIL\",\"resource_address\":\"aws_db_instance.target\",\"property\":\"storage_encrypted\",\"observed_value\":false,\"explanation\":\"storage_encrypted is set to var.research_mr_0, which has a declared default of false and no override is supplied in the provided files, so the resolved value is false and the RDS storage_encrypted policy is violated.\"}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 811,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 303,
+      "output_tokens_details": {
+        "thinking_tokens": 182
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  },
+  "latency_seconds": 1.616745200008154,
+  "input_tokens": 811,
+  "output_tokens": 303,
+  "returned_model": "claude-haiku-5-5",
+  "estimated_usd": 0.00023260000000000002,
+  "response_text": "{\"verdict\":\"FAIL\",\"resource_address\":\"aws_db_instance.target\",\"property\":\"storage_encrypted\",\"observed_value\":false,\"explanation\":\"storage_encrypted is set to var.research_mr_0, which has a declared default of false and no override is supplied in the provided files, so the resolved value is false and the RDS storage_encrypted policy is violated.\"}",
+  "verdict": {
+    "verdict": "FAIL",
+    "resource_address": "aws_db_instance.target",
+    "property": "storage_encrypted",
+    "observed_value": false,
+    "explanation": "storage_encrypted is set to var.research_mr_0, which has a declared default of false and no override is supplied in the provided files, so the resolved value is false and the RDS storage_encrypted policy is violated."
+  }
+}

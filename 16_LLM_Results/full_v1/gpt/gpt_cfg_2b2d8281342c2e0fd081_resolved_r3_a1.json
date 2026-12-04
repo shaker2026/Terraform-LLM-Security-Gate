@@ -1,0 +1,136 @@
+{
+  "job_id": "gpt_cfg_2b2d8281342c2e0fd081_resolved_r3",
+  "attempt": 1,
+  "provider": "gpt",
+  "input_id": "cfg_2b2d8281342c2e0fd081",
+  "representation": "resolved",
+  "repetition": 3,
+  "requested_model": "gpt-5.4-mini-2026-03-17",
+  "prompt_sha256": "092fc8bf15d0b7e09984bc472513d7d3df2aa5441bdc35317644689a5e0a7a94",
+  "accounted_usd": 0.00066675,
+  "status": "COMPLETED",
+  "utc": "2026-12-02T16:56:10.495475+00:00",
+  "raw_response": {
+    "access_programs": null,
+    "background": false,
+    "billing": {
+      "payer": "developer"
+    },
+    "completed_at": 1796230571,
+    "created_at": 1796230570,
+    "error": null,
+    "frequency_penalty": 0.0,
+    "id": "resp_0ff5a45f804244a5016b104daa966c87d1b31a1a45f29f12a0",
+    "image": {
+      "context_compression": "disabled"
+    },
+    "incomplete_details": null,
+    "input_transformations": [],
+    "instructions": null,
+    "max_output_tokens": 1024,
+    "max_tool_calls": null,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "moderation": null,
+    "object": "response",
+    "output": [
+      {
+        "content": [],
+        "encrypted_content": "gAAAAABrEE2qznIOk5UnyZi4ae3hgf6rjB5QteLswB5GsKWggisU4aKuXSHvcl2arpb2R5kH6Q-yOQ4n5JcKBZxY489qophz3qIezwBRwcC2bYtmBZEfeiBDZQUI-vxf8u38DvRxzMbMIZQf692A9hco8iKbXHuWL3aFetQA-TFOE4eRfwj15We0Nb2uoS4WGVOD1TbKTUbleLQt-CVy1UP0LiQN_OLlJLvKkrz4DalaqKKL0Fv-OVFqaE2fm6UnGJ9_wL3kgfnQ6Mot5hbow7sSAp6hFNF0iMRf6w7qLslc3hUwhbnCSWQrGn90tkgfhde0yKWRwKquIATqT62YDNKFAqMfwJ_7efEoQn-t-onjrNjAb2C3klTv7b2w0-lXFJgYbwsYoH68v5R5lraUKFwcvsvlnqnRZnxEMoQfFtpCsDxzIuKmqsgdzV0zJASDT1czZWN5C5zYhuFBCenUNvtCt6SWyY3Pj3C30yp6jkKvWTcuyMtJ3jKD6To15LtJ57jXd5JJzb0wpAE7UtR2js33Wbzp7KVwbi_I9hQMqjaQ4aYEtXWEHMSs9QoljbofSf5Dq6V1TGKbF4MlTLagmOAD2iYStR7BJVSP3HImEN9HkXD3uXLhN7HAt0O33Y3CbasMJ-BqtyvubaHn6PPwWVtZ92oqP83gsTz8tRJPx4WLm7NjfhP6sb77WmIV-wfOoAJEyM75MEIFFmmmu_Qw6XxvA_4xSeOEFhRFtHhRqkTjpPr8qRnM88j90-T9wXMfDWYyDNReMEy9EBYAIzs89kNLreFGi4oAaJcxT7mwcsSBlpYz7Rx0gjiqX04Qh-N4B7vASFWFvsV65fgHpotG0td9q5yvwkcQn4j-3DNAd7qhMI_sK2-gkVqI-67-hSpBT9s1GU2P7ym1UmeKM427b3AVlrXL9EFGJUUD27NFgLHi51FB9FdVhfEwHscbLJ8GIyGCXjokvIXkYZMT-TKFZeX_8hiQ_PHET3XfoL8QRHS7tN_UIBfCpIJwsyhZ5dGSCrkcRlia4E01GHlm3ekIDqhIiQVmmHaMP_YLfzzboOwIZBkok44Y_2wX0HsiM8K1tRC43O1vQWdMC95CKhFWeUABpWyzkKzz-0pjkvklysEXp8YS6ZjK4tE63sSeYB2-qN84rZMDWdCSiBMRf6UzodtmaWr5A48UY1V8qo6k90CIm6YLDsQp33nXrR4fsFOsoDqPFyRIi3QFa1GQ9_pA3SQg5qMc2Rs8M13ZmDamLgZXAS5Ne2_eFOt2uXH-4nNHneNY40lSl4CEQOFXHmyJnp_-sDBvQgQhkCc1TRq460cnn93tgQYOaOabKcisRXZm_re7bU1D_WImrqZg3ofCCIc2IPjHpFeCtWvJuaWJKizQSN0NJCKao4p8p6-uyCcNm_NDWz1FEj2xIpzs0WhzLmAnQdBFbaQjOAHC-WSuoEmynxM8Bs7fXaFz9MFRzR7hahw4VMB1m_oIckfaX_1sgLMUgUHltlRlarbHY_k0kVxn7NJlmU1Eu4NZKvPsImZYZRWsWwPowM-VE-nIGQaJQZw7BjIXN-DQpq4h1-V-5dk9V2B3jN2uXYV-A9YmJs-DaspmNaKiHIKSTn0CB5-flINOQbqkWJphg-ASq9MmdEPmJWjBkYKQY9vzFK6HOAlP4uqK3Ij1n4fJlolskJCIqfZNrhKZkKDD1PqatU_FmIFVVrmj11NwtGwcpyPlfqqIrZXQ0VnYhtCI3jGSEp3xSsRySv1Jdxh-NUcpG_7rWILoPqMiuhVrcKTUzOU2KnT5aOkeUzJp4-SVnil9HO5PzVGfQp7MANNqBMZvhUhGGsklnBpzz_odWeYjEHMU0gtESYpNGSfCK1mOf6pyM0eh4e1TbTPrIC6CVb5ftBmolAJOiU0NkxxGCb2qbT5Nm_0nAni9Efk45mQP_JrogdOJFn_p6jf8mx4JejmumMuLkz2Dkowm-2HuCYIPYTNOMiUH5pljyIY1qoWL2aLWlsw_Y5NWvn62pFF1UvEmmT2XUvBF7BrgwR_qfTgREBW0IUueqi3RCoY_QZGX4_Ao75-wsupeSiEU9sm5MC2-KMyx65uJNk1d9hBtjI8H_75gyp65oBSnxsMpPKYZ-XM-yloiyophL9yIX40mjgM6H0Kqz2J_R3mVdYFjwVBatp3qC8eU7V4xnKb7Jm6xq4bWVblRgCBphv18dc-afNRb3Ef59EzykrJzeQgVedNVh76kY41obNJKAsL9Uz9d98dL1K_6Juy5-stIQHuiIFSLMlCYnucCATsUCTnV9f8E0eKs3LMOzxMcpAaKGvle9zW6ur8uCd9sAUAAX29F3Brkpfr2RT0MsSsdpZQBH4SIWNQc3-p2aA785Waa1bQZORVM4m-66uXND43d-VpjtIFQwG5T7T6FOy1LbeXgS22AzGp7X_byVb_L9l44Zjni2pNHeCzFN0XUQKOUaKJU-60hXLIUf8W1tH6I8A2c2w7YPnMi0I02fWCt7Hxbz28W3rP5VDML5Uum6ALzR4Wzc9CrChBnUa1SOZCFqXyuncaFZat3jLU463R-8o5vBQPQOl378lEEvorTikSb9DVsozKszYUGQHANi1cKwGkbwAMow_1dftdv9XMlC7uLO4_8m204cxX-4G0FMvqMrHlwnLDGJ6NX1zNSOb6BkJ9sXOJ9BFwekz3Lj8ktbvzEJx2a",
+        "id": "rs_0ff5a45f804244a5016b104daaf1e487d193a5e831eec96813",
+        "summary": [],
+        "type": "reasoning"
+      },
+      {
+        "content": [
+          {
+            "annotations": [],
+            "logprobs": [],
+            "text": "{\"verdict\":\"FAIL\",\"resource_address\":\"aws_kms_key.target\",\"property\":\"enable_key_rotation\",\"observed_value\":false,\"explanation\":\"The KMS key explicitly sets enable_key_rotation to false, violating the requirement that it be true.\"}",
+            "type": "output_text"
+          }
+        ],
+        "id": "msg_0ff5a45f804244a5016b104daafeec87d199bfc03d8ea5b59c",
+        "phase": "final_answer",
+        "role": "assistant",
+        "status": "completed",
+        "type": "message"
+      }
+    ],
+    "parallel_tool_calls": true,
+    "presence_penalty": 0.0,
+    "previous_response_id": null,
+    "prompt_cache_key": null,
+    "prompt_cache_retention": "24h",
+    "reasoning": {
+      "context": "current_turn",
+      "effort": "low",
+      "mode": "standard",
+      "summary": null
+    },
+    "safety_identifier": null,
+    "service_tier": "default",
+    "status": "completed",
+    "store": false,
+    "temperature": 1.0,
+    "text": {
+      "format": {
+        "type": "json_object"
+      },
+      "verbosity": "medium"
+    },
+    "tool_choice": "auto",
+    "tool_usage": {
+      "image_gen": {
+        "input_tokens": 0,
+        "input_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 0
+        },
+        "output_tokens": 0,
+        "output_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 0
+        },
+        "total_tokens": 0
+      },
+      "web_search": {
+        "num_requests": 0
+      }
+    },
+    "tools": [],
+    "top_logprobs": 0,
+    "top_p": 0.98,
+    "truncation": "disabled",
+    "usage": {
+      "input_tokens": 415,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        },
+        "cached_tokens": 0
+      },
+      "output_tokens": 79,
+      "output_tokens_details": {
+        "reasoning_tokens": 19
+      },
+      "total_tokens": 494
+    },
+    "user": null,
+    "metadata": {}
+  },
+  "latency_seconds": 1.2463279999792576,
+  "input_tokens": 415,
+  "output_tokens": 79,
+  "returned_model": "gpt-5.4-mini-2026-03-17",
+  "estimated_usd": 0.00066675,
+  "response_text": "{\"verdict\":\"FAIL\",\"resource_address\":\"aws_kms_key.target\",\"property\":\"enable_key_rotation\",\"observed_value\":false,\"explanation\":\"The KMS key explicitly sets enable_key_rotation to false, violating the requirement that it be true.\"}",
+  "verdict": {
+    "verdict": "FAIL",
+    "resource_address": "aws_kms_key.target",
+    "property": "enable_key_rotation",
+    "observed_value": false,
+    "explanation": "The KMS key explicitly sets enable_key_rotation to false, violating the requirement that it be true."
+  }
+}

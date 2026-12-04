@@ -1,0 +1,64 @@
+{
+  "job_id": "claude_cfg_c948ee8dff19d6899718_hcl_r3",
+  "attempt": 1,
+  "provider": "claude",
+  "input_id": "cfg_c948ee8dff19d6899718",
+  "representation": "hcl",
+  "repetition": 3,
+  "requested_model": "claude-haiku-5-5",
+  "prompt_sha256": "27741eede752e029cba0624c2e85b181860da5392e563edb2363ec314e380d4c",
+  "accounted_usd": 0.00023060000000000002,
+  "status": "COMPLETED",
+  "utc": "2026-12-02T17:34:34.158050+00:00",
+  "raw_response": {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011ChdJT7gjctJfRULvW7uZw",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "thinking",
+        "thinking": "",
+        "signature": "CAQShAgKEAgUGAI4AUIIdGhpbmtpbmcSDJ2UpkXXsEJaUQ6thBoMvzoevX+wXkST9aZqIjCiQ1C/0hHcAr7v2sv5srzFLUqtO6cc2rdtm+0dyJ6XKVL1kR7EufBIN8HzEzwNMWkqoQdkfb7P8Co+1fx/5RNChHx7vab9qnfFeIraIExFxH7nkFahFGmMK8XPVFay6bKl4iajcIGSDKnnBIdnZnkZ/ApFYeu1P+1aojF0a7h1JtFYmrHDgWp9uodXa+Z8i35nADjSnwzzyjtS0Wwle68GsQI9rVxnzan2ruI463bxu99UJ/bJIpltxJCTYHZF29HuPeWA+2CmoICrWMDRR/uXbWqCThhRs5BHHnwNhuHxw47H/xs+ial8yB956iqv9mWJhXfJD8neau3uNo/j2ywngmg61hoKW4XHgOp8lnvOKi9n3NjC06GVzLIeLlyX17aJ2jPCEZZBWgZqeT6Fog8bUd8luVBPdGVA4fZ+VYYRV6ctFHJ6u5LabLjPfIq5D6I0P0PvJDty6t0//+2p/Pr2EpEC9J6e8SbOvr4AJmfO/uVLOm+NE1WIO2xBdi2laVbD/RdJKY87oZYOXp8g3kkAVK060gWt3EAUTndOhrp1ByB6KKNlAwQWukQMMP9fcTu1hxM0JAAPggzax8Cu1MZGPvxeJ/p7+jahuBVkJTvwVRuD3NsM8vMpsLfKZCgxwxn7CKnl20aFrNYHT/8uHt4HAF6dxCZL9ae83M32irjI4hO4A1MVmoHrW9d2vVY3EGqPnYd41kzdM6Szd88U3UdYjlPaiaisL7NdvKt7e+/J5Mc0l0mEnj5/DnRlnOlOGZLPrFcjJvnZ0lFArF58r2yYnjZ2C+KVL9hECIxHf/kh3m50S0rjbevHAH6i8PkUr4Me1bSCMFF5H7+tURJbNJIvhpWPILYPw7sKeWZKwL0iTx6PlDtZD1TeiuPUDT9HwM5rG2+nohrUkcANse+E6NfApdlbuQXE1HBVG75s481EgMmK6DZHSIVNRzxZD3bna2etwWTcLiAdxUoruCHhWb0Q0TjLKQtOa+Ckqp9kWBddwy8a3udec1uIWiGRcDPDwTIn9FuzmHXhSBDE/CsWAceZrKg8hU43jlECJzePFch3Z/RKc6bGdlkVOZmExJoOnOTmVn7KQW2X226uh192RC3rvNrhTZZouZxYLkaVSCtgHutFjH5zkWeTmTAgk52+BCHvkXI5XiVB+rZ49Z+ORS3Gt/jiBRbEs8penSa9+c/zUN02WsYFmERJaCo2Aua9YGCaVt82fp6YW3fHmHNMJSLjqSitpf0i0mQOfZsHfqkEAIsS/Td1ZhRHMG+bblGn9TuRQz5CxgZXRp5WQhgdYgtJoENLSRgB"
+      },
+      {
+        "type": "text",
+        "text": "{\"verdict\":\"PASS\",\"resource_address\":\"aws_api_gateway_method.target\",\"property\":\"authorization\",\"observed_value\":\"AWS_IAM\",\"explanation\":\"The authorization expression is a conditional with a literal true predicate, so it resolves to \\\"AWS_IAM\\\" rather than NONE. This is based on static evaluation of the supplied file only, without runtime verification.\"}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 846,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 292,
+      "output_tokens_details": {
+        "thinking_tokens": 165
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  },
+  "latency_seconds": 1.8527061000932008,
+  "input_tokens": 846,
+  "output_tokens": 292,
+  "returned_model": "claude-haiku-5-5",
+  "estimated_usd": 0.00023060000000000002,
+  "response_text": "{\"verdict\":\"PASS\",\"resource_address\":\"aws_api_gateway_method.target\",\"property\":\"authorization\",\"observed_value\":\"AWS_IAM\",\"explanation\":\"The authorization expression is a conditional with a literal true predicate, so it resolves to \\\"AWS_IAM\\\" rather than NONE. This is based on static evaluation of the supplied file only, without runtime verification.\"}",
+  "verdict": {
+    "verdict": "PASS",
+    "resource_address": "aws_api_gateway_method.target",
+    "property": "authorization",
+    "observed_value": "AWS_IAM",
+    "explanation": "The authorization expression is a conditional with a literal true predicate, so it resolves to \"AWS_IAM\" rather than NONE. This is based on static evaluation of the supplied file only, without runtime verification."
+  }
+}

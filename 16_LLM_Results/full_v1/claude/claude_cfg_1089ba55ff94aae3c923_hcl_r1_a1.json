@@ -1,0 +1,64 @@
+{
+  "job_id": "claude_cfg_1089ba55ff94aae3c923_hcl_r1",
+  "attempt": 1,
+  "provider": "claude",
+  "input_id": "cfg_1089ba55ff94aae3c923",
+  "representation": "hcl",
+  "repetition": 1,
+  "requested_model": "claude-haiku-5-5",
+  "prompt_sha256": "9817e0c924c33af067fb4367374a62b59d2852196186bd21c153860e345da274",
+  "accounted_usd": 0.00029360000000000003,
+  "status": "COMPLETED",
+  "utc": "2026-12-02T17:55:50.613735+00:00",
+  "raw_response": {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011ChdL5DEEoMb2zipZ1UrtZ",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "thinking",
+        "thinking": "",
+        "signature": "CAQSogoKEAgUGAI4AUIIdGhpbmtpbmcSDIdCSHfXcjiSDfOdZBoMHsKYlkxwR2peBP7DIjBwtQH2BDhkOcF7yZadRdD3rPnOVE5sbVyKugwx5VSR3dLlKOKrdOIKzNaD7wAoIhkqvwnaUS8cBT8p0EbbRJYZDBWkr2RatGbn1RgoK/IYGQJcDaXwr6ChRYSIzDyBnNgyE9RWE528YULzRoHtYZAds7GX9B5LuVz4Ym3WuezrDuOSTjfx0WFpiMoY+LMKEu+cKThH898nmgYiB7gMEYxSfgt8gjvLrlBaRp2WQxMOJqaT5yRnlcOeCDpVcmHQowZCN0bjNT07zen9Ydejx5rZ7s7IL5qxFUICBFn46iOb5rHKCa+0wNcokfMt9/hXWnE0+DPikFMu446zzRlaEO3nFZEsmQalT84MP8P2N4kQdFT5O3GwSWdTlxTgj4cQpDGjd7yNg0VuOGHURZokfAuXOy5uDqmFe1yiMx1yTWdnPB9WxSDLgfd6y9+KL4dNzwaa0eL/EKZ9lr3AjRYWfxPJZuQ5htGWkBII/eHyYX8jOM5rL6+wU8D8mFq+FDUCgpYcuKqnqQAq7LeMvGh8XXVAC4m7UUY/FkTQ0+IanR+yDa5zv8pNk7TubMM9VjhT/6tnIi+fxTVH1qIueuu3E5OxnAVmFAJvU5W9NJBEVhdMsHA00QTeG44BNMSt7NjdSvCLFIYQdccMHGloc8Gaux9vtikLvADDmhU7jL8gQAG4fZ019C05G3/kUX4yBvCqtFpZ1aeQrRdafKTui1O0KVi9orf8RAsReZNmWoGPu6h8XI6jSmucIepbKWbj3Osv7GPKBWd3wuKBX0V7Zer7XMBtoa0aom6vRWHN0u3+lWAGrAi901MAVHkLoF84HNv7NhhdKJClH5jLrIyMAg2N/s+CE9uqjdjoing+yhgVxFMsvI0Oxh2yMux8EHi6ucB+lBuuUBgeUSsp2qj9ONGAbCRS7HiVG4iLi4pow2HmvIV4ZV6MP76d5r3aEjoIVrUBsMCfP2AvABJqkeaLX322/lCxU8d9YqNTYifN8doUqmWhiScRiYh6YbSPXwKfwmXxt+vNV1U3o7YyhmUGDrcoienwjYhuOCZZ9wV/PRcorvu88+pDNEGeODK6tLzy7FFgTuYLcHv4bfL9yn6tcjeo/Ci5qrKmd+LepqitX2v5FeUidHA6b8hLEwdEU7vJwlpfrvcezl18Rh5hPPflv+00+ClmRqHPKZdK0Crlt8sezr5KCewPpbisZUadzN9aU8EHXqYpb0cAlyhSWHy7h43vdh8o20igICjg3st1/hMvtxaDph9Q5+1vj1WI6Z/xBG4L8kows4vmW4dRCRbTsst6A2qXZ3NIg64lzwu3257elVuFZIULW3O6lBi9hzCs4UiLrD051nnnVLySUbg6CU8Sv28URVRk6reQqHvI5MZTueBR6REDrWnHRemrG9WHMMlsA9NXiLQB3OjzvvECENDj9ovW8UO0EdlXrvVQc6YKZv2QAw9UUzaedwc61Ek1y4o+BIQ1WJ535QSZR85ek1yj4jli63NGMx/bes1XzdyEjpKoEt6AxkK9C6NAcBuFHwtf6dmZwHvrBIKe+t6xDkmQtw42vNd+EZEV8UmI9EIq6Dj7sg22N5+iepGVQ/PpO4z99F14nJjl/AYFBtbfiwLV5S2AbeHfrATFM6xkwoWWvU2H8unzK1YPrrWWCgQIeFDoXixWi3fPYsOp0vyW5XfRnrDPqM4YAQ=="
+      },
+      {
+        "type": "text",
+        "text": "{\"verdict\":\"PASS\",\"resource_address\":\"aws_api_gateway_method.target\",\"property\":\"authorization\",\"observed_value\":\"AWS_IAM\",\"explanation\":\"The authorization argument references var.research_mr_0, whose only supplied value is the default \\\"AWS_IAM\\\" in file_01.tf. No override (tfvars, -var, or environment) is present in the supplied data, so the resolved value is AWS_IAM, which satisfies the policy of not using NONE. Other method settings were not evaluated.\"}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 866,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 414,
+      "output_tokens_details": {
+        "thinking_tokens": 244
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  },
+  "latency_seconds": 2.453459999989718,
+  "input_tokens": 866,
+  "output_tokens": 414,
+  "returned_model": "claude-haiku-5-5",
+  "estimated_usd": 0.00029360000000000003,
+  "response_text": "{\"verdict\":\"PASS\",\"resource_address\":\"aws_api_gateway_method.target\",\"property\":\"authorization\",\"observed_value\":\"AWS_IAM\",\"explanation\":\"The authorization argument references var.research_mr_0, whose only supplied value is the default \\\"AWS_IAM\\\" in file_01.tf. No override (tfvars, -var, or environment) is present in the supplied data, so the resolved value is AWS_IAM, which satisfies the policy of not using NONE. Other method settings were not evaluated.\"}",
+  "verdict": {
+    "verdict": "PASS",
+    "resource_address": "aws_api_gateway_method.target",
+    "property": "authorization",
+    "observed_value": "AWS_IAM",
+    "explanation": "The authorization argument references var.research_mr_0, whose only supplied value is the default \"AWS_IAM\" in file_01.tf. No override (tfvars, -var, or environment) is present in the supplied data, so the resolved value is AWS_IAM, which satisfies the policy of not using NONE. Other method settings were not evaluated."
+  }
+}

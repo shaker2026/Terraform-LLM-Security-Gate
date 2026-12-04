@@ -1,0 +1,64 @@
+{
+  "job_id": "claude_cfg_74f663c03c3eeb9d2caf_hcl_r2",
+  "attempt": 1,
+  "provider": "claude",
+  "input_id": "cfg_74f663c03c3eeb9d2caf",
+  "representation": "hcl",
+  "repetition": 2,
+  "requested_model": "claude-haiku-5-5",
+  "prompt_sha256": "5b32a189c9d6fcff42f59ea75b13d0ccddc6a7f1014f6f6a7df4a84fd64f8223",
+  "accounted_usd": 0.0002408,
+  "status": "COMPLETED",
+  "utc": "2026-12-02T17:45:37.549519+00:00",
+  "raw_response": {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011ChdKJ1srtejTTVPFQEwqW",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "thinking",
+        "thinking": "",
+        "signature": "CAQSxQgKEAgUGAI4AUIIdGhpbmtpbmcSDCm4hdHJIWt7OktNtxoMUjUZXUW+LM2CTl4vIjCQtnrnuuA1IYnm8CpIEP484SSt/fpQspe4v1qT0YKe1IK9q0G2vaKtZeYWfHHYud4q4gepTdPr90bJ6T8IoVoitXY6kyo3d/WFj4nOvnlKt2/ggdYXKss7IrWIox2eQGGgZFLjTVu1ex5r7U2yBDmpVL+KcLLzuFqlr3RkUUactMQe8QYslrEksHU02qY5vT+x3WSSfF24amWdrNz+owK2rXFzhgsG/cY9S3goDx5+CG9f4hy0CJ2Bz87od2X23awe+sZP7ZuCSLxjjdJs7GWSqqKVDxR/YGjvcuiJMSqJMuvwJutMaTOSb+fG7R4p06dldBmy7fX0DZbKmNFZB3N0DzAHYvp226lg/l/auponlUlnLvR8ji7AvnmDVfEPhuYKU9ZMMMKEs44E2XQAP9b7OnjP4KgI3lOlmp8DUiTYUBRFTUMlMJ4RkKOXxaAT9PeEuFcEohQTgFceQRBbDzKudEcFFlWIgJNibVY7A94eD6ErYzOtLD9ZsLmnjCXOIrPsUMIZpt7Xqi2w4NItZD7RFqS36bDabTrEGjI5gsA3JG5Rnv9DBQW9QOpamwCLoKEmTYNw0rhqeidwws4CL0cB5vMznAjT64ZBDNxSaZHNc0H6QjPDWgeti42ZL9Y3rV+BOze9EETwP8YzAGK3oYD33TZEZ63uI6ldycGQhUAmHJZxw6/1oid9tNJA7ILpOPMmgquawQnQS53TPibLuDsubdD7SfVOq1xHNI97CroxgMrhGjtc88dFOwQl8p1tUml+kuTkUP0maRghZuoyDatmdrOEMIG5F5jR3q8QHhk5n5Bx4ri8bkoe/eoYzKa1wtlNlFnBVVvn8v62Kzxxe/iKunwN5rUkxiUNuJocek3VuWjDene2rupE/u1LmG3gjTfgmnha7nNZRgVWYCnmfQlj59uZKzY6/GVoDc2CDMWwmqFX7/sTSYNUcP1O29/ETkFXh8jpQT1HwHZorJ2tS+X3Zf4V50OhSOsi31tjZ261cOjnUgWQUrPanS59/7qEl4nG7WcDXgWA1Gkl3xvfxiE3asWNHOJFmTGswZKOazBjTehZVc2ZcdC51lJxBPqaFmwy6oiWuXjhO2V1jTxoJ4wfMgUTwdPSq9GibLKzvEIZwPmLXiyB4K0U1sZxQOtcXIaPr3nEXyNnVPcP8YiOizX9tJXVkOIDd/7nzONpWq8JhGY8V8UryR2wpqWJNRWYnTE2Th/mEvyhzkwdQLZJ6qtSHQRBZ4TSgId4muaRsPsXcejaY54dY3Ohyx0azSsi//gln02/4Ro86p4i3+ZTa9i+l4+pUhZbN7ZDprtkIKScYcCy88ckdO5XZkVUCHDDqqFmLWdvpor3TvRAj60LOtgJANL7bTMBsfDY+SIEtEK/nt9JQOMAGAE="
+      },
+      {
+        "type": "text",
+        "text": "{\"verdict\":\"FAIL\",\"resource_address\":\"aws_ecr_repository.target\",\"property\":\"image_tag_mutability\",\"observed_value\":\"MUTABLE\",\"explanation\":\"image_tag_mutability references var.research_mr_0, whose only supplied value is the default \\\"MUTABLE\\\". No override values were supplied, so the repository resolves to MUTABLE, which violates the IMMUTABLE requirement.\"}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 713,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 339,
+      "output_tokens_details": {
+        "thinking_tokens": 199
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  },
+  "latency_seconds": 1.825369599973783,
+  "input_tokens": 713,
+  "output_tokens": 339,
+  "returned_model": "claude-haiku-5-5",
+  "estimated_usd": 0.0002408,
+  "response_text": "{\"verdict\":\"FAIL\",\"resource_address\":\"aws_ecr_repository.target\",\"property\":\"image_tag_mutability\",\"observed_value\":\"MUTABLE\",\"explanation\":\"image_tag_mutability references var.research_mr_0, whose only supplied value is the default \\\"MUTABLE\\\". No override values were supplied, so the repository resolves to MUTABLE, which violates the IMMUTABLE requirement.\"}",
+  "verdict": {
+    "verdict": "FAIL",
+    "resource_address": "aws_ecr_repository.target",
+    "property": "image_tag_mutability",
+    "observed_value": "MUTABLE",
+    "explanation": "image_tag_mutability references var.research_mr_0, whose only supplied value is the default \"MUTABLE\". No override values were supplied, so the repository resolves to MUTABLE, which violates the IMMUTABLE requirement."
+  }
+}

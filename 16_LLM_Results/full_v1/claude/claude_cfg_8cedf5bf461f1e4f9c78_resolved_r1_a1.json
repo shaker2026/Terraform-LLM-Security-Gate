@@ -1,0 +1,64 @@
+{
+  "job_id": "claude_cfg_8cedf5bf461f1e4f9c78_resolved_r1",
+  "attempt": 1,
+  "provider": "claude",
+  "input_id": "cfg_8cedf5bf461f1e4f9c78",
+  "representation": "resolved",
+  "repetition": 1,
+  "requested_model": "claude-haiku-5-5",
+  "prompt_sha256": "6f673ed707da42143187efe24ff88a5b9e09586ae3d31b2279649070534eeb89",
+  "accounted_usd": 0.0002403,
+  "status": "COMPLETED",
+  "utc": "2026-12-02T17:33:23.946679+00:00",
+  "raw_response": {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011ChdJN4fnRcj6aUv7HACbx",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "thinking",
+        "thinking": "",
+        "signature": "CAQSvAcKEAgUGAI4AUIIdGhpbmtpbmcSDEugpRgB1Fj0SSIFfxoMnyGlGwUG6LkvlmIkIjBGzwtg8tqSnHYYTnna1Q/Jue1MVPLSyRJ0DjkBqBpKcAQpqoRPWKAJ2BgPFQDdpUMq2QbpsSpLxXEvRiumN5edX2AUYrPtM9qck2euXkF+0W5XU4NSs8JhzvOcBqC8JjWvawoE2Bypjq32pOe5cp0mbuXFnFqYfpFBsJrxBxhSZZHpfwEqAHhRLKZGmK0vazcjSn6hWRAMX5zHt8nWXrhsiBgPgm2LYpzeN9dUe/NiQ4fRRhRP2PRM1cWlAw6V3WHEm40whrkWqEOQR2S7vfCiPCeW/8Uhk6oTMWrsb/8oBbhFlcBHY86O/ibAErAeJJDW7eAPObymiVt/kvE1ZZbQQospJPRycVJ6gGxH/3TOPk9KobjHLLc4NofRFV8CIPmkAz5KqHCfHS33dchf5viph/nRReyubk74PlGNOnOPM1WXqtn4WH0KCneev35yrgbXCFm/XckDvkw/eqjfmZCJ/40wku0wzgF1uh4c+1nZUnq3hQkJoa3AmgqYuBKi2y++QgwCNZvy8jjEEomOnHlJ141e6lcEmZ/5QIF/Kn79TVqrzuIwW6mMMF71gs8koKXgLgzkHGaooskVybuHVxw38uwAPzpIgT4pSX+oUZa9NT6rwWc5eLT+CqnoZlNfSYJo1OXMRC5I0Ecko23lFVCKw0PpoLT1m4TgV20fcbYIE1DfahvSHVGscKRRCoeOU1f/b7m63e7g5VHdbe96p7EppdXWfzZb2tFHQ0uWKZ/dZWp1U8g/a/WBFdrz5AtNIc2YJb0YgfbZFoSr0bJTJzFIFPT7rwH7E3JIpF0Vhr09jNvukJa7ktlbEBcQ3xAUghGvQFV9rVXXUYHMPu7awPqw+SBWvaICGyhFdGAG7oazi9gQCdvUwiHP1fvXGdTCn9cbuB9BKNbpfuxFaOUMKDFAHrqjN8D20b/ExaZiGsXJ1jS0O9gyl2QsfmW83tJ4EJDhxNuSpGlVnE+A6hCTBhSf7bsR0sAEyIahDcVwtv++wadwbTDGAUBiPCQffAVjVypu5puqUHG6z4bIxiNxzSWci6QObCl7zH85bHks2ajLmMJCbMBY1R3dF+of4rVTzUYyxDHwfHn7pYltUC7pgB/pGgAlasJrrHjAmyHXTLI/+EJHSguL1iSsHSjaSZBABIn6W6QWDETzUhCaPVJXgLWhzkc/V15ObHKJzEa54Kdc+eeqyZbaZu/u4UpanhgB"
+      },
+      {
+        "type": "text",
+        "text": "{\"verdict\":\"FAIL\",\"resource_address\":\"aws_ebs_volume.target\",\"property\":\"encrypted\",\"observed_value\":false,\"explanation\":\"The aws_ebs_volume.target resource sets encrypted to false, which violates the requirement that EBS volumes be encrypted. The encrypted property is explicitly set, not unknown. The aws_kms_key.target resource has no resource reference to the volume, so it does not affect this evaluation.\"}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 988,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 283,
+      "output_tokens_details": {
+        "thinking_tokens": 133
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  },
+  "latency_seconds": 3.2994746000040323,
+  "input_tokens": 988,
+  "output_tokens": 283,
+  "returned_model": "claude-haiku-5-5",
+  "estimated_usd": 0.0002403,
+  "response_text": "{\"verdict\":\"FAIL\",\"resource_address\":\"aws_ebs_volume.target\",\"property\":\"encrypted\",\"observed_value\":false,\"explanation\":\"The aws_ebs_volume.target resource sets encrypted to false, which violates the requirement that EBS volumes be encrypted. The encrypted property is explicitly set, not unknown. The aws_kms_key.target resource has no resource reference to the volume, so it does not affect this evaluation.\"}",
+  "verdict": {
+    "verdict": "FAIL",
+    "resource_address": "aws_ebs_volume.target",
+    "property": "encrypted",
+    "observed_value": false,
+    "explanation": "The aws_ebs_volume.target resource sets encrypted to false, which violates the requirement that EBS volumes be encrypted. The encrypted property is explicitly set, not unknown. The aws_kms_key.target resource has no resource reference to the volume, so it does not affect this evaluation."
+  }
+}

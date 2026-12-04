@@ -1,0 +1,69 @@
+{
+  "job_id": "claude_cfg_699e573af3cc1543f295_hcl_r2",
+  "attempt": 1,
+  "provider": "claude",
+  "input_id": "cfg_699e573af3cc1543f295",
+  "representation": "hcl",
+  "repetition": 2,
+  "requested_model": "claude-haiku-5-5",
+  "prompt_sha256": "2243ddbf28b7debfe5effaea13cf0b586b8d9c9f8334fcbd385531ee1a34712f",
+  "accounted_usd": 0.0002886,
+  "status": "COMPLETED",
+  "utc": "2026-12-02T17:35:50.810723+00:00",
+  "raw_response": {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011ChdJYmP2kNEQKC3oJshrg",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "thinking",
+        "thinking": "",
+        "signature": "CAQSuAgKEAgUGAI4AUIIdGhpbmtpbmcSDJmbem2xrvGphIjsfhoMytRwhTCt1B+FnBDRIjAXBYBw8oipEw+eKv9JDubElVBkjsLUSsdEehQarpw7UWQ0Krxsi+pKdDu/4JruwQkq1QciTLwHcdPmm1bfJruqWB1sYDZSU+h2GrXFRhaqgbvkRJc9VLflfJ2Pb91jJkyyqkHb8qeUhtX3N5b+vnnXECpHFyaeaL5oYqrnY4kdoA8raEZsPcFkhb09SF1ckCZdU4m7k9Ifg2FPrpHrqCd5NJUI88l1sCVjle/XyeS8599RXF7/wD198gLKl9dVrKoIxHzvEWinDAtbIE5dFe+ahL/XxdOXDK56AalCI3BJGpHE5H/7SLfdtTxLBi/slK1UODsJ9QjX+bbnSfH/g7Rihjd+S4Psrnfu5hsBbWRnKG5z+xQkJ+R5j78uP2ay/MB+g333p/QglHoEh3RJ4sYkqE28pV0qs4ejVAW2pqR8aOpfne1D0FV6uMGMTGOaATuL5CRmrJAkRUq/AKPyeTKakM8NRrmiJkTIgJWT/wfqxisCbQ2HpBAoq1Z0edqhkf6ZOz52W/IyIZEDLskO1ku+gokO/rP81JPxHRtJXlZ5NksjZKwcyBU1dg/UM50mTbnusNVKgCiTy896lhi5VejFDSVOf1JcnBO8gOeV80DUu8NK8DqB3EZk/ofVR9jS19nUAClRVKyGMe/T+YV2jZ3RvdEq9otHNcP6AEFk9lxCV1peWPjzdvNTb5/mmCdUSBKnFYgwpQ5LhSyZNQYHAMK+/YWNAqaUktch0APHiSWuUcIOWXswK4mYkK6W5ehohkGC2l3O0Zr+lJDhd47rkSnu5azdIpIsz9B6oCF0hCpJszSWhnmv1DltfGwDb6CDLAq2CYQkB+oJZZPN4amcSyDmvPDFG+kppSCGrnBejETJWiN79WqljeZ3sWc/vmKUyn3pBZgN5ynRiX2R+51454gTloJt70wI9Ex7ETBV+pGIl6pJGOyofZi08DNhbUzm7qOPo3EvY3eszL599j3jKdEytDq44zURWOuHAgD6FhZIYiSBuaDm0zraznzh2PGez8w4U/ZR+95oiA1gSw4dce9zMeIJvu1fwA6NkWFiVg7vrM4SPEzEs8OsHg1jYnyoghNmKpyyDRTuRfENhlAPTrmoHtrbePblIMKCa7XqLYjTgiEKJlWPrWcaEYWXzaWfE6rUjqrQQ0OmuEpmCswHRBoBZHtbHzkHGuepNCpEm77pyHFMdjEbw8VKbIU/jMClUOv4O9VkiGHJPXUg1aA8PHomvdETWk8tZJu6q49J7CT8OG/RrOOvH/V2imp0rNburdxxHumMmlXIwyq6teSt7mGJ0YdrwfuycNpwQuqvRWXc0TIqEiyoHOcErvvk1iEJXiLV8uA7CkOg8bmgOyC+i69zz8uRECRZZTkYAQ=="
+      },
+      {
+        "type": "text",
+        "text": "{\"verdict\":\"PASS\",\"resource_address\":\"aws_s3_bucket_public_access_block.target\",\"property\":\"block_public_acls, block_public_policy, ignore_public_acls, restrict_public_buckets\",\"observed_value\":{\"block_public_acls\":true,\"block_public_policy\":true,\"ignore_public_acls\":true,\"restrict_public_buckets\":true},\"explanation\":\"All four S3 public access block flags reference locals (local.research_mr_0 through local.research_mr_3) that are each defined once as true in file_01.tf, and the flags are directly assigned in the aws_s3_bucket_public_access_block.target resource. No conflicting definitions or unresolved values were found.\"}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 881,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 401,
+      "output_tokens_details": {
+        "thinking_tokens": 171
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  },
+  "latency_seconds": 1.9322504000738263,
+  "input_tokens": 881,
+  "output_tokens": 401,
+  "returned_model": "claude-haiku-5-5",
+  "estimated_usd": 0.0002886,
+  "response_text": "{\"verdict\":\"PASS\",\"resource_address\":\"aws_s3_bucket_public_access_block.target\",\"property\":\"block_public_acls, block_public_policy, ignore_public_acls, restrict_public_buckets\",\"observed_value\":{\"block_public_acls\":true,\"block_public_policy\":true,\"ignore_public_acls\":true,\"restrict_public_buckets\":true},\"explanation\":\"All four S3 public access block flags reference locals (local.research_mr_0 through local.research_mr_3) that are each defined once as true in file_01.tf, and the flags are directly assigned in the aws_s3_bucket_public_access_block.target resource. No conflicting definitions or unresolved values were found.\"}",
+  "verdict": {
+    "verdict": "PASS",
+    "resource_address": "aws_s3_bucket_public_access_block.target",
+    "property": "block_public_acls, block_public_policy, ignore_public_acls, restrict_public_buckets",
+    "observed_value": {
+      "block_public_acls": true,
+      "block_public_policy": true,
+      "ignore_public_acls": true,
+      "restrict_public_buckets": true
+    },
+    "explanation": "All four S3 public access block flags reference locals (local.research_mr_0 through local.research_mr_3) that are each defined once as true in file_01.tf, and the flags are directly assigned in the aws_s3_bucket_public_access_block.target resource. No conflicting definitions or unresolved values were found."
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "job_id": "claude_cfg_5f3537ba68a9bd2c96d0_resolved_r3",
+  "attempt": 1,
+  "provider": "claude",
+  "input_id": "cfg_5f3537ba68a9bd2c96d0",
+  "representation": "resolved",
+  "repetition": 3,
+  "requested_model": "claude-haiku-5-5",
+  "prompt_sha256": "95d28d1f043162e5951644008e165b0a7ccb62dab23ef48098af2624c9ae6280",
+  "accounted_usd": 0.0003514,
+  "status": "COMPLETED",
+  "utc": "2026-12-02T17:23:34.895496+00:00",
+  "raw_response": {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011ChdHcWz68FWXjr3qYi1VZ",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "thinking",
+        "thinking": "",
+        "signature": "CAQS5gYKEAgUGAI4AUIIdGhpbmtpbmcSDFzgHCp8XEECRGqbcRoMnDVDgK6AFHjyzf43IjC2OqDh3esiYn2HXVJdNmq17Xhx9HMKObHljk/Mf/YVuN2o7g/Zmy+7o+xF12Af58cqgwajw//MeCnvCUoY5o6MwQ7vp5fCOWSN/80rWEj+mXRl00D06QF23SMzbGWNzXAeRcggvFuJV4IJzUzIU6TL/cHq7jvwFVtVww1hRIzplSvjlXBg8ZEZ+vTTKcrKiWvGdF2DEisSr+GB86oyybLDQGWFXvqc9leiA/4E901Ma+REVUeo7DRR3tMtJeHCgfGYwbkbe+nDntIDAdouJFAnnUCVxtGjrCXnIKKmZNamP0e6ln9/6ET9+QPavfSAGx0Ca58qnSToJU8Zpn+9ziGNzGYNFwATzyweWPic1GwLeASoPdxdQR+B06BZU29+u5/RmgQRQ7Qtjpy7V+qihth5HdsRq/QKmL9JzyRPqANn3sgFIxwlhkFc9zZ5ZXzYDnsyvO04WEQ8CTR+23oO03TtG6+aG/XaAhdXrXLKtYrSP3HfHIDRPILdOpKD0IeOQjFe4opWRlUtINxkkLzlyBqeKZfuDwARgIKw3cBzur1nUj8nlcuGCUGgHzyoJCUMQCyys/791yNJ99d9ssS70depAeq8ZhyfiThk1MyhmCUytNa6qgs3THwA4rbamRKd4zftPXozC5H8RhtxxKRQuhQECz9vQ+IJdEWe6gWBqpkT6/PWP/vL3H2LsC/KOsPnnIBlmZAh+73xn7YONDi8ZThS6qAuSI6qz5dGkbi9/kgr75YOk8fP+34/xZbmk0xgYssz75//Z2t67PyG0ItDGUTvld+q3GpmpltrUv00XLcw2tEhQ52kLXMInjLLxzSHndMg1dKEXdWf6e62ueeSUcek4b+5Goa7QClzJDDQ29Tug+wkluxwWotMSgJyPrR+sMP6zZGAeMkeGe648mz/31uLT4uPfoM6RL0tFa+XE96Vm+8/l0F9rrJEepKil8Ij44PzipidqTYrLvT6jOxq+k6mgDylWz8JQivJ8kx7LrAyjH/GkAp5jSMrC1ZdcCr4mEWt+EsrMQgMFiLWE3ezGrS6NrTQEWYLOxEw+l2D70MJzq7eEXGCtO6V3psK47gOWVXT+6kE/y4YAQ=="
+      },
+      {
+        "type": "text",
+        "text": "{\"verdict\":\"PASS\",\"resource_address\":\"aws_db_instance.target\",\"property\":\"storage_encrypted\",\"observed_value\":true,\"explanation\":\"The planned values for aws_db_instance.target set storage_encrypted to true, which satisfies the policy requiring RDS storage encryption. The property is not unknown. The referenced KMS key (aws_kms_key.target) is linked through kms_key_id, but this policy only evaluates storage_encrypted.\"}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 2244,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 254,
+      "output_tokens_details": {
+        "thinking_tokens": 100
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  },
+  "latency_seconds": 1.3915875998791307,
+  "input_tokens": 2244,
+  "output_tokens": 254,
+  "returned_model": "claude-haiku-5-5",
+  "estimated_usd": 0.0003514,
+  "response_text": "{\"verdict\":\"PASS\",\"resource_address\":\"aws_db_instance.target\",\"property\":\"storage_encrypted\",\"observed_value\":true,\"explanation\":\"The planned values for aws_db_instance.target set storage_encrypted to true, which satisfies the policy requiring RDS storage encryption. The property is not unknown. The referenced KMS key (aws_kms_key.target) is linked through kms_key_id, but this policy only evaluates storage_encrypted.\"}",
+  "verdict": {
+    "verdict": "PASS",
+    "resource_address": "aws_db_instance.target",
+    "property": "storage_encrypted",
+    "observed_value": true,
+    "explanation": "The planned values for aws_db_instance.target set storage_encrypted to true, which satisfies the policy requiring RDS storage encryption. The property is not unknown. The referenced KMS key (aws_kms_key.target) is linked through kms_key_id, but this policy only evaluates storage_encrypted."
+  }
+}

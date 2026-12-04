@@ -1,0 +1,64 @@
+{
+  "job_id": "claude_cfg_7b7736e66216e3c93703_hcl_r2",
+  "attempt": 1,
+  "provider": "claude",
+  "input_id": "cfg_7b7736e66216e3c93703",
+  "representation": "hcl",
+  "repetition": 2,
+  "requested_model": "claude-haiku-5-5",
+  "prompt_sha256": "c0679341c52bf0e4e7d2fe74ccde4c5937cce02cb8d4c0abe6e5d5fc596d13fa",
+  "accounted_usd": 0.0002004,
+  "status": "COMPLETED",
+  "utc": "2026-12-02T17:06:42.315326+00:00",
+  "raw_response": {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011ChdGKsrcA44BoGHtWedPm",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "thinking",
+        "thinking": "",
+        "signature": "CAQS5wYKEAgUGAI4AUIIdGhpbmtpbmcSDBwKhHXrszNknQo3TxoM5neD2jVvuxIPzPVTIjBsZ2IzBaq7gvsMY0U8f2Yx+HjSblYptDDgSCD0Xye2ZfzWnPsRRbkmElpP23mbptEqhAa1yStefGFoDEi4YF8raOLg7CcrIG0QOzl5T7yJd2BhJUDngsgT2J/A6T2n+WkcXopmvikwvaxMQrJdnAfZd+finn2wJTy674Y4Kpm36QhdxsVKJ1pcOQuC6ivZZ0hj3pTgXmC2SKnes5ZVwRgSfSB36DpzsDQrGxEviWL7kVFr9JUKXpEWEUfKz0PVlRqa8h3MGVRUc61kPrmmoOt1IH+TrOZZPa1q65kZhI4AFOE8od3qJ8bOOsIo05pu2Mcz/Po580b31FH3Kr4YZfJz0LRvL1vFUDyj/nflYlGIiE8/jac56irVX5Mr63S7SAkm4Nr4NbYSw6rYN/uwkkuAU7EvuQoGHLJWU0wGk0Pw/0yAAE3/WdiW7gpbiXKFX6QVL8akg17EnwPE3uvOl92JqYL/JPKThGWwjZ/09UgXxFs591TDYspLB8nY00JdU7JNZtvbOHldqsZ5WRqRe2Qy5GlQAUzIN5WKTBf0lzX1k85v+i4KXvw310wY3YUGwnU8ldBIbp/sUJnHA+Sn+SHZnnUPOuzEDRMjuqkMnYjLm6+RAudQgzZ9a2ZW6LuE4JRBpCF4tZlpGL6XuODdneybAYzZutZJeEaLLFwvUcnXs3Iz7BbfrMK1qcGYWHi7SSdjy/G9Wj84+ccj7vW99JKREugdAYkTLiJohuTV0POoEtW6q5wSnEkx/aEeaywFmsjj8wePQ5Rvf3NYRK3GDbvlJ4icDRJquDCeSBhHYfSAhiSNhXcZPBjHjt//JIqcAQGETmM1gujeN6KIeWocQEVWntQSN1V8ghVMH9uZp95uMGRXwaHC/ioWQwQnlkKghK/lDy69VUC1iFsaxoGNtScj3/3wBkxqI0oJYsE3+4I8BLOgsUgxXb4IrwdRh9s6wI33jQKvlTEzCqx39yJjv13M7V9Y6rr+zV1i57CE5YY4eVO5p/yzUD36GCdwV8zGdMFjcYZx+/7CH4oWKtQsgZMZE3w/GjlNJ9XFSXos0ns3kQNX0iJe+Uvymk7ZXhYu5hDyPHAZ9xx3GAE="
+      },
+      {
+        "type": "text",
+        "text": "{\"verdict\":\"FAIL\",\"resource_address\":\"aws_db_instance.target\",\"property\":\"storage_encrypted\",\"observed_value\":false,\"explanation\":\"The aws_db_instance.target resource sets storage_encrypted to the literal value false, which violates the policy requiring RDS storage encryption. The aws_kms_key.target resource is defined but is not referenced by kms_key_id, and no other mask or override applies.\"}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 779,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 245,
+      "output_tokens_details": {
+        "thinking_tokens": 105
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  },
+  "latency_seconds": 1.4640268001239747,
+  "input_tokens": 779,
+  "output_tokens": 245,
+  "returned_model": "claude-haiku-5-5",
+  "estimated_usd": 0.0002004,
+  "response_text": "{\"verdict\":\"FAIL\",\"resource_address\":\"aws_db_instance.target\",\"property\":\"storage_encrypted\",\"observed_value\":false,\"explanation\":\"The aws_db_instance.target resource sets storage_encrypted to the literal value false, which violates the policy requiring RDS storage encryption. The aws_kms_key.target resource is defined but is not referenced by kms_key_id, and no other mask or override applies.\"}",
+  "verdict": {
+    "verdict": "FAIL",
+    "resource_address": "aws_db_instance.target",
+    "property": "storage_encrypted",
+    "observed_value": false,
+    "explanation": "The aws_db_instance.target resource sets storage_encrypted to the literal value false, which violates the policy requiring RDS storage encryption. The aws_kms_key.target resource is defined but is not referenced by kms_key_id, and no other mask or override applies."
+  }
+}

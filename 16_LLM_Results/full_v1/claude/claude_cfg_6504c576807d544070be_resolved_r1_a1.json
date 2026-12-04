@@ -1,0 +1,64 @@
+{
+  "job_id": "claude_cfg_6504c576807d544070be_resolved_r1",
+  "attempt": 1,
+  "provider": "claude",
+  "input_id": "cfg_6504c576807d544070be",
+  "representation": "resolved",
+  "repetition": 1,
+  "requested_model": "claude-haiku-5-5",
+  "prompt_sha256": "b1407a9ab78fee67b90725e8c47aad5246702cd4c38e75cc7a2038169b871fb6",
+  "accounted_usd": 0.00032189999999999996,
+  "status": "COMPLETED",
+  "utc": "2026-12-02T17:27:24.348260+00:00",
+  "raw_response": {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011ChdHuRzvs9MXNHd5sXxHD",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "thinking",
+        "thinking": "",
+        "signature": "CAQSjQgKEAgUGAI4AUIIdGhpbmtpbmcSDOH7f7JnIJs/+e11AhoMel4ICG7hQg5Seix5IjCsod455/imMDHeHGxaO/d31uMpZUv1kksjDk6b0DcrIZVVMhkIcyVRtKk9vnvL4fMqqgfYhqAYmhRq47Ow7fyWNpFlUX/ucVTkqO6jz8SN4/rp3u3NCQ9dwLpIHlo86tz5KeZgIJog/CRyIJl9OdikTVTZh9JdBWXN+ojKwL7zDTXAmxyVKtM0JDnvQC7QElh3f7rkFEQIidrKqUuv8egCtx40+WNtvBWqO9RkcIUOby9kE8+45dIi9afO0V6Rr1Yj8By4V8eTzRWaLjnNChlILxLl8ijRiipRuipL5Eo03+KcVPyEKlO0/LeXUfG6ZTshoDVC+1iCnLOYFB61biNlpE8mYskyvtgWkxs8HxnSHZNo/hX+7ZPLoNzwX+wuREIuZl3aK0qUkY2yy0yn4nQ9e4Oj9SP1oMMFqMrB7lcCGzWsyfaScemxllpNGJF/SaZeinuB53aJaHz7iBujinLjEvQhgNhTZ3GeWhOYD3Bo8JN6jWQdhXemoIQHwQDbKhhlPpMwZjCddv91JREd/XDs95qhS6S/1mib5ZoMapQi1A8Y6QvCImjD+V3DRZUTjtoeLImnK+F29+TsaN/nbwKJH8im4uJuyMr2GYn4UmQoDyQiy7QIzLpKPm7nPUUzOY6NE6HWpXcGu2t7utqcYZyQrbQLIGjnDSYdzXrn2zKYGE/EpAgwQEp99dk/A/8+7lLGKU9VGpog0myAi4/lWWxyDhTG6OnHLYbnWJuz8pDqY+0vY0bQcev1IimVItKlshYaYqRULtjeiDKWJQuRzXz2zNbbb2pBcaBKYRyvgX6a9xt0h7FqLF6zMSeXFz6BV2R5/nwghnJyX2rwmEIGumuWoWss3kd0PaftkXlHl/6AKJS/2Z7+iExyBQeBI9oPPbAPtC/QQtSCu+FINEtyI1bv0kt4aRMnTafXqFg3LNjhrOgANcYL6RDNOsBBZA0nBEy/lsn6DSt5U0YwSYh5KLs+Gr3XTOUbMzwBPoUhARhM0AP2hR7cqStRg2jtfWvG5ZRQwDWTFdJUnu7O4ZLgZAs+UtSTONncfPHPxo2NI9nR9KrwgzDdxGZtP+6eVRfhdp/NOTNgVIHbmRtMYdWZ0mqyRfyBRrp7qp7w2E1vHA+eRFwnP+EFpo86imt/ouPo0nqcpQzaZFp0uSd8tlG4RdEGZkpzYa7jlB5yhkCGwdg4cpIah8vQAoEbNEFA3SalsLg1IWDNDnJPClk56N8NVHUAag86/hXysnZ7lCvX/31RDvePgAEchZJ61vLg7VkdE0jHDFLGjjGZsssQubjI8XfICoG4oXCfw6cxBEPS7RgB"
+      },
+      {
+        "type": "text",
+        "text": "{\"verdict\":\"FAIL\",\"resource_address\":\"aws_cloudtrail.target\",\"property\":\"kms_key_id\",\"observed_value\":null,\"explanation\":\"The kms_key_id is null, and the resource has no resource_references entry linking kms_key_id to a KMS key. No planned ENCRYPT_DECRYPT aws_kms_key is present in the supplied data, so the policy requirement for an explicit key reference is not met.\"}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 1614,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 321,
+      "output_tokens_details": {
+        "thinking_tokens": 176
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  },
+  "latency_seconds": 1.6896430000197142,
+  "input_tokens": 1614,
+  "output_tokens": 321,
+  "returned_model": "claude-haiku-5-5",
+  "estimated_usd": 0.00032189999999999996,
+  "response_text": "{\"verdict\":\"FAIL\",\"resource_address\":\"aws_cloudtrail.target\",\"property\":\"kms_key_id\",\"observed_value\":null,\"explanation\":\"The kms_key_id is null, and the resource has no resource_references entry linking kms_key_id to a KMS key. No planned ENCRYPT_DECRYPT aws_kms_key is present in the supplied data, so the policy requirement for an explicit key reference is not met.\"}",
+  "verdict": {
+    "verdict": "FAIL",
+    "resource_address": "aws_cloudtrail.target",
+    "property": "kms_key_id",
+    "observed_value": null,
+    "explanation": "The kms_key_id is null, and the resource has no resource_references entry linking kms_key_id to a KMS key. No planned ENCRYPT_DECRYPT aws_kms_key is present in the supplied data, so the policy requirement for an explicit key reference is not met."
+  }
+}

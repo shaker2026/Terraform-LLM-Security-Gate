@@ -1,0 +1,59 @@
+{
+  "job_id": "claude_cfg_f5b46a2bee387b8fa30a_hcl_r2",
+  "attempt": 1,
+  "provider": "claude",
+  "input_id": "cfg_f5b46a2bee387b8fa30a",
+  "representation": "hcl",
+  "repetition": 2,
+  "requested_model": "claude-haiku-5-5",
+  "prompt_sha256": "6f44acafc1ccbf452943c0447b9f9ad73c342d9dbd8ce3274784319a282cd58c",
+  "accounted_usd": 0.0001388,
+  "status": "COMPLETED",
+  "utc": "2026-12-02T17:47:01.675485+00:00",
+  "raw_response": {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011ChdKQDY1HAdEEWJm8fhCi",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"verdict\": \"PASS\", \"resource_address\": \"aws_instance.target\", \"property\": \"metadata_options.http_tokens\", \"observed_value\": \"required\", \"explanation\": \"The aws_instance.target resource in file_01.tf sets metadata_options.http_tokens to \\\"required\\\", satisfying the policy requiring IMDSv2 rather than optional. No conflicting metadata_options override was found in the supplied data.\"}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 693,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 139,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  },
+  "latency_seconds": 0.8903061000164598,
+  "input_tokens": 693,
+  "output_tokens": 139,
+  "returned_model": "claude-haiku-5-5",
+  "estimated_usd": 0.0001388,
+  "response_text": "{\"verdict\": \"PASS\", \"resource_address\": \"aws_instance.target\", \"property\": \"metadata_options.http_tokens\", \"observed_value\": \"required\", \"explanation\": \"The aws_instance.target resource in file_01.tf sets metadata_options.http_tokens to \\\"required\\\", satisfying the policy requiring IMDSv2 rather than optional. No conflicting metadata_options override was found in the supplied data.\"}",
+  "verdict": {
+    "verdict": "PASS",
+    "resource_address": "aws_instance.target",
+    "property": "metadata_options.http_tokens",
+    "observed_value": "required",
+    "explanation": "The aws_instance.target resource in file_01.tf sets metadata_options.http_tokens to \"required\", satisfying the policy requiring IMDSv2 rather than optional. No conflicting metadata_options override was found in the supplied data."
+  }
+}

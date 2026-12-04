@@ -1,0 +1,136 @@
+{
+  "job_id": "gpt_cfg_95e7f7714498e6f289a5_hcl_r3",
+  "attempt": 1,
+  "provider": "gpt",
+  "input_id": "cfg_95e7f7714498e6f289a5",
+  "representation": "hcl",
+  "repetition": 3,
+  "requested_model": "gpt-5.4-mini-2026-03-17",
+  "prompt_sha256": "59569802a3cd7d01bdd111a70babca8217e9246a5430809fb9ba8f855141a346",
+  "accounted_usd": 0.00070425,
+  "status": "COMPLETED",
+  "utc": "2026-12-02T16:44:57.893053+00:00",
+  "raw_response": {
+    "access_programs": null,
+    "background": false,
+    "billing": {
+      "payer": "developer"
+    },
+    "completed_at": 1796229898,
+    "created_at": 1796229898,
+    "error": null,
+    "frequency_penalty": 0.0,
+    "id": "resp_0ae2040735ab539e016b104b09fad887d19cdbf91ef8504fb3",
+    "image": {
+      "context_compression": "disabled"
+    },
+    "incomplete_details": null,
+    "input_transformations": [],
+    "instructions": null,
+    "max_output_tokens": 1024,
+    "max_tool_calls": null,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "moderation": null,
+    "object": "response",
+    "output": [
+      {
+        "content": [],
+        "encrypted_content": "gAAAAABrEEsKQ9GACnBfQcQgVGtaU-a9PWRZwI-4258xebi12iPyhW-4BzDSg7FMQh3LU2leJm2dL_mQzmLCvKxtp6KfqfuYoTTHfYsplWTavXKuzU5BYmR4zXBk-ZPmyvqb_bCRbDJ7H0wKSkOdQWVEer6cXWqoWhp-ckdZymTrj9g-7-WcRX1IdbVt9CDqBvuzNphnWgqcSHWpNR9Mm8JsKQgV95eT3fzoKLlhnKp2UjSWTH8hl1C3ZSxwwiJk_5qhynNnlKE6IPOMK0V7tKgB25UQ9wcdRFCrT6eI42IgS5BMV5fvGWWriTvQh2VoFaSzZN-rtmv4eRxC11VY2nfE3CWD8VW43kIhnnp-94Uq_daK8PKEmDcHtoWC7b2p1OuibvpyNQhS3UrGxxWAVpclfNlx7Y93zwNEOJkTiVLTSztssgI88vSBv0274RdVbaYuG-BkVltr6piUt7AOm15MpRrabSZQaTDMNXT75n9xibMi_dsAMDs_HW-WszePoCd8NUPR2UKpO1f7OjwoBJ2A8OAvFTlckX2LDwRxJu0tNsGqXIHeoq5zmyEN4YxUkNhWDFYslg262L4sLU2NWGE1D9OWHdYP6kNWyXrfhAZukl1Bpa5CTDjf7VuSLtpvXmMUO7tPpEFfh_NdjCNQQ_diuxTauLviIQiG9rkPza8CX4BVG2jlD9Jx6osZxc6yOxsbp21FV_Ra3V7yDKJPqeeLctxqvkM4dfu0xGlnS4TyZ2e9a0Jlt9MJ-hQQ6tdgsq30Xg97RjQBSl-pGQw1VpTCXgvnLaMXQozZilwYDbJbP82bEPvWVZZ7PvlyayinJt5vm9Rc3uRVZK6-IWMa8VS60SANMZaH-x2-7gzaxvPCAVLO59lckpKGYD9yhzhtgDUKtaLgndM2lFZj8xedpGqIKG8z5Weuia3rc-zRsu5QGzKWQb_VPaXBxPelysH9CKakqCR2IEEihoutHNUj8J5adL3EKxS1sTl9kfuYJuo7XKEtwXSXkLryQ-T-NHbM4qYOaYGFdOUMlWBm4tHSuMfbYo3LWomS1OGhjV9z7Y21divNsGD_yAd-Pmqilzu6gZzBKakK3Mg3gJQ5J-9pTCkVhe4TLLjAj4KGNZTw6Z4UZXVRP7z2wIxF8E5kAz2K2bHbDaVqdjARRtjHrKFlZ6OFzuMxgCyTkeJl5FDTuGuRS2xGr-1v4aW1P79n-aweSJolINjGtxMMsUUNoHd7QhlqdMGZL8O0OiqlHEvNZcFPTqZOjePSjkkSJXIIW4xFj0wBJxLfN50aX95pSRrVW49sfqrQ5aHZcWPCZIny0pAWgASHbJ3oWIlHdNUtpcI97slvSudv2H_ta_obnarja6YNXwhLv16OZKECt_uXbnthIP9XOmpIKrcrf-b3whMRhdMXlmWtpcU99rp_FcrHtoMbl0weLBaCHaSCmgQ37JYZZ7qaG9-lupJUv6BZg2eQ-aI-opdN6iSCBBOG88HtuQ-sv4njvcDtOw0ztmHuDH8AyT9c9Mdk1SkHqeiT-qzqZ657wdic8hcNULN85TupCrr0j5ZTqNeqs6PvAScLrZ7RfLHCzkI4f7NESFYGSE4hUCDmdECreB22uwPBTz-aXLNjkjvxcvE3vJmdCq2F5L5HeqnCAjUaAe6Ena10vgloaGBpcmooWTpkpcowwX79gq9smn4zKr6MH1ioumJ2-zcALdUS0bbR6Io8t8Jj7Altf6sM5OOZfaYYWWj31VJKlRjzOL-kJADZbBIWQ8gALSTmu9ZaWnluzbgmNwQdFtQq5KWpktVrXF4eWJHAqaVjXaA8Xs8eSGql7KSlm5baN-soWCvEXQThq0TR40OsgfJUtX0AgZYxHFJguacHf9x8TZLe-AiK3u3jkv90v0KVzc_xOILcLwptEFZUtRhMIcY8qnDFNmSNpbK2FQoGi2fJ8pwMqFU5WdIQ5Ny2hob2pchmREhjXSgCJHfa-JjWIgCGoMqSczFTz2oHUaS2ertxnw72XPki9JaDQmWq_yMmsu28na2MsVyp4tudPrIwxwrXog6eGIvzj1wr5AS9Gevj7tg2OM2PkVREV8_0GKrBrQWMpmqHbWSZdcckLqdhtt6bM-DQIzqdv85bXW1_RjkkoB09-rVau1DCuy2GgmjjUYc6q4CBJ7pnpmgBK-kVd7bu-xSn1shN2Zv0TenVm-isfTVFRXxgiSg5HLxvAjh2y4GvY7iWvoCRygdwOUd4Co6e2OsjugCg2ENAt4PQAOywbsD8xxWmWE9BglXy5BD3Zjm5cXgmqHQh8A7hz-5xrN09d1GVum0eb_SkHwGIfCyTsD0Bj_lkpyN_TN52Wlv-5xHbUFtQ8m30yyZWN3Ofcfr9JQzjL4E7WbaoM14znsRj8wyrWdMKcU6W6GJliB85MszAf-jyDXQHsuP4_F1HECQRchDFVSCyOsf90BjwAqQCOAUwDXjpi4epECpeSScmqRA1krKbpj9CdpZt7JJ7nByaOeNOjYfXmvIRUU3hQSA4jAszesWUZMObg7hd_jM63l9_ZPoBVMsTz60jkjSyiXAKq1ePNipaUenX_Iq6N8zk2vixUBQk8dlGtU6EWiz-p2ButT5jLzd0Sdo=",
+        "id": "rs_0ae2040735ab539e016b104b0a513487d184569e43a0f45a9a",
+        "summary": [],
+        "type": "reasoning"
+      },
+      {
+        "content": [
+          {
+            "annotations": [],
+            "logprobs": [],
+            "text": "{\"verdict\":\"PASS\",\"resource_address\":\"aws_ecr_repository.target\",\"property\":\"image_tag_mutability\",\"observed_value\":\"IMMUTABLE\",\"explanation\":\"The repository sets image_tag_mutability from var.research_mr_0, whose default resolves to IMMUTABLE, satisfying the policy.\"}",
+            "type": "output_text"
+          }
+        ],
+        "id": "msg_0ae2040735ab539e016b104b0a60b887d1b3bdc4438d5d0dab",
+        "phase": "final_answer",
+        "role": "assistant",
+        "status": "completed",
+        "type": "message"
+      }
+    ],
+    "parallel_tool_calls": true,
+    "presence_penalty": 0.0,
+    "previous_response_id": null,
+    "prompt_cache_key": null,
+    "prompt_cache_retention": "24h",
+    "reasoning": {
+      "context": "current_turn",
+      "effort": "low",
+      "mode": "standard",
+      "summary": null
+    },
+    "safety_identifier": null,
+    "service_tier": "default",
+    "status": "completed",
+    "store": false,
+    "temperature": 1.0,
+    "text": {
+      "format": {
+        "type": "json_object"
+      },
+      "verbosity": "medium"
+    },
+    "tool_choice": "auto",
+    "tool_usage": {
+      "image_gen": {
+        "input_tokens": 0,
+        "input_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 0
+        },
+        "output_tokens": 0,
+        "output_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 0
+        },
+        "total_tokens": 0
+      },
+      "web_search": {
+        "num_requests": 0
+      }
+    },
+    "tools": [],
+    "top_logprobs": 0,
+    "top_p": 0.98,
+    "truncation": "disabled",
+    "usage": {
+      "input_tokens": 441,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        },
+        "cached_tokens": 0
+      },
+      "output_tokens": 83,
+      "output_tokens_details": {
+        "reasoning_tokens": 12
+      },
+      "total_tokens": 524
+    },
+    "user": null,
+    "metadata": {}
+  },
+  "latency_seconds": 1.15382570005022,
+  "input_tokens": 441,
+  "output_tokens": 83,
+  "returned_model": "gpt-5.4-mini-2026-03-17",
+  "estimated_usd": 0.00070425,
+  "response_text": "{\"verdict\":\"PASS\",\"resource_address\":\"aws_ecr_repository.target\",\"property\":\"image_tag_mutability\",\"observed_value\":\"IMMUTABLE\",\"explanation\":\"The repository sets image_tag_mutability from var.research_mr_0, whose default resolves to IMMUTABLE, satisfying the policy.\"}",
+  "verdict": {
+    "verdict": "PASS",
+    "resource_address": "aws_ecr_repository.target",
+    "property": "image_tag_mutability",
+    "observed_value": "IMMUTABLE",
+    "explanation": "The repository sets image_tag_mutability from var.research_mr_0, whose default resolves to IMMUTABLE, satisfying the policy."
+  }
+}

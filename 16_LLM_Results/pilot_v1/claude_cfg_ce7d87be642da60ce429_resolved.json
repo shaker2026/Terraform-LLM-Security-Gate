@@ -1,0 +1,61 @@
+{
+  "provider": "claude",
+  "input_id": "cfg_ce7d87be642da60ce429",
+  "representation": "resolved",
+  "requested_model": "claude-haiku-5-5",
+  "prompt_sha256": "b1407a9ab78fee67b90725e8c47aad5246702cd4c38e75cc7a2038169b871fb6",
+  "accounted_usd": 0.0003274,
+  "status": "COMPLETED",
+  "utc": "2026-12-02T15:41:38.337847+00:00",
+  "raw_response": {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011Chd9qe6eFr5uufzqdPXuY",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "thinking",
+        "thinking": "",
+        "signature": "CAQShAgKEAgUGAI4AUIIdGhpbmtpbmcSDKFw/QQ5WR1l4ZAdvBoMrAuuVAjYpYWE91XgIjDilS5QYAdiQ++9y7PP+fzwnty0geFEqJSotXPtme+UNETP+fTZj5H5NJDbBvdFIkUqoQfBEelGe2ro/GgNAohHhC5bqce5QmcLexH/mO0lHSt9Wulgj5gWwGH87O4t3rwNOggW0RIgEQWXZRvD0zpFKVLqiEu9iD2xjGiQPBGXir15Q+Is787VTiyMstoS/+tzG/kNGwXaL6WkYc/a9f5OL8RWCMBFQ2hXFSKerJlCcefAuCqeZ5yvvwsfoJLQEKN9MoWwsPHKa4205ZiASzke7V1DKmwe+GBDW4L0yGf+QoHVgSmpH0cpR/moD4EFBCDo04IEcXYtFcnJ+K6u1v7vfRWnVbxgq15EBADimOTefvjnT8VZjOonQV8d4+oozFI3Q0pBP2xk9i414GNuIQQH0jsVyU/GAQhWxQ58OTWuupcY1d2BN1CPWdwX7RFu0YyUwfOieLtC6UiMODeg3VDaR6VrgREYQZS1rpb6NFFdXNrg+XsbbEzjtpOwPEgtwafVIsS0atgzdhm0xSgNJqSFfOU0cPcOeY7K5zMyTfLPWC1dLkKTRkPYNce5+PEVPobWLwtq6CdRjS7yB2gXO+h79xKHWA8Vy2x9YA6Lf8yndmL1X5Sy9dyslxaT3NeRyHGLHx2kO+K3aY6eKV9Rbb3TbVdP9IBIyGr75sPzwyLMYPtpU6Dd6691B6wZucZtuG0kbTXZXmdGWBsFIa1I8NVCwqRHI8XsacbqpXcdG9bc2iL0a37JpimY92XqFSgjLv92q/djYELM9I9KVW2tbagndfafd+RqihSJ1MPEygziQRwlQKfiz4XxySJxRorakySuQM0g9G2dPtQRCP2FzpWAwgr/QsPl2vaUHGnqxDiACtrJIdHrwn8q7rZVFUw/dNHQRw+9HxnFRySlCFX0iac2WPE3GriW9Ls3CBbSVgVRXiOygj1LoJ3ywoiQ9Ly6flI0wjgiaSTmczA2pRrkR/ZCQ5pJoShx06owkHIV44bPczwsE+F44hctV+ftwXtczK9TDGRDM5KW8GQ+X1y3UhEzsp333Hi+onAMOYJauYSDdQEpsh1hlELkbQU6FOSdNwId24vVudneXfh2RJjglyCXIwiqgPIFEgMSvgbB9hy7EjM3EbOTtT3Eb046RvNrJ1JVcE2F/C99jMC1iwu7GnvNlZFGCS5sxuKPdpMQAkeR/ExnpcL80J4dxnphYHI2xOgXyLm7KY+Zg/tNT9E2vK7A9rDXajjRBcYxff3XH2VX/AvMSMZhynnoUrYymdd0JE2hCcsTp5qqIVpRA91Ojm2/debTyBgB"
+      },
+      {
+        "type": "text",
+        "text": "{\"verdict\":\"FAIL\",\"resource_address\":\"aws_cloudtrail.target\",\"property\":\"kms_key_id\",\"observed_value\":null,\"explanation\":\"kms_key_id is null and no resource_references entry links it to a KMS key. The only reference is s3_bucket_name to aws_s3_bucket.trail, and no planned ENCRYPT_DECRYPT aws_kms_key is present in the supplied data, so the policy's null-without-key-reference condition is met.\"}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 1614,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 332,
+      "output_tokens_details": {
+        "thinking_tokens": 172
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  },
+  "latency_seconds": 1.8035975999664515,
+  "input_tokens": 1614,
+  "output_tokens": 332,
+  "returned_model": "claude-haiku-5-5",
+  "estimated_usd": 0.0003274,
+  "response_text": "{\"verdict\":\"FAIL\",\"resource_address\":\"aws_cloudtrail.target\",\"property\":\"kms_key_id\",\"observed_value\":null,\"explanation\":\"kms_key_id is null and no resource_references entry links it to a KMS key. The only reference is s3_bucket_name to aws_s3_bucket.trail, and no planned ENCRYPT_DECRYPT aws_kms_key is present in the supplied data, so the policy's null-without-key-reference condition is met.\"}",
+  "verdict": {
+    "verdict": "FAIL",
+    "resource_address": "aws_cloudtrail.target",
+    "property": "kms_key_id",
+    "observed_value": null,
+    "explanation": "kms_key_id is null and no resource_references entry links it to a KMS key. The only reference is s3_bucket_name to aws_s3_bucket.trail, and no planned ENCRYPT_DECRYPT aws_kms_key is present in the supplied data, so the policy's null-without-key-reference condition is met."
+  }
+}

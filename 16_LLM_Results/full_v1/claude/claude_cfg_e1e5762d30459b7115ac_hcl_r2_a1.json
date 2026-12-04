@@ -1,0 +1,64 @@
+{
+  "job_id": "claude_cfg_e1e5762d30459b7115ac_hcl_r2",
+  "attempt": 1,
+  "provider": "claude",
+  "input_id": "cfg_e1e5762d30459b7115ac",
+  "representation": "hcl",
+  "repetition": 2,
+  "requested_model": "claude-haiku-5-5",
+  "prompt_sha256": "b49cd230e8a25df822b83f1ab81fafb1bdc97002ead092bb2133597f5f1c44bf",
+  "accounted_usd": 0.0002502,
+  "status": "COMPLETED",
+  "utc": "2026-12-02T18:07:04.065143+00:00",
+  "raw_response": {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011ChdLvrbQJakr6j89x19X6",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "thinking",
+        "thinking": "",
+        "signature": "CAQSqQkKEAgUGAI4AUIIdGhpbmtpbmcSDCdfMYfr+JzcaNyfyhoMRSU08AyR8UzJ1UOAIjDC6S59ib/KJTCUWGyx8cUtCN9y26mu+b1fvs8sJ1IEAIg1PHc6fEoj7n/7OzNF6SAqxgjzlCcNjxhZ29B5lBJPnTKekl4rMhsXb9lTuwL3D5PDLVVVCi9DIE/x2CN5m0TnUriDN2kUS1EzxnW19VYRcVnlgM7am5y8dyleJwqZSEzwHdwlG41fnI6dPPQ4Bax5OHpokmzrPQHny11HDU0r1zq1JPqmdmmVxPFl1LknvrevOhGfSTDblklQ565m/MWBHr0pQLfv8IAJn4fXORYDL1qPPg1e9ePKeoCbmhiRpfo8AXQa4C0kgGUKd+BmQAqftWsl/9P0jrv4rFTEWnnSPlwR/SGZnsBFWYikFGpIkRSUMrG/HBDrN8YoqgThL/tlqArRDZ59Dg3tmnX/kpj/YjpmRRIEoRqSLXjD77z3nY4ih9H+PQQg698APbUSe1Abng/No7Ig0pSsT1Ez4yv8aMegqW55XP77r93Dm4Phkj4gTQRPZ1VGwR7IcykFEggaz9mQq/dbYGna0Ox9f4NpaHn9XWY/aPVu/QbOe9f4lTe5pqS8lRpLnwjbKaLIfqLuJcaSq/5YvxvQJIWrw31HlNIoZMQwXgkHyFtrChetgcmj0DdKY/78f495KObxtd+GNHu2iPI6EG1mW1ZU4DDQwqPBreADMPTPSSBP7VH66buQI3sD6cwulovy8Nq3M+Cvp1pJMeGB0npeuzpZMS81PgvLAW3EY7oljtpNLsioYaJvWYmJ8vMtUh97DSc9pVdXuP+wWgy4zmsobWifP7xngkGdHpPSyEKAOVlyMXLFSTthq1zp8LJbkHBefDAXpIiXUF7qxovKizzIkyK4BlaSAHJPoAVyFPnWMDUV2FkVctmS0SfxRO6ITJCKhxaltPbbW4mRhdnibu5CsmMQzRkir/N4Uo0QlAx9Tb1ROG2BYxzJzPCDrxrq1WDcf4WHFLYVBrYub85lShaIOW9X0bC1RHk+PRdStmoZtnHLQqEIH1XvtB67QIhmA4Ltm7oJfFka8sWM2/qyZ+KxU9a3K1wlbu0bbxIMi9iIlsS4RUIdlj0dEeDzyORfL4WA9yDYYFng8jR+pjh5jNNrEz+qW0eTqnqHri3ZJPegVBuwiEN/Y9Jc8rqHRgLrcbOa3w8VrdUsm6GvCMnsEfEGiqYXVP5DyfSu3fCopelQCbo3/kn1x7OeSe+/DmdYdOH4L/F+n3B3ZuQIUmstFLPf7K/njFLYg0mM0d26OUbxf7Oih/iZ51N4RT0Xxzhxvhj4hJN5H0oZJQFOxy29HA2e/EuTT00MRtgAPv5h6rd0lyuGWr1UivclQcOnCkt2jlGD8aXi00FhrlxkKS8nxpNAU2lhkO41QgTVz9qMz96neNW1CV8lkNYVASXX2NlEL8ZX/qojB/mdsoi4O9mnJ16tnLc8pYRMG9CurohnAa9lSX6jwHROVZ3YzQhyFVCAo8swNSDgTCFx1zH0SIcg7EQbTMq1PZg76i/45nM72R2JPBpEZBvATKxH6W9GcS117RgB"
+      },
+      {
+        "type": "text",
+        "text": "{\"verdict\":\"FAIL\",\"resource_address\":\"aws_db_instance.target\",\"property\":\"storage_encrypted\",\"observed_value\":false,\"explanation\":\"storage_encrypted is set to var.research_mr_0, which has a default of false in file_02.tf and no other supplied assignment overrides it. The resolved value is false, so the policy requiring storage_encrypted to be true is violated.\"}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 822,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 336,
+      "output_tokens_details": {
+        "thinking_tokens": 206
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  },
+  "latency_seconds": 1.9559198000933975,
+  "input_tokens": 822,
+  "output_tokens": 336,
+  "returned_model": "claude-haiku-5-5",
+  "estimated_usd": 0.0002502,
+  "response_text": "{\"verdict\":\"FAIL\",\"resource_address\":\"aws_db_instance.target\",\"property\":\"storage_encrypted\",\"observed_value\":false,\"explanation\":\"storage_encrypted is set to var.research_mr_0, which has a default of false in file_02.tf and no other supplied assignment overrides it. The resolved value is false, so the policy requiring storage_encrypted to be true is violated.\"}",
+  "verdict": {
+    "verdict": "FAIL",
+    "resource_address": "aws_db_instance.target",
+    "property": "storage_encrypted",
+    "observed_value": false,
+    "explanation": "storage_encrypted is set to var.research_mr_0, which has a default of false in file_02.tf and no other supplied assignment overrides it. The resolved value is false, so the policy requiring storage_encrypted to be true is violated."
+  }
+}

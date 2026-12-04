@@ -1,0 +1,64 @@
+{
+  "job_id": "claude_cfg_75526d7ced9d2ad64c4c_resolved_r3",
+  "attempt": 1,
+  "provider": "claude",
+  "input_id": "cfg_75526d7ced9d2ad64c4c",
+  "representation": "resolved",
+  "repetition": 3,
+  "requested_model": "claude-haiku-5-5",
+  "prompt_sha256": "63f0057861bc818688f505c14e9ecccc7ed03eb77899da9e4150ea28782494bf",
+  "accounted_usd": 0.00033130000000000003,
+  "status": "COMPLETED",
+  "utc": "2026-12-02T17:49:50.252525+00:00",
+  "raw_response": {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011ChdKceayWXLruzoAeexV5",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "thinking",
+        "thinking": "",
+        "signature": "CAQS+wcKEAgUGAI4AUIIdGhpbmtpbmcSDPn5kGizqmUk1L8pBxoM4xGM9q6vC8rqS6DNIjDrx1iPL1P9EGnEGJVmf3HrEuHPdj0bfgnNgnj8K+GegBwFanC15DIMqssF1MBVwvkqmAf0a5++vlsBYgcA6zYowsK4X2iZc/i3WSVJgheVpGY8R3Ney9YFZPaSXHVGAmF/pDWKGm6XpPjBe+84g9AIk+uG51yXjUH9apewRJD1a6cf83uH4BWb99/VO/zCNgiHQInbTr+P5naPcS0nj0N1pR+CuljJKNdojVweNrhbOO2eUr6OCrAzlW3KSWntBqQZXJqi1GjekGMzqIfUBdcmAcg6+vY3Ji8Ns7rkbqZVYTITT7n8Jpmws0zLCtYNpLsfGPfu7goavjVWYNGSRMbNRNYVaqVN3FnKlErDuUxQvDRu3jrEiZRab491b9w5BwtMq2A0e5io9kNvpkRwNRdhZ2FS5ybma9R7J3O1zl97b5f2RzKuxObENxDEA80YWz5iZwM9X0aTkYR9ZSHBrRo2yweCXI6eur9uG40IXnim19dQWVmIw2NyLYod41hOEilD4L6g+PCCNQkq1CaE+gE2EcYkgkh6lAiX4qhReY6NMwNwoip862z7eODO9Eeh71M4XqtpMK8Ls8NMUCHXhxvXIO8prNE1Kn3TtveOExf8wcrC4oaOjKSd02uZ2dWsOWtJrcEcUldy6oJmK9g16PZoUGb2vdZ0Tpjd5XoWnX263vNIDIn0wKnBRYfJDvrr43jYo5ChBPoCUhFdVjOIw01j/Ezjes3KHabZKd8NBXJs8teZzK4m2Q2hf16R9sVNEoWx5FVhcBAxkVG3jUKzJOyMAFnYPSnO30P2ojnC+oW8qRNjhxb5tLtWFllWRwydT1TLBBEcQJgL2bzt1B08ni4/sjjQTqec8wY6JG3S/OEhxZqFt6ughAH3XtXsigcj+v+gwj0KGDCYKHs04iebBeUZmbioGSamIWmCuINNRS9zcAGNxnKv/WzcekHAT3562fc+SHPMTRbSDdJGYh06rfTXyGf0Qi47HiaYtNtrIaqU797V3UnqxMhr0n+sb0IIDK7YPHvgXsxgJ9nPIkU1ZLtOCXlv/XSdwN3l4StlBYzC5jmI6WmjpXph9Uw94Eko/MYE7FAy6rGx4ombM2QlMwJYKvjG8Zhv7aJkck/Y3AnFlKV/HTyplZuD9yeCtg/Bn65r0TfPCuExGeYej8hUcammKGZ1G5a046yYsEtyVPNNArcib+WQwi/z8b4BG/1bK4+By24px2+apqEzmier6MUTsEBPZ70y4X6w/Rzwya/YGgbP/tKs3Hkzm9btnCABDt5qypElBuGYJAmFxxgB"
+      },
+      {
+        "type": "text",
+        "text": "{\"verdict\": \"FAIL\", \"resource_address\": \"aws_instance.target\", \"property\": \"metadata_options.http_tokens\", \"observed_value\": \"optional\", \"explanation\": \"The values block sets metadata_options[0].http_tokens to \\\"optional\\\", not \\\"required\\\". The sensitive masks do not hide this field, so the literal value applies and the policy is violated.\"}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 1928,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 277,
+      "output_tokens_details": {
+        "thinking_tokens": 155
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  },
+  "latency_seconds": 1.6365923001430929,
+  "input_tokens": 1928,
+  "output_tokens": 277,
+  "returned_model": "claude-haiku-5-5",
+  "estimated_usd": 0.00033130000000000003,
+  "response_text": "{\"verdict\": \"FAIL\", \"resource_address\": \"aws_instance.target\", \"property\": \"metadata_options.http_tokens\", \"observed_value\": \"optional\", \"explanation\": \"The values block sets metadata_options[0].http_tokens to \\\"optional\\\", not \\\"required\\\". The sensitive masks do not hide this field, so the literal value applies and the policy is violated.\"}",
+  "verdict": {
+    "verdict": "FAIL",
+    "resource_address": "aws_instance.target",
+    "property": "metadata_options.http_tokens",
+    "observed_value": "optional",
+    "explanation": "The values block sets metadata_options[0].http_tokens to \"optional\", not \"required\". The sensitive masks do not hide this field, so the literal value applies and the policy is violated."
+  }
+}

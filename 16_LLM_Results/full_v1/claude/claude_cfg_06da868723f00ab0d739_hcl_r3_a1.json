@@ -1,0 +1,64 @@
+{
+  "job_id": "claude_cfg_06da868723f00ab0d739_hcl_r3",
+  "attempt": 1,
+  "provider": "claude",
+  "input_id": "cfg_06da868723f00ab0d739",
+  "representation": "hcl",
+  "repetition": 3,
+  "requested_model": "claude-haiku-5-5",
+  "prompt_sha256": "b613e9203c642b0c84aa1c98fcf2d46562d9079781039f91b9f11f81cbac0915",
+  "accounted_usd": 0.00021690000000000001,
+  "status": "COMPLETED",
+  "utc": "2026-12-02T17:07:33.979143+00:00",
+  "raw_response": {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011ChdGPgik4M5hz9csTnAHW",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "thinking",
+        "thinking": "",
+        "signature": "CAQSgQcKEAgUGAI4AUIIdGhpbmtpbmcSDMsqvOkD3V2LAjqzuBoMKlbCee2yy/gQsEbQIjANVhwENWUQCEdfQYDp4njmPQv54eXyfBaepACuIf5O3y4fzHD/YQQ6uy2xum9mI70qngZcxU/5zJY8nQ0YmUj3xNNt8KpFUSSJRu7YN6PyLZOY9tmOyrWl9liS544asN5gTbKTrShkoy118hf41TWDZ+n0pJ/4dgzXi2EtGXu6iwH2N/ZeN6B+R1QyeOJt4716vK8F1XxYL0DeYCXopNH1OQ83PNLjX9v2EjFC5bYLv4S0BZDWfUzPKe6Cc9WujqfPriK2vpN++r5FIsVz+Gp2ZL2jXjezGo9T4N0b0uqUeFN8aDZWqqFE27MfMx2r1EzjXqRgEJ+NLcVXPhfQj+nqxhzYhPL04hnNKQ2cicUzd0GtTiY1CrjXfwipKoAmCcws6oLp5sfbODg1kTP+0kW3p0g+prSqhMIDF8hjSkrM5/9U/xc6lr+bgEYedh3PnxlBFf7fvQhHfvL+7wgXGH/B+c6nWPkSlC50sAuUceg0TlCqStyr5ZCNtmGuoL7wt75LgX5Lp3ROdi7c/M0ST6YdhqYJNp3JxceUuWx4/YEVilZLRu+DM8unGIeICweV/jZsiKD/fvvo3Ge2vGPy/627wyb7HPSWlRHtkyjDxho0bLZOBzwbZzJEOihtEuB/b+PuXfekNh0b+fnW5FsPz6PyRv/93oQD9yrVr7Rq1dz2H5Bv1gFWX5Vnqr87tDjVX8oaDb4WF0nGzJCui+fiXsnUucYV+4KahdPS7UluE1cYsqo/sfJyYOEeP/P6fiVu6iboAvgmsLOg9symxaeiQ6GOr8XJh6JVfuLWvUmuiRO7h6ZpNJfZTBVdNDrqhS5QqwVCxc0R7CHk44Gr2G+PyYldgnMMMHTQkFwHJM758yBB/mNMw5hpt53shItOXj2/tml2ch1cWDkwxoKcb1q6+yo6rTGqh9UdMWNBYaHb+47PfOzbn+oWVej4nsnw09bqCxuRZdlZQLL54wPbl/R5i/JB6IMLu/trohaaaeSODabb+2i8Zb1LGxfFc9GhcBE/rQIqZGIr7wiUw+1yIUg3hJotREbZXTp3MeZSvKSyGZP5na7/iSfmunkGBxtho9A2d3uRnw9I0kbYBv3IYwyjCnvUHm0vPZkHtPjAcFMGI18BPO0YAQ=="
+      },
+      {
+        "type": "text",
+        "text": "{\"verdict\":\"PASS\",\"resource_address\":\"aws_api_gateway_method.target\",\"property\":\"authorization\",\"observed_value\":\"AWS_IAM\",\"explanation\":\"The method's authorization argument references local.research_mr_0, which resolves to \\\"AWS_IAM\\\" in file_01.tf, so the method uses AWS_IAM rather than NONE. Other method settings are outside this policy and were not evaluated.\"}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 859,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 262,
+      "output_tokens_details": {
+        "thinking_tokens": 123
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  },
+  "latency_seconds": 1.5447489998769015,
+  "input_tokens": 859,
+  "output_tokens": 262,
+  "returned_model": "claude-haiku-5-5",
+  "estimated_usd": 0.00021690000000000001,
+  "response_text": "{\"verdict\":\"PASS\",\"resource_address\":\"aws_api_gateway_method.target\",\"property\":\"authorization\",\"observed_value\":\"AWS_IAM\",\"explanation\":\"The method's authorization argument references local.research_mr_0, which resolves to \\\"AWS_IAM\\\" in file_01.tf, so the method uses AWS_IAM rather than NONE. Other method settings are outside this policy and were not evaluated.\"}",
+  "verdict": {
+    "verdict": "PASS",
+    "resource_address": "aws_api_gateway_method.target",
+    "property": "authorization",
+    "observed_value": "AWS_IAM",
+    "explanation": "The method's authorization argument references local.research_mr_0, which resolves to \"AWS_IAM\" in file_01.tf, so the method uses AWS_IAM rather than NONE. Other method settings are outside this policy and were not evaluated."
+  }
+}

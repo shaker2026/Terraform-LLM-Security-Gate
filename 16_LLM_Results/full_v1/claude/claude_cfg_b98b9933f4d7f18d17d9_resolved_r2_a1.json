@@ -1,0 +1,64 @@
+{
+  "job_id": "claude_cfg_b98b9933f4d7f18d17d9_resolved_r2",
+  "attempt": 1,
+  "provider": "claude",
+  "input_id": "cfg_b98b9933f4d7f18d17d9",
+  "representation": "resolved",
+  "repetition": 2,
+  "requested_model": "claude-haiku-5-5",
+  "prompt_sha256": "48873c8abe035d91e5905cf230037d6bc0460d5dba7e55369ef72c5706a98c5c",
+  "accounted_usd": 0.000451,
+  "status": "COMPLETED",
+  "utc": "2026-12-02T16:47:22.970816+00:00",
+  "raw_response": {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011ChdErR3CfFvKW7gD1K8hX",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "thinking",
+        "thinking": "",
+        "signature": "CAQStwgKEAgUGAI4AUIIdGhpbmtpbmcSDC0q4iUgwKUlJ9LcDBoMGRGAtHhXF42cmWQjIjBS7RDhFRfnxRjQyLh9imDsNNQdKelnzpgROgSNBKky8eCnX4nqCAaXFSpP35Kg5o4q1Ado/fgosOeEBHBI+go0IYnrmLHI9+sI/GSHNSvmt9BBZhu7qPXWMlCYtmQkEBpJ4Ql+i3FLhbLW4OrD8/btozockFGzzYlurf0n0KGv28BsfixUpM6tEVrGIPyEiv8sbh0ECVHIuiCR0TuzOInlVdr08eHzGf3C1zURJuBOJiJuO73lt8uIoauJd5DOGGX9Hnw+K/Zr38FA1tU3YN3Z0e0BOZV2KiQhKmhmf2pke6C0UDR2EFV3jY+cpEO16x9AP8JA3hTYQPYylfr1gpvFL7bZef13LnD1QBABBeUdxtacqMZL6oeIhoTM+yoZm0Xyrdmxq0ddMlQ/ghd1M0NN7RaHc89440LXWd6h+5w/9gV5VmofoXQltJeGBfdl3O9m6u5tUsBo4Uy1OJoicGpLzlFQCo9MK3SKAM41QmZmz9C4BtxjhgTjgJBM+jsdNgDgV0ZZsFn+5izqpDquS3vSDQff4hR0juPtqEEbZxK/bktM92nupJY24cpEjUWdjRAhEreMIvS3Pdhy1mKkLlpJH0xiGiQgKPyRc9nlUQ4jH6M2YGXW4sLKb8D7AAbg84S3Av6yNi4HAwgHXoxYwUA/d/Nw4TXY4QdSes8TPPUDmRICecs6eeZV4g4ldcamlsq+GGNtx+oJmFr8ND4IWigr1KjCAf1fb8MNnxYZISMAnqmGeB++An8Yh7P5UHSeRODfsbPL8mhg0Nqe2lPq4fA3m8aVATEcIrC5KJmPjsASoFKj8nUsINxTfqQ/i2Gqvdbj9drB8faorgVFmDjGpMceXOMccJoQWiLdSosK4bMJ53ha8hfI2VvilCv8282y7+hHJfw6cp5dFz0hV1tJbcKpS00s3uKSCBFMpg5IaHRMg81ppC/FGdpaIiQYJkCdQWeFpTq5UYOcsa+XqjexAgkx1ZURQdYcc4IbHCl4pbO5msE2DlmxNuwzLonktmiKL38FlbmXV+RoauvW5O91C8WSC8k1NmDXF/dvueCr2A6JbyOCOoCNRKjQty0KfeTJu+FAb/pR+DBvF52R8P9DJIcUQPBe5NSbTw7xfJpAO91BgfzU1uvYOYaDk+Fj8QbYxoWvUot6gMHaGRKJiSPuHYBV8OUREDqNS9Q8UuCjjP5DdIYrngiP45aI+ZheGOWu27z7BLc5FAD4Gr1VKLj4eU2Fv/Dc2k3inhusF/ECJebGjKmsyN8xBhyMS6bxqIqBt4blk2jKsKm1bFphb3vejwBiVi9pnM2lFeDawOcZMzkM6j4Ht7P8L3m8mMHESnc/y8xhK4HSms0e0JFi3JpKLxb4PB4J2aP0IRgB"
+      },
+      {
+        "type": "text",
+        "text": "{\"verdict\":\"PASS\",\"resource_address\":\"aws_cloudfront_distribution.target\",\"property\":\"default_cache_behavior.viewer_protocol_policy\",\"observed_value\":\"redirect-to-https\",\"explanation\":\"The default_cache_behavior viewer_protocol_policy is set to redirect-to-https in values. after_unknown does not mask this property, so the literal value applies, and it is not allow-all.\"}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 2910,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 320,
+      "output_tokens_details": {
+        "thinking_tokens": 182
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  },
+  "latency_seconds": 1.7378104999661446,
+  "input_tokens": 2910,
+  "output_tokens": 320,
+  "returned_model": "claude-haiku-5-5",
+  "estimated_usd": 0.000451,
+  "response_text": "{\"verdict\":\"PASS\",\"resource_address\":\"aws_cloudfront_distribution.target\",\"property\":\"default_cache_behavior.viewer_protocol_policy\",\"observed_value\":\"redirect-to-https\",\"explanation\":\"The default_cache_behavior viewer_protocol_policy is set to redirect-to-https in values. after_unknown does not mask this property, so the literal value applies, and it is not allow-all.\"}",
+  "verdict": {
+    "verdict": "PASS",
+    "resource_address": "aws_cloudfront_distribution.target",
+    "property": "default_cache_behavior.viewer_protocol_policy",
+    "observed_value": "redirect-to-https",
+    "explanation": "The default_cache_behavior viewer_protocol_policy is set to redirect-to-https in values. after_unknown does not mask this property, so the literal value applies, and it is not allow-all."
+  }
+}

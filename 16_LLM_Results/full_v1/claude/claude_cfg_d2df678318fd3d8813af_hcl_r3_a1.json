@@ -1,0 +1,59 @@
+{
+  "job_id": "claude_cfg_d2df678318fd3d8813af_hcl_r3",
+  "attempt": 1,
+  "provider": "claude",
+  "input_id": "cfg_d2df678318fd3d8813af",
+  "representation": "hcl",
+  "repetition": 3,
+  "requested_model": "claude-haiku-5-5",
+  "prompt_sha256": "820069fd4b0448eec093eb52c2fd0c03de1d1acfeca4bc74d521f386f165e490",
+  "accounted_usd": 0.0001657,
+  "status": "COMPLETED",
+  "utc": "2026-12-02T16:38:20.459062+00:00",
+  "raw_response": {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011ChdEARpCuBt87TH7noZSx",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"verdict\":\"FAIL\",\"resource_address\":\"aws_cloudfront_distribution.target\",\"property\":\"default_cache_behavior.viewer_protocol_policy\",\"observed_value\":\"allow-all\",\"explanation\":\"The default_cache_behavior block sets viewer_protocol_policy to allow-all, which violates the requirement for redirect-to-https. The value is a literal in the same resource, so no variable resolution is needed.\"}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 947,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 142,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  },
+  "latency_seconds": 1.1100329998880625,
+  "input_tokens": 947,
+  "output_tokens": 142,
+  "returned_model": "claude-haiku-5-5",
+  "estimated_usd": 0.0001657,
+  "response_text": "{\"verdict\":\"FAIL\",\"resource_address\":\"aws_cloudfront_distribution.target\",\"property\":\"default_cache_behavior.viewer_protocol_policy\",\"observed_value\":\"allow-all\",\"explanation\":\"The default_cache_behavior block sets viewer_protocol_policy to allow-all, which violates the requirement for redirect-to-https. The value is a literal in the same resource, so no variable resolution is needed.\"}",
+  "verdict": {
+    "verdict": "FAIL",
+    "resource_address": "aws_cloudfront_distribution.target",
+    "property": "default_cache_behavior.viewer_protocol_policy",
+    "observed_value": "allow-all",
+    "explanation": "The default_cache_behavior block sets viewer_protocol_policy to allow-all, which violates the requirement for redirect-to-https. The value is a literal in the same resource, so no variable resolution is needed."
+  }
+}

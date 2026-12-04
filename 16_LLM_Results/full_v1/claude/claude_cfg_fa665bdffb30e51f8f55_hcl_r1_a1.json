@@ -1,0 +1,64 @@
+{
+  "job_id": "claude_cfg_fa665bdffb30e51f8f55_hcl_r1",
+  "attempt": 1,
+  "provider": "claude",
+  "input_id": "cfg_fa665bdffb30e51f8f55",
+  "representation": "hcl",
+  "repetition": 1,
+  "requested_model": "claude-haiku-5-5",
+  "prompt_sha256": "87dd532cbe5de6d149fee7ec31a18681370ad8ffb568969273f3faa10397ae31",
+  "accounted_usd": 0.0002588,
+  "status": "COMPLETED",
+  "utc": "2026-12-02T17:55:43.584217+00:00",
+  "raw_response": {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011ChdL4h2nxo9td9pLnSxgG",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "thinking",
+        "thinking": "",
+        "signature": "CAQShgoKEAgUGAI4AUIIdGhpbmtpbmcSDN2gLYnH2UuNoO0OSRoMN/8QQ0gcuGHMhSY9IjCTBHr5NTxGZuB7fdYSw532NUsxNOICPmGFSFjrIJ7pT+O9TyNZcIXDNh9FBhSumPMqownDkKUTGoZUZpY7bZsL3wGkg9UPxNJPIPYDY6JpUaoABn+/SB6QUOF4lpUtNK8ySz8/n9I1xU1HaKiJQk/da7DqoFoIK87s0sNzeFDj5Mzc43jd6yw4wlpxi6O/hYvYJlEeQlbxS8Mdgwj762plpAZU5u0EHqIzpxVVr0lc8GycyEAXiA16+Iyt7J5wk5yctRGl+VmASBQVwle6ex+/TH/jAnb46XZMS95RTIC2QIBqRn8x6XBkCbquO9MXuOZ32k9hiksjFMmrXE8VABLoh2A6JhN62AUQZQjwX7FYi+wSGeGzyaKvVUFH6uiNdmyHD1l1zwXusFq60FMI4hVn2tLmOujBBRCgWhbDyJRuCyNtwCrXQu1EYKFtGKDTJ1Gl+4Epv1GA0IIjiF2Pl283DhbelDYfnGks82Yjo7wHwbWAHY7K3/lTLnTKPun7YkXW+J69hDFv+YWXjryQ+ybvxh/eLFz6+0CO0kCur/P2KLvIzfSWYYkHVdkhJQoxaHU1WWH3+JYhERMbWHPtVbPi/yjr6SLkmRpQRDNgOHghwAAPWB9LCKlDGvOpEXOStpACqYvl8UH8PTNRsVDDAzqbgZkXYMxbIxdKYZy7xJbDFMyQqGtdgZ7bbGDyiyhIjntuoKa3XK6ITP11Cp8RQv/tGJ4oey14pKsV4E232w8oljt2Ap5cXdDz7BFPu0gfjAxwkRFrZPgG2ExMAkni33HXi4zel1l5dRmIS+XvNvlqg7neZuEYL/82inUL20kblBFAr/O0ocGtas/7gvmANV4PXoKkXjAR/KpaK2EQduajQpK6HJhuUnRzAaTPgdqE3IQnYrD9T7Pa1LshugN//Cj9nCx4W7DcU8hFtxP9e7NyQhw0suMJnP+1jICjWel8s4VAnk7uG3dOc4qCYfulPKLesDOpK45JD163t4gcXoNmxHWx9gh0thTW+oQxWL7T2carj3pFQMMsDN2k7aOTLf/lf4Tfncc6nztst6heP7ShQSe+IXNjTUoGjkanMgW39rkdT8bsaeuB+81e2xxr9VMHKT7SgEU/ABjjnVDJOA5aSJ7tH/SpCAv4dAjZ5kQ6ocRUSB+rU900S7CqYJkCIOKwAH9veIFCoB0SsNfaPe61Y9BHpf11Eg0M6yNXvr2loeZjxE/0UDUv0eDs5MNQqZvLIgqEpMPa8XeOfy6vSfn4LJe3FjS/2FZhWR/LsfY3Tnjf6mPCIWXKWZTp5SNSzkdn8QJPqaFI+mDRf9stp8DuCMVzzQ6Lk/xfFL1T1INaPJg9ZAnW0CCOkimARLG/HiJ2+cJ4Ouc7+gYM575mMwqkIoymJaWI4FwhnlykJ1/zjsZrw5Vpq4fb41E4c/FFChs0rS3ZvQOmLZfsS0ypKNGrwigptJ5KMfyMquMJiswJh7sqVBIOwThNnn9BCRu09Tlgc511pCctOcXaRggRRKCQGX42Tl0FNLoc0meh4bN+CqEARJ5fSBXK00Kav/KVvdKAGkokHjQ3vX7d+EcJ/4fO1H5+UCAhR856bQG+S2Woct+Vyi+2vnNXrkeKyeFkOZUZCnW3yNc7g0XC8yNOncnzhfe81k2AshgB"
+      },
+      {
+        "type": "text",
+        "text": "{\"verdict\":\"PASS\",\"resource_address\":\"aws_cloudtrail.target\",\"property\":\"enable_log_file_validation\",\"observed_value\":true,\"explanation\":\"The expression 'true ? true : false' has a literal true condition, so it resolves to true. The CloudTrail trail aws_cloudtrail.target therefore has log file validation enabled.\"}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 818,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 354,
+      "output_tokens_details": {
+        "thinking_tokens": 236
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  },
+  "latency_seconds": 1.9448661000933498,
+  "input_tokens": 818,
+  "output_tokens": 354,
+  "returned_model": "claude-haiku-5-5",
+  "estimated_usd": 0.0002588,
+  "response_text": "{\"verdict\":\"PASS\",\"resource_address\":\"aws_cloudtrail.target\",\"property\":\"enable_log_file_validation\",\"observed_value\":true,\"explanation\":\"The expression 'true ? true : false' has a literal true condition, so it resolves to true. The CloudTrail trail aws_cloudtrail.target therefore has log file validation enabled.\"}",
+  "verdict": {
+    "verdict": "PASS",
+    "resource_address": "aws_cloudtrail.target",
+    "property": "enable_log_file_validation",
+    "observed_value": true,
+    "explanation": "The expression 'true ? true : false' has a literal true condition, so it resolves to true. The CloudTrail trail aws_cloudtrail.target therefore has log file validation enabled."
+  }
+}

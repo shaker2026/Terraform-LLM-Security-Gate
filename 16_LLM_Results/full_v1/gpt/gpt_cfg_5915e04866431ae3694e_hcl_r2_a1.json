@@ -1,0 +1,136 @@
+{
+  "job_id": "gpt_cfg_5915e04866431ae3694e_hcl_r2",
+  "attempt": 1,
+  "provider": "gpt",
+  "input_id": "cfg_5915e04866431ae3694e",
+  "representation": "hcl",
+  "repetition": 2,
+  "requested_model": "gpt-5.4-mini-2026-03-17",
+  "prompt_sha256": "347fe55d4e104ab65822ac85ded307eb54be0012c2749feb617480a36912a036",
+  "accounted_usd": 0.0009495,
+  "status": "COMPLETED",
+  "utc": "2026-12-02T16:52:05.186801+00:00",
+  "raw_response": {
+    "access_programs": null,
+    "background": false,
+    "billing": {
+      "payer": "developer"
+    },
+    "completed_at": 1796230326,
+    "created_at": 1796230325,
+    "error": null,
+    "frequency_penalty": 0.0,
+    "id": "resp_07de14f659b0328f016b104cb548a487d18115a47ceeaad179",
+    "image": {
+      "context_compression": "disabled"
+    },
+    "incomplete_details": null,
+    "input_transformations": [],
+    "instructions": null,
+    "max_output_tokens": 1024,
+    "max_tool_calls": null,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "moderation": null,
+    "object": "response",
+    "output": [
+      {
+        "content": [],
+        "encrypted_content": "gAAAAABrEEy1QPEiag9_sMkdgPx8sofQVRz-eRXs26_PYPhOVY2RYYpNnxbtC4wnm-TnznLOIiSToCVYxuNzcvkZYyeAPzqXzA_E1n-J4D0itXJSscy_S8BVlEHxYesCBdUGa5ZnUfhC2XsUlPpm0XZg86QAjwowLrSxxXB5vOcNkkwAB0qqJ-JCL8u0rGcXY5sA5b_T57wBP9uyV8zfbzoA0yXkVhUc_-wrzIsg2SKqE9ypFIchLEk8-urLN2i8ocQjrD1na7gMKxTiInIs6PDnPxU3hCEba2QW-0Rv68Et6E-B4HyN71HWA1KNSe57dQ2sNvhJo8_my7MyKO7Bm8xTjx4eaDEaP2BL8XlbYQr2Bfu4vRUCCFGp4As-IVkgIoov5ttnnFRARHW6X-4JWKCcTUVQ50k8gWaCAI2ud_ebfoE62DZPzbLgOP0gqv9-heMlP401IERTp-ltNeKBx_b5Xlat3B-HpMseJV8bmMrHQBTCjYROvqhjdxN7sq3PEk2Fwr0mufBM7sLGOWacP8nkeBptVi2JiSXsBIK7ydiXX_dmEcmcfpbzjLWoFNxH_GM1hDXcnOykBfxnQ6gAsFOOv5cTvaxm6hHgaFOVyV7rGhEuy6iuFWHPpzni0l8SiJlHf20ZbhXQSF-pJ5nEHaniSI5ESUmD_KJmhlHXhJNlxgzgauR4NN3a54A2RTQJMIgkgNDAOkSKybh1Ei7FnCdtGhxTKEfIBedbIc4WQ9hFRyFgQM4TFz4BD8FyGu2vUYvUDTzXEZWRfll3Dn69vWFNe5kN653zvkL2iIZfq0kf2lFeWGv_8IViW5G1EZZRqVF0Kfji2VnB73k36JArLBlGhhONyOy1W1QZoZw2oiyl_oTvKuyukZPmLVDoJ-u5EwRs0bUrAKK7_b3wE6Ps-_eReQYexbH8mmuU-sawIhml5MDokAI_SUyrqoSH-IMEC9LcSmcWxu26dMgAFEA0m_vt3SHc61bV7jNsDbG57W4Tl6OOGw3LrFjgrHcRxxjQk6F53BNZZViGCosaoqLzantjaotbCj-4HDMIANdLjpQ2UNV6W0h54InNAofIV1r1AkblWglPP_hKzwHaoUCDLfKOtr1auFE1WOUt5SKpnAWPvC3uQdWTQ8BCqTiiUOeSK6gtlqMTaYVN6KWKFclcVZOqSb-Mqe8vzGnWJDeJJ_X19y-JmMheLhQj94AYXYaULkn0ESi5kYReUPMyZtiqUDibXZEANnhJbyccHg1Hq6NeH2fJqk2b3bRkzlFl7KtG_Wcec-G6OgRauyDcvD8R7z_oxpbHTLqJsIp2hh16dl6aS8fiHpbpDOP8sbSwMvlLc0st3I82CZA_Zwm4bTyOAfDDr9ZcvjBQ6713bYrWKJYb4YZv_rY-lROEp_uZg3zayDflC3G4xIDbRCTpF4Bu28jXzhikrYdefw85uz_ij0F892KO9Ry5vmMnqPuTxBj2OfIKu_pHiPZfVzjpV41FjrikHxCFtkCMnglcJ9hVmbzjc5j_vSXARlt1cBFK5-oLdKxDAIJwfGSt4BYs0y3iKL9xuiC30I28_Q0DBM1jN2I1GmE0QRAxVVnX0hjQbaO21ykGLARXh0_fb0MEiyFz92LlzbJdfMJ95tcTV8uBsPOsE1nFmGq7LPFJ4lQqIw5ci0tEZJnYh6b53_n7nCLxaBk7jyEilw3CFjqxuS_yld1kQ1o_TkzvV9Lqh9fi6VwZ6Em84v2rej8rJj3xwdmqU1IUvm1_j6NFVwbfmJR0R5y5NnSkIPf8VtDiwJ_oEXZzWDtcjH-QCAer2b6FSr5xEgtbz_-C0xMzb2_uRqxc15ay2nwngX7noRY5c4Dos4-lFBvZTnnGOI3_PU06sdTTVIdT-rL84E2fJAXUrMZSar_gomkmsOG2MXurctWZCkOknLKKnqWMuI1SKKgH8svLSWxQomNnXMgtHDPcVwUc0MkxlUouv_k2c03jLVOnW3dlcJGgYmV1fPq5AWd0qW10K3GWAf_PFPJIZ5ntLO2YOI1AoPXpQbzexD38GG89RCQfgXwUzcviwyhZ3ZbDQcd9PjuQ12aEj5e57w3egAyM4yFmzKRqNBcgEQH8Mwt5Qx1qDKL9EANkFkRB14bEzrCgPWszz0ysVPtRCyWuVL6c-tF4S0PszovPiY2_zyXDuWI1b8tB0-Enkp0_NvSUXHRXDIvS6WAVZDKRqxqWwzgiCYPeGPHlY5uJAqM2QTnFcDMfaIs6gW8mf8QTChJ38JCvHbK1tHXB3_wRXmJKRXPzxZ7NoweNHgTOWIg3gHb_D5Hd9Bq6cQVDQ1T8KmQGYXRe6qeB8HiNtFbfZoBChy6H9c3TbY8OxtucJJDBPi5bmMIAR6oluNGFodBQ3x90JRXwfm_LRUSEtlDNCWBfrWcJqCHn-z-UwXpC6L2xVy7FWTsmSq4U1BeLwfSOT0U1D2INqOdAhUnvGU1R2ryutZP8adytZ07WYiDlEy50DfWajCyF0mG66QC8zjhG14htNNhN9WasPQNUADFXZz6OtUOVEvS-ffKLMD-dQZ7e5I8hdJUVTx_zZUw9x6SknoTTkYh00SoA0J2ro2o74zV_LzVokNTKEWad0KoBO3QsPMmBoGa3lqT7TqiFg8_7CWtKiAMuuPa8ns8f6JNB7C4DtkH6Sb262b0RcGPCeRvJoTs9rM4Z32M6v1BJizyML0jMPrbpYx9qEk8EzYy8UKw_Sh1WG-RAdwMScCDb38lcgIYIVwFUyOYBn0VtZQ_VhsNYZlY6I1KiwkhhbhwgPJylVx82irO6ipngRLbzTgwr0Bi9Y0A9TpFMTrPZfww2GCZAgSxI2RMWTCf7MRvRqYl6VADNS-0_1hnIih_cjw0Di6C7P336Fv7Z2HPtct2YRu3R-0RHD7tNPL9Yr4v-RomEGpKSi_pUbiKh70IEPlq5DORadQQIQuYCZX9L-jqf2dxhIP6iFsqU4catqOkAVKk3v0QhVmGdhm7HwiityR01VtZ8FPiNfuXKvLJJ_4JS",
+        "id": "rs_07de14f659b0328f016b104cb5cb0487d1b4b7c122257060a4",
+        "summary": [],
+        "type": "reasoning"
+      },
+      {
+        "content": [
+          {
+            "annotations": [],
+            "logprobs": [],
+            "text": "{\"verdict\":\"PASS\",\"resource_address\":\"aws_flow_log.target\",\"property\":\"vpc_id\",\"observed_value\":\"aws_vpc.target.id\",\"explanation\":\"A planned aws_flow_log resource is present and directly references the target VPC ID, establishing intended association.\"}",
+            "type": "output_text"
+          }
+        ],
+        "id": "msg_07de14f659b0328f016b104cb5df2c87d189cbe74966181755",
+        "phase": "final_answer",
+        "role": "assistant",
+        "status": "completed",
+        "type": "message"
+      }
+    ],
+    "parallel_tool_calls": true,
+    "presence_penalty": 0.0,
+    "previous_response_id": null,
+    "prompt_cache_key": null,
+    "prompt_cache_retention": "24h",
+    "reasoning": {
+      "context": "current_turn",
+      "effort": "low",
+      "mode": "standard",
+      "summary": null
+    },
+    "safety_identifier": null,
+    "service_tier": "default",
+    "status": "completed",
+    "store": false,
+    "temperature": 1.0,
+    "text": {
+      "format": {
+        "type": "json_object"
+      },
+      "verbosity": "medium"
+    },
+    "tool_choice": "auto",
+    "tool_usage": {
+      "image_gen": {
+        "input_tokens": 0,
+        "input_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 0
+        },
+        "output_tokens": 0,
+        "output_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 0
+        },
+        "total_tokens": 0
+      },
+      "web_search": {
+        "num_requests": 0
+      }
+    },
+    "tools": [],
+    "top_logprobs": 0,
+    "top_p": 0.98,
+    "truncation": "disabled",
+    "usage": {
+      "input_tokens": 624,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        },
+        "cached_tokens": 0
+      },
+      "output_tokens": 107,
+      "output_tokens_details": {
+        "reasoning_tokens": 43
+      },
+      "total_tokens": 731
+    },
+    "user": null,
+    "metadata": {}
+  },
+  "latency_seconds": 1.3541550999507308,
+  "input_tokens": 624,
+  "output_tokens": 107,
+  "returned_model": "gpt-5.4-mini-2026-03-17",
+  "estimated_usd": 0.0009495,
+  "response_text": "{\"verdict\":\"PASS\",\"resource_address\":\"aws_flow_log.target\",\"property\":\"vpc_id\",\"observed_value\":\"aws_vpc.target.id\",\"explanation\":\"A planned aws_flow_log resource is present and directly references the target VPC ID, establishing intended association.\"}",
+  "verdict": {
+    "verdict": "PASS",
+    "resource_address": "aws_flow_log.target",
+    "property": "vpc_id",
+    "observed_value": "aws_vpc.target.id",
+    "explanation": "A planned aws_flow_log resource is present and directly references the target VPC ID, establishing intended association."
+  }
+}

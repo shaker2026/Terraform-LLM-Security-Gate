@@ -1,0 +1,64 @@
+{
+  "job_id": "claude_cfg_346214ddb46e49e08713_hcl_r3",
+  "attempt": 1,
+  "provider": "claude",
+  "input_id": "cfg_346214ddb46e49e08713",
+  "representation": "hcl",
+  "repetition": 3,
+  "requested_model": "claude-haiku-5-5",
+  "prompt_sha256": "2e6a089a4a4a56014e506dba23a7f9e6fc4edf303bdb62a3227144c989d5bd54",
+  "accounted_usd": 0.0001904,
+  "status": "COMPLETED",
+  "utc": "2026-12-02T16:56:34.711524+00:00",
+  "raw_response": {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011ChdFZ655AvxVWfVB11TwX",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "thinking",
+        "thinking": "",
+        "signature": "CAQS9AYKEAgUGAI4AUIIdGhpbmtpbmcSDOwHXn57i8olS89T3hoM+9cK5dhDEHLkrncBIjAgdIzT3SEm5gDj3OsFQfF+Kw36ObAStG4UrHu1UZVBYF4sHcLXPE0fSkvCkLfwtDYqkQayq/NOIJ8RJVOwshV2jzFsHmoYNjv+fnpDSPtTnK5Ng+msDlkt1dQF5a6ZHUTLO+/VPgozeCy05nQdG6meY05hXvVm1Sykz3LSJSpi9W6UthTj9bZaQV6yBBOS/1gj0O71LHfEBXg6GO6vz1TZ+YphH4mWAGYyIbZCcFcFO+OF1CuO2b7+5TBPvr0EeZpHA6zwzo+SbrbiBd7gYnyOG5cO0ILZqNW+ls2pcpR0adNZyBa+9nnUBWWeg6C+8ofw09vOoNb74NIcgI5mSeHnyo9DwjaG8cK2lCyEMMAG5eASvpT4EYTgWnjxlIzp3Qfea4rD/vMuFcVy+oW1l+P3mie7sULq5fJC/a89XVHv5wV3BaLPDE3wc/KOBMcciRNJl9xZbWzdEuHGTv+pXoc6f/rZXKgXIeDHS5nDmQ35D7eKOgy+NWscrwbNeFW9+fdq+rOaCP5uskBnuVT5G4+264SFGsruoI4CVBYkkRN7VC+nIdu3t0Fu2fmNVDWBYWAROBgbp8yLbYHZHEvKhFVjqRSeMHvQrpctwnNrk7UMxI+3hAnlKLosgRhDz14vJdOw7pR7EG1qw5oZ69Er61ChtPMYJli4Mu7FjM9sm2y4SDih3abUwnpeipq3zCxqs10UDdcaCi30fqM6xzIf0FaGrgyvTCF4TVNcWOjHETP0F+0rvQhk3OjC5d+zimVtSt0v3a6kas1TMHbvNZGDzdS/chP4xLGe1nX6nx2u/cAOJ3rGYlPpdLqDscb7YmZQzSgicjO7gcyCBVjSAC4VWTo8X/zxeCT9G0WxT8WGFxUy1h/RP2KyZq1pX/4mvdiB/ItY/xjJE2EF/XxcAlrIVNBQXO0tBh1Y7uLQt5TvVmdttCj6I6G0530zDEeQhC2fM1hlZeSU1dudwbBCq2pxuc0QoSb+RQWHXr3kDnlVWhV3YyvjKJE9+EhTNpnIv+Ol/JwHgG8/cOl1UV55yqlZeVHrzJF3BIl/gYuaB1TY6UBEOmLeEiatmVVc87Hk/pdVRm/rvFwdiD74HDOQnNFe2EEG9fU/VxgB"
+      },
+      {
+        "type": "text",
+        "text": "{\"verdict\":\"FAIL\",\"resource_address\":\"aws_lb.target\",\"property\":\"drop_invalid_header_fields\",\"observed_value\":false,\"explanation\":\"The aws_lb.target resource (application load balancer) explicitly sets drop_invalid_header_fields to false, which violates the policy requiring it to be true.\"}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 829,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 215,
+      "output_tokens_details": {
+        "thinking_tokens": 107
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  },
+  "latency_seconds": 1.375266700051725,
+  "input_tokens": 829,
+  "output_tokens": 215,
+  "returned_model": "claude-haiku-5-5",
+  "estimated_usd": 0.0001904,
+  "response_text": "{\"verdict\":\"FAIL\",\"resource_address\":\"aws_lb.target\",\"property\":\"drop_invalid_header_fields\",\"observed_value\":false,\"explanation\":\"The aws_lb.target resource (application load balancer) explicitly sets drop_invalid_header_fields to false, which violates the policy requiring it to be true.\"}",
+  "verdict": {
+    "verdict": "FAIL",
+    "resource_address": "aws_lb.target",
+    "property": "drop_invalid_header_fields",
+    "observed_value": false,
+    "explanation": "The aws_lb.target resource (application load balancer) explicitly sets drop_invalid_header_fields to false, which violates the policy requiring it to be true."
+  }
+}

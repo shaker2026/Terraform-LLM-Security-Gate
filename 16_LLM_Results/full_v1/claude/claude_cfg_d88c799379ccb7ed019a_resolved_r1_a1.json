@@ -1,0 +1,64 @@
+{
+  "job_id": "claude_cfg_d88c799379ccb7ed019a_resolved_r1",
+  "attempt": 1,
+  "provider": "claude",
+  "input_id": "cfg_d88c799379ccb7ed019a",
+  "representation": "resolved",
+  "repetition": 1,
+  "requested_model": "claude-haiku-5-5",
+  "prompt_sha256": "b1407a9ab78fee67b90725e8c47aad5246702cd4c38e75cc7a2038169b871fb6",
+  "accounted_usd": 0.00032389999999999996,
+  "status": "COMPLETED",
+  "utc": "2026-12-02T16:33:20.236880+00:00",
+  "raw_response": {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011ChdDnJ42kgCQy5wnQ4L59",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "thinking",
+        "thinking": "",
+        "signature": "CAQSywgKEAgUGAI4AUIIdGhpbmtpbmcSDIiFoGKpnYhv88NG9hoMt+FUbNfMVC9wmMvbIjB1pVHgUBjgAqWjTzpfaQ5B/BAuiTnojHhRU5t2rZRTcP5yZJqzjZWqJlZBCyYjDQ8q6AesZg80Ai5egPDYawWx2XyTPY8CrwLshhu1VW2twchaCjafiHkzyX820mdO7Sv5CHmv6OKVjgEEeR/UBOQvcY8/CpvfWKVW2/uEjJbDth7e4c7DWwxo1Y+UbMXa254+Q4CCGfLieKfIWfs5AgritPslYPSG4wESHFAVQdqXALRS7hl+A+wLBl7DuvQyu8Mfj+9FZgO/8WoE6j6eKP6XbyaphJbdEI8Dgq7jTYZ27UQWOfXrOG8Sok3RhL2OpfS9BFxI05w8/IYKXftKRuXY64vIsSbyvrYnEfD1w7oJ2DXRlUqyLT+R9Iz9aeZQqlHkoYEZDfI9qLbRyM5h2BOg4Y4G00ILMPlmAgvda6WmBsG+YVnbEQF3RAfye8qLskXjnwluWRNL9vDM8ITkrQiuW1cDTGHbo+zH+nR7jNWHxUdFv1OpzEdmOu3QJCYRQgrz4N9Etw2E5Xtpww8zmlAWpLpMlPs1uUgrsrIpo3pWhaSAkgTch5GZsqd9amedSG/vy3P8DNF/X51cyL18jJoF6JYV7ocXdWnfIotXWCLwQumh9n31XZY6mDrA0Yoza0aC4lotaA4xC/USG+4dg2PdOQvJjOBgFUEmItZhPfffS+xfsvfkFwEDpKNprqAjUzb4Od1Qx6xqsNrXv2DfhOJH5cNjtdZaTQS/r3T23t7x+G0iq9vawJPERgjgZqROvMdcBlNApqhk1+Hltocl1ivIXtaQ0MFibBj/zYJPDjCm6WsUH7XyoEivKk7YtP764aVnvpjXJzX2X+1hp9KtxiCWpnI80ADzwdz4ruV0wBOY7JR/0m1GEvDodO8EqixVIiinoZvKar9t3fhnN1Y/Z2PSy1g52axISgpIul3zf2xi6tbZZKWWp+14NVT/KjZ/j4tUZdmlHTyfgFAnrpWGGJL5J3hrMwei1QCexs80RaW8EmafleEuJh+Sj/Cc1qULuqm7jR/bRLCjLoxK43ss2iJAUyrmzta2CAEGVAYYGNWPj+/1J0rW0vlutj39BdRuBjIICsJSz6VRZuU4GAvvzI4AmaBh7MsA2uRqpTenI/fTmUz+Sc/wALBfODXdDQ59W8Hu12Wcc6OQYM59nfRU1mcjRCbPtPdtRXUGl5efBT+J4rq+5surknao0Y5eRPqL8iRU9awz2FYjBvry88XunMTQnssTlEgfkatwWfnfL4JsgkiJMpCeLXv5Qu2E5TlIIq3BcgTcY4KFFrNLel/4poanJl8Ki1uUQdREQCxPUcTEm5fx3k1xlEo9cfHLUmx2i4R7LZt9AKvt5piVyWRipHJ6Mtdjvox+tjNe12LtxybB8ve8qA43e1vhbcY7GAE="
+      },
+      {
+        "type": "text",
+        "text": "{\"verdict\":\"FAIL\",\"resource_address\":\"aws_cloudtrail.target\",\"property\":\"kms_key_id\",\"observed_value\":null,\"explanation\":\"The CloudTrail kms_key_id is null, and its resource_references list only the S3 bucket reference. No direct reference to a planned ENCRYPT_DECRYPT KMS key is supplied, so the policy is violated.\"}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 1614,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 325,
+      "output_tokens_details": {
+        "thinking_tokens": 195
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  },
+  "latency_seconds": 1.5960462000221014,
+  "input_tokens": 1614,
+  "output_tokens": 325,
+  "returned_model": "claude-haiku-5-5",
+  "estimated_usd": 0.00032389999999999996,
+  "response_text": "{\"verdict\":\"FAIL\",\"resource_address\":\"aws_cloudtrail.target\",\"property\":\"kms_key_id\",\"observed_value\":null,\"explanation\":\"The CloudTrail kms_key_id is null, and its resource_references list only the S3 bucket reference. No direct reference to a planned ENCRYPT_DECRYPT KMS key is supplied, so the policy is violated.\"}",
+  "verdict": {
+    "verdict": "FAIL",
+    "resource_address": "aws_cloudtrail.target",
+    "property": "kms_key_id",
+    "observed_value": null,
+    "explanation": "The CloudTrail kms_key_id is null, and its resource_references list only the S3 bucket reference. No direct reference to a planned ENCRYPT_DECRYPT KMS key is supplied, so the policy is violated."
+  }
+}

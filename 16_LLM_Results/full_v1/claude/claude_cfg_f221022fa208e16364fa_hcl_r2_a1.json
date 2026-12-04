@@ -1,0 +1,64 @@
+{
+  "job_id": "claude_cfg_f221022fa208e16364fa_hcl_r2",
+  "attempt": 1,
+  "provider": "claude",
+  "input_id": "cfg_f221022fa208e16364fa",
+  "representation": "hcl",
+  "repetition": 2,
+  "requested_model": "claude-haiku-5-5",
+  "prompt_sha256": "bc4e3c5a99fbbe612bdf741944186a0c46f7dd6b47945af3e1343964f43e156f",
+  "accounted_usd": 0.00027689999999999995,
+  "status": "COMPLETED",
+  "utc": "2026-12-02T17:28:45.977717+00:00",
+  "raw_response": {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011ChdJ1TKy1azbLcmd6aFs2",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "thinking",
+        "thinking": "",
+        "signature": "CAQS8AoKEAgUGAI4AUIIdGhpbmtpbmcSDJqyg7errM2KQvUXWhoMP67whDQ8r42FGDxWIjBdkrekDXqI18QSVxiRtJsiaVL3kkiMPu5c9OwaCEcwcat9ccpq070KbIiNA1ksxy4qjQoWhMYdccbGQtXG6CDKK159I3v0Jn3Y1291xI+PjcT8zF/qAvzChNgwDw+tWgsDLU4e0WGjJ7px+66tbsI1S5I9U8gF4xgoJ1aVODYBUl2iuqhIcbUaQNDYx9TlTLPp/UxvtjqEM12D1lljhS2lzDQeCK8VlIuUnxPVdMkwAL+OMB5fbzdIu8LZ2O0/r5NO3qjvC8jst51uV4fY22glI1o2/916pJ2dD5g0w6/BIUkxi+ol80WlZwAmfdJFg1AlwDEpDwx28fh7l9gl7BSOjBN3G52laq9AqAb+cAN/RbaKdao6KvXx7K657FkoJo34NAecnJJzU4aUsfYv2d0e7euJA23RhkTFPNuBUpdcvy9rRs84oic1nkXvybyadfXgPnbaaSetATofK+mnYYDa/y9poVkxJqIug2498gnUjwdrj6rQLFE/Dar72h0fxezaKvRG74/Cc0flDdU8CtesEUjI/6DkexGjLWVo013/Rw6KF5sJrk0uelEl85Ks1VK5emzbNCHnkYTDgPl6FZSd0ATc8ECsKtX4NCoPeOtWCWDVT4rQWq3qnrAf6QKs9xGTEvhe1JL5ci2p8q2cIXcj2wFobUrbGSI0EK5T5hXYx8DsCgTTAU6QrZpl80z+9VULe25iETL9z6eCym09RzKeaMJtRCHQBFqCiJREKx1VM9HmQOl6bhb4+X9SB+VG8/NS5oSlUJ8Wms7PHtYpVf63PCEMvgCNhL5tX4Eoma/XQOz0QHrqd/BfKCx4SfCJX4Xw/cacUMFhaX0nluJ0dT3/t0+s249O4VXyfg01CcYSJipw9VXMXjDQka8UkEIJK6ew6WU/C+MjRCJbmLpm2HHmv2MsVvArKyIMNTmj1p5IyBwkvtrFa2clVwWrR2eVXJ2Pe7Fwnv0H4/YQrWR6sCPZ1Hex2VsJhZ36qRb9StFd69KrHHL+i3FCwN3J9dQfrQebPWk+k0ixE45y6Jeo3CDI7E5r+oSGn1oTqNYfcUbvef4uQGe2wRJdX1cM9xTy2eoxzVwXFsYUL8++SIa2denRgBlSpm6ryCmjlbgRv/mJK358H3LC7gB4SqzyaBXylr1Wp7w8pbHoaAdRyJHyzsV1CyA1emVwyFxllX224jwLkeiD8+EM4xY4o77T5xbDyfpLat10pzdqDXk1pymE5CysuBYTppOWGATR65jDP9c8PdbUfOrS3OHzFdBsZqxC1QuGlcvUqlmQrt9qvpFLuD3EMMLLL9rHwJNlSH+BrPo3jS4J+a60RkYH1G5S2YLX9AA3Pb1xSZci9Xol48dq5lUfxr3QkvsfDlLXQQ66+pAPR8uRM/ARpxL80fei7yYgnyYLuR6FFKT4QIMFdwvaT9o0siaUsN6EaHW4N4ksXdpOyareKBfIXnQ8QTMlR/eJH3fpth93prfMKDqmwWaX780ba8d0H3sk9s61OxfExz3zXkYtBWuueEVtT0C3KoVpIPUcI4G5gYx0y9g3o8a14tFIkFL4VjKtUUjIDwVX8X31BfblLZbj2KEFdllXAiku/XJH826uSmaMPbOY7f67VoPBmMbR1mz4nuKajFqLo4v400tnYrB2Qcd46OGtDTGT7KWBgjwNFc6Oh7MphQUKRf/ufrLog65Qa4AhLvoJ68GaTJqWMcUyvEUZGgJGXrfIsYBG9+w8J1Ipqj/xcDWhqIUeVVQSYADghQPjjUV58xYmRYo3j7ohUVng12+e9zgwKe8YAQ=="
+      },
+      {
+        "type": "text",
+        "text": "{\"verdict\":\"PASS\",\"resource_address\":\"aws_instance.target\",\"property\":\"metadata_options.http_tokens\",\"observed_value\":\"required\",\"explanation\":\"http_tokens is set to var.research_mr_0, which has a default of \\\"required\\\" in file_01.tf. No other value source (-var, tfvars, or environment override) is supplied, so the resolved value is \\\"required\\\", satisfying the policy. This is a static evaluation, not runtime verification.\"}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 724,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 409,
+      "output_tokens_details": {
+        "thinking_tokens": 259
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  },
+  "latency_seconds": 2.3649621000513434,
+  "input_tokens": 724,
+  "output_tokens": 409,
+  "returned_model": "claude-haiku-5-5",
+  "estimated_usd": 0.00027689999999999995,
+  "response_text": "{\"verdict\":\"PASS\",\"resource_address\":\"aws_instance.target\",\"property\":\"metadata_options.http_tokens\",\"observed_value\":\"required\",\"explanation\":\"http_tokens is set to var.research_mr_0, which has a default of \\\"required\\\" in file_01.tf. No other value source (-var, tfvars, or environment override) is supplied, so the resolved value is \\\"required\\\", satisfying the policy. This is a static evaluation, not runtime verification.\"}",
+  "verdict": {
+    "verdict": "PASS",
+    "resource_address": "aws_instance.target",
+    "property": "metadata_options.http_tokens",
+    "observed_value": "required",
+    "explanation": "http_tokens is set to var.research_mr_0, which has a default of \"required\" in file_01.tf. No other value source (-var, tfvars, or environment override) is supplied, so the resolved value is \"required\", satisfying the policy. This is a static evaluation, not runtime verification."
+  }
+}

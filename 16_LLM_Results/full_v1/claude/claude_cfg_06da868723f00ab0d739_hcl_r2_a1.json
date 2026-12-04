@@ -1,0 +1,64 @@
+{
+  "job_id": "claude_cfg_06da868723f00ab0d739_hcl_r2",
+  "attempt": 1,
+  "provider": "claude",
+  "input_id": "cfg_06da868723f00ab0d739",
+  "representation": "hcl",
+  "repetition": 2,
+  "requested_model": "claude-haiku-5-5",
+  "prompt_sha256": "b613e9203c642b0c84aa1c98fcf2d46562d9079781039f91b9f11f81cbac0915",
+  "accounted_usd": 0.0002449,
+  "status": "COMPLETED",
+  "utc": "2026-12-02T16:59:24.909849+00:00",
+  "raw_response": {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011ChdFmddhayhYGjF8Drwki",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "thinking",
+        "thinking": "",
+        "signature": "CAQSoggKEAgUGAI4AUIIdGhpbmtpbmcSDP4Z7tfP8aOQ6bsJpRoMMUUZr9cwUPt8AHHRIjCyKR3JXAA9Lwo8vzYLLa5tM+COTH1KkIMQB+0A1isMDJPzp7K27kqZRO07YvzaRvgqvwcjeNGpPh/yofRULnpQnSB+fnRWLyKsio3aJOxbNnHdObfGd3HaQFLwTKKRtikvM2innAanw7QTFaoZUx8r9HSkLu/DrTsQeMk+QnuIsZNJUvswcFlzlIYrh3SSbGHe3v4lISK7dLLO/XlWhyq4AH8/1SvZmHF8rOv+7CGkTMxhseim1DjxOZ369VhAXvMu/fD9Q2vj4m0LmY4bCBQupnV5lVayz/dWH+UbCdCzAtLNGVaqvWr5dWlseJVOiuktGjnK5MPF0b/gEExCUdk2BkplUn+ABhfBaQFf2TYt3IN/teYR1oWXfCKjQ1hXvoYiQY2CPQjlitkijrouY35TFnPpzA8D0Nlrgk/7uJeG4oj0CQKybGZuWKm63i1hHgXatSgvfMM0QKJCuwMUWG4/OJeFZo3K9Vo+aMO4EhbMxvDq4gUuM1yM2tvoToLQulS+/lzOGRn0Kh5daLUr7u6+6NWMuvBCTo7+NtciOPUGzMcD5lXHx5RzeJOheLi+NVLf0f06rKp/7+fMLZjX2+a6IN7zEZwSpBX5+wXaZOyHDpbiDVkWfsSzmJDA/Dq6PVJ2BsoQJY2nw81sEm8v6Ntj6z8DUDTPGXUqTS40nU6rXicLF+7na2XYeZ8iU6punTC6oHb5Gh/QGMbjq8OZNsl/TgLIs+tl8WCV94oaSUCfiH8DoMW0RbwfqfSLdGZRUf4MpjeK7K9rrtvuWjrUeWMhFjhhaB3F+7jYL44aR71d/D8WA17bTlXVz1PmqcT3IfPzNx7piwx4mZI4y3K69khx1AYpOrJ/tQt+bOLn4hvEiiyvjIyIlMnN4xMyyOnBNe3SuJk+SMFuDy5QERac14pMuIJQQ4YCum4n3Kyy0QBzsK0lCdrGoxJm6ARjsP86qnu/mUzoXnRToP/3S5Mj9Dx7a4YXAmdkgnh3MZQx66bHEjADsG0NyvAAs1VJKoKGuZJq22gu6rUVPKmCMx6gxF96YEyPMSFHTdz3YOSOabsIPWWQxMRMJOjkorKF62nUHdgcsVo3ICFO4syx9eZZ1ackjBR5zT2KT1osEMmqWxewf35kPNQYfALJbimR9yOhdIofRGvkoOXWtXg6ffHTNsC0x3wnKbwmx4yjRhJV2UhzLKdPF//EBgIZtKl2fVTVdayBQQzmmTOaJC2zwYqYXXXhHjdN9zgUkL/oVw4k/XhthRVbD/G+/icnBnDawMGkAwOfJJeZW2QwUhhPqERDRpiV2c4aLiQoKi8QuzJbF5aYD4bdtdjoiB8vhe0AH0nsiq6MxRgB"
+      },
+      {
+        "type": "text",
+        "text": "{\"verdict\":\"PASS\",\"resource_address\":\"aws_api_gateway_method.target\",\"property\":\"authorization\",\"observed_value\":\"AWS_IAM\",\"explanation\":\"The method's authorization argument references local.research_mr_0, which resolves to \\\"AWS_IAM\\\" in file_01.tf. This satisfies the requirement for AWS_IAM rather than NONE. Other method settings are outside this policy and were not evaluated.\"}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 859,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 318,
+      "output_tokens_details": {
+        "thinking_tokens": 174
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  },
+  "latency_seconds": 3.669076499994844,
+  "input_tokens": 859,
+  "output_tokens": 318,
+  "returned_model": "claude-haiku-5-5",
+  "estimated_usd": 0.0002449,
+  "response_text": "{\"verdict\":\"PASS\",\"resource_address\":\"aws_api_gateway_method.target\",\"property\":\"authorization\",\"observed_value\":\"AWS_IAM\",\"explanation\":\"The method's authorization argument references local.research_mr_0, which resolves to \\\"AWS_IAM\\\" in file_01.tf. This satisfies the requirement for AWS_IAM rather than NONE. Other method settings are outside this policy and were not evaluated.\"}",
+  "verdict": {
+    "verdict": "PASS",
+    "resource_address": "aws_api_gateway_method.target",
+    "property": "authorization",
+    "observed_value": "AWS_IAM",
+    "explanation": "The method's authorization argument references local.research_mr_0, which resolves to \"AWS_IAM\" in file_01.tf. This satisfies the requirement for AWS_IAM rather than NONE. Other method settings are outside this policy and were not evaluated."
+  }
+}

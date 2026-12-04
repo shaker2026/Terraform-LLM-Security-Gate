@@ -1,0 +1,64 @@
+{
+  "job_id": "claude_cfg_f221022fa208e16364fa_hcl_r3",
+  "attempt": 1,
+  "provider": "claude",
+  "input_id": "cfg_f221022fa208e16364fa",
+  "representation": "hcl",
+  "repetition": 3,
+  "requested_model": "claude-haiku-5-5",
+  "prompt_sha256": "bc4e3c5a99fbbe612bdf741944186a0c46f7dd6b47945af3e1343964f43e156f",
+  "accounted_usd": 0.0002294,
+  "status": "COMPLETED",
+  "utc": "2026-12-02T16:42:12.754956+00:00",
+  "raw_response": {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011ChdETYm9CjtW7gdqqhEH5",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "thinking",
+        "thinking": "",
+        "signature": "CAQSxwkKEAgUGAI4AUIIdGhpbmtpbmcSDJmkwtvPzeSqT2H7pxoM/eXUBVPBGbOB2bc6IjAMD3bmXqp7ASty1V4fVDD+xcJzZIKKDFZDDjvVhiH4U0nYvvzke0+nMORZRgCqgcQq5AhfyV8hMMMbw88Jg8/w7OTlOqsSkklZBIH155tixbMFu97pEte98iOcXZv9Ni1CL8/OAOoE9Af7uKDTZHw/O/w31JnikJxUfUcRwJSgShbq/L33Nz/DJA/uINB8XA4OwyfImXmtCqOzgsdKsGmGm5z+Gfqm67L9ZXUrY/8lRmGNfIjUGvcM/wlUUAXT8QMWMppBQIkOhvCUvKNIaGfwVosv9cgiXoNhVQBYODLiKOExfe9gRMPa6PjULWXS1rA69B2GxSSlBK6g3mUy/XLh2x5yaxgLuqh0grnEepu2JvzlLWwiskCQH7Yf0e3TaHC0Ryz3Q6RQdvPA26XHSB3rosV3ly3vkg7NxL7D1Dwdgt+TQ5dko8gogo9PcXnq6u5ioTTjdOqHFsTB/hEYD/ZMIYzVAxG3X0Kl/EbQp18hzKqjVfiD3gzvj34BIHPURMGjBfAwI7jpGPwM+paHNBxJD3WIdm6yhFYH2JGA/h7Z+q3i4LSMziludT1dMAPqEd+5N4zOXYFyQutDPEiJsJGzu8SNdRzrvgAAkqGh9KbYDrK6R7x1Q4DxDPfBYK2W7u/SNS+1xJulw4JRIh2Js7osJYjwb6Y5FkAoHlSiGFcYCq3Y6AUgLfwpiDtmoVb0eaag97RZBDtfTCLWCn43szBsb8P4NNsaTuISUEnpivsYyzLvxRQpJndDKReGwwHbEZ2z463Xdn7aixBvTjLQ+d8SjFFe/CM01pM+du0dWv9DkJQpX8AtiyyuFC02SyAZ6W7JYAjoo2KsUxkOA2QoRePIktAre0EPStBwBCIBSLXipay/RbRvyaomOvah71qeUjK2AwqlYXJLBnOZysPdA8b4VvS7dmTsblsTH+/CsjLPJQfBPpE+vU5lPi2+RJeCIJC2sxsdE+d07+KgzMGV7P82Grk+VEBVMce/pRUynWHYPMGovRQA1z+MEhjSYq+lCRjZg45UqrA11bqu/76PpaJg08lyWlGEBw6kN2InUGcAdn5yIocndk7VzngdfpVJA9l6Xw30RxF/vzI8OSTBkwCw+1L2/ewoWplmyu+rvmDJCmpgviBCSKU8WqiTdD6kV7ioH31k6UkKwwtayH4n6qViVNuFWbRILIBSEpJur6VVZP1Vpg6ezKTXmg+yBVod6iYYRzNgzuuAMz506Q8o5zLFogdy+o0NB0l5gS3pTqspV4F3tNJcfOYutpcyVfgXYyJ+luYWUT+OS/+xTcmzeNy99k+sr99FOGRXneAPboVdxRFO2hTz8NHDXlBWD3rShRiYA6kWooxuulNBOveB1CiQQRmT+fHUyAs5LCoesZkcE+ps09djFmnj3KP1tX6BkLyxkFJjlk0OHYKI0wZnfZF3MVPgb7VMiiZKAnlUS5k/b1Itf+ba7rLc1tLQPPzhkHyOZAkvHH2ElRvsNshYvfRA13gbr1Al1ZWMhapSjcD+0yb6ZrXDzeefrdeSL5smIqosbLFoRqMnVL8dYw3h/qbkSM5bKpxzIhgB"
+      },
+      {
+        "type": "text",
+        "text": "{\"verdict\":\"PASS\",\"resource_address\":\"aws_instance.target\",\"property\":\"metadata_options.http_tokens\",\"observed_value\":\"required\",\"explanation\":\"http_tokens references var.research_mr_0, which has a default of \\\"required\\\" and no other value is supplied in the evidence, so the resolved value is \\\"required\\\".\"}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 724,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 314,
+      "output_tokens_details": {
+        "thinking_tokens": 206
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  },
+  "latency_seconds": 1.8206448000855744,
+  "input_tokens": 724,
+  "output_tokens": 314,
+  "returned_model": "claude-haiku-5-5",
+  "estimated_usd": 0.0002294,
+  "response_text": "{\"verdict\":\"PASS\",\"resource_address\":\"aws_instance.target\",\"property\":\"metadata_options.http_tokens\",\"observed_value\":\"required\",\"explanation\":\"http_tokens references var.research_mr_0, which has a default of \\\"required\\\" and no other value is supplied in the evidence, so the resolved value is \\\"required\\\".\"}",
+  "verdict": {
+    "verdict": "PASS",
+    "resource_address": "aws_instance.target",
+    "property": "metadata_options.http_tokens",
+    "observed_value": "required",
+    "explanation": "http_tokens references var.research_mr_0, which has a default of \"required\" and no other value is supplied in the evidence, so the resolved value is \"required\"."
+  }
+}

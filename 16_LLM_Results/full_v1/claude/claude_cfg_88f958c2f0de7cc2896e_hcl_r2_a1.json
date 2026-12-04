@@ -1,0 +1,64 @@
+{
+  "job_id": "claude_cfg_88f958c2f0de7cc2896e_hcl_r2",
+  "attempt": 1,
+  "provider": "claude",
+  "input_id": "cfg_88f958c2f0de7cc2896e",
+  "representation": "hcl",
+  "repetition": 2,
+  "requested_model": "claude-haiku-5-5",
+  "prompt_sha256": "f803ceeb027ba51686f17abc0e13a91c54c374c777384c927710ed9b8373f93c",
+  "accounted_usd": 0.00022180000000000002,
+  "status": "COMPLETED",
+  "utc": "2026-12-02T16:29:21.899548+00:00",
+  "raw_response": {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011ChdDUjEbJnWBbbU2zS7a6",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "thinking",
+        "thinking": "",
+        "signature": "CAQSuAgKEAgUGAI4AUIIdGhpbmtpbmcSDBxDDyV316ZmNm5H2BoMtmsooYLX+kdXGs1bIjDwTo0EUpMsZuk8rRMSjlYjZkh+8Hxd/Jx/UK0mX5EXMi4vC4NSHhB+N4NsIH0jMz4q1QcJp+3+LADukSWEfkIWcbvAoumPPwX5XHq0lmm2bdTIss0nnIxusButRsKx96yM8DEKgvhg5YDg8efz3I1SP5OHEqkuGoogv2Yh2UIbQngbZN37UIlmeFprFpOf2Z7NU/190k7wl6WFcNKuyLJ4QvvKCRmeW5gtNqyvLYyW49OyqVphuAcPDCigoyBBlWdx+Mx3y/8Yn4NY4lfWBaz5Vljq45ZZ8o88K2krw12vl3V7hd1BiJ49HGd7glIIQEPr3jvugMDEreQKxa0zD/BbxOmI39P6SobwO9zX0fRnT+ytyZskfAoD1aF8omI1UMFbe115azwQLso1z5wv5oYtUbsCWRlE1t7WidITW8muFZ6JBTELCqQC8u4hXuB2I3QMkSf+BhWs0DAxBJ02sG1KxrwX/aUVKEfU2caKANcx6Ptn0Eb/IzsemUZ0B86IBqPB0fxp5zDsjOM8UOabGRlXDpNo0KmMuvwhPF3RlZHOzd0R5NekCP91luNW0sKfsFf9PHNTVXGGT/BRFiCC751X6W4mpKvp2oFhk2v2kUia6oyhQeKId6WizN2Rt8o4/7o9G0rk38S+J3+K/Esk9XNEu+CuMPVWtCEPAn69ev2nvTC4jovqvWFcQ/Va78vXM+R5NXTA7Ec2Q9x3Aautw8tSLyrbZ5+bN0lM2COpI6WppQTYQC06u4EIz6l9Mr6hazX+y84D5zZmb3BtK29BvQihSkTA8CITHd3g1ZFwIMPj1ivknFzzJJfhuDkxGloZpni9BBoAnbMqlH98sgtM4kg831shJ+mcDfWNEE0v99TS2ExgqPynXV4WwvRk7tiIJ2GyACHKaQssFEQntHGHgTEyhG53Us1cG+W1VM1H+8gM76UacPxevifUn3jihEEaGiL6oHia7PbalBPjHRiPX0/7t/rXeX7/idk0LQl52e3whcLmI6lDtPaNCE7yYbF5aoMdx4GXPc7CXC5B0ipVacTaBpknRLzB05Nh1QN16Y+Fqe1k73XhHW2Ar+4Hb6xiDsE5LmIQiZxMWLVftl2aKvB4Xeh9KpiCBxj9KPHPWR9AX+ciDXoEi2KNMLpwDCkceidy+L0MK3pPP39NH0JrTwxxkdrSwudAVUsWQ441/jb1Aef0rCUw7H8d+kSVwQF9opqvxcARNOR4ZiTdY3pSXGZYytCHHU/Ns78a/Cecl6iG+PsbcHicSlrRV1DQliUiVaAfSvxMFMQ0FStSRLDhwntgW0M0hA9ykJSdVMfoZ3Zh3//Y5jCaNpWpL0gr9Pf2mVnhKEvz2hSjhRsRNxJcDyYm61/bm2ovDNUYAQ=="
+      },
+      {
+        "type": "text",
+        "text": "{\"verdict\": \"FAIL\", \"resource_address\": \"aws_db_instance.target\", \"property\": \"publicly_accessible\", \"observed_value\": true, \"explanation\": \"publicly_accessible is set to var.research_mr_0, which has a default of true and no other value is supplied in the evidence, so the RDS instance resolves to publicly accessible, violating the policy.\"}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 753,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 293,
+      "output_tokens_details": {
+        "thinking_tokens": 172
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  },
+  "latency_seconds": 1.6658954001031816,
+  "input_tokens": 753,
+  "output_tokens": 293,
+  "returned_model": "claude-haiku-5-5",
+  "estimated_usd": 0.00022180000000000002,
+  "response_text": "{\"verdict\": \"FAIL\", \"resource_address\": \"aws_db_instance.target\", \"property\": \"publicly_accessible\", \"observed_value\": true, \"explanation\": \"publicly_accessible is set to var.research_mr_0, which has a default of true and no other value is supplied in the evidence, so the RDS instance resolves to publicly accessible, violating the policy.\"}",
+  "verdict": {
+    "verdict": "FAIL",
+    "resource_address": "aws_db_instance.target",
+    "property": "publicly_accessible",
+    "observed_value": true,
+    "explanation": "publicly_accessible is set to var.research_mr_0, which has a default of true and no other value is supplied in the evidence, so the RDS instance resolves to publicly accessible, violating the policy."
+  }
+}

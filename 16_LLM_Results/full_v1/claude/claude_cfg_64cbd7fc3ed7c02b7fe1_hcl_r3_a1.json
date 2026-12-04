@@ -1,0 +1,64 @@
+{
+  "job_id": "claude_cfg_64cbd7fc3ed7c02b7fe1_hcl_r3",
+  "attempt": 1,
+  "provider": "claude",
+  "input_id": "cfg_64cbd7fc3ed7c02b7fe1",
+  "representation": "hcl",
+  "repetition": 3,
+  "requested_model": "claude-haiku-5-5",
+  "prompt_sha256": "039d324418746df5e607d36c97e44668711eae8535209df0878409941c3a6528",
+  "accounted_usd": 0.0001762,
+  "status": "COMPLETED",
+  "utc": "2026-12-02T17:31:25.712481+00:00",
+  "raw_response": {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011ChdJDDuQ4cUe3vVkHfebX",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "thinking",
+        "thinking": "",
+        "signature": "CAQSpAYKEAgUGAI4AUIIdGhpbmtpbmcSDGxEF/1qpiagBTC+oRoMfengL+G6Rv/HRVrnIjBlXLqj6V5lm0Er4PFlVU1oKOikljFNVJ8IEo+PjpEbV/diGuCQjoUYaFz4/xAcTWUqwQXTVnW2kyc3rd6i2R+dZB+Qq/GrEalYh9j0HYVmBXHXSJKhqG5XcWWCcwaaokkGDmf48WThYwJ8MToSMdIsmfSkMq91cUPbi8Y7GZKySphgqv7fmha7uG4efm24F2ehTvI5+RWfxWwXRD5tbxbv6I9LN/pWAAhpn19eRp0hGrB7JTW/dW68rLJQFEr0bH9vY2+bJuBZiB68dUFdq1VOZsU3NRwAYXpWDqHJnGnk01m0N6MlRCgrVbJ/flKmi+cZQ6Wo4hVEbFuzMmqoULyRUuEFhCMf8ia0tkBODzWQtqvWXB7tjG+AIX/H+WRLRIKdTbLW9IdJLKfG5U7QQ/1loP0zbjDSSF3u2Q09lfjmp1GuShsgyjItdSD7/zqU75sZOh6P4b4/wlTTbPJLwYZAH+5CVnQYhezY/2M/SkqBvBjw+Y7+aGZdfyLBGESZhbH4Xot60i1sU/KLnpXMc7Fw9LZqzghQ6tDnFn4IVU5MRhYyrtzTzn4g1X2A2W/+jnOGnQYkGqZEgK0iQ92GyJAlhedfyRzg6cth3ZXRLwVsiz2BvR528sCEfGMWM5pG4dZ39Q5AHqROcTaWtycZVt/SZuRRbH8PNDOwVyKz994KucM60iCUaIyP4t/kXeca37uoz9+kqSnXoZB/LUvlSVJRvW/cld3dtuyXQv/IWo5HKY4Ft9eqclrS3VH7bvMNBEhCUxN7IrWOYKaIhyW1zzKjClFi9nxEctSW3Nks+cd+RpIYy1qm548s4W9/a4DBhkezNCmzL4U5z8YQ9t8bmfFRV4jbmJsJgxY0FdfRaR851DfniRWScQvIgNEDg8IpIBkKj595Yb0nd5SrExbh2OOFuzm5e74pBITIFA/Pw8vJGyp/90U9hiKH9ZZLoYPUjzioCiYA2qFIzTbIaNRdaa3g8QyE7F6kib6UhaFf/W8DqDGn4cAYAQ=="
+      },
+      {
+        "type": "text",
+        "text": "{\"verdict\":\"FAIL\",\"resource_address\":\"aws_ecr_repository.target\",\"property\":\"image_tag_mutability\",\"observed_value\":\"MUTABLE\",\"explanation\":\"The ECR repository sets image_tag_mutability to MUTABLE as a literal value in file_01.tf, which violates the requirement for IMMUTABLE. No override or mask applies.\"}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 682,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 216,
+      "output_tokens_details": {
+        "thinking_tokens": 92
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  },
+  "latency_seconds": 1.3463532000314444,
+  "input_tokens": 682,
+  "output_tokens": 216,
+  "returned_model": "claude-haiku-5-5",
+  "estimated_usd": 0.0001762,
+  "response_text": "{\"verdict\":\"FAIL\",\"resource_address\":\"aws_ecr_repository.target\",\"property\":\"image_tag_mutability\",\"observed_value\":\"MUTABLE\",\"explanation\":\"The ECR repository sets image_tag_mutability to MUTABLE as a literal value in file_01.tf, which violates the requirement for IMMUTABLE. No override or mask applies.\"}",
+  "verdict": {
+    "verdict": "FAIL",
+    "resource_address": "aws_ecr_repository.target",
+    "property": "image_tag_mutability",
+    "observed_value": "MUTABLE",
+    "explanation": "The ECR repository sets image_tag_mutability to MUTABLE as a literal value in file_01.tf, which violates the requirement for IMMUTABLE. No override or mask applies."
+  }
+}

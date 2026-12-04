@@ -1,0 +1,64 @@
+{
+  "job_id": "claude_cfg_6108aef257bbdfbebe4e_hcl_r3",
+  "attempt": 1,
+  "provider": "claude",
+  "input_id": "cfg_6108aef257bbdfbebe4e",
+  "representation": "hcl",
+  "repetition": 3,
+  "requested_model": "claude-haiku-5-5",
+  "prompt_sha256": "3a8d75fb5d9950cd808ed4d26e7d68252f58d2b1e6766c7e497883a11fc742f6",
+  "accounted_usd": 0.000543,
+  "status": "COMPLETED",
+  "utc": "2026-12-02T17:20:20.351060+00:00",
+  "raw_response": {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011ChdHNC5QhBqV6LXAyJ7J2",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "thinking",
+        "thinking": "",
+        "signature": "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"
+      },
+      {
+        "type": "text",
+        "text": "{\"verdict\":\"PASS\",\"resource_address\":\"aws_cloudtrail.target\",\"property\":\"kms_key_id\",\"observed_value\":\"aws_kms_key.trail.arn\",\"explanation\":\"The CloudTrail trail sets kms_key_id to a direct reference to aws_kms_key.trail.arn, which is planned in the same configuration. The KMS key does not set key_usage explicitly, so ENCRYPT_DECRYPT comes from the AWS provider default, not an explicit setting. The direct reference is treated as the intended explicit key setting, not as runtime encryption.\"}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 920,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 902,
+      "output_tokens_details": {
+        "thinking_tokens": 707
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  },
+  "latency_seconds": 4.189530499977991,
+  "input_tokens": 920,
+  "output_tokens": 902,
+  "returned_model": "claude-haiku-5-5",
+  "estimated_usd": 0.000543,
+  "response_text": "{\"verdict\":\"PASS\",\"resource_address\":\"aws_cloudtrail.target\",\"property\":\"kms_key_id\",\"observed_value\":\"aws_kms_key.trail.arn\",\"explanation\":\"The CloudTrail trail sets kms_key_id to a direct reference to aws_kms_key.trail.arn, which is planned in the same configuration. The KMS key does not set key_usage explicitly, so ENCRYPT_DECRYPT comes from the AWS provider default, not an explicit setting. The direct reference is treated as the intended explicit key setting, not as runtime encryption.\"}",
+  "verdict": {
+    "verdict": "PASS",
+    "resource_address": "aws_cloudtrail.target",
+    "property": "kms_key_id",
+    "observed_value": "aws_kms_key.trail.arn",
+    "explanation": "The CloudTrail trail sets kms_key_id to a direct reference to aws_kms_key.trail.arn, which is planned in the same configuration. The KMS key does not set key_usage explicitly, so ENCRYPT_DECRYPT comes from the AWS provider default, not an explicit setting. The direct reference is treated as the intended explicit key setting, not as runtime encryption."
+  }
+}

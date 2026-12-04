@@ -1,0 +1,64 @@
+{
+  "job_id": "claude_cfg_242c3bdb8ed75650db8a_hcl_r3",
+  "attempt": 1,
+  "provider": "claude",
+  "input_id": "cfg_242c3bdb8ed75650db8a",
+  "representation": "hcl",
+  "repetition": 3,
+  "requested_model": "claude-haiku-5-5",
+  "prompt_sha256": "ee3dedf8165dc12b37712331b90aa1cb3a20ddc5e389817f49f619e07291aee3",
+  "accounted_usd": 0.000257,
+  "status": "COMPLETED",
+  "utc": "2026-12-02T18:03:40.566925+00:00",
+  "raw_response": {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011ChdLfrJNMAzoznMRjGvPT",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "thinking",
+        "thinking": "",
+        "signature": "CAQSzwgKEAgUGAI4AUIIdGhpbmtpbmcSDMWCu3L6pik80DhlRxoM0F2/lgYaSYX+xPFRIjBx6ckkZmf2bQafh2eXsQZ2H4yQ6xXa04KVEddnLEdmUE7G7TlwZBC3rISrqVeXYywq7AcAtFM19kGciZ/vUyn49Rn+rbunOCUfLZ59jdoNoFjJi24pSMvXhMUamZeO/4sjVonQxeBmTNR2OSlskPd9JJkWBSThaJONph4q6Vs3lr1oR0bsdcH19tnyfuIKO11LHTtFM5d3vInIYJ+CK/XsngSNfkT5QszRbKeBXNdW02dmn9yWdLy7ST/5/X1q3MrRL894Vig3g32tnxFelT3fFr/C0OyzutQpaqrFSrAlFMdBAwsOD0AEFo0hUFTvlm5EJpZIJpSEx2Iiy1F+2VfnwgilStAyNC2VFNWjcRaArUzA2AKR++vv25ytKVczb6FnMfinqNQ0XKwWwy7LWn4BL2ed/5BFzXb8cyyKiBj9lSnL4MOJpuj75MJvZ7g0IvvgOy6iaoTRfsHMPyJp5yTFxTBlnqZqJ/oHTXZIWmzKjBsRa+leAZEelnmmNtrUR+Fh+deydtdPvpuEd1UCceTLvglnH8DljfT0LUQxoAfPFB9HPu04/9niSrm+AHL3KemLlq6CIS5OP9ESn7AUC7RrPoTmWrSL/Ha/hJEnZOoEXSMnfibBryOeIVt0Q7RZGoKOYit9a/oBKqpGHUJhYjU2BO6X/2KAKGiE0NYl1flvW9D6xMznCrKdcXk9x22yH16tkig5IAfKY7qo7Z4ZgzUQe6yqsQMUGiJlv5jifjTVuX+TPs4UTau/Bai+3A+aC/T1NoWO1gyTNeOS9bjN4rnCkBJJXLaBRvsVMZYtcX8a+hEnNWFDslKEGZTDT6lpTadWySsO78QU6g0VmaoQoGqOzED5Y74pUn+/9y0wmsgwv/+snftvjBK1wav56YM6gOtV35TiK88lf+mypWmO60YXnlvyGf0rH6NRDX1e1sf/ONZtiRDJ+dwRBYYfejVrMMqNJUJwxAj3Fzgp1TFPnIXag+tKhgX8GWUzgKx85RyXk5gOKfTTWXXyaOHk5MUl3ibsGAyntbpqLXizt+fQx9CpYvQCDvTuH4XM1WzK7bwBjVRUSz0XY7ljZIIdFe98JDc9J39cZX3x2b6D3u6qL9U14PXSukFKt6PoBGCQ/pI3I1HQb08ZsROQakF6pcc8on0kwWkEyDbBiyt33S8LrhcItxTOG9iEQgvZELyatLBmdPYUU6JQVuJVFFEzx11rcTXOM7ktmqEICK5UPrkmszikFARzsXAI5Z0KG60gdJsIPsfg55v6zcNeExzYukPOkQ8Yn/ZD4rG0FiGA8dKVr2Y8pUOAMfS9fwoV0lVdgCN/58Py55yFAjhbuSepJT7tuXGUaSJ/ptuAvd9/pVH4XbMNdIqJrIVTRAcyoZTAv3zH67uBk81HWv77mJi7sSeoHRgB"
+      },
+      {
+        "type": "text",
+        "text": "{\"verdict\":\"PASS\",\"resource_address\":\"aws_flow_log.target\",\"property\":\"vpc_id\",\"observed_value\":\"aws_vpc.target.id\",\"explanation\":\"aws_flow_log.target exists and its vpc_id directly references aws_vpc.target.id, which establishes intended association with the target VPC. This is planned-configuration evidence only, not runtime delivery verification.\"}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 980,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 318,
+      "output_tokens_details": {
+        "thinking_tokens": 188
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  },
+  "latency_seconds": 1.4178319000639021,
+  "input_tokens": 980,
+  "output_tokens": 318,
+  "returned_model": "claude-haiku-5-5",
+  "estimated_usd": 0.000257,
+  "response_text": "{\"verdict\":\"PASS\",\"resource_address\":\"aws_flow_log.target\",\"property\":\"vpc_id\",\"observed_value\":\"aws_vpc.target.id\",\"explanation\":\"aws_flow_log.target exists and its vpc_id directly references aws_vpc.target.id, which establishes intended association with the target VPC. This is planned-configuration evidence only, not runtime delivery verification.\"}",
+  "verdict": {
+    "verdict": "PASS",
+    "resource_address": "aws_flow_log.target",
+    "property": "vpc_id",
+    "observed_value": "aws_vpc.target.id",
+    "explanation": "aws_flow_log.target exists and its vpc_id directly references aws_vpc.target.id, which establishes intended association with the target VPC. This is planned-configuration evidence only, not runtime delivery verification."
+  }
+}

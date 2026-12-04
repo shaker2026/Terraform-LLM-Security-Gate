@@ -1,0 +1,64 @@
+{
+  "job_id": "claude_cfg_082a3e1112733a2eab51_hcl_r2",
+  "attempt": 1,
+  "provider": "claude",
+  "input_id": "cfg_082a3e1112733a2eab51",
+  "representation": "hcl",
+  "repetition": 2,
+  "requested_model": "claude-haiku-5-5",
+  "prompt_sha256": "d22277d05fc0c1a7c442ee14c99946dbeff59360cf87e0a1e62b99d5854d2f7d",
+  "accounted_usd": 0.00021580000000000001,
+  "status": "COMPLETED",
+  "utc": "2026-12-02T17:39:44.821023+00:00",
+  "raw_response": {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011ChdJr1puebSxCXGFvovtR",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "thinking",
+        "thinking": "",
+        "signature": "CAQS6gcKEAgUGAI4AUIIdGhpbmtpbmcSDIda2MKObUQSF+hA3RoM1sTPdSDoT1oXK3xxIjCcUvVBtYxp15i6MVXIZbkggBbNVKL6hQe5gFiahqvp4gZsB7dso08EXKX8Sqdls6oqhwdhrhrp4TnI6hsUIq78Ng7XFiFgs476TLrj7INpTulAowyXY0r58fgo3WNC2osLHJ0cXQvdy26KaGs2S2RhTJNcWkarb0L1kzf5leuqcqlQi4W84GT2wbiEV2EMiZJkYkKLIfvGCEX3f4O2QQhr556MiaHgfhHPFc+STdiTGIM/LdX99V7PQ6xCPuT3jxNX/WK/5xdoYU7iKnw1jUDXidENQqPK5Rw0QmHpiUlPtUsuFUtwpBeT9UNwrU3Un3zLzD/ogRVuQTuub8/0/26PcceJ7NlIQ2mo9Mr+v1HdUAc9CFhVazRpJz5xIhab9TjgFe8zAujA5ht+FTceDOPfxGpBSR3UjjQj4GMZSTQm25Jfzb4mp0c0LBD/10ZZ5ahZFQDa5Hg0LPnyla5xYe5CFxJ4ObwRA+YTnw/Hkqa6FeDZjv3q9f6H9GmU7Kfz2CBpECZ+Epv/F9jGD+5J8V56btNoKXLeD64JUy+UdYWAYur27NXecGU4axRYCzUOiLtEWUJs28OqPk56k/rQYCTwrotjoylXp0MrwHTBukin1NO/23uvpTdtYR+ym8cHmrUKsWu/8Ot+bI4OW0GK9zfq99b7ZTFOO7zkFPSmhkkp7K0cvuPsKhbzihWsmBUJJGHNFCup81Mn/Wr7Z8yJlTlMr+d2L70BR2Hjayuea8oW6W1Cno0JbfxoJoJQyw8zFJWN7JXOAnlwRzQqYul1YvvtO5DUEUpqu6LNoVgB3S6BfamSCHtcwy0dEY2hrySVORPvOiDTpHFtOBRm04fJ5nVnGJOY0E/mZ8qBSw+eTduGJ00Yvi3u9cd61JMxEVKZqxquv5O9lxJBSOuw5da/PXCmtjyEDxcoGE4PI7d/Z44cBAfTKSaCrc5h/CdeHmdvr26g6ktTzWrxvHuf7OJSrcJudA2V9Syju0FlDTdVq9cChcg/Trk9FbG9MwlW/Wk2RL+gH0eFd+Xea74bibVIUg2pSOd0zbD1oSkS1FXUTO4e/U1eP7Ykz9mxTQ7M2gJbIXB1mAkeiboeFniqCfJhKKemtnfh8N4x70bN1xCeGhjegjoUMndEj2/KnEYm0U1tP4EwaKyZVYzbM0Z2OTOpmlkHcLfmqp5V5ZIidpb8oSGcY6WbGm7nV0sPsTRSz3VmwccliSLMf1k5GoojjQnarVo06wVCKuZ5W3kZunuXnQ+XaHJHiPwJQ0/R1TsYAQ=="
+      },
+      {
+        "type": "text",
+        "text": "{\"verdict\":\"FAIL\",\"resource_address\":\"aws_db_instance.target\",\"property\":\"storage_encrypted\",\"observed_value\":false,\"explanation\":\"storage_encrypted references local.research_mr_0, which is defined as false in file_01.tf, so the RDS instance has storage encryption disabled, violating the policy requiring storage_encrypted to be true.\"}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 803,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 271,
+      "output_tokens_details": {
+        "thinking_tokens": 149
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  },
+  "latency_seconds": 1.4394080999772996,
+  "input_tokens": 803,
+  "output_tokens": 271,
+  "returned_model": "claude-haiku-5-5",
+  "estimated_usd": 0.00021580000000000001,
+  "response_text": "{\"verdict\":\"FAIL\",\"resource_address\":\"aws_db_instance.target\",\"property\":\"storage_encrypted\",\"observed_value\":false,\"explanation\":\"storage_encrypted references local.research_mr_0, which is defined as false in file_01.tf, so the RDS instance has storage encryption disabled, violating the policy requiring storage_encrypted to be true.\"}",
+  "verdict": {
+    "verdict": "FAIL",
+    "resource_address": "aws_db_instance.target",
+    "property": "storage_encrypted",
+    "observed_value": false,
+    "explanation": "storage_encrypted references local.research_mr_0, which is defined as false in file_01.tf, so the RDS instance has storage encryption disabled, violating the policy requiring storage_encrypted to be true."
+  }
+}

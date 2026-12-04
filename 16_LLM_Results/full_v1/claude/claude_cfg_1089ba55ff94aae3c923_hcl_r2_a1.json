@@ -1,0 +1,64 @@
+{
+  "job_id": "claude_cfg_1089ba55ff94aae3c923_hcl_r2",
+  "attempt": 1,
+  "provider": "claude",
+  "input_id": "cfg_1089ba55ff94aae3c923",
+  "representation": "hcl",
+  "repetition": 2,
+  "requested_model": "claude-haiku-5-5",
+  "prompt_sha256": "9817e0c924c33af067fb4367374a62b59d2852196186bd21c153860e345da274",
+  "accounted_usd": 0.00028910000000000003,
+  "status": "COMPLETED",
+  "utc": "2026-12-02T17:40:53.654458+00:00",
+  "raw_response": {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011ChdJwAmJqucDihcPnoXho",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "thinking",
+        "thinking": "",
+        "signature": "CAQSmQoKEAgUGAI4AUIIdGhpbmtpbmcSDHuHcRehCfQzzzxYfRoMrSFe57dziW8WS678IjC6BgpJLkuAEECSvFADSEdEcJypgw5PRavrCuzqrC4+M0LQxpK8R1THaYr/9ucCndoqtgl3B7aDJhPs0BRkmPJ00weDFAxQaf6LgeeFrCuIH0FUyYoDYM+cV85qiL+MVNUpYvmVCiXBYWOq/rBgIBF20GUjMDbn1Y05tuygsWr2YNs/sfS5rVJvw4gn91TYZE5+StnHjcRQv0bJAIR9y5bP+EVfbGp9e4mjchhxMWPdNZNa8OQdVWWjBjuEm4uofBvPYDcIZJqonEhFbn0IXUtAKKel2KTK3zvht4Y98AwViJfjNWwXi8svLLt8TRt/MczXGNJs52RmX+ECk3IIRgnZ+Tw6KOyW6Ln1ILI4tKsxvnVbpRbBdea7JkUJ+NFrs7KCCu+s0d9UEwqTUC0er1LgBMPdPqRp73/9se7j5fgIVHx50Fx+2mnTI8wfwE1ocEz/QCoj0dfALbkcNbcKml5zwNHUXRGeA+/j/3PfLeN+ZBXHIWLzNYZoAz4JQFnLMJ2WkdEvcg6CjcpASbXz4k+JNikEEhbyvWvPBFrNGc8dLMYuzWf/k7CcUXLFMQkyx+fgmbf7ojwPGOfNHKnx9tbLjgek59DUTX72b+DJz9kYoOfc+wIV1ILG13KpXMm5/VRnozH9rS5DD8kZUW6b8kYmNWO4XH9W9TmLaKo9oAY0DmnKrG8475YZkjpdX4pB07uuvgigQjBfki2sDx9/20blbtQq4Np/q39sHnBQ5SpCbsIT7Mj9A5QvKo1k1NO4vPk1Q35D/l4ZQwdzbFUiSDhVqTzpv6kGuug+80qFvCfDym7M9hpEUb21/Gnd3lZtbwawI7sq3oGWWuFiAjv1+9Sq61Woy7HM56B+UvGKhoVvPmqw6Hag2bNJeOrqvfSwSUotdW/lQ81fEyyum/jNN4jY9KNXZbjgNlzGwda2sVnmRjuIXHEhzJIa/NQC+OCAaYanHQcImUDBcCcu/Gco5vvvMFklDID31/InrKLbfb6YZKPziJiyOztpwPKJOi5pHT23ZW+R8Gw/FAof96Xf4oZhiEEakZGSn2RlkFD866ODPjszvS5qQefjp/BraJ1CHtbH9ymkzuZ15LopKhIkdNQ/vMNGQcVhFIFvhzpnInw1KRZX9rgkb2nKDNoHFs8wkrpGXGja5LNYAF1UadUaj1RLKma3FwY69c10vazOmjFUhdFT+mY4YWAqLOgDO5RfD0rO4GsZa97dHcuIYkG9L5Vkxt2Rq0r3DxLYT4Ex3o20FZAKkCJf+Or7QMrBwpP5VT+WEyUR6olhh3QCu0V8gQYJoj/SFlagySFZzqbbrDnXKAxohhrgckY73gbkeFivBSz2IOgjPq8wMAMItvjvzVkiuta0qb2nmtad537WNiNMpW4PSD3yTFTypvUDL/i2n2dukWuFNyxf+8P8nSUQ26qmZa390z5IovvXeRlNAbiPchyXm5Ui5EmfoiY2/JyQgQCpLvj+CMpDn/Nnrk6bEFna30cgOe45WqBavas4XgISa5mDFcHokyPEa+1jK3wEnxe2hNV9P2Di7AOijy3tXV+s0eB4P4nxSc9vMgDnhxJ1oFCOvJ6n/ObWtS2rSJeF2rl60yl3SAqd0wTd6YTlaf2F0fZbf/Z8jnWIUUZHv0kDvy3zKasTP39d0MfGDctexBXM/HB3S1o0jQIYAQ=="
+      },
+      {
+        "type": "text",
+        "text": "{\"verdict\":\"PASS\",\"resource_address\":\"aws_api_gateway_method.target\",\"property\":\"authorization\",\"observed_value\":\"AWS_IAM\",\"explanation\":\"The authorization argument references var.research_mr_0, whose only supplied value is the default \\\"AWS_IAM\\\". No override is supplied in the provided data, so the method resolves to AWS_IAM rather than NONE. Other method settings are outside this policy and were not evaluated.\"}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 866,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 405,
+      "output_tokens_details": {
+        "thinking_tokens": 257
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  },
+  "latency_seconds": 3.2453302000649273,
+  "input_tokens": 866,
+  "output_tokens": 405,
+  "returned_model": "claude-haiku-5-5",
+  "estimated_usd": 0.00028910000000000003,
+  "response_text": "{\"verdict\":\"PASS\",\"resource_address\":\"aws_api_gateway_method.target\",\"property\":\"authorization\",\"observed_value\":\"AWS_IAM\",\"explanation\":\"The authorization argument references var.research_mr_0, whose only supplied value is the default \\\"AWS_IAM\\\". No override is supplied in the provided data, so the method resolves to AWS_IAM rather than NONE. Other method settings are outside this policy and were not evaluated.\"}",
+  "verdict": {
+    "verdict": "PASS",
+    "resource_address": "aws_api_gateway_method.target",
+    "property": "authorization",
+    "observed_value": "AWS_IAM",
+    "explanation": "The authorization argument references var.research_mr_0, whose only supplied value is the default \"AWS_IAM\". No override is supplied in the provided data, so the method resolves to AWS_IAM rather than NONE. Other method settings are outside this policy and were not evaluated."
+  }
+}

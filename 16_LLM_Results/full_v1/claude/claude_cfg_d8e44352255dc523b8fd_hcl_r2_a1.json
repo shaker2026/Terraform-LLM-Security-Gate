@@ -1,0 +1,64 @@
+{
+  "job_id": "claude_cfg_d8e44352255dc523b8fd_hcl_r2",
+  "attempt": 1,
+  "provider": "claude",
+  "input_id": "cfg_d8e44352255dc523b8fd",
+  "representation": "hcl",
+  "repetition": 2,
+  "requested_model": "claude-haiku-5-5",
+  "prompt_sha256": "6d71751bed82d1799c942a4eac8de70caf7af394c77953dbe7eca58107309abe",
+  "accounted_usd": 0.000279,
+  "status": "COMPLETED",
+  "utc": "2026-12-02T17:54:06.870645+00:00",
+  "raw_response": {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011ChdKwZXttiSvCEXa79Y4T",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "thinking",
+        "thinking": "",
+        "signature": "CAQSuwoKEAgUGAI4AUIIdGhpbmtpbmcSDH2SbTYJWNw8zg+WvBoMCFON5/p/Udae4VCoIjCnNEVzNzTBn6PGXOvGIFGu+/wBDJmyQDIu9N+jyT2dqnTzMSIsVdlX7RqF8I4KsEQq2Alqz5DxqrLcwJJDc3aYJWZGA66fcu8+oiy3o6XY10113Z5JPSf5FJY6ffUiAoO7F0fSCcMb6KdkLfiVbxRJsUN1xP8PxeQu1FhXQT2ITtQjild1Nilwgu3FQBsdA+SZ6MweK3V6ROtcMvT7m6d4FN4uHZGckCHyJA+tMMy6eVLmhHEHhCFNtUQpwq9z/4sufbU0ALVFQc7I7l58XV8nSMfeA8kvbA3H+CKp2dCzVa8vQKBGxWXd5FE6BhKYqlwGQ9wd36yRGpT9ZhmBHjJTMUMjdR7UHfDn5/FOqJI8RjWbgeddR6Qvvk0zf5JJPrzaRrOhtAN+yH+CI7Pa9YDuUg0+dMEAvO1a0NSvEfE3NXAUumT8khlH3SCtUrS8LLdebQEjaGXOIhSK28sbeCpDWIXR2xSbjvxMTP4TKZR6UnSMcsTb3uqRop65bqXVMYy3HL5K8d4FxYZXrgO8Mgl/Y4ZS/pe9PwrfovCh5grIznj4ryqGOzAzqx1ouGbyq90ZlzfB8QXYk43yvRcLSAqLpZDsRyOsCmBbEBd6kjNM8i+zcOgwHCErZYoakqYHEl1asU1blqZZqMFootzaDZqtsoaK96EXNmYTPhJuUedOIbPZFCQEZ1rsQCZzZdLQ2zT/fkR/pl7EDiViGo6q4Vk/PxcbIuS/lBlOuUcbGyy+u+FYbRmfSkxK5turcE4t2icxgg/Z/pDV44OlFyE5HndgVu6bomotPiK0lb62Bo1oaRkQM3y9Fv84pq2aOKHZSVe/n5JYfeHtxjcEQQh21psWlaKhfrS4gSbwMZE00RfVxOkWwwb73uf7OvLP1jZiehtuKYOFI9CVWAue6P3G+xCFF6jDdsHLa90xoGIemz5tXHaPX9vOjv9TAEi1O+LadKzy1rlCxfiYOnh9yNLnF1uaVF902dXMpjaHM6bO3/BFu8yJUu21Z9DWtUwNaN5cZF7mmef2SpxqzfbGbnb+pATiXk02l/Rp3sQUfDmoKYZouriA+yp10/ySEL/gNi/ucNy3X5tWd1u12cL9xuTJjpfBpFt4vd/TxrT3L7zEmQ3XGFqB4RC2AOzTPFZf0vHrJ7tJClRhCTbwDE+dsOaUjuMP796iy+k6hmn10aVphRMrO4azJijZgg4xrlbP/c+Vlo5aOVR2snWIoXlynukEd+MgJpSiZEk+YN9lCICCdiqUkd94HkVg7zvewUBBeg/kuuAd4GTivXVPbh1jTGDilXxcEhsqzJXOycGe/5uEIJY4CoFKDPSKizAeVcgND7AnJdofVxYHUekM3/hMHnnjCxe5cecUaav56br3qQy+3DSYp/lAj18qpy+wqCKoxWM/jdTTLCvjUy0251LIrsZNENPyWyKFwfRPNlkmPeUqWY3Q/oJqbc45ANZNE6MqtIQOTJ9f7oRI50aMS+Ti86ibEOUtpZ8qRcrUpPYj1ioxjq3psW++VZZ3lQH6RK6MDfHrMOnc8jOumbpPN4nGKBwo4V4LCz8glDoSueNxoZSbAHDz9SwicFaoRBaVzo0/pMb8+uFH1MGAYoSJQ59z0NOW2yn/W+UgTEPHbaOg0K5ugugrifuaOnaoHWMUwRblKB2b4pm9h8OsDMnXoAGT+mDxOO62GIYbKsUzWCHXcaBq0wy1MYYYnbB8DhrSORDeGAE="
+      },
+      {
+        "type": "text",
+        "text": "{\"verdict\":\"PASS\",\"resource_address\":\"aws_cloudtrail.target\",\"property\":\"is_multi_region_trail\",\"observed_value\":true,\"explanation\":\"is_multi_region_trail references var.research_mr_0, which is declared in file_02.tf with default = true. No tfvars or override evidence was supplied, so the resolved value is true and the policy is satisfied.\"}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 855,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 387,
+      "output_tokens_details": {
+        "thinking_tokens": 261
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  },
+  "latency_seconds": 2.198767799884081,
+  "input_tokens": 855,
+  "output_tokens": 387,
+  "returned_model": "claude-haiku-5-5",
+  "estimated_usd": 0.000279,
+  "response_text": "{\"verdict\":\"PASS\",\"resource_address\":\"aws_cloudtrail.target\",\"property\":\"is_multi_region_trail\",\"observed_value\":true,\"explanation\":\"is_multi_region_trail references var.research_mr_0, which is declared in file_02.tf with default = true. No tfvars or override evidence was supplied, so the resolved value is true and the policy is satisfied.\"}",
+  "verdict": {
+    "verdict": "PASS",
+    "resource_address": "aws_cloudtrail.target",
+    "property": "is_multi_region_trail",
+    "observed_value": true,
+    "explanation": "is_multi_region_trail references var.research_mr_0, which is declared in file_02.tf with default = true. No tfvars or override evidence was supplied, so the resolved value is true and the policy is satisfied."
+  }
+}

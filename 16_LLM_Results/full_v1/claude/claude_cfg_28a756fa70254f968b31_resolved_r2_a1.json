@@ -1,0 +1,64 @@
+{
+  "job_id": "claude_cfg_28a756fa70254f968b31_resolved_r2",
+  "attempt": 1,
+  "provider": "claude",
+  "input_id": "cfg_28a756fa70254f968b31",
+  "representation": "resolved",
+  "repetition": 2,
+  "requested_model": "claude-haiku-5-5",
+  "prompt_sha256": "b1407a9ab78fee67b90725e8c47aad5246702cd4c38e75cc7a2038169b871fb6",
+  "accounted_usd": 0.0003324,
+  "status": "COMPLETED",
+  "utc": "2026-12-02T16:47:35.592671+00:00",
+  "raw_response": {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011ChdEsMNTg9VdFBFrreZoT",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "thinking",
+        "thinking": "",
+        "signature": "CAQSjggKEAgUGAI4AUIIdGhpbmtpbmcSDPD/fZT0n3hpDpajoxoMhkDw12p24ocrPEJ3IjCEBeoM1pZ5mtFLq1883pRIxEYCMk2PjaIRRc8fN6nzilkosFpZQVg9z/7sfIlRI3YqqweFI3nFJyEvtJ1LYCVOAQJpG5EZRQrLLtGHRWb3Pu2rQfoziWf4vvOXcs3yNacZRtIBnENgyVPVtg4ow0ad7inGkkYgq0HMmrxML8lUnN6cHEuQmKz2yqYlLdSqTlboUg7ebLfpZdVaTrIeoqxfUJeTgY9gij1pJ6CpcOKnBBf5k3utsbNLHTUoHT3ItjK7xEpIxYYLGDAQhTpycPuFTAuiG6mefRa22vHmy7f+EP4FCiESbDGxE/2Ir8w8Zo5T9hphD5NdVNAeA7cBq01Ovr6RbtQVdpIKBjVJpH6Rp64ssmCC2WGDwAkNU3SypVm1DljcrQkhtDBTormlL4AGRJPnCJXEdLcvrI84f0gNJc97vf3lUhNjw7xpoycpYtdKrgbJ1Tmnxkrx83T0+qpGKYzi2McmZquKBIqJm8mESHh593THlJzbsKP7w2sEDJ9ADOZ6hzHGpKHxfhIrSyQDTXbq/bE2eTONtDXBJH+lJdIPhBYJEsalWPMfw0hSDWSoIlGjn7JgavNwEHsPTYWSK+iGUwbNDbuH7YKjjknmFu2yv2xmKJMv/ebZujlw+PHWsg6P+1MMX7iHOOH0LxtiEUgvRL0IsaZnjxglSkvGh538f2l381cbPtu+BCEtlt6RkM0VDM6yG4kJjAkL7jebRK+cd8pKhXevG06fMp7H6zH5S4Ty8VpOL2BdFg7yFLYqxbG/1aU//T13ph26/Y9ejbHPMImapSA86i/aU5Wt3trS1Q2G3VXsyEAngLzCw/KY/P4MipADGwEssn8gN4nKcr4M6HJN5uClivl1M0a9MGSE0BSV8X6MZq/Hb2r2yBUkaK6q50VMzV+2QZcnRXzvj8CaBmr1RAlR5S2mVaVU9pSIeSZ9PljTRkSA/KACMrGgoc0INXJ5JFDebIn4tt5wNoPQnCoYMNZ52DiCfS0nkdCGmYDBcA27sVYMB+CPeKFz1GRR3dV/0qB0GSG7KgG8T1rNkrttkaWBFqrrz+lBGv8QIj4LsFhS8fCxFcJG+xGeLQC7No9tK9TrSOHG122iDUDXbPkFL+rwTzx4SSGuj1lEgeq0olkGZ+jg8L+m4BhoIMS6I9QOaH9hpbDa0bZPMJtVaUvsMCCFsH2XOc6zj+DnlfB0wF52eyY+j35TmMywAT4C6Tv9GeS1/mnXGyIemafTimUm82shsZOdBrDRNtBaBZj9eGDBdAcgnSRbDzblN7+gIjNLMGyQQa3xJPe/dyUU5+K2f3QOMtCyc4kYAQ=="
+      },
+      {
+        "type": "text",
+        "text": "{\"verdict\":\"FAIL\",\"resource_address\":\"aws_cloudtrail.target\",\"property\":\"kms_key_id\",\"observed_value\":null,\"explanation\":\"The CloudTrail kms_key_id is null, and no resource_references entry links it to a KMS key. The only reference is s3_bucket_name to aws_s3_bucket.trail, and no planned ENCRYPT_DECRYPT aws_kms_key is supplied, so the policy's null-without-key-reference condition is met.\"}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 1614,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 342,
+      "output_tokens_details": {
+        "thinking_tokens": 178
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  },
+  "latency_seconds": 1.8133217999711633,
+  "input_tokens": 1614,
+  "output_tokens": 342,
+  "returned_model": "claude-haiku-5-5",
+  "estimated_usd": 0.0003324,
+  "response_text": "{\"verdict\":\"FAIL\",\"resource_address\":\"aws_cloudtrail.target\",\"property\":\"kms_key_id\",\"observed_value\":null,\"explanation\":\"The CloudTrail kms_key_id is null, and no resource_references entry links it to a KMS key. The only reference is s3_bucket_name to aws_s3_bucket.trail, and no planned ENCRYPT_DECRYPT aws_kms_key is supplied, so the policy's null-without-key-reference condition is met.\"}",
+  "verdict": {
+    "verdict": "FAIL",
+    "resource_address": "aws_cloudtrail.target",
+    "property": "kms_key_id",
+    "observed_value": null,
+    "explanation": "The CloudTrail kms_key_id is null, and no resource_references entry links it to a KMS key. The only reference is s3_bucket_name to aws_s3_bucket.trail, and no planned ENCRYPT_DECRYPT aws_kms_key is supplied, so the policy's null-without-key-reference condition is met."
+  }
+}

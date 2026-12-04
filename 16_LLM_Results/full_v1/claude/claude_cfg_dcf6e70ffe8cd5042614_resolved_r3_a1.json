@@ -1,0 +1,64 @@
+{
+  "job_id": "claude_cfg_dcf6e70ffe8cd5042614_resolved_r3",
+  "attempt": 1,
+  "provider": "claude",
+  "input_id": "cfg_dcf6e70ffe8cd5042614",
+  "representation": "resolved",
+  "repetition": 3,
+  "requested_model": "claude-haiku-5-5",
+  "prompt_sha256": "8ca84119a70d2ec818824b62f7bc5270135331440ce92568648265eb13c817fc",
+  "accounted_usd": 0.0003573,
+  "status": "COMPLETED",
+  "utc": "2026-12-02T17:27:20.768522+00:00",
+  "raw_response": {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011ChdHuAr7BLcJSh6aiRph8",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "thinking",
+        "thinking": "",
+        "signature": "CAQShAgKEAgUGAI4AUIIdGhpbmtpbmcSDEM3KKXj0U3KvTQgbRoMuE/b/4FETqQlXwn7IjAX8UywT67u0yNbudNPcGqtSnuVB/rNTdtnmeLhBv6JEAjQTpKIwTEObVYZei2VqucqoQf9vSGt2G8hITCIzINCVAqaAAp3PQNOPlOEIWxfPGV6LLOn25wWZlVWEcyYYemakQiTXfP/ci67DpBvCqghPLkTKO2/Vz2qOS+o+XC4XHlFsBmmUjeCwlXNw5hLulht0GsomaRjLA8now035yAh9DvScbGXDw2IoNLVQtY1gqE+tb/aITpitEgU/rAaRbAGju06kZ0qqwP96R9nlzy4GWV4+Tf2NkVvIfZXCgHNTXclCT/j+hMvEYYnNCmlgKCXNjZjKisadx7uDNqp/VLjfEeL1lTCE/YkfJwMoFm40gEUQpvcI/DXrJG9JhKKrJLQGzz5CkEAuusnO4QhyD4GYAWSjS1AiSUywwjUbpjUNb/tv/4+cgbhYo7IFRhMhpi/JAdfaWTZ4NnmqKDkJVYSRoCBOsdXv/Q2ZCRGutyVhAYBDHD8pq5EzULxQIRbaCdoxaJM5s9D71ISqi+dng6muMJevdK5IWfrzTYFjjmEIfNxbjnPdHT+5lBMxTXDfcTiY/5Fb0ZSoDl8PiXbKC7/PU6FpXdbAzPZGWeX9ARwj3JOpMYjalNVuZcwKdOOcz25kFqgz0hHRYh9ewOXwhu54IV00F3CQ56Bdfd1LpA9wlibvGQ+KgqG6DuY4cFwEaQZ6uVKc8h7R2pcbqFt2Atrpgd8UPNAjcEI0H1Lc4OtyFTCHqgozryy2r46YNi99tMntLS1hkERG5XpkwFdaHLqM+BIdsvy/c+Fim+puRYJoulb2n8G8PNjHJWZ/ybj6gGHYxPiUW74W07uFYx8mF4Mw80zSew1KmHw5cabzV2aboXGTs0Tzw9khzWUHFQGqE5aZKT60/Xir53bl1iATe2JGgvNAYenLSFjthXxf0EHjf9Ah/OqnwwN4cBK6759y96iJbwD6P5CfoCQ3HaywbeC9oXJ6OTfeDDUG7GR940OCAcKwH9Z9l4htLFdgZ3XF6baswu/z1NbEbhXxdcdqfovpnOqs39Xp0MFocjIhpFNI6e4OtXOHqOUzKTlz0QITyVu8vkOU+xUKqmJrsI2Ku1urNcyKtdS0YuTuqXV/xGFrIDJogsC1wxxluRkO67bnOdA0JlsuPm5kRwFpXfq5mWyFPq4aa4EGE/LkS4q1tMsDUXWcy1OB+hMrxvC0dxWAmklFOwvEXn3MsiFLMOX+U11a0l+VXg1NqMgGmxhfl733xA0qCaOIZc8SIfCuy6inOCH/IRvxh/Ea66qdFwikBjztRcG/BgB"
+      },
+      {
+        "type": "text",
+        "text": "{\"verdict\": \"PASS\", \"resource_address\": \"aws_flow_log.target\", \"property\": \"vpc_id\", \"observed_value\": \"aws_vpc.target.id\", \"explanation\": \"The planned aws_flow_log.target has a direct resource reference from vpc_id to aws_vpc.target.id, which establishes intended association with the target VPC as the policy allows. Delivery is not verified at runtime.\"}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 2088,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 297,
+      "output_tokens_details": {
+        "thinking_tokens": 161
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  },
+  "latency_seconds": 1.5918291001580656,
+  "input_tokens": 2088,
+  "output_tokens": 297,
+  "returned_model": "claude-haiku-5-5",
+  "estimated_usd": 0.0003573,
+  "response_text": "{\"verdict\": \"PASS\", \"resource_address\": \"aws_flow_log.target\", \"property\": \"vpc_id\", \"observed_value\": \"aws_vpc.target.id\", \"explanation\": \"The planned aws_flow_log.target has a direct resource reference from vpc_id to aws_vpc.target.id, which establishes intended association with the target VPC as the policy allows. Delivery is not verified at runtime.\"}",
+  "verdict": {
+    "verdict": "PASS",
+    "resource_address": "aws_flow_log.target",
+    "property": "vpc_id",
+    "observed_value": "aws_vpc.target.id",
+    "explanation": "The planned aws_flow_log.target has a direct resource reference from vpc_id to aws_vpc.target.id, which establishes intended association with the target VPC as the policy allows. Delivery is not verified at runtime."
+  }
+}

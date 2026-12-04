@@ -1,0 +1,64 @@
+{
+  "job_id": "claude_cfg_e608c01e84f238671607_hcl_r1",
+  "attempt": 1,
+  "provider": "claude",
+  "input_id": "cfg_e608c01e84f238671607",
+  "representation": "hcl",
+  "repetition": 1,
+  "requested_model": "claude-haiku-5-5",
+  "prompt_sha256": "f9ad26a250879f50f48c5fa54a07e92cd50218154a0a6572f4d35f43e34a8ca6",
+  "accounted_usd": 0.00024260000000000002,
+  "status": "COMPLETED",
+  "utc": "2026-12-02T17:00:40.374011+00:00",
+  "raw_response": {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011ChdFsCPLQ4FfX9PrKiKtN",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "thinking",
+        "thinking": "",
+        "signature": "CAQS1wcKEAgUGAI4AUIIdGhpbmtpbmcSDM5jbtRo05A1y4+OxxoMmo2Aapm0l4A/Ca0oIjD1lN9wxL3GAc7oK045lHdA8Ul0rzqbzL6U8hvh1AY0YYHsQ4nj5UNW3f95JNF/TR0q9AZeiq3B8EJW8EvGqBZ7/SUI0jJSAgg2KZycrJViWPdJfarrZ6PwpV0A5zW3Nu6cOVDXPBBrC5860yMx7Fx7tgfCKMEDwTUCy+7CiHsE4DVth0GU+oJvZaZf+qd1CBi9FpNRvgtEh05cOh9O9gfzXBc4c48KekQkgxZ5Wv2U6bCCfLPe7Qv7XoIi2fcTBkC4lDKp39Lgths5SgfqWZRc/kK1qguq1SiGNqMGB6fGSUB0Vh6ROxX3i5iQV3hJWZ+ihyneTNxXa6LRlTXJCLrLZh3BLibyJuYgvUZZnSXEqkODqt4puf/uRP44+m3OptfilRXIbhzJEpUVuI2UySGdu7zi3usWbFfITarbnMylkZByXw4qEsgkb8/6//ld3yFjqKVuAnLamiqd0aD/xdtSMAnTT7LGnoI2SkzbyVj9ez7PUXZEd08DKknSyuyKd/qYrBJYlG6xOOMclskhbSuWqyLa6zVrBfK4nup184y3MahSbCsvYWo2S2PObBC+VqWUVMucMAyWuYHGlDnZC3q02ZDisb0g0yy0mQO50IjSvS7eVTNVFpHppa7vH/WM/B4dwCSOS2RTrg8q9Hx6//o7rpl2gzRx3d9S4CGT5fE26+8mhZzfEReqERT8956lcSwysCFM6p2oBxyxHqQOq8v07c7mkPfDmNX2VlsNr5xDyb1qJXEbm0bvL87Qb2TgrFAu6OAG0RKh6G9Riwli/vPWXDa+NXYlgUl0Cbs3o1tmNc0xV7yTdy6i34juxWzEFP1QEdZKQm6WAC3UxicB5Swcj1mGNsrK7+wSUIKwLoYzkNoo4aDiofKcuO4Gv0FhMUjAcMLhdBOMslEjZhXRbdexnFcaOC774n/qZ2PSlGICV0DDQdUM4F9ih7kpI4UnBVgMT84Nx+/cpmLIPevODW6vFAgTJrHsX82unrZxGZqerYqTBFzuv1x46EG7MWYOWKzOhG/C9/jSNnsaKA4VXfhco69cvUYDscx3vMDFsSc/ktJBp9s+OIIzBRg3g4uzv2NlL49huRmsro4LHZi2h/3XaKGKo9r4pXT/WJCrSU+MKGcwisDGfSoexIdNBVphP3SWPSGPSkHQrDNrH4tYLDBxy/MACwlAPFcODeEHz/6VZ3UeLpec8Nfm0h7FyiKpdMFUeIRAuehgR35XBW5/RpLlcvGK27595BgB"
+      },
+      {
+        "type": "text",
+        "text": "{\"verdict\":\"FAIL\",\"resource_address\":\"aws_cloudfront_distribution.target\",\"property\":\"default_cache_behavior.viewer_protocol_policy\",\"observed_value\":\"allow-all\",\"explanation\":\"default_cache_behavior.viewer_protocol_policy references local.research_mr_0, which resolves to \\\"allow-all\\\" in file_01.tf. The policy requires redirect-to-https, so the setting violates it.\"}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 971,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 291,
+      "output_tokens_details": {
+        "thinking_tokens": 145
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  },
+  "latency_seconds": 1.5566499000415206,
+  "input_tokens": 971,
+  "output_tokens": 291,
+  "returned_model": "claude-haiku-5-5",
+  "estimated_usd": 0.00024260000000000002,
+  "response_text": "{\"verdict\":\"FAIL\",\"resource_address\":\"aws_cloudfront_distribution.target\",\"property\":\"default_cache_behavior.viewer_protocol_policy\",\"observed_value\":\"allow-all\",\"explanation\":\"default_cache_behavior.viewer_protocol_policy references local.research_mr_0, which resolves to \\\"allow-all\\\" in file_01.tf. The policy requires redirect-to-https, so the setting violates it.\"}",
+  "verdict": {
+    "verdict": "FAIL",
+    "resource_address": "aws_cloudfront_distribution.target",
+    "property": "default_cache_behavior.viewer_protocol_policy",
+    "observed_value": "allow-all",
+    "explanation": "default_cache_behavior.viewer_protocol_policy references local.research_mr_0, which resolves to \"allow-all\" in file_01.tf. The policy requires redirect-to-https, so the setting violates it."
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "job_id": "claude_cfg_8be1fec09218260a5afd_resolved_r2",
+  "attempt": 1,
+  "provider": "claude",
+  "input_id": "cfg_8be1fec09218260a5afd",
+  "representation": "resolved",
+  "repetition": 2,
+  "requested_model": "claude-haiku-5-5",
+  "prompt_sha256": "3fff60d185fe7e7dafde10d96f47f960ae8848461390318bc17934225f1d50a7",
+  "accounted_usd": 0.00024310000000000003,
+  "status": "COMPLETED",
+  "utc": "2026-12-02T16:49:28.485554+00:00",
+  "raw_response": {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011ChdF1foCkjdakijvpi5Pm",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "thinking",
+        "thinking": "",
+        "signature": "CAQS3QgKEAgUGAI4AUIIdGhpbmtpbmcSDHTKuWAIINs30YItpRoMDvz2YLMHcf+qfy71IjBw3CYjB+ovhVGDBNuE/nQAPyc63S2efvYI2xI/CJOZGaAjBstEqLsYp3m1LZVLGdkq+gdgg51/anUfBT/UzPbi8zx3URffh85hC+4pFnUwaajnE/WcaM+U5IT8xGSXHALsygjhnnhZ2nsSvtQVHguQ3pRCl5HaMKz7wdgsKJeoyLgD2S8Jd6qDe0V24IKJfEn7//mQd9e5SZ6Xlr+zLynE5blHZaslVzo/tCkrLihzHElYjaVBiBxPAjtVpNgyKATCtbbWKPOBpkOpAMMBXrU4cg5dWC+UXksH5zT/IuCvmAKGcmYP1yPYNQU1JmCXjLuETd7T4ilEw9/i9W/k6JQiUJUdUXzI/6iKVadcQRncx/GwWnZIkMw3FHIyNcERKZszExDZuV6BPFtIIditJ1XIJCxm1F80ah8r6Pk+R2PU88SE8owBNP73DVpKYr1QxYaEw6a2ZoPd/DexsptSURE3ghBINsuL/m6g9gAdgdAKUwOHdW1OJnP9KndshoSFkUCdqMCLcQd0Q+iC8R+W7LEMMPe4cTwDtklbWU2WjSwa75sasbX3KdQQwHGwijfdesQ9ZjwYQjDhOje+EG6tDGz+JuXadOc1M7IWTTVcfAfB69xd07LwduO+HuPOH1SWhXVoeZR6hB3SRA/p5TpdDHHWfH323Q5IJgg1NyCfuTFnJh4deHfvCc7hYHaW8EE0xN1mc3N8m9PqdL8xk5YHiQXOdh83HJKfTG9z42z+fvbcYc6GW8CDOo5w1xQbBp0dHhVPgY5s9dnSMzZXXi/PD6bD+VHrFDswQMY5Yax5qn1Y0/wmzlRPwTObsd4iRLuAyO+9xMQAdXJnyaDLBkHQiaHpzgUxmYP0v5vycoUfT8NyGvCg7EET5lgApa+LfVlS5fgpdHnRng6QNd7HRQPdDT1MTee6Pv2iNxay2I0nCoejGs9XPGl1q7nFv8GaBd7aP4+LjBNWUpA8+ayhZYoRJH0M0LslwShXHJO62H1mPoLIPHOsJKND8Ka+uPzcf/2jLWdXbRyvTavp79mgE+0BrWa/xqGRRUqfArFanUf1ZYO/d7DPbrnPsgVwkHkJyRwXaEWzljstJASP6K5IPna93SqZ9sT5WtYb9Dj0NMLKJSLOWCAg4RpVj0n78Byt2qF71W1ib8FcNFxgdQsAtxPyRZD46kXgFismaX2jSTGMJHaDY8HB93ZtG6eMb6BkuRZrteU0Re3LMkmkLWMeh8zTU+v11suTWQODxDfNwEtDDQ+Ru3Mm2cJ9Sr1C37BYtFhxpi7Dt8kZ5tQaiJmxPnnui5koT8+xJrPjlUajonlE4LlR/F95q5jl2YGJON0RdjSqVqmp0uOFkOpTOchzO488GP49H5fsnT7tpcTZ1NpqPUZqsI1pThZi0u1uERZJkT1mKjQgGXGt7HZWVbLIyz0hGAE="
+      },
+      {
+        "type": "text",
+        "text": "{\"verdict\":\"PASS\",\"resource_address\":\"aws_ecr_repository.target\",\"property\":\"image_scanning_configuration.scan_on_push\",\"observed_value\":true,\"explanation\":\"values.image_scanning_configuration[0].scan_on_push is literally true. after_unknown and after_sensitive for image_scanning_configuration contain no unknown or sensitive masks on scan_on_push, so the literal value applies.\"}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 736,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 339,
+      "output_tokens_details": {
+        "thinking_tokens": 198
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  },
+  "latency_seconds": 1.780023599974811,
+  "input_tokens": 736,
+  "output_tokens": 339,
+  "returned_model": "claude-haiku-5-5",
+  "estimated_usd": 0.00024310000000000003,
+  "response_text": "{\"verdict\":\"PASS\",\"resource_address\":\"aws_ecr_repository.target\",\"property\":\"image_scanning_configuration.scan_on_push\",\"observed_value\":true,\"explanation\":\"values.image_scanning_configuration[0].scan_on_push is literally true. after_unknown and after_sensitive for image_scanning_configuration contain no unknown or sensitive masks on scan_on_push, so the literal value applies.\"}",
+  "verdict": {
+    "verdict": "PASS",
+    "resource_address": "aws_ecr_repository.target",
+    "property": "image_scanning_configuration.scan_on_push",
+    "observed_value": true,
+    "explanation": "values.image_scanning_configuration[0].scan_on_push is literally true. after_unknown and after_sensitive for image_scanning_configuration contain no unknown or sensitive masks on scan_on_push, so the literal value applies."
+  }
+}

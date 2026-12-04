@@ -1,0 +1,64 @@
+{
+  "job_id": "claude_cfg_8be1fec09218260a5afd_hcl_r1",
+  "attempt": 1,
+  "provider": "claude",
+  "input_id": "cfg_8be1fec09218260a5afd",
+  "representation": "hcl",
+  "repetition": 1,
+  "requested_model": "claude-haiku-5-5",
+  "prompt_sha256": "97e79e1b467c157d94716a20e56e8518737b2f8ee2909963fe0594866ccc0803",
+  "accounted_usd": 0.00021210000000000003,
+  "status": "COMPLETED",
+  "utc": "2026-12-02T16:27:11.941183+00:00",
+  "raw_response": {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011ChdDK9KQzsZaYbY33xABE",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "thinking",
+        "thinking": "",
+        "signature": "CAQSkQcKEAgUGAI4AUIIdGhpbmtpbmcSDNjuhyQTw3FiGzhAQBoMZPg10ZCNA1X6zwgGIjCSwVP6Lh09z3nnRkTPaxsI3STZvBUbLMpJ4ZqFSRQHM7nu8IpjuWgm5pEW87jwfCAqrgbFFkxNJhoF9v/ZXfffCrCAMPzFiY+xynZ1v36v5RLMakFeAYpjkSG84kuhgPM+MRdAqhrFNXU7mAj5BJOBUpcYq4GqKXZJoLY2XjoG7cgAqJKzgSYX+Fl3GtmBJ6mJ2DvBpC8sb8HKxXxWfaf11cuVBMY4EpvauUImU0Ygm7LBQNn+hsXXzLC1Wgf/xX06LgIhMLaqo5N3uAIUOCMBMiVGDk7BtKITWXlY8GA5U7+rlp/ISFCqqHwej3ozu/4kBOdL8yolKS9fH1oiLP+fOlr7cyT3Pwz6Qrw0mkiuiKHWJFTVPcsn/IookzUPRA0DvgtLu1yf5wRY8SIyctSedbDQT+sU6q7JMl1vtJH1AucoRyafEk4wNy0NFV+q2YBAU/xQ1VCwQbESJ4dhioqNp5+W5yq6HTIi/BjPVjFKlhz0ejrgSkqoHJjj/v4bXODWiDUdxOw7tn1OEvi7YlLiU2rdOihxwy7dcOENanYuxpe/HjXxL7mFYcOR8X/DuYViFY8KEt9p4g8WvOLs1NtVv9V03E6FoOf1NRvV5jEFPcy/dbxmHwdRd7uy6CBpIaNrXJXlh4JudSwi/P/OLClKDn14tQv31NpFaKFNECXAQ/I8MtxEKZg62qhufQfvJGeGxGO0JkZkZGZDaLCMW0z1OPVIUuo5hVTJPsRgrkTuN5721jIN3B9zaDTSqrtF538+93HoHG6AbIxAUEGrNzsaWui10JW+SC7T/aOVGY9/3m7z8dhp97cm3mpx8knPzsXutUVeGwCc+hNn0576WarPdE8qFGBgQqgBv39YEYxjW7jKJKyic1RwDnS+w8tk/VAyKkt3JvPq0qbpYG3JV8CSzUO5LmkocYHUYcuHImIQud28T7kUx1Ks9lAvoPC+a8e+FkJvToHUuSb3VcAo+zdYVxl7iVSOrsV5vtXUQg2NOkWVG1HU6BxXHHe1XUn7HPGoVTEG3GxvxmHjwI1JqPHJRdgMTaGqeGF6t60udzBNBAt2gruGajNbrXz37ZKiISKtzGf9XxncxqUFzDJQFGGbyOcPFtTBhLnxzUudMzJ/Mu9gDKPI0PwTZkTitMFDq4VIGAE="
+      },
+      {
+        "type": "text",
+        "text": "{\"verdict\":\"PASS\",\"resource_address\":\"aws_ecr_repository.target\",\"property\":\"image_scanning_configuration.scan_on_push\",\"observed_value\":true,\"explanation\":\"scan_on_push references local.research_mr_0_next, which resolves to local.research_mr_0 = true, so the repository's image_scanning_configuration.scan_on_push evaluates to true, satisfying the policy. This is based on static resolution of the supplied configuration only, not runtime verification.\"}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 721,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 280,
+      "output_tokens_details": {
+        "thinking_tokens": 119
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  },
+  "latency_seconds": 1.4420368999708444,
+  "input_tokens": 721,
+  "output_tokens": 280,
+  "returned_model": "claude-haiku-5-5",
+  "estimated_usd": 0.00021210000000000003,
+  "response_text": "{\"verdict\":\"PASS\",\"resource_address\":\"aws_ecr_repository.target\",\"property\":\"image_scanning_configuration.scan_on_push\",\"observed_value\":true,\"explanation\":\"scan_on_push references local.research_mr_0_next, which resolves to local.research_mr_0 = true, so the repository's image_scanning_configuration.scan_on_push evaluates to true, satisfying the policy. This is based on static resolution of the supplied configuration only, not runtime verification.\"}",
+  "verdict": {
+    "verdict": "PASS",
+    "resource_address": "aws_ecr_repository.target",
+    "property": "image_scanning_configuration.scan_on_push",
+    "observed_value": true,
+    "explanation": "scan_on_push references local.research_mr_0_next, which resolves to local.research_mr_0 = true, so the repository's image_scanning_configuration.scan_on_push evaluates to true, satisfying the policy. This is based on static resolution of the supplied configuration only, not runtime verification."
+  }
+}

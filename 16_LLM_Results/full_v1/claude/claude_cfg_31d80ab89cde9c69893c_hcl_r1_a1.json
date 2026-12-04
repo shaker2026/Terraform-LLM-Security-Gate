@@ -1,0 +1,64 @@
+{
+  "job_id": "claude_cfg_31d80ab89cde9c69893c_hcl_r1",
+  "attempt": 1,
+  "provider": "claude",
+  "input_id": "cfg_31d80ab89cde9c69893c",
+  "representation": "hcl",
+  "repetition": 1,
+  "requested_model": "claude-haiku-5-5",
+  "prompt_sha256": "2551054b813e3fcc49d16cc3902fb3f3e3c00c8d294d8d149086b061da97d9f4",
+  "accounted_usd": 0.0002237,
+  "status": "COMPLETED",
+  "utc": "2026-12-02T16:56:30.890662+00:00",
+  "raw_response": {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011ChdFYodcSmZyqS2HM4DDc",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "thinking",
+        "thinking": "",
+        "signature": "CAQShwgKEAgUGAI4AUIIdGhpbmtpbmcSDF3TvSuq7goaUtYbkxoMv8WXrY2mQ1hBiy+HIjD22smKKQ7y1en37V8UVTTkpa6oG50n3FOUJP6GOdRMVqWxdgmNerQSAelXGnSkou0qpAfv6hcVxSiZrwdYxQsoLIOCoLLKITZHJaIWyvd9n7IQSQJ3ZV5spwdszBueIBHyH1LKALf4KVAHS28gmYlt3FdlfbteZKRPA3Aicpb29j6FQjyG3r8baunhGfEX0djQUBF/WvZusQCgU2eii1F5yoRY7N5cITukH3ypaG0KW0G2N69gD8pykviomfiv94cu9azrGez/y4A9IlQb+8zhJrbK/4xmVLzqfzdf4fhXmp6ZPSUidd04Kmd7j1F/48FwIbm9xSNGuzIFNSm0wIs5TlfWJEcUC9HJVtRRTrJxslFP7SvfV2ZBQZnL8ELiKnB18g73IcMGxflZCvlz1Bpa1AvLLR7GZFOzFeOEjZgalRtNwvM8N/B8niItv/6oLHYHWl/Cc+eRExIoFTXFk1Rr5MmeJdGcQ73C+f/hchXaBKZ/yXzxXt6Blaql0o/3E0PzIW1tS64KItlExm0dvJjaV+/NOBSbadhNXMkLYWhnSwaNCBK+YeqAMRVytOoflJZO8oDi0kPAzXu8it3/PXorFAmIr7x6Pn0s14abYpH0jz1ukZhLr6DfoGZb7XcY7vQVzi+gro8AOiF2nEpTxEAps27xx0r9fiIRH61+k10jSIBrb0DjfC46QEBieK5Yp00jxQ+Bgc6aRWUp1rfsXtrIj/Vj3VWBRTDhZMAOnkLsGlCWio73IFaMP1pBSMcOglJQcWlYHCs+VJLFbw0kIMeLBHsdQUW5rkotBbnfu5zTYkAenz3MRCs5BcMWrXJmYJKngROeI9hXz2604607l6bSpWAr1LilWtyBSXQBNH4uwo3CPZXf4EjLGreubf0nZHfiAouD39rddXOuveZTn4n96FvFC3jtnJktMLePOLcfZqiHiHHGzPXau7amVFvOoeehROipy+4ueMHN3CPXp4pAybREzli0lwesTUdYFxRzRahcU5d1mSzh4jQfIa665Ld1qmrTwksLu71ordlm3LRY87Mtso2ONiugvopRfiEF8Bf5ADiH/Zb+zcfjfWjA1AC33I1N+6wUxdbzTa9fybVaydoDt6wKiRJAsOK3ipRF1y5WBq4/ElFjkahwKIXW0EE2yZIHLQZjySANqNVNgRl9JBGamF5C7bmtZEiFxHyNpAMvbGaPdI2V05CjOwc0BD6GzN56VfYbHcWeW4htOirJ2flL869JZBr62O9tYDW0ziYlh7axPLAqIyoH0hfILr1ht3jHP/24Fs9Fqk7Hu4WIL5Sa8oRqexgB"
+      },
+      {
+        "type": "text",
+        "text": "{\"verdict\":\"FAIL\",\"resource_address\":\"aws_cloudtrail.target\",\"property\":\"kms_key_id\",\"observed_value\":null,\"explanation\":\"The aws_cloudtrail.target resource does not set kms_key_id and has no direct reference to any KMS key, so the explicit CloudTrail KMS key required by the policy is absent.\"}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 797,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 288,
+      "output_tokens_details": {
+        "thinking_tokens": 171
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  },
+  "latency_seconds": 1.5036295999307185,
+  "input_tokens": 797,
+  "output_tokens": 288,
+  "returned_model": "claude-haiku-5-5",
+  "estimated_usd": 0.0002237,
+  "response_text": "{\"verdict\":\"FAIL\",\"resource_address\":\"aws_cloudtrail.target\",\"property\":\"kms_key_id\",\"observed_value\":null,\"explanation\":\"The aws_cloudtrail.target resource does not set kms_key_id and has no direct reference to any KMS key, so the explicit CloudTrail KMS key required by the policy is absent.\"}",
+  "verdict": {
+    "verdict": "FAIL",
+    "resource_address": "aws_cloudtrail.target",
+    "property": "kms_key_id",
+    "observed_value": null,
+    "explanation": "The aws_cloudtrail.target resource does not set kms_key_id and has no direct reference to any KMS key, so the explicit CloudTrail KMS key required by the policy is absent."
+  }
+}

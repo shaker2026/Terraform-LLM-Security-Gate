@@ -1,0 +1,64 @@
+{
+  "job_id": "claude_cfg_e580494013922a2f86db_resolved_r2",
+  "attempt": 1,
+  "provider": "claude",
+  "input_id": "cfg_e580494013922a2f86db",
+  "representation": "resolved",
+  "repetition": 2,
+  "requested_model": "claude-haiku-5-5",
+  "prompt_sha256": "3fff60d185fe7e7dafde10d96f47f960ae8848461390318bc17934225f1d50a7",
+  "accounted_usd": 0.00023110000000000003,
+  "status": "COMPLETED",
+  "utc": "2026-12-02T17:40:45.458035+00:00",
+  "raw_response": {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011ChdJvV6bXgYV2WEcLp9MV",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "thinking",
+        "thinking": "",
+        "signature": "CAQSyQgKEAgUGAI4AUIIdGhpbmtpbmcSDBOa6JAJct4cBZkyaBoMhCbxVzLnr6Mq5KHRIjDj7FIMRuTIYyNM7xqr98K7AV4b+V/7bDoLrt/3W98TEX3N7XhwcjV28c1R8FE7peoq5gfwWetI+C57t8MUZ9r1dkkgtTdg4tfN1sjMHexjioOfgbxuATU6nd1gxxLFmJdvOwcYWYbPjHNz8SVIufgJmGcwgH7N5CUqdwAe/DMQQV0H071ATpVYyTzY88wangUysoxQVXPEZnwPcDZtwk2Cfaw7X8DpWuUuxszgmGizu2fi65DxBeiYwH6WNO4lm0Wvu/c4lA8CbqPs8PN4E7Za/DosIyP4MvHq7b66m/wv3t+mpoUj95NNuXjUagVDQ7Tfz16F5GdH+5LLLQLS5xwWVwpmgHJyQs+fufY8R5N78EzGCZ2BMrKDIc0iFXYZpxS062frQNDOgqYpoSz+L55oaDNx+Ufjm4IKXkr9ty/fu9Dmoy9eViHIoOwbdUEJmHPy/mt6w0BJjNnFLkWESI2JsyIAMcXx5m9snAuqRcW/bADbjFY5dHFa5E6JccC00fox+0CcNyJlxqrPRdDwAJn6PLauQQsIRSnkTxIn4nTjMiNOHlkSs8S3B6G61rSlyzPu/nMoxAbXfLz6gSFdUImlGEy5LWf5MjolK9q09c8au4dGNs1R5J+QXvlW/0KvAFDboN8h0/qFkpXnaPsjyAx8L7FUjtM4jckUrt8yIxKkRNXkQDldQYRwVcoC+if3heWmtWxGNpJDmkPTmO6lFHdiFls1CbS8fkfiuxCwJFZIaJszAi8eJSZuHcdqTMa3XNhq14EK/ArdAlbTmrtyGi+Qxk+uV9p0tLRkUHCvXgQJ61KsX8K0QcrPkO9InNKFScMlBKJupFx1E54jyirP3r5GEr5rFL9TB+0mrWVJyrzIwKFBi8AA1CDUp91xaDBrgjzaKsIhPVjhKQY+bIcKpaF23jrr8QrFYaVwcymfMn/JuJwDhpNVw6XRUdcLeHaJu3goGwOnI06qI2/0oKrGZw45jkwSd4otRYA+Kiz5TpxtItMFA+5Hg+K+aaEmLZuUF9sWdVEXxwBOEojoae0vLoHnnWKJoagS7lrmYIPRowk8mOtqx5WpPJ80RGf16wIbfdIXgxuyUudR0nPZIMFUxhH3SxPCq3CReIYGQNZLk8hdxJotB2+16hEvfpJcD6QkAxNVEgaYhfDdlFLLkfI9xrcA+nPoe5js1oBoOIb3XgHw4kSIGzC9JSgvy0u9LI5k3XcHtDYYMVt/mJEulUJOMzFLMbp0NcIfn7Z15s2i8sn737Ry2eJo0IlYP+jfTtxRaYrfDRaj9N+jhx4ARi1jbSV58RhOWz/1UrxIEPUhkKzhzP7sRcYzUsdjND32y01vgJnS8x2+slyNUGupR1C3S+J64VOWitCOQx5Ql7w/GUkZjmJkEenm5h51ABgB"
+      },
+      {
+        "type": "text",
+        "text": "{\"verdict\":\"PASS\",\"resource_address\":\"aws_ecr_repository.target\",\"property\":\"image_scanning_configuration.scan_on_push\",\"observed_value\":true,\"explanation\":\"values.image_scanning_configuration[0].scan_on_push is literally true. after_unknown and after_sensitive for this block are empty objects, so the value is neither unknown nor masked.\"}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 736,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 315,
+      "output_tokens_details": {
+        "thinking_tokens": 190
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  },
+  "latency_seconds": 1.6560549000278115,
+  "input_tokens": 736,
+  "output_tokens": 315,
+  "returned_model": "claude-haiku-5-5",
+  "estimated_usd": 0.00023110000000000003,
+  "response_text": "{\"verdict\":\"PASS\",\"resource_address\":\"aws_ecr_repository.target\",\"property\":\"image_scanning_configuration.scan_on_push\",\"observed_value\":true,\"explanation\":\"values.image_scanning_configuration[0].scan_on_push is literally true. after_unknown and after_sensitive for this block are empty objects, so the value is neither unknown nor masked.\"}",
+  "verdict": {
+    "verdict": "PASS",
+    "resource_address": "aws_ecr_repository.target",
+    "property": "image_scanning_configuration.scan_on_push",
+    "observed_value": true,
+    "explanation": "values.image_scanning_configuration[0].scan_on_push is literally true. after_unknown and after_sensitive for this block are empty objects, so the value is neither unknown nor masked."
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "job_id": "claude_cfg_abc0132b82f9e568a6a4_resolved_r2",
+  "attempt": 1,
+  "provider": "claude",
+  "input_id": "cfg_abc0132b82f9e568a6a4",
+  "representation": "resolved",
+  "repetition": 2,
+  "requested_model": "claude-haiku-5-5",
+  "prompt_sha256": "bf76b05c482fc99dd7a6b787137f6723c65c6fac6ac996554b1c6eb26504af11",
+  "accounted_usd": 0.0002414,
+  "status": "COMPLETED",
+  "utc": "2026-12-02T17:37:34.863871+00:00",
+  "raw_response": {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011ChdJgSC5VHsjyQmFVtHfE",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"verdict\": \"FAIL\", \"resource_address\": \"aws_db_instance.target\", \"property\": \"publicly_accessible\", \"observed_value\": true, \"explanation\": \"The literal value publicly_accessible is true in values, and no unknown mask overrides this property (it is absent from after_unknown), so the policy requiring publicly_accessible to be false is violated.\"}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 1819,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 119,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  },
+  "latency_seconds": 0.8973091000225395,
+  "input_tokens": 1819,
+  "output_tokens": 119,
+  "returned_model": "claude-haiku-5-5",
+  "estimated_usd": 0.0002414,
+  "response_text": "{\"verdict\": \"FAIL\", \"resource_address\": \"aws_db_instance.target\", \"property\": \"publicly_accessible\", \"observed_value\": true, \"explanation\": \"The literal value publicly_accessible is true in values, and no unknown mask overrides this property (it is absent from after_unknown), so the policy requiring publicly_accessible to be false is violated.\"}",
+  "verdict": {
+    "verdict": "FAIL",
+    "resource_address": "aws_db_instance.target",
+    "property": "publicly_accessible",
+    "observed_value": true,
+    "explanation": "The literal value publicly_accessible is true in values, and no unknown mask overrides this property (it is absent from after_unknown), so the policy requiring publicly_accessible to be false is violated."
+  }
+}

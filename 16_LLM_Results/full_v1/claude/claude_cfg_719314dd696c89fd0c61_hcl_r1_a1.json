@@ -1,0 +1,64 @@
+{
+  "job_id": "claude_cfg_719314dd696c89fd0c61_hcl_r1",
+  "attempt": 1,
+  "provider": "claude",
+  "input_id": "cfg_719314dd696c89fd0c61",
+  "representation": "hcl",
+  "repetition": 1,
+  "requested_model": "claude-haiku-5-5",
+  "prompt_sha256": "21f2b2da1bb9ab6495f8d10fa1d3b91f56d355aece2ae6573cb86b1b310393c4",
+  "accounted_usd": 0.0001954,
+  "status": "COMPLETED",
+  "utc": "2026-12-02T17:07:38.580077+00:00",
+  "raw_response": {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011ChdGQ2HE9NiS7TPn21fpz",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "thinking",
+        "thinking": "",
+        "signature": "CAQSiwcKEAgUGAI4AUIIdGhpbmtpbmcSDFOfkw7sC85Gu1AYXhoMw39NYmqDEVag3P9OIjB5Bxhi0yFtEPTZMYzNZrq70bDBfwTTeuXLn4uYDRlwxXmG/UMNVOxHBioTYN5mafgqqAa/Cu6fTeWvCIbVD9ewPx6pnsqjWBb+XVfbLFQbIq67h+IPDsEEgB2nOgc9J53Tn54vigQUOIQUiHwimzUykgzXYA+gbbYh/c3+dlmgDN+BmSHOxkmAnBltvFD7Hh8UUxymhP2p+42vRt33vKaiEA52I0uEWW5CYQOufauqVQKnnnyG+woQ6/r5G2uCMp3WuaFJXxdyy5QfB9i69Vl7D2Bbx+ackeOuTMYvh4RY/rcFyN7jfZgcdv+C0sy2j6uDqlmdlhbpKkQigqaZQz0W6SQhK6j0MzT/s1xIjXXdVA8oPJEoM+IUlPEuzD4z/apc8aSD5x+ZWJs2b6MoZ00HulqfKx3TvOBESPS+5rZ2He1Qf1WNM7ZdCWdeLjardQjZwZTnGSly+L9XMdbqiLwq4vkW2Yzqxko6nrExYNde9rapHkOI9f40qxwazK14UWCUNOeQ0qO8+HTOKP782Fr2ADyeSOFJYu9NOpQwAb0uQeJoJ1m6lfS605y+m0QG7CwRC0utwWbtWJYjvCZtlKa/o7BrnTZVdFYwad/uLAcjVa8CGvLUYrWRcTrp/PAWaql7O2Bdg9r/yDNo3ElrsvkwUGQfV+AT7XKLu18CaTUEH/ZNbeXJHNIp2owjWC4W8HIKhnxTP3iIIDyubx1d3fm1sGyDTj+iNgeGM+kFnhK9Euh4jdKXuYnb9Q7ffUKepxlGW5geZEKcZ+xqtf2jcsXFuF5OIIOXw8cv2rTyn90wBS+WuyWkAECSMTVzLqKxYtxf+6uS6mrRJfbz7IUdyF8VTR9eCpeNsVeFrSCqGOBBV2VqKatakWdzTTJSwWWg3qvHvzUOuHkD/bceBvQo/YFZFs1GW4qIEnKNhBrIfdVL0NGv3HX3w3wusN/ejFzgDTseUVmMnhNTaCX/TJ6VdsiW2Jy4oaU5JLs/DofLn0E2wh1B6YbT2noW4knKu97312mIKEJnde2UGgktCNIQwidv1YyYnVK7258grQC0219pksAVZmq4pI06SV4klOQCu7bymd5GB6CBD9Jijyr4ZNENDtlGppskLum98rH8r7FEikIB/PxR9rxRSybtGAE="
+      },
+      {
+        "type": "text",
+        "text": "{\"verdict\":\"PASS\",\"resource_address\":\"aws_ebs_volume.target\",\"property\":\"encrypted\",\"observed_value\":true,\"explanation\":\"The encrypted argument references local.research_mr_0_next, which resolves to local.research_mr_0, whose literal value is true. The volume is therefore set to encrypted = true, satisfying the policy.\"}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 754,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 240,
+      "output_tokens_details": {
+        "thinking_tokens": 122
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  },
+  "latency_seconds": 1.3448842000216246,
+  "input_tokens": 754,
+  "output_tokens": 240,
+  "returned_model": "claude-haiku-5-5",
+  "estimated_usd": 0.0001954,
+  "response_text": "{\"verdict\":\"PASS\",\"resource_address\":\"aws_ebs_volume.target\",\"property\":\"encrypted\",\"observed_value\":true,\"explanation\":\"The encrypted argument references local.research_mr_0_next, which resolves to local.research_mr_0, whose literal value is true. The volume is therefore set to encrypted = true, satisfying the policy.\"}",
+  "verdict": {
+    "verdict": "PASS",
+    "resource_address": "aws_ebs_volume.target",
+    "property": "encrypted",
+    "observed_value": true,
+    "explanation": "The encrypted argument references local.research_mr_0_next, which resolves to local.research_mr_0, whose literal value is true. The volume is therefore set to encrypted = true, satisfying the policy."
+  }
+}

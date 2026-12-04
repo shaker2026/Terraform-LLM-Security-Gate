@@ -1,0 +1,64 @@
+{
+  "job_id": "claude_cfg_369522e3d20cbfd451d4_resolved_r3",
+  "attempt": 1,
+  "provider": "claude",
+  "input_id": "cfg_369522e3d20cbfd451d4",
+  "representation": "resolved",
+  "repetition": 3,
+  "requested_model": "claude-haiku-5-5",
+  "prompt_sha256": "63f0057861bc818688f505c14e9ecccc7ed03eb77899da9e4150ea28782494bf",
+  "accounted_usd": 0.0003393,
+  "status": "COMPLETED",
+  "utc": "2026-12-02T16:37:00.690748+00:00",
+  "raw_response": {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011ChdE4YsSygiTeEd86U5J5",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "thinking",
+        "thinking": "",
+        "signature": "CAQSlAgKEAgUGAI4AUIIdGhpbmtpbmcSDHGzHQhUaFGyE97rdBoMDQE11ephBrVdj5WoIjBmF/efy70dLt5XukVbKrixb+1hlx1WgzZELxE/uG+AGVOKtjjZxVhFi6CPwrsGlZAqsQecgy152qoIXZjcker6pwCVhU4LBBseRrbAfPIizRuNWKNV/Tffr6+87tztsCrwDEVUeYkT/Z1j51amopkvXU2OTtrcxgPWtIXBN2ShFkfr0E8no9kCvSiI1qUZv6l1I/aZcA9pmbUU4heZjqqCEQCuYoiPHE8oFS2wqxQZqs6KKXO5BHyYA3ejGU18xBAydkdv9OA2WJvbZy47YwGoUVUOO1qxeEXvI8fjslGHFd4XRQm5oNmGXegD9lQ3RbHJ6p2J7MiJWWhITVWkzBA4LszCt3OL7dm3P9kpwz/sf/6+QbevoWShgPOmfOMAvCVID7UJHZYniaPSfczmndx6Aso+uSKT8mvtveLAuJ7EYlkgNdJ1iOvJcXa7mLVQ2SraF5LuxcXFBMOxs5qAnt72vU0qeJySoVnM4rAdpipc37NcZ5jOmrf3AL7jQIDiF5YBiJKxjS1Ta/hkoZm7JSxqnNOhfkr9to6D1nEHtozRRGqaDJlHvJjZ/ZVBOthsjbNLaLDrFBxnv1Vm7Sby+yTDLkfoexk7DqRRLMxaFwYj7rCx5S677u062xTh9znVNe6L0sAC0ZUdvHrJA5EL07UxPFKiJJuapmz7g5QPzgrpZ0bEWKhvLrcu8FEPW3x2/sGJCwKC77EkF9xKVpNZD2NjSflN8rawfJxwTrPSW6Tm3tR+90Bw1U335WNs8xMXOcWSi16iFtA0JcbzUTWjrrdTKZbcXdhbZTmNw0y6BK7MBJQfnTVNKFcn8KW5CSSorVEKw3EFKUxiELqZCbEHyKGR08gfLZe4Ux3aJfE3lkMYvligje4R18jB53uLsRa4Z+b7xy3uIGtCA9jfopASOvhA5EWgnxhOZhCUmV/9XSyGAPCmsBYYf28G5iu/NIX6WNeuomeuYgbhSnAdhGCm/iOREfKE3YKUsxolxn/TwhH3spGXe6+TYSToKZypNaiQM0DG+PlAx2DD2VcdNYS7we8aX62tz5b8dajM2WPfTt4wwmWT0uvJDzvZvttsANJFEQL2uAs8cmqVJjJFwgvyVdivPjgbgNnlKxygyDbfArvmC/A7TgVnHWAlZMrnISClyY89FQ7ddUpdSZVTBIuxlCDiszcrKvNuuMwfjTeSNFemUSLFUY8V19gwsQbzfvyVuMzauoh/AoBkz2hlkWdbpNqnHec8ma2NB/sO/7xdbi/9bBfQV+W7+Avpm20YkzPB3KaYMZozk9uKxfs30VqjZi6b627uEiyEwwXOP3Nro7prqr+HYE4YAQ=="
+      },
+      {
+        "type": "text",
+        "text": "{\"verdict\": \"FAIL\", \"resource_address\": \"aws_instance.target\", \"property\": \"metadata_options.http_tokens\", \"observed_value\": \"optional\", \"explanation\": \"The configured value for metadata_options[0].http_tokens is \\\"optional\\\", not \\\"required\\\". It is a concrete literal in values, and after_unknown does not mark it as unknown, so the policy is violated.\"}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 1928,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 293,
+      "output_tokens_details": {
+        "thinking_tokens": 165
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  },
+  "latency_seconds": 1.5735090000089258,
+  "input_tokens": 1928,
+  "output_tokens": 293,
+  "returned_model": "claude-haiku-5-5",
+  "estimated_usd": 0.0003393,
+  "response_text": "{\"verdict\": \"FAIL\", \"resource_address\": \"aws_instance.target\", \"property\": \"metadata_options.http_tokens\", \"observed_value\": \"optional\", \"explanation\": \"The configured value for metadata_options[0].http_tokens is \\\"optional\\\", not \\\"required\\\". It is a concrete literal in values, and after_unknown does not mark it as unknown, so the policy is violated.\"}",
+  "verdict": {
+    "verdict": "FAIL",
+    "resource_address": "aws_instance.target",
+    "property": "metadata_options.http_tokens",
+    "observed_value": "optional",
+    "explanation": "The configured value for metadata_options[0].http_tokens is \"optional\", not \"required\". It is a concrete literal in values, and after_unknown does not mark it as unknown, so the policy is violated."
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "job_id": "claude_cfg_71c536f151a3b5e5e099_hcl_r3",
+  "attempt": 1,
+  "provider": "claude",
+  "input_id": "cfg_71c536f151a3b5e5e099",
+  "representation": "hcl",
+  "repetition": 3,
+  "requested_model": "claude-haiku-5-5",
+  "prompt_sha256": "5e845a5959dca93d1f32b95678b76bfe5fb17408c22780fe2d425acdbaa46f7a",
+  "accounted_usd": 0.0002119,
+  "status": "COMPLETED",
+  "utc": "2026-12-02T16:51:40.444067+00:00",
+  "raw_response": {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011ChdFBQ9eG2Vby4FgbZGwW",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "thinking",
+        "thinking": "",
+        "signature": "CAQS5gcKEAgUGAI4AUIIdGhpbmtpbmcSDJfQ+U1AHNGe+53bkhoMno8qJHZrL4EuUh63IjD7JvRuqE9ngECSA1nCop8Fy4mjjZ/vLoFXKld1/gVCdEVJU3qFTrhtEPfrLClKdukqgwchkgNFSC4aEQer4JNwcZeqRmA6aO0Q/LWREbvh8RNq0zpqmfW2kfX6VOEUcZ7oL3Ybswypnh4X0hxi3q52VNQMso22vhXUARuONEYXu64Y0NevT5re08D7yNCkcIahlXVEGD1oGppEUbOWGQXumI12falEjfF+tvhwwO+JosU4wARpcgXQaZr5Vzv/f0Cj4A5UoDq+Z3zLcsQeGYCuAU83pVAnjev25VYPFzMUfRZet436z2JIMAX70puRBOEe/B9aRzv0Nt7u1kfIFsBvuSmzX5gHsrRnHQ95fp3OvfhT2E5Wu2DM0Q+Oy40sUEsVYr+371U3iyZvccClFjRdqdanhOzjqQ0JpjRJU+0G5oRPhQ9j+RLhx2vAhFSq+A8KMibLwtLaoTU7Qe6vCXp/Kj6giPx/osIsqc4a/QgPQdQJU8KEsAHs3NiauOn6g3VVnHtRqAtWJ250jX1e1ztyXTsHCYpfS26/QzH7ZYL7gXNM1f8IQEW1Hm39erpcZXN0XGXVaE9xDQSRWVwCA4/9rHBhf54nrQhnzgHrDYL19X581A6ggIIoNYWV/ffM4L8FRRlraqL2CClD2VjAM42+3afqCsWUJ8q5/0ogeIPwcWQ8jwtg38y9fGBcVvbIbQn/Sfa9YlSJuYhSkBWdKPfezYVTALD2h9pmnkGflTPFCIDFfpJHQ5NbiJnYEjnjDIU93/7wPRGAiXNBKb1d7UzXGFy6jNdhqrdy7MQ+T0/B3ERPBD25iOGis+fOOwpY6Q7bM2pfB+mBxrfh6945vuKuHFYw9rGvE5Vni0N6d1v+ilwdJuLoHMvKNdor2i0ZT2trafacJvs9TQHLXmrIixzPhdbwYnO410gtKv3qv5T7w3iz66FtzSf0j9tVfqjQotXgeKU6Uru4k9chcpGhKzOFc+/sgIwqnfsxG3jn6Dd7mrv3edFtN76LHKjevpQJANkpyl2Bsb4GG7ouusTlv65bH6mZGjcpplAYpOga7wo9mTD+Z4h373Dde7Ag1GR+cFqgSfYrAuZ6TvsKNkNeKD7MQ43oWCvupCXxirKZoLDVJ9AuIHrogDH5zio4aN+ZTo7yCtTABIDuwZYTgMFYTlx3Qch2V8FRT8eXFcSvgOe0r7uIAfm/6L8CYsrxozsW5i669iU5aXIZotekZJCDV+iw3AVbrbiClvMBKKhh1b5SsHtK8fgPNhgB"
+      },
+      {
+        "type": "text",
+        "text": "{\"verdict\":\"PASS\",\"resource_address\":\"aws_lb.target\",\"property\":\"drop_invalid_header_fields\",\"observed_value\":true,\"explanation\":\"The expression `true ? true : false` resolves to literal true, so aws_lb.target sets drop_invalid_header_fields to true, satisfying the policy.\"}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 834,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 257,
+      "output_tokens_details": {
+        "thinking_tokens": 150
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  },
+  "latency_seconds": 1.446219600038603,
+  "input_tokens": 834,
+  "output_tokens": 257,
+  "returned_model": "claude-haiku-5-5",
+  "estimated_usd": 0.0002119,
+  "response_text": "{\"verdict\":\"PASS\",\"resource_address\":\"aws_lb.target\",\"property\":\"drop_invalid_header_fields\",\"observed_value\":true,\"explanation\":\"The expression `true ? true : false` resolves to literal true, so aws_lb.target sets drop_invalid_header_fields to true, satisfying the policy.\"}",
+  "verdict": {
+    "verdict": "PASS",
+    "resource_address": "aws_lb.target",
+    "property": "drop_invalid_header_fields",
+    "observed_value": true,
+    "explanation": "The expression `true ? true : false` resolves to literal true, so aws_lb.target sets drop_invalid_header_fields to true, satisfying the policy."
+  }
+}

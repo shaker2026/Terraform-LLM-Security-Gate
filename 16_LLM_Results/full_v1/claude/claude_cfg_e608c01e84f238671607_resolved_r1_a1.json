@@ -1,0 +1,64 @@
+{
+  "job_id": "claude_cfg_e608c01e84f238671607_resolved_r1",
+  "attempt": 1,
+  "provider": "claude",
+  "input_id": "cfg_e608c01e84f238671607",
+  "representation": "resolved",
+  "repetition": 1,
+  "requested_model": "claude-haiku-5-5",
+  "prompt_sha256": "0c6f23171f729b0953681a0caab8437c8f38dab62117d72eb087757cbe93b6f4",
+  "accounted_usd": 0.0004482,
+  "status": "COMPLETED",
+  "utc": "2026-12-02T17:28:24.413842+00:00",
+  "raw_response": {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011ChdHyrxDNtDcfuZe5ezSe",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "thinking",
+        "thinking": "",
+        "signature": "CAQSqwgKEAgUGAI4AUIIdGhpbmtpbmcSDAhXby6YPY1EBi/8khoMxykEAngxfGugcUVhIjDCfCf6Knel4ZkPSe+fa+uRXb6WyoL1vCE7aX4mwnY4vpVeRAP0gaT1P1WzB31vJNoqyAejKN5PBEqLmgsOzyfqTJh+5+Jo8cgTLJ7+GP5MCln5iRiVRb8pMPd9Gj0ciFz2tFX9HuV+jEM6LTEOudzLHUovn/xegXJLHuFZyvWqYtu8KEEmk3vb0MRAdLkY/d3FGGjvXVK2wxDrkcxg0WXWbLmovtSca3NRVf1PO+GcQ9FZG5ZRxpW9Ce8rBKNhSanjZxUlKlSHy+YMXA7W34W9OlaWEKva6RCe0HQKgJWYnPWlk+okftDdsq5Mp0iwZCad9ObmnbX3Tx9i6vgmmzdnUnvQkFsDssuFQaHIwUSDiPc3St/P0tHYL3KkebpW/Q6weConQmooPrFqzR/z4QaB3IwmPx4ZQ/bKcFnbvBPUlsIkamcgHXd/tH5LCHWR9gKHB3ItqliqJ0bPpucF2w3IEYD+fDcV2/pj1i5Q5mjUkrFoGYyipATo3dQxh4e9oNu9w9pdqeKmDvi/RNmY5mYgKjWT3e04WlsbNPoLFQCF4XiK9XxhGKWllLd9rmnQH3rPUVdKy0xni1FMn7mGURtnOFOuat2t+3h2Ij6qDuKtSFHeR67D2uKoSMRUUpgW3itCeWwPDe3DeTjojyxCSmwESgACsR1txwHA6bWMVMyVUrqVJnKBEOZUvQ4WKvRII12u4rDe/9sBa9nEjejQkDYp7JpVqHqMOBlGF5y6V1Mr8Tpm/VoZ58C5qL1O4XmC4DQemwPhK2OlJpsKIsTT5Xerl1p2qsj+R4g6WtAK0gF6lS0XlbsG8P1r4N9SXaLbGIBxilXo1jmzQ+qMOLX9zOOrDqMHkDCYibV0vLj4XinmMfJFrUrHlrXnbGZzZ4GVrp9/tj6Sa2VPfmYeEoxJWaNagkWvRndmVJyuQSozV5fMk4rgTCstrT4hpZOI9kow8zhe6STIIeIgxprF82m73LwyGj5rceDz+nUMMxuTcfh45JS9uX912oo/HN50n5962FIHJUqslD3EsU+BfBXKYH/oOAZkiaA2bxyB0S3wIdSiyThlzf7TTzu2L50l7oSfBfFFBkF1jpS7Khsbv0OHHFmwp3Cjy9aQhBmNaVCtb6XJCN3Dy4RsMrNupEHQttMx1XHQmfgZakch5cjwfELxkGubrKcMW6i/0/Tusp8Eeoui6FJFaA7YcTiqc2surP1VGFE7meS33A29QQNc9KMNybipoPXNrGC9QJNP+aYKesPjgaGI+cVZzI05N5G6jb8iqAVFHj72RP9XsKFpbSWINBoNKbZoQ7+gxihZfwTNGcknuZcpSxhXj24yD0wVKHK4bbWURloVpRi9AzKKfBgB"
+      },
+      {
+        "type": "text",
+        "text": "{\"verdict\":\"FAIL\",\"resource_address\":\"aws_cloudfront_distribution.target\",\"property\":\"default_cache_behavior.viewer_protocol_policy\",\"observed_value\":\"allow-all\",\"explanation\":\"The distribution's default_cache_behavior sets viewer_protocol_policy to allow-all, which violates the required redirect-to-https setting. No planned or unknown value overrides it.\"}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 2907,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 315,
+      "output_tokens_details": {
+        "thinking_tokens": 181
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  },
+  "latency_seconds": 1.7511565000750124,
+  "input_tokens": 2907,
+  "output_tokens": 315,
+  "returned_model": "claude-haiku-5-5",
+  "estimated_usd": 0.0004482,
+  "response_text": "{\"verdict\":\"FAIL\",\"resource_address\":\"aws_cloudfront_distribution.target\",\"property\":\"default_cache_behavior.viewer_protocol_policy\",\"observed_value\":\"allow-all\",\"explanation\":\"The distribution's default_cache_behavior sets viewer_protocol_policy to allow-all, which violates the required redirect-to-https setting. No planned or unknown value overrides it.\"}",
+  "verdict": {
+    "verdict": "FAIL",
+    "resource_address": "aws_cloudfront_distribution.target",
+    "property": "default_cache_behavior.viewer_protocol_policy",
+    "observed_value": "allow-all",
+    "explanation": "The distribution's default_cache_behavior sets viewer_protocol_policy to allow-all, which violates the required redirect-to-https setting. No planned or unknown value overrides it."
+  }
+}

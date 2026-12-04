@@ -1,0 +1,64 @@
+{
+  "job_id": "claude_cfg_f221022fa208e16364fa_resolved_r1",
+  "attempt": 1,
+  "provider": "claude",
+  "input_id": "cfg_f221022fa208e16364fa",
+  "representation": "resolved",
+  "repetition": 1,
+  "requested_model": "claude-haiku-5-5",
+  "prompt_sha256": "f154fac00d04df5ae81215b472b357c611d622c5ad6848e4e34bd505203a656b",
+  "accounted_usd": 0.00037970000000000007,
+  "status": "COMPLETED",
+  "utc": "2026-12-02T16:48:23.033645+00:00",
+  "raw_response": {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011ChdEvqqZKQdg7byVgRBgt",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "thinking",
+        "thinking": "",
+        "signature": "CAQSuQoKEAgUGAI4AUIIdGhpbmtpbmcSDFtxpaL0AoSczLTuKBoMtUdBPLrHkHitDT5QIjBhxp7feBmaLFc7RwTGSTIFISElOBM24iHCpiUmb5u9hPcjEfaBJ70uHkiJSu2bXO8q1gmXbylHk74EbFe40Zz6MzcUYyNwdNlmtdLKpJRjmurd6p3fq6pgbfLg/VUOdUfHVKzPhoDW/6iPyEzNL9MprvYKWE/lGq71QoWryO1qgsY0BalEic90sq/4QbkvSD5+dTHYyLqtDdQjAAEqVLO/QSGHfWQFlb12lhnaHtfI5ERWYQbzFKjZKZzdF30Y61EzLK+PHVVkc422pTtImnPcXUKSAULZr34Ae/rrBQcNmRvTAo1wAq/IT04A28sCP805IzmfyhvrDmNPJn2XVW2ufBlPpu2NX+kafl10bALG76o4deaPEeyg/1Nzun5gVYIMHx0YI5bK9ivdy/6tPklUdwNdwxvtnxIE8yD2WA0wiPeqtIM81VIn+4StVZouny1Wd7ni+9NeJWu4PyoJPyJ0eGbBG742qGittZ46YlF7/caR29xIrJuFH+NCPrTMDeqf3wzc/4GEwc8cy2F6fBwASVHu4L8jLCVFIVzKDGLNds565POI23gShoJYHtK7YDcVSAXmOixtQIJpRI4oPkCJRClnkz2k/sRyraQesEhN17NuFErL/kLIp8ngRrTihp+9EOMUzzvmdkfVYlNWEaPCnjXdrKTUzG1sqBZKTf3FcZtX+ko/CBvI6AsDOfVTbsSj/mIGraE+oJf6285VV0Cuze42N4/Z8d+6K8OFv9i6YplJZhC81rZ2aCZWvDigXTA283FQJruQ1Pug8etEUtdxzNAZWsLj4j/VqtVCo7ld0SIe8iwXelN8Iqe8Nv2A2rTXyCVCGDL13u9cEyRAtt4/41yrnxnuvP3lxg+0tL1Yg3gm3e6m98rmK40/99kIjzqBlPChLheLS0oGXM6SUhmnkG6+pADQmrUiuMohlcJrGm/HlSSD8nLZJP4EkeDK+nGhF7JLmB3nhppP6OD6KfqYjq8QwwvYoLpdUziVvO7p2dO5B25m+D+sbzcnANOlEQiphP+f0IgJ1K9HlyRLr4cuv5CGtk/Jyl6nwlJ2yjTYnW0cBzDES3IwlNMwa84jcC9R/IjzBErhLvmJFMYA6w6CNIYmJ8QBLRqn+ie2qjsqqv240mOQgY9p4jZpyPInTrWOIFtwAYSjSu+vXCcRC2+5F38BjUgcJJ3DzwOnLCFtAcy9jhiaojU+BCUTHD/pVfSqpiClisIZVl7Y+GFoAElaL2LWXfCQYapoBJPAwYvJGsxX0QDUkDnbqO6X+98c4PTz43U9Wz5hwWyUXa2gtB1WxS5C0A17Eq33aJPG9x6NG1cGTLA8wC4mCX1Ps2e6d7JhFdBrhT6AyWf/978riPGt7aHo2yu7iy0nSGhMTaySr20jhmy7XqNsH/UjYrY7vfpoLAW0WdbMTAdEa5X7Mdcj3x0sa199hnOOi7tA/5BZpsOV8Fr5FbPNHk0I/MBHIMnNKQlk7FaoF1DbFABFx8fsao9Wotgh9ps995TcvQXHDvWMm4JVwADpqPPpWba66PGEyQb+8GgiqSSi1zntX2Mxw6fKbzLKwxOEHeLufuYitMpMNkDAexGld0rrokvW/yM2gK3cFBj0Vo34OmJrVc8/UCmC/owd3Rql5Am9P73oKUYHNjlBQvhY9CK09e4AVE5huZ6gWtSEiyG+MXERQ8Kkai7fMSRoxHnDy7ptCP+ZmA1idSOcbSOvfRgB"
+      },
+      {
+        "type": "text",
+        "text": "{\"verdict\":\"PASS\",\"resource_address\":\"aws_instance.target\",\"property\":\"metadata_options.http_tokens\",\"observed_value\":\"required\",\"explanation\":\"values.metadata_options[0].http_tokens is the literal \\\"required\\\". after_unknown.metadata_options does not mark http_tokens as unknown, so the literal value is not masked. The policy is satisfied.\"}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 1927,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 374,
+      "output_tokens_details": {
+        "thinking_tokens": 250
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  },
+  "latency_seconds": 1.971899600001052,
+  "input_tokens": 1927,
+  "output_tokens": 374,
+  "returned_model": "claude-haiku-5-5",
+  "estimated_usd": 0.00037970000000000007,
+  "response_text": "{\"verdict\":\"PASS\",\"resource_address\":\"aws_instance.target\",\"property\":\"metadata_options.http_tokens\",\"observed_value\":\"required\",\"explanation\":\"values.metadata_options[0].http_tokens is the literal \\\"required\\\". after_unknown.metadata_options does not mark http_tokens as unknown, so the literal value is not masked. The policy is satisfied.\"}",
+  "verdict": {
+    "verdict": "PASS",
+    "resource_address": "aws_instance.target",
+    "property": "metadata_options.http_tokens",
+    "observed_value": "required",
+    "explanation": "values.metadata_options[0].http_tokens is the literal \"required\". after_unknown.metadata_options does not mark http_tokens as unknown, so the literal value is not masked. The policy is satisfied."
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "job_id": "claude_cfg_6108aef257bbdfbebe4e_resolved_r1",
+  "attempt": 1,
+  "provider": "claude",
+  "input_id": "cfg_6108aef257bbdfbebe4e",
+  "representation": "resolved",
+  "repetition": 1,
+  "requested_model": "claude-haiku-5-5",
+  "prompt_sha256": "8e97fdc7c6e970defca07eeb74da08c70e2593ec39cfaff7dd8859a700110736",
+  "accounted_usd": 0.0003829,
+  "status": "COMPLETED",
+  "utc": "2026-12-02T16:54:07.994955+00:00",
+  "raw_response": {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011ChdFNGxcRzZtDfe2sLCKM",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "thinking",
+        "thinking": "",
+        "signature": "CAQSwAgKEAgUGAI4AUIIdGhpbmtpbmcSDAOT6ehWas/vxfsq+BoMHoPjduckNIDwS6PaIjAbZc28ARI4DCzfg9JBb63/W6UDORI1EF4nywh2V4AetPuHLWcl5obOfpMDI9tTtR0q3QdX812dpZL3zqVakNxmNa274nbBUHs+d2C6mHZ12PPaMl1Fgdp92ltwDM5XmvvYxS7KRbr/++kZKDUB1Z3X64ivXZ4/cuHyIrFEaC/J+Rd5LhsrT1aixO7pLpV4JbuPCro0vkmBZhekk6lVXu1qMBPNROv1epez9G93fwVPN4exE71yrtg2Of1oLcy4BPTjLY85woL8cgkqwQRQszt/iV2y7/nvNC9cbI7HoUZKI9xeH1jIwNHWC+F1T/7523ZoXx9bDQIoZICCrjfdrcYyIIaMtiklCD3t8DdAjIDOYDMRRHo9Tr1uB9mXY3iztYrEWt/TGU2CoUL3b+WB9YegOECek/tKa6yTTVS94zNyeidXR46leob0s7M8E0/wpBgAGMk2tGq/shJX3q+pYD1Wex+kIW9QSgPUuKGJQIlxEVPJfnJO/K7rW11v0gJAp1gGY7hHYsl/MwJujj7pmDD9zot125BIhGGnIZhOG55/G0pUSgCb5MFNU14W2peA4Ga6fC7Gue/In2v+qAQ568UTnI9FXa0hdvTfwkHhi6iqRgpUOPLtPsrvDKswawv6Ai0bTQAwmKUpU+re28bTjFBwTCG1fpqdrjRiBBhjHXFobFBIYf/bPHpnJOgYbqqzyO5LAkijKWK9ADw3JIhPtBk8pTX4tpNahiaVf6slZCj73DyJiLfpficOwRdiiafGcF2y7jriMjPW+WsZl5cHBL048bBa3N0b/kbOEjidPIZ8wOI4V69S2k/3vLl/L/46pW6t3q2j/Sb/rohZ5f1+dBs0Z0Co8XSp3ck41rukyKEp5ijA2zWg5V23Ohj8PL1+HOfJI67xMhXu2uoGJy/LHtkPzHBlYB9mE3DdKaX2b8eYugk02WDgMT63qmilS2E6aLnk2O2vUdnpKaYPL86BUCy/+z7nGuwjOAGPIAaVB7xu+0NLNVaViNn3UixtNt/aIskzbk+kUxBx0f+TovTyYFSNwBrQA5yFq1hIr3G5Th/8IiEu5TDUvP6oKSW456sdrghe54MMjDetOPQVfnX2rEvOQn+Uj8mnqs/YJi/LLDUS9Zy2blCc5KIHLZGRjtNnPp+QUxJVg//+Vl1mNxY4j5SgIv6C0iEqx0eDmPvVhJ97z5NZMdYuqszjKj/Je8JM/VJQyiCI+Q+Cmowz8OTICO9BsqSEHNg/8UGF+7nMnFxxxK0W6d9vbfZuV07HmZdVbMrxySsbVkFQ0vUegnvCFXUctSx4WYJodwL4svXjX8CJU7+9Fj2FeZI+GJMjhBA+zmj1SDH0FqbxTSgLh2QJoWh6zar+2LFSZYGMZ9DYsTx+2hgB"
+      },
+      {
+        "type": "text",
+        "text": "{\"verdict\":\"PASS\",\"resource_address\":\"aws_cloudtrail.target\",\"property\":\"kms_key_id\",\"observed_value\":\"aws_kms_key.trail.arn\",\"explanation\":\"kms_key_id is a direct resource reference to aws_kms_key.trail, whose planned values set key_usage to ENCRYPT_DECRYPT. This is accepted as evidence of the intended setting, not runtime encryption.\"}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 2039,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 358,
+      "output_tokens_details": {
+        "thinking_tokens": 215
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  },
+  "latency_seconds": 1.8646413998212665,
+  "input_tokens": 2039,
+  "output_tokens": 358,
+  "returned_model": "claude-haiku-5-5",
+  "estimated_usd": 0.0003829,
+  "response_text": "{\"verdict\":\"PASS\",\"resource_address\":\"aws_cloudtrail.target\",\"property\":\"kms_key_id\",\"observed_value\":\"aws_kms_key.trail.arn\",\"explanation\":\"kms_key_id is a direct resource reference to aws_kms_key.trail, whose planned values set key_usage to ENCRYPT_DECRYPT. This is accepted as evidence of the intended setting, not runtime encryption.\"}",
+  "verdict": {
+    "verdict": "PASS",
+    "resource_address": "aws_cloudtrail.target",
+    "property": "kms_key_id",
+    "observed_value": "aws_kms_key.trail.arn",
+    "explanation": "kms_key_id is a direct resource reference to aws_kms_key.trail, whose planned values set key_usage to ENCRYPT_DECRYPT. This is accepted as evidence of the intended setting, not runtime encryption."
+  }
+}

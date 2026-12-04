@@ -1,0 +1,64 @@
+{
+  "job_id": "claude_cfg_d88c799379ccb7ed019a_resolved_r2",
+  "attempt": 1,
+  "provider": "claude",
+  "input_id": "cfg_d88c799379ccb7ed019a",
+  "representation": "resolved",
+  "repetition": 2,
+  "requested_model": "claude-haiku-5-5",
+  "prompt_sha256": "b1407a9ab78fee67b90725e8c47aad5246702cd4c38e75cc7a2038169b871fb6",
+  "accounted_usd": 0.00033089999999999997,
+  "status": "COMPLETED",
+  "utc": "2026-12-02T18:04:01.166236+00:00",
+  "raw_response": {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011ChdLhNdnUCV8tgWJMPjr6",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "thinking",
+        "thinking": "",
+        "signature": "CAQSqAgKEAgUGAI4AUIIdGhpbmtpbmcSDPBLJIhI7QEADCdZEhoMvpLrxilAMoW96v+YIjAXn9yi82cihdZH+v3NQ4k/R9UE3mz9BZi6dovpiEqYApOXTPtwP8AjsS8EnMKQROgqxQcoRdY/0hmOZ/5fkUTcw32VaEXyi1GXbshUJbMY6crpaz7ffD02hwJuKYl9p/wRJKpHf05sCmzKn2fvJdsh3YgyBLTmfxkuhpmyLrkedYhWVBLhyh0Le0XozAq114YrDpLVRfu2IB3RsqPvmHZFkJX1bvJsmoZkS+1Rrl0Hs+GyqICZ+ml/0XsrX4wEPqnX99XNhE7x6Fy1h0w3ADHDgXA/R7G0mPhaME+ZzUaj7F83t9aJ3JgZUNbllwKjZVb2TGy4ln2TT1TEzu8s5okCEVp4JDbpsbimu3OrQOfR1qS9vdh6oEwij/VdRBITCLcd5a9053SLzdPvLUQ6MlOq+7fqajZuSD3O+glCGlmoWnUa44m4OSV7hwkseHsTIgkg3rimdFi2O0qzCImX8OcvbgSlwK9lrrxY/mqJhUXauk3nVTDKefkC0KZSFPuEZ0MK5k7Wu4Q8YHvH3I2LadPcQkWOTA70vNcKnDUTiBnimude28LldXCBWIe+weYyG+qYeu9WtZo3DAySW/JA0lKkzEOD7INhkftxAmC6Q+xy/UGJVY2ztaAtJFTrQBUUXG5ROdHjtZfWNAb+jmg9oaFeZT5Vw4L9J1J3l4wNMVv/VWINEaQyondHDOWib3RnI+iY1LL3fKSeGrlhDazU9FUkr2aHYPhOH1Aa45WlHmlt2wZm4rBLVScPwjLecifnwhh2ST+sj5l2b58BVvgdsNBFxAUuELkDmG13m9PzJjqIs5Xz1MgeGfgcQwp6RmAyRUXGVXfB2oD6TtsWItzxByKF7mgHhkj7hwUE1WXmG4WIT0eiibG9xZmVBsEtxUamo5dUOxym2sQtHaL/07VUm5mryNjGEe+F+PoZD9Mj7BPdV7d366BbD5MpsdvvNMJYKuP3ZWrigkjgLTu1YgG5sQ93Ro+6nAyuIpaaT4Wi/ZcNYgYTdNro45W5WEw2LZRT1rfYfsAbVyDZpqTN2XI+iGzKdKOrt0o7iprBpMa+oJHUY54z2ngXkbYuCWSA6qXQM3Hz8ZbpC+Zu1/+LeRHeP8oiEMtHulHTaM8LEsN2TZoxHIgRf0NjPhMU1DyWMRm9t4tX2X7GrVEj0TCRneuFb9BeXhFFngKbKEYARZ6gn13yfy6B0FQPKTOdKBs9+OESL+yuf7zl5nOAt2ZBPx9IysUal+weGVVAA1QhMXqphnV3dAh+x1j/cU+wlwjsJ/L3lMx/f8lCX/BvQf6Zf78WZ83zypgl3vJOMn3doqlZMWLbgBlpanxsPneuxDVm7ilw4MqgnLi+U7MxsRgB"
+      },
+      {
+        "type": "text",
+        "text": "{\"verdict\":\"FAIL\",\"resource_address\":\"aws_cloudtrail.target\",\"property\":\"kms_key_id\",\"observed_value\":null,\"explanation\":\"The kms_key_id is null, and no resource_references entry links it to a KMS key. The only reference is s3_bucket_name to aws_s3_bucket.trail. No planned ENCRYPT_DECRYPT KMS key is present in the supplied data, so the policy's null-without-key-reference violation applies.\"}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 1614,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 339,
+      "output_tokens_details": {
+        "thinking_tokens": 181
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  },
+  "latency_seconds": 1.7818859999533743,
+  "input_tokens": 1614,
+  "output_tokens": 339,
+  "returned_model": "claude-haiku-5-5",
+  "estimated_usd": 0.00033089999999999997,
+  "response_text": "{\"verdict\":\"FAIL\",\"resource_address\":\"aws_cloudtrail.target\",\"property\":\"kms_key_id\",\"observed_value\":null,\"explanation\":\"The kms_key_id is null, and no resource_references entry links it to a KMS key. The only reference is s3_bucket_name to aws_s3_bucket.trail. No planned ENCRYPT_DECRYPT KMS key is present in the supplied data, so the policy's null-without-key-reference violation applies.\"}",
+  "verdict": {
+    "verdict": "FAIL",
+    "resource_address": "aws_cloudtrail.target",
+    "property": "kms_key_id",
+    "observed_value": null,
+    "explanation": "The kms_key_id is null, and no resource_references entry links it to a KMS key. The only reference is s3_bucket_name to aws_s3_bucket.trail. No planned ENCRYPT_DECRYPT KMS key is present in the supplied data, so the policy's null-without-key-reference violation applies."
+  }
+}

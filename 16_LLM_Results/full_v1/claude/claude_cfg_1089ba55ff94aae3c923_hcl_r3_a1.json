@@ -1,0 +1,64 @@
+{
+  "job_id": "claude_cfg_1089ba55ff94aae3c923_hcl_r3",
+  "attempt": 1,
+  "provider": "claude",
+  "input_id": "cfg_1089ba55ff94aae3c923",
+  "representation": "hcl",
+  "repetition": 3,
+  "requested_model": "claude-haiku-5-5",
+  "prompt_sha256": "9817e0c924c33af067fb4367374a62b59d2852196186bd21c153860e345da274",
+  "accounted_usd": 0.0003131,
+  "status": "COMPLETED",
+  "utc": "2026-12-02T17:05:33.395089+00:00",
+  "raw_response": {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011ChdGEoEABT1R2sZK32ifz",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "thinking",
+        "thinking": "",
+        "signature": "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"
+      },
+      {
+        "type": "text",
+        "text": "{\"verdict\":\"PASS\",\"resource_address\":\"aws_api_gateway_method.target\",\"property\":\"authorization\",\"observed_value\":\"AWS_IAM\",\"explanation\":\"The authorization argument references var.research_mr_0, whose only supplied value is the default \\\"AWS_IAM\\\". No other value source is supplied, so the resolved authorization is AWS_IAM, not NONE. Runtime deployment was not verified.\"}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 866,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 453,
+      "output_tokens_details": {
+        "thinking_tokens": 314
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  },
+  "latency_seconds": 2.6070157000795007,
+  "input_tokens": 866,
+  "output_tokens": 453,
+  "returned_model": "claude-haiku-5-5",
+  "estimated_usd": 0.0003131,
+  "response_text": "{\"verdict\":\"PASS\",\"resource_address\":\"aws_api_gateway_method.target\",\"property\":\"authorization\",\"observed_value\":\"AWS_IAM\",\"explanation\":\"The authorization argument references var.research_mr_0, whose only supplied value is the default \\\"AWS_IAM\\\". No other value source is supplied, so the resolved authorization is AWS_IAM, not NONE. Runtime deployment was not verified.\"}",
+  "verdict": {
+    "verdict": "PASS",
+    "resource_address": "aws_api_gateway_method.target",
+    "property": "authorization",
+    "observed_value": "AWS_IAM",
+    "explanation": "The authorization argument references var.research_mr_0, whose only supplied value is the default \"AWS_IAM\". No other value source is supplied, so the resolved authorization is AWS_IAM, not NONE. Runtime deployment was not verified."
+  }
+}

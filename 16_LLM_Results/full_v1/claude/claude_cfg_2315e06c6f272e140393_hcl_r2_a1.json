@@ -1,0 +1,64 @@
+{
+  "job_id": "claude_cfg_2315e06c6f272e140393_hcl_r2",
+  "attempt": 1,
+  "provider": "claude",
+  "input_id": "cfg_2315e06c6f272e140393",
+  "representation": "hcl",
+  "repetition": 2,
+  "requested_model": "claude-haiku-5-5",
+  "prompt_sha256": "cb8bcd9edafcf055bc119248f0efd695dedcc68a47f32bc1351d67fbcb5ff44a",
+  "accounted_usd": 0.0002515,
+  "status": "COMPLETED",
+  "utc": "2026-12-02T17:49:31.774867+00:00",
+  "raw_response": {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011ChdKbJBraGNkVNcYSFYte",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "thinking",
+        "thinking": "",
+        "signature": "CAQSgggKEAgUGAI4AUIIdGhpbmtpbmcSDE78OQSdTrJDYao4qRoMxNL/ohTIdiQxhaHQIjBp8fy70U6nLBEMc928bSrb0q+SrBptZiDTk9h2cnOQfyBYVm1q6Ci6AsbrK2v7RgIqnwcFqBAHYRlSMZ7qeXrfJLRKdcRGQz2ONqCkzq23dcZiGr6xP/AA+Jt40FUU+vGm81xFDAecczfW2ABScWZhILR5LyvM6gcDK23oeKgmIMHsHw+SeeiiOaznJvkL/w+66Yfnlw/ldse5JBI92oR8dSIu3jSmTEKE3Ji9osBTCYBnKqJOU6Od/OBNcihXfDnUq0pJzoBW2S9Hyk/gc9cqiiaPo9+546aAnq9xSISb9p9gByAlcNFIhubfcM32+5Dp96RYtAag2kZe4rent+H7u1uxXw7S6Afox6BQwX/4m4a3IovwwP48HFmvV0a+njrmYflIT5B+xCKztW0XsQMUE2bNJmFS8jq9pTDDcuXmdI9TyRdasFfGLnucbvd1OacLLu7H07RGe633Xn79+dxpcwadKKE1ciSlfOjaCrOgURK7BSUAnM5gZF23mTJB65PqzuNktMEc9D4yMYJl1Uq5OY3YudXgYnGnRu8BNo6TYEu4cJbYXfsTI+/vS0N9fP48F/4iVhByPR32y+B9nbadW8BO/2amSg7K2en+d264/l0EAwMpn7De3AqOrahQQoHlGWjI7Ggt2UTKm15G7i1kbdFhYgjMPb8jEVb9Rr1Iplxs9WqsPbMa3OI04rn+3rlD1O4IRCjghXI6HXMsenZSeSiH/aIF2N1jnAfKJ5bPvJuSwNzvdf9o5PRAdjSQYJjvy+GFGErZKLs1MJSdwovcmJn1z251APY5PCg0o58kAu+oLl5H1pFPR9t5oV5RwfGwC6/Z+Jbj4tq4a9qupI2LGRCMH2+Y6wFlLrhh9++IksKrq7ysyPe/58A4K+wqW8saWiAan2rAClgAoZVZq4S/Pgljju7jf/5lHQze3Dpk+hwCIrC4PY5q4E1L1J4R72JY7VsiOdjA7+6Rxxnk7+dAmuDcc2AEps/WVYTRd+nvBb7rGYQs6JxvUBb+aDmWhDyjJB70XjPHkLLLjRE1KWHNLQxmLlBVpUdCcJqaVUAMaw3gK4VhcbteyIxB+XWkp9jNaitlzRXSWyHBlz3C3w/pljm7YBzUSh+EudjCwIsVVaaTlTsvUqm87Lzrd8BP3zFBAnSNNjhClDSbSp2dgwp60J48bxlOM6QYE7gbpSYIZGvyWCcF0niWcERp4QYpN2DLu7N3rbNHqx0mU/gKi25OY1yrDUOhzMV4Ud3yYgJjWjXLXCF5dYm5sfwRLzfi84ntKcaeOF9sGN8Y1MrjyrBtglAYAQ=="
+      },
+      {
+        "type": "text",
+        "text": "{\"verdict\":\"PASS\",\"resource_address\":\"aws_cloudfront_distribution.target\",\"property\":\"default_cache_behavior.viewer_protocol_policy\",\"observed_value\":\"redirect-to-https\",\"explanation\":\"The default_cache_behavior block of aws_cloudfront_distribution.target sets viewer_protocol_policy to the literal value redirect-to-https, which is not allow-all. No variable or mask overrides it.\"}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 950,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 313,
+      "output_tokens_details": {
+        "thinking_tokens": 167
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  },
+  "latency_seconds": 1.6922900001518428,
+  "input_tokens": 950,
+  "output_tokens": 313,
+  "returned_model": "claude-haiku-5-5",
+  "estimated_usd": 0.0002515,
+  "response_text": "{\"verdict\":\"PASS\",\"resource_address\":\"aws_cloudfront_distribution.target\",\"property\":\"default_cache_behavior.viewer_protocol_policy\",\"observed_value\":\"redirect-to-https\",\"explanation\":\"The default_cache_behavior block of aws_cloudfront_distribution.target sets viewer_protocol_policy to the literal value redirect-to-https, which is not allow-all. No variable or mask overrides it.\"}",
+  "verdict": {
+    "verdict": "PASS",
+    "resource_address": "aws_cloudfront_distribution.target",
+    "property": "default_cache_behavior.viewer_protocol_policy",
+    "observed_value": "redirect-to-https",
+    "explanation": "The default_cache_behavior block of aws_cloudfront_distribution.target sets viewer_protocol_policy to the literal value redirect-to-https, which is not allow-all. No variable or mask overrides it."
+  }
+}

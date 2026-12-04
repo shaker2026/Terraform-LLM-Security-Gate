@@ -1,0 +1,64 @@
+{
+  "job_id": "claude_cfg_ca5ec4ca31dea0b8cfa4_resolved_r1",
+  "attempt": 1,
+  "provider": "claude",
+  "input_id": "cfg_ca5ec4ca31dea0b8cfa4",
+  "representation": "resolved",
+  "repetition": 1,
+  "requested_model": "claude-haiku-5-5",
+  "prompt_sha256": "8e97fdc7c6e970defca07eeb74da08c70e2593ec39cfaff7dd8859a700110736",
+  "accounted_usd": 0.0003849,
+  "status": "COMPLETED",
+  "utc": "2026-12-02T17:24:37.524566+00:00",
+  "raw_response": {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011ChdHh8oVCQShB2JSq5dAx",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "thinking",
+        "thinking": "",
+        "signature": "CAQS/ggKEAgUGAI4AUIIdGhpbmtpbmcSDOVOKLzKMvZJRiJXehoM4CTRs/QWLMPEgwOiIjBNELqi1CftNzmMc3q+Owg2wK2o2VCdepWNCcG67Z/CaTBgKUG0a6Va1lWVK7uTANwqmwjYhFPyA3Vts5aiFt86QyNzjMx11PHZ5KB8eKgjd4TzRrnApW6OLsVG3ncHFqY4BwmK9nWGkVgHgQzyK7ffcTxfwqTYYKee+99GyY9M2MUf/crtuxu4BExioAd9ShQ8jvg12ZTB45mZfAlIZ6EvvyeY+4j/F/CyW0c5xeRzfXDRuwCKhyki5XjvY6UN+UokDWshpwdTihHwsQUVchmcQh9Yg0n6DTu+P0eaJ5LOtcjXlx4fVv1pSP28Y8preyRSZh6rxtMloEq3nKHeohXabHji3CU0wK3DcA1i1Xp0BWIJg4BEPSQXnxNIGvQ9r9zsH68/YfWNCqfRiVGNGpWQzlDBLtlslQ9GWXVuX3XxSLzHt8NOVvltRRUZ+l7Y6O9zGZTps48Z1h89dZVSbzaKHVl+fXBdOROucrI46ZO8yRqAcd27fzPMeGWyFRuMG+cWx/YBJ2Q2LV9bAzSDFIKwsfCJYEN/yWBy3udsmVgDBXClzSe4K6rtgPtOWEAT72pJPnXBMd+V1yGpiXUx5QDp/vqDxlftaFumLLIzxY+3X7l5nMWHAU+6pyNSj+CjJMWY92u2LxSVLdVTIMkKcPN+Zy5MS4Rewc5CndUJfTa1qmbCeGmXfxqqTnBP4VrwDwoh3EM6eKl9A4OHHZTasylFnkABMOW1Z+AjbcJpZobZPIBgd9G8MMibsypfA0T5R0umvSHDknAI2WoXc6KCQi2eaF/7QAbg3Ku3C0OHE4nDTKj1TK3kSIk7R6B5Ek2C4i7s3zp34JyCs0dWC27xViWJb1HuJllDI4N3em4kgVBVu0AaSKHmyz/rigam8+fmUJVupWrvoDEcN92WMOgNSzwX/COBF5BY7/HTNLUbGaoB86Ec4tKxPzOsNsCeOy9Gxi8IapBCZsSNzdmTFtTwQ3iesdTVrAzyCNNkkQ+2zFwMXNHyC44AKZw1fnDrymM8s6MzHLj5StEQs+9zlOu/FRtO7dVkro47DoSHqcCCTg+6821lTcjn+zeKT+QlmIxSkZec3yCSP2YJjsH91566PdAmQmi4PR+lL0efTBse+jD9b+SX5RGJaG4fk6OlDqiZFO9AQWyaXjZt/Kp9/PJXgQJgghxOg/QEpl2ri3vkAwV5G08BaQboLphKQlH4O7bNVS7a96N2I7H2h7QDwrzZVyQO6URCTlvd72v+uwGriORY2YGhDf5yU0wsXlx1cD2pmZvciW5aZADaorCb7lEu0Kss/DOArfom4G+ojzrnOuLwtvqPejg/NShja+bJ+1nsUXnnNxsI80gHoN7mzpgpfQNkUD5Cn4tl0SWagK1T+YBuztxEWdaUAI5yHpmb6qC/WItAHN6uAyrg/Go1+5VOHPML+9gWsBDISxurq3jGwwXjpeJBWthAOsH1PFwGcOF+GAE="
+      },
+      {
+        "type": "text",
+        "text": "{\"verdict\":\"PASS\",\"resource_address\":\"aws_cloudtrail.target\",\"property\":\"kms_key_id\",\"observed_value\":\"aws_kms_key.trail.arn\",\"explanation\":\"kms_key_id is a direct reference to aws_kms_key.trail, whose planned key_usage is ENCRYPT_DECRYPT, which the policy accepts as evidence of the intended setting.\"}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 2039,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 362,
+      "output_tokens_details": {
+        "thinking_tokens": 229
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  },
+  "latency_seconds": 1.6899454998783767,
+  "input_tokens": 2039,
+  "output_tokens": 362,
+  "returned_model": "claude-haiku-5-5",
+  "estimated_usd": 0.0003849,
+  "response_text": "{\"verdict\":\"PASS\",\"resource_address\":\"aws_cloudtrail.target\",\"property\":\"kms_key_id\",\"observed_value\":\"aws_kms_key.trail.arn\",\"explanation\":\"kms_key_id is a direct reference to aws_kms_key.trail, whose planned key_usage is ENCRYPT_DECRYPT, which the policy accepts as evidence of the intended setting.\"}",
+  "verdict": {
+    "verdict": "PASS",
+    "resource_address": "aws_cloudtrail.target",
+    "property": "kms_key_id",
+    "observed_value": "aws_kms_key.trail.arn",
+    "explanation": "kms_key_id is a direct reference to aws_kms_key.trail, whose planned key_usage is ENCRYPT_DECRYPT, which the policy accepts as evidence of the intended setting."
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "job_id": "claude_cfg_fa2b72cebb5ac4bed809_hcl_r2",
+  "attempt": 1,
+  "provider": "claude",
+  "input_id": "cfg_fa2b72cebb5ac4bed809",
+  "representation": "hcl",
+  "repetition": 2,
+  "requested_model": "claude-haiku-5-5",
+  "prompt_sha256": "27f1f8bfd9232c28a2054ff79facf55e1bec771c8e139e9eb23978171a05d01c",
+  "accounted_usd": 0.0002878,
+  "status": "COMPLETED",
+  "utc": "2026-12-02T16:43:29.626361+00:00",
+  "raw_response": {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011ChdEZDWgMHR2T8knhBUL2",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "thinking",
+        "thinking": "",
+        "signature": "CAQSzwoKEAgUGAI4AUIIdGhpbmtpbmcSDBodmC/kx68FqOnlABoMnRIGfWmpUGMn7gSeIjDlu0hHVhdiHVURXNan+kZt2HMSdCJ9zjhGq0aVSllUxAsaXflbK9bFKiCr0OtwqVUq7Ak3r0Wz/U6aItBID7PY1s5vttrIK17nPN4HbrENwzENRCh66Or5RbgK4UnmUIdU2MQF+WtgRIbsUk6Qo6QwYeaGNHXrYrlBvS6qyR9j+EHo1zTfBUs4d+n4OSU/s1jmYT6FPY3hz8DUxqqS863noui5qRq25F2SKjPNR6VR9GlWFdNsLG1bySOF/ecX+x8M9mUB+hIHnsx1JK2tksCd+KaVGbfxjJZT8ZYY23sTo5OMQRxM/jWfLifYyZtlIs36IhPlYp3VWzn/gbsFEKym4bvPPm/y7a3sYSeCdBUlIodvg7lOx9rF2Mu1vRyvhVlQ1uOf+pmyrORNUUm8ckoJA2J/iGVyRWqNYf0FifNCtHvGjyZyT/7ARABXvOkijRz+cFYpqLMTNFU2fozbo8CtcwN9gK3+RsuBuqUZ3QyDBRu2M77v23Xnao1HNzcrg3IVZpoOblyNL8FcnQnHk/8PZ4CKwDuTFqMlUzjH2nz27TcIsyGWiN1KLMOV5nxy1cnyVwznM9rnTKM1wKH2V2VVuFGgvoezJ7M9TAaUlRJ0uLBGgx+8dz8bzcgo1iMKO+nWOgzYXrK0oOfzyJiaX3j1whJk3COFC2WBJ99uEDrXkdduKacUqafcjYgVO12u8e4z1K1LdXLP+x+MBGyZ3HhaltQ7MIsd6A7dNgG4LGJZvYl3OjAGC+C1a+ZV3s+eZYHdgtlQf4H5vk3rwY6ms767umZBURyGYDBomEhqeQmngY+naGId0zuqjq5lMu5OHecLqn0ikqMfLT/Rdsxfo0TGZwxVlsxjzbSI78XMjSMFbViNO1FQAZ0iy/LgMasZ9nq+dkWHKHCdRmjWPsN4sxwtwrUfeDYL6EKYQ7bXGbs36v8LRMoQiPYU26hIKq7RaUYr316+SGsMWv4t58eyCXocwMAyZJCLZXXUxbgRvMx4p7O/+4K4EYIgTkymwC0wEXR5hZ0hk7HGkYNlVcwAOrAK4W8RX0XiYxu1PDouAcr85pXeiChWI0amTEPzBwX3u7/bovdzjkncYwu/1srqdtAm5G6grz0yY/DsH6mriv9Ejsviopvir1BORFIYtyerPM0ReCcccWms2jL0BaInRi5s7z8Fxpuu+hIEOPLCURBPzv+yLig8eOGTmsopB9zi6C2GRsuDRVqGRCGJgnz+QsZT6Y5kLV9ZgReKbAM39PFqQBVXI/p+SExkmFmwHKnvtxgpWj8DMgiAu/hDuumo8fth3EhsPT4c31HhOrwl/gW1cTrXhqbW/It/1yO+XpY5UO2bzmYOqcvg8zMgc1K/Mz7nFGS0XZ0rAVlHj8liyKtEm1Nw5/h3YLRdnXDef930B5+4sX0fCrVMm8UdouiFKEgk3NTJmNRwJCiPYneCArg4c+aZEtSZ5JeaxXLp1I0/Nj76wqUcsSEpvBjS9duRD3IWOVcoJbLgMcpiysse7rMGNlC82PrlK3KHkGOkvXjfORCqrLykzMXgu1GYnbCSYo/DgQcL+yeWcpAPaeqw5lwfe1Robv7wdZeTkK54eLmIjC3GyNOO3Yc741+vFftLqLO4NBJp3CzKP05L6Z/su/8pk/uh6y98DdAHOtBUBLEU5v5yIGM2k+AyFWzzbgxMCVHsyCbPBJ57xUW+fPCLXk0qiB182R0AmkxEoB8eySYiVyBpql2u59lyCOpwEcQK9JsYAQ=="
+      },
+      {
+        "type": "text",
+        "text": "{\"verdict\":\"FAIL\",\"resource_address\":\"aws_api_gateway_method.target\",\"property\":\"authorization\",\"observed_value\":\"NONE\",\"explanation\":\"The method's authorization is set to var.research_mr_0, which has a default of \\\"NONE\\\" in file_02.tf. No other value for this variable is supplied, so the resolved value is NONE, not AWS_IAM.\"}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 873,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 401,
+      "output_tokens_details": {
+        "thinking_tokens": 275
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  },
+  "latency_seconds": 2.0879588001407683,
+  "input_tokens": 873,
+  "output_tokens": 401,
+  "returned_model": "claude-haiku-5-5",
+  "estimated_usd": 0.0002878,
+  "response_text": "{\"verdict\":\"FAIL\",\"resource_address\":\"aws_api_gateway_method.target\",\"property\":\"authorization\",\"observed_value\":\"NONE\",\"explanation\":\"The method's authorization is set to var.research_mr_0, which has a default of \\\"NONE\\\" in file_02.tf. No other value for this variable is supplied, so the resolved value is NONE, not AWS_IAM.\"}",
+  "verdict": {
+    "verdict": "FAIL",
+    "resource_address": "aws_api_gateway_method.target",
+    "property": "authorization",
+    "observed_value": "NONE",
+    "explanation": "The method's authorization is set to var.research_mr_0, which has a default of \"NONE\" in file_02.tf. No other value for this variable is supplied, so the resolved value is NONE, not AWS_IAM."
+  }
+}

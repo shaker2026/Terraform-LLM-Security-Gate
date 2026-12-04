@@ -1,0 +1,64 @@
+{
+  "job_id": "claude_cfg_80ea34332db092c57b5d_hcl_r2",
+  "attempt": 1,
+  "provider": "claude",
+  "input_id": "cfg_80ea34332db092c57b5d",
+  "representation": "hcl",
+  "repetition": 2,
+  "requested_model": "claude-haiku-5-5",
+  "prompt_sha256": "fe2b9982bdea1523fca7ca6762a65db86d0d9c663653a142ca3703aa006814d2",
+  "accounted_usd": 0.0005491000000000001,
+  "status": "COMPLETED",
+  "utc": "2026-12-02T16:52:07.883963+00:00",
+  "raw_response": {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011ChdFDRKQRYpSwYgVnusrK",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "thinking",
+        "thinking": "",
+        "signature": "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"
+      },
+      {
+        "type": "text",
+        "text": "{\"verdict\":\"PASS\",\"resource_address\":\"aws_cloudtrail.target\",\"property\":\"kms_key_id\",\"observed_value\":\"aws_kms_key.trail.arn\",\"explanation\":\"The CloudTrail trail sets kms_key_id by direct reference to aws_kms_key.trail.arn. The key does not set key_usage, but the AWS provider defaults it to ENCRYPT_DECRYPT, so the reference satisfies the policy's planned ENCRYPT_DECRYPT key requirement.\"}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 901,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 918,
+      "output_tokens_details": {
+        "thinking_tokens": 744
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  },
+  "latency_seconds": 4.249708199873567,
+  "input_tokens": 901,
+  "output_tokens": 918,
+  "returned_model": "claude-haiku-5-5",
+  "estimated_usd": 0.0005491000000000001,
+  "response_text": "{\"verdict\":\"PASS\",\"resource_address\":\"aws_cloudtrail.target\",\"property\":\"kms_key_id\",\"observed_value\":\"aws_kms_key.trail.arn\",\"explanation\":\"The CloudTrail trail sets kms_key_id by direct reference to aws_kms_key.trail.arn. The key does not set key_usage, but the AWS provider defaults it to ENCRYPT_DECRYPT, so the reference satisfies the policy's planned ENCRYPT_DECRYPT key requirement.\"}",
+  "verdict": {
+    "verdict": "PASS",
+    "resource_address": "aws_cloudtrail.target",
+    "property": "kms_key_id",
+    "observed_value": "aws_kms_key.trail.arn",
+    "explanation": "The CloudTrail trail sets kms_key_id by direct reference to aws_kms_key.trail.arn. The key does not set key_usage, but the AWS provider defaults it to ENCRYPT_DECRYPT, so the reference satisfies the policy's planned ENCRYPT_DECRYPT key requirement."
+  }
+}

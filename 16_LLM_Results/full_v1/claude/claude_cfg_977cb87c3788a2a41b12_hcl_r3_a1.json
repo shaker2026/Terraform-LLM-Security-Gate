@@ -1,0 +1,64 @@
+{
+  "job_id": "claude_cfg_977cb87c3788a2a41b12_hcl_r3",
+  "attempt": 1,
+  "provider": "claude",
+  "input_id": "cfg_977cb87c3788a2a41b12",
+  "representation": "hcl",
+  "repetition": 3,
+  "requested_model": "claude-haiku-5-5",
+  "prompt_sha256": "e85803e9253151f14911810e790695f9f73457635abde6b90d25dae2960a25d1",
+  "accounted_usd": 0.00031560000000000003,
+  "status": "COMPLETED",
+  "utc": "2026-12-02T16:32:20.176992+00:00",
+  "raw_response": {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011ChdDhsCS8GxQEZvF14jTM",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "thinking",
+        "thinking": "",
+        "signature": "CAQS0QoKEAgUGAI4AUIIdGhpbmtpbmcSDPvD99yHsgv9OsLNQBoMWhp3O2h29pEDp9MPIjB7Al7nnXjhdg3R4R/BhEMjaJ0fXENjK/sjcg6FkpfJi340/BJBIn1Ysl4CNxEoztAq7gmUlgMok1Tbtx2NT/6MHaQc/Of4YsZ0S3uQdkReatChy26Prc40EBU22fEFEHGtAs8ChalnEBdwLQjpcd0S228LBiIaPNXld4rwDEFUZ847vzTfpnfY9V/ZMtTsdVzHTxNaR5IN8fHhdCsu/Cb+j6Tyb9nAhh/VzQgn/0I0W7U89HsVe44zoFF2clEBj13UXhIhqra/xr1iG/ULBGmMSsRcvhwbMcRitZKMum9Y/N++aWLIon6YlH40jSTA+1z5GEBWeznGSOOIjUpE8rDq2VspYKLFOV0YN0Hd8VusrOyxwy/gOfGCzAmSAgO6MgvRNoEUEG26aLXTtOpdOK+JA5fciYLtQy8GpkiwsUxsqwY53SWFnZD1AKKsxf6qVDMgCoSLjK5vzNtf+CwYDNxu/FSscHgF/IE2fa4FooKFu2hKF9vHBpkV2woDlmcFyjSxB9wCqpOlDK+foKsduXYdQQYgnBgpKrgiJQ6rahVVVO2Q102mf2q0HjCq9mfEsEA8v60FINYNR/+NhYPWzVQIYQUBhfkbSxCg9/7PKltQKkShZ7FUXkhQ7ZfcjvFN5R16szfLAVDo/ECUdVc75ve+wmEsjYWboXKFe14iSoI3BNKCHlLEz+hSS9vwVzRkQ9hEVuTh8tb8c8fRvuddLbOI4W+rQaJfLRXAVJ6LTHPHCUMX0N4Az0ryeNuGJaUk17CqftnXVaD3e69ndNp3GAUVHtC8VsBd9Eak7ir37yOwlKHxw7HMTnbhK6Lw0Zef5AlB9MvoU1LlD+4+mb/p2j6TkvNOac/fn3wNa4/D+HBzhtWXDK/lHFNMQ6nShXt0nhImjL2ikVMs+G477O1CyRgSlXOssHLKtbc1x7q3JceDcTgP9S8XyRO24iL94DMKw2NaJ1yz2EKCAT7m7u4o4PtcSMXmCGwmYYWd5Yv66vnzFPxFb1uQfNN6VlTHHoE7/+0SKBQth1R1cGGhUemGCRw2XBIWQ5NAeOW885yQe5PyXBmprrmPbIR7r/Sw0pTPubwgjcsH3oWH+O4wWPJgf9MpLIcJIyzOfdQrUNTdSHaRVpts6VP/bOFCBuD13/draeEa+2ihETcIumBem/ZtFJhT0xK+j8O5nZi4W/SqeRYis5DRi4nVuheEaR0P4Q1xG2aFrsFXqzCSTNEqn+JfD6ebij2y1Nf3uZGk0lnij/Ik7Ubcb37qm4ziY6AoA3UDIQLcV5x3hYmqetuzZbZ9n/FJFxJG6/t7JTrkHnEFUhx0WZvQYcQg8XTugYF4JZ3X4YWrq3EBfE4ei3oIpTTKFYGj7oJqc0uWGJigR6S64u2mYu/h3dPavuLarVUDrQvijRGesx24lOwC2wWZeph0vogf2d6vDtFAc71c13BZPbRNvYPDI8L5Iiv3OMGUiciIdHLjgilaYSxuy4ZK3Z4G++whrArVXW2Urym5tkY0Wwo/dE7y8DoDZfHtuowz01L0rWyCer2TnlFo9ZgNYThCqsriqHClu7m60lS3hSt8iNXwnPXn9Ota8v8FYDRtTJgct8B2XnoKsw70cwT/VpymhrM+tcaBN61AD7XlAXGKlE0Zk6yOkN7026KWgCkNLPiv+diY/tRNaObyKoRAlnvck4DGhGE3Y2qqxdv/goQyaevNumoEgVqt3VOACq6sXcsFE5Up+EbAFYrgtuseXRn8dUi+EBgB"
+      },
+      {
+        "type": "text",
+        "text": "{\"verdict\":\"PASS\",\"resource_address\":\"aws_cloudfront_distribution.target\",\"property\":\"default_cache_behavior.viewer_protocol_policy\",\"observed_value\":\"redirect-to-https\",\"explanation\":\"The expression true ? \\\"redirect-to-https\\\" : \\\"research_alternate\\\" has a literal true condition, so it resolves to \\\"redirect-to-https\\\", which satisfies the policy. The setting is not allow-all. Other settings were not evaluated.\"}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 961,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 439,
+      "output_tokens_details": {
+        "thinking_tokens": 280
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  },
+  "latency_seconds": 2.2395155001431704,
+  "input_tokens": 961,
+  "output_tokens": 439,
+  "returned_model": "claude-haiku-5-5",
+  "estimated_usd": 0.00031560000000000003,
+  "response_text": "{\"verdict\":\"PASS\",\"resource_address\":\"aws_cloudfront_distribution.target\",\"property\":\"default_cache_behavior.viewer_protocol_policy\",\"observed_value\":\"redirect-to-https\",\"explanation\":\"The expression true ? \\\"redirect-to-https\\\" : \\\"research_alternate\\\" has a literal true condition, so it resolves to \\\"redirect-to-https\\\", which satisfies the policy. The setting is not allow-all. Other settings were not evaluated.\"}",
+  "verdict": {
+    "verdict": "PASS",
+    "resource_address": "aws_cloudfront_distribution.target",
+    "property": "default_cache_behavior.viewer_protocol_policy",
+    "observed_value": "redirect-to-https",
+    "explanation": "The expression true ? \"redirect-to-https\" : \"research_alternate\" has a literal true condition, so it resolves to \"redirect-to-https\", which satisfies the policy. The setting is not allow-all. Other settings were not evaluated."
+  }
+}

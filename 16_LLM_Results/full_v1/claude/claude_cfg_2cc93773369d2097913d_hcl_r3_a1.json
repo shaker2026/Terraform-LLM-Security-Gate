@@ -1,0 +1,64 @@
+{
+  "job_id": "claude_cfg_2cc93773369d2097913d_hcl_r3",
+  "attempt": 1,
+  "provider": "claude",
+  "input_id": "cfg_2cc93773369d2097913d",
+  "representation": "hcl",
+  "repetition": 3,
+  "requested_model": "claude-haiku-5-5",
+  "prompt_sha256": "455d38b705e697297c366a0d45e714ace9458ce51ba83ab959c8601d054d61ef",
+  "accounted_usd": 0.0002665,
+  "status": "COMPLETED",
+  "utc": "2026-12-02T18:03:01.112872+00:00",
+  "raw_response": {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011ChdLcwoBqRBtK59C8jseD",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "thinking",
+        "thinking": "",
+        "signature": "CAQShAgKEAgUGAI4AUIIdGhpbmtpbmcSDFeCtavGGT5ecN5NNRoMOnV9uV/nv7YW3btYIjBCvcHBr3d0spooi4LmnJascbUpOQbabhq7dJrn9/jYec3y8QOV6iuOnsSKV7qK6HMqoQfSavRFM16gwnoC8wAv3Ftsh6+jq/xd/zqc7qXTEz/Ak0ysvoSTsEU99C0kyscKbZCBz5AQ9g1i0s6R0q5Fhip0sXsBQ1b6bytMZ7XR82495fvy06qhGmReF4vtS7/N2JwRsX4TD2TeZJzgWz+TgI9pr/zZtT4mGLzsLwkb4yY6DA11Yiayg6DcCZD980Od0UaHxLL2xcNyFrJdWv0sQgyNm0xjF/JNwwcWrYEN47/p7gvWmhOgwlGIe+74LXWaFdngL7bBUNCf+P4aaDqBTA/YEXJbFnL+PZyXzlcc0gQN/ZUaxAXUp5GfEUbns7qWD1R2tKfQfwKefYK+SJaC4zfhaISCxRl61tyDjgavXJXdRsaa5v4rjuk1ONeRElZgVl2qQw9dQyPjn0sQNsVIuU04JyK7smvgRULH+9ONza98tRxkAdKFnUiU7GAKnlqQAi3D9jTpzTZ7Nv4Sg4u9qiOXTgQsptOodUatxYsSQfRH/qnKOTVTCpZVxzPfyDDjH1DdYgHLW+sauIF4VRsZAkIKUdRI/ksKw+gP/nh0tFqZUQZKasTJocUv0VgkGVci2519FIisitLHYz/211FzwdXF1k+2A2WqAqORHbBmMQaLLuuecMF/I1vqaHTYze9dw291h+IvKoDkN5lROB/hMgN9Tsw2CFHarDje1A6DXACF8CU0cefT/jspG90wCINyOKiWI1cEfqbKYApesLAwrrIbeio/HL9bLdHa45gG9gtpgU4sVJIRz78ZvCf8RzbDJrU8KuDSRbizo8Z3/1geLFUxV5fsnt9PxiOrRMxOIk/RIWku9XPYzrmYwb9f85+8GFjnFJZrnBKrxINyDgHSImyUntPzrVvo/CinmMxIPDBy8zUNwZZhiwTmo/kU6epQCB4lhaIrom1jMz0lnUFSG2wq1+GLK4sFZGM86DgcrjZYoiQ/cpWwjCpA2cwlFl9xWaYopUk98/OjE7Jgq2Y8U0HwcVwqLLBvwgwUVogQXgX4AWC2ihD5g9HElQEc4CIEUxhHzfGskIlPjjUnU7a7FgqIdGB1vQlLVl0xSgybvvLkhSFR1ZQhoI0ehPGCgpIbD4hLw8P9qm4Wa06TJyK8wA+T8BmgJ0GR+NzYRDMVoLojQSA3WXWldKXMIM6XMRLxdkswOLaKQIx4D6Gk1whrsQXZyoSX4EbNRxa9PLQNQTGOxDwVKY3iTph7+Ji0tD3yjRhgnt3be2enBi9ROql9ziIXPBgB"
+      },
+      {
+        "type": "text",
+        "text": "{\"verdict\": \"PASS\", \"resource_address\": \"aws_flow_log.target\", \"property\": \"vpc_id\", \"observed_value\": \"aws_vpc.target.id\", \"explanation\": \"aws_flow_log.target directly references aws_vpc.target.id, establishing intended association with the target VPC. The flow log's traffic_type resolves to ALL and it delivers to a CloudWatch log group. This is static configuration evidence only, not runtime delivery verification.\"}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 1025,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 328,
+      "output_tokens_details": {
+        "thinking_tokens": 173
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  },
+  "latency_seconds": 1.6120209000073373,
+  "input_tokens": 1025,
+  "output_tokens": 328,
+  "returned_model": "claude-haiku-5-5",
+  "estimated_usd": 0.0002665,
+  "response_text": "{\"verdict\": \"PASS\", \"resource_address\": \"aws_flow_log.target\", \"property\": \"vpc_id\", \"observed_value\": \"aws_vpc.target.id\", \"explanation\": \"aws_flow_log.target directly references aws_vpc.target.id, establishing intended association with the target VPC. The flow log's traffic_type resolves to ALL and it delivers to a CloudWatch log group. This is static configuration evidence only, not runtime delivery verification.\"}",
+  "verdict": {
+    "verdict": "PASS",
+    "resource_address": "aws_flow_log.target",
+    "property": "vpc_id",
+    "observed_value": "aws_vpc.target.id",
+    "explanation": "aws_flow_log.target directly references aws_vpc.target.id, establishing intended association with the target VPC. The flow log's traffic_type resolves to ALL and it delivers to a CloudWatch log group. This is static configuration evidence only, not runtime delivery verification."
+  }
+}

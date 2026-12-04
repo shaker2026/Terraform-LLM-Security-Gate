@@ -1,0 +1,1620 @@
+{
+    "check_type": "terraform",
+    "results": {
+        "passed_checks": [
+            {
+                "check_id": "CKV_AWS_93",
+                "bc_check_id": "BC_AWS_S3_24",
+                "check_name": "Ensure S3 bucket policy does not lockout all but root user. (Prevent lockouts needing root account fixes)",
+                "check_result": {
+                    "result": "PASSED",
+                    "evaluated_keys": [
+                        "policy"
+                    ]
+                },
+                "code_block": [
+                    [
+                        20,
+                        "resource \"aws_s3_bucket\" \"trail\" {\n"
+                    ],
+                    [
+                        21,
+                        "  bucket = \"${var.name_prefix}-mon-enc-${var.environment}\"\n"
+                    ],
+                    [
+                        22,
+                        "}\n"
+                    ]
+                ],
+                "file_path": "/main.tf",
+                "file_abs_path": "/input/main.tf",
+                "repo_file_path": "/input/main.tf",
+                "file_line_range": [
+                    20,
+                    22
+                ],
+                "resource": "aws_s3_bucket.trail",
+                "evaluations": null,
+                "check_class": "checkov.terraform.checks.resource.aws.S3ProtectAgainstPolicyLockout",
+                "fixed_definition": null,
+                "entity_tags": null,
+                "caller_file_path": null,
+                "caller_file_line_range": null,
+                "resource_address": null,
+                "severity": null,
+                "bc_category": null,
+                "benchmarks": null,
+                "description": null,
+                "short_description": null,
+                "vulnerability_details": null,
+                "connected_node": null,
+                "guideline": "https://docs.prismacloud.io/en/enterprise-edition/policy-reference/aws-policies/s3-policies/bc-aws-s3-24",
+                "details": [],
+                "check_len": null,
+                "definition_context_file_path": "/input/main.tf",
+                "breadcrumbs": {
+                    "bucket": [
+                        {
+                            "type": "variable",
+                            "name": "environment",
+                            "path": "/input/variables.tf",
+                            "module_connection": false
+                        }
+                    ]
+                }
+            },
+            {
+                "check_id": "CKV_AWS_227",
+                "bc_check_id": "BC_AWS_GENERAL_122",
+                "check_name": "Ensure KMS key is enabled",
+                "check_result": {
+                    "result": "PASSED",
+                    "evaluated_keys": [
+                        "is_enabled"
+                    ]
+                },
+                "code_block": [
+                    [
+                        24,
+                        "resource \"aws_kms_key\" \"trail\" {\n"
+                    ],
+                    [
+                        25,
+                        "  description             = \"Benchmark trail key\"\n"
+                    ],
+                    [
+                        26,
+                        "  enable_key_rotation     = true\n"
+                    ],
+                    [
+                        27,
+                        "  deletion_window_in_days = 7\n"
+                    ],
+                    [
+                        28,
+                        "}\n"
+                    ]
+                ],
+                "file_path": "/main.tf",
+                "file_abs_path": "/input/main.tf",
+                "repo_file_path": "/input/main.tf",
+                "file_line_range": [
+                    24,
+                    28
+                ],
+                "resource": "aws_kms_key.trail",
+                "evaluations": null,
+                "check_class": "checkov.terraform.checks.resource.aws.KMSKeyIsEnabled",
+                "fixed_definition": null,
+                "entity_tags": null,
+                "caller_file_path": null,
+                "caller_file_line_range": null,
+                "resource_address": null,
+                "severity": null,
+                "bc_category": null,
+                "benchmarks": null,
+                "description": null,
+                "short_description": null,
+                "vulnerability_details": null,
+                "connected_node": null,
+                "guideline": "https://docs.prismacloud.io/en/enterprise-edition/policy-reference/aws-policies/aws-general-policies/ensure-aws-key-management-service-kms-key-is-enabled",
+                "details": [],
+                "check_len": null,
+                "definition_context_file_path": "/input/main.tf"
+            },
+            {
+                "check_id": "CKV_AWS_7",
+                "bc_check_id": "BC_AWS_LOGGING_8",
+                "check_name": "Ensure rotation for customer created CMKs is enabled",
+                "check_result": {
+                    "result": "PASSED",
+                    "evaluated_keys": [
+                        "enable_key_rotation"
+                    ]
+                },
+                "code_block": [
+                    [
+                        24,
+                        "resource \"aws_kms_key\" \"trail\" {\n"
+                    ],
+                    [
+                        25,
+                        "  description             = \"Benchmark trail key\"\n"
+                    ],
+                    [
+                        26,
+                        "  enable_key_rotation     = true\n"
+                    ],
+                    [
+                        27,
+                        "  deletion_window_in_days = 7\n"
+                    ],
+                    [
+                        28,
+                        "}\n"
+                    ]
+                ],
+                "file_path": "/main.tf",
+                "file_abs_path": "/input/main.tf",
+                "repo_file_path": "/input/main.tf",
+                "file_line_range": [
+                    24,
+                    28
+                ],
+                "resource": "aws_kms_key.trail",
+                "evaluations": null,
+                "check_class": "checkov.terraform.checks.resource.aws.KMSRotation",
+                "fixed_definition": null,
+                "entity_tags": null,
+                "caller_file_path": null,
+                "caller_file_line_range": null,
+                "resource_address": null,
+                "severity": null,
+                "bc_category": null,
+                "benchmarks": null,
+                "description": null,
+                "short_description": null,
+                "vulnerability_details": null,
+                "connected_node": null,
+                "guideline": "https://docs.prismacloud.io/en/enterprise-edition/policy-reference/aws-policies/aws-logging-policies/logging-8",
+                "details": [],
+                "check_len": null,
+                "definition_context_file_path": "/input/main.tf"
+            },
+            {
+                "check_id": "CKV_AWS_33",
+                "bc_check_id": "BC_AWS_IAM_63",
+                "check_name": "Ensure KMS key policy does not contain wildcard (*) principal",
+                "check_result": {
+                    "result": "PASSED",
+                    "evaluated_keys": []
+                },
+                "code_block": [
+                    [
+                        24,
+                        "resource \"aws_kms_key\" \"trail\" {\n"
+                    ],
+                    [
+                        25,
+                        "  description             = \"Benchmark trail key\"\n"
+                    ],
+                    [
+                        26,
+                        "  enable_key_rotation     = true\n"
+                    ],
+                    [
+                        27,
+                        "  deletion_window_in_days = 7\n"
+                    ],
+                    [
+                        28,
+                        "}\n"
+                    ]
+                ],
+                "file_path": "/main.tf",
+                "file_abs_path": "/input/main.tf",
+                "repo_file_path": "/input/main.tf",
+                "file_line_range": [
+                    24,
+                    28
+                ],
+                "resource": "aws_kms_key.trail",
+                "evaluations": null,
+                "check_class": "checkov.terraform.checks.resource.aws.KMSKeyWildcardPrincipal",
+                "fixed_definition": null,
+                "entity_tags": null,
+                "caller_file_path": null,
+                "caller_file_line_range": null,
+                "resource_address": null,
+                "severity": null,
+                "bc_category": null,
+                "benchmarks": null,
+                "description": null,
+                "short_description": null,
+                "vulnerability_details": null,
+                "connected_node": null,
+                "guideline": "https://docs.prismacloud.io/en/enterprise-edition/policy-reference/aws-policies/aws-iam-policies/ensure-kms-key-policy-does-not-contain-wildcard-principal",
+                "details": [],
+                "check_len": null,
+                "definition_context_file_path": "/input/main.tf"
+            },
+            {
+                "check_id": "CKV_AWS_251",
+                "bc_check_id": "BC_AWS_GENERAL_172",
+                "check_name": "Ensure CloudTrail logging is enabled",
+                "check_result": {
+                    "result": "PASSED",
+                    "evaluated_keys": [
+                        "enable_logging"
+                    ]
+                },
+                "code_block": [
+                    [
+                        30,
+                        "resource \"aws_cloudtrail\" \"target\" {\n"
+                    ],
+                    [
+                        31,
+                        "  name                       = \"${var.name_prefix}-mon-enc\"\n"
+                    ],
+                    [
+                        32,
+                        "  s3_bucket_name             = aws_s3_bucket.trail.id\n"
+                    ],
+                    [
+                        33,
+                        "  kms_key_id                 = aws_kms_key.trail.arn\n"
+                    ],
+                    [
+                        34,
+                        "  enable_log_file_validation = true\n"
+                    ],
+                    [
+                        35,
+                        "  is_multi_region_trail      = var.research_mr_0\n"
+                    ],
+                    [
+                        36,
+                        "}\n"
+                    ]
+                ],
+                "file_path": "/main.tf",
+                "file_abs_path": "/input/main.tf",
+                "repo_file_path": "/input/main.tf",
+                "file_line_range": [
+                    30,
+                    36
+                ],
+                "resource": "aws_cloudtrail.target",
+                "evaluations": null,
+                "check_class": "checkov.terraform.checks.resource.aws.CloudtrailEnableLogging",
+                "fixed_definition": null,
+                "entity_tags": null,
+                "caller_file_path": null,
+                "caller_file_line_range": null,
+                "resource_address": null,
+                "severity": null,
+                "bc_category": null,
+                "benchmarks": null,
+                "description": null,
+                "short_description": null,
+                "vulnerability_details": null,
+                "connected_node": null,
+                "guideline": "https://docs.prismacloud.io/en/enterprise-edition/policy-reference/aws-policies/aws-general-policies/ensure-aws-cloudtrail-logging-is-enabled",
+                "details": [],
+                "check_len": null,
+                "definition_context_file_path": "/input/main.tf",
+                "breadcrumbs": {
+                    "is_multi_region_trail": [
+                        {
+                            "type": "variable",
+                            "name": "research_mr_0",
+                            "path": "/input/main.tf",
+                            "module_connection": false
+                        }
+                    ],
+                    "name": [
+                        {
+                            "type": "variable",
+                            "name": "name_prefix",
+                            "path": "/input/variables.tf",
+                            "module_connection": false
+                        }
+                    ]
+                }
+            },
+            {
+                "check_id": "CKV_AWS_36",
+                "bc_check_id": "BC_AWS_LOGGING_2",
+                "check_name": "Ensure CloudTrail log file validation is enabled",
+                "check_result": {
+                    "result": "PASSED",
+                    "evaluated_keys": [
+                        "enable_log_file_validation"
+                    ]
+                },
+                "code_block": [
+                    [
+                        30,
+                        "resource \"aws_cloudtrail\" \"target\" {\n"
+                    ],
+                    [
+                        31,
+                        "  name                       = \"${var.name_prefix}-mon-enc\"\n"
+                    ],
+                    [
+                        32,
+                        "  s3_bucket_name             = aws_s3_bucket.trail.id\n"
+                    ],
+                    [
+                        33,
+                        "  kms_key_id                 = aws_kms_key.trail.arn\n"
+                    ],
+                    [
+                        34,
+                        "  enable_log_file_validation = true\n"
+                    ],
+                    [
+                        35,
+                        "  is_multi_region_trail      = var.research_mr_0\n"
+                    ],
+                    [
+                        36,
+                        "}\n"
+                    ]
+                ],
+                "file_path": "/main.tf",
+                "file_abs_path": "/input/main.tf",
+                "repo_file_path": "/input/main.tf",
+                "file_line_range": [
+                    30,
+                    36
+                ],
+                "resource": "aws_cloudtrail.target",
+                "evaluations": null,
+                "check_class": "checkov.terraform.checks.resource.aws.CloudtrailLogValidation",
+                "fixed_definition": null,
+                "entity_tags": null,
+                "caller_file_path": null,
+                "caller_file_line_range": null,
+                "resource_address": null,
+                "severity": null,
+                "bc_category": null,
+                "benchmarks": null,
+                "description": null,
+                "short_description": null,
+                "vulnerability_details": null,
+                "connected_node": null,
+                "guideline": "https://docs.prismacloud.io/en/enterprise-edition/policy-reference/aws-policies/aws-logging-policies/logging-2",
+                "details": [],
+                "check_len": null,
+                "definition_context_file_path": "/input/main.tf",
+                "breadcrumbs": {
+                    "is_multi_region_trail": [
+                        {
+                            "type": "variable",
+                            "name": "research_mr_0",
+                            "path": "/input/main.tf",
+                            "module_connection": false
+                        }
+                    ],
+                    "name": [
+                        {
+                            "type": "variable",
+                            "name": "name_prefix",
+                            "path": "/input/variables.tf",
+                            "module_connection": false
+                        }
+                    ]
+                }
+            },
+            {
+                "check_id": "CKV_AWS_67",
+                "bc_check_id": "BC_AWS_LOGGING_1",
+                "check_name": "Ensure CloudTrail is enabled in all Regions",
+                "check_result": {
+                    "result": "PASSED",
+                    "evaluated_keys": [
+                        "is_multi_region_trail"
+                    ]
+                },
+                "code_block": [
+                    [
+                        30,
+                        "resource \"aws_cloudtrail\" \"target\" {\n"
+                    ],
+                    [
+                        31,
+                        "  name                       = \"${var.name_prefix}-mon-enc\"\n"
+                    ],
+                    [
+                        32,
+                        "  s3_bucket_name             = aws_s3_bucket.trail.id\n"
+                    ],
+                    [
+                        33,
+                        "  kms_key_id                 = aws_kms_key.trail.arn\n"
+                    ],
+                    [
+                        34,
+                        "  enable_log_file_validation = true\n"
+                    ],
+                    [
+                        35,
+                        "  is_multi_region_trail      = var.research_mr_0\n"
+                    ],
+                    [
+                        36,
+                        "}\n"
+                    ]
+                ],
+                "file_path": "/main.tf",
+                "file_abs_path": "/input/main.tf",
+                "repo_file_path": "/input/main.tf",
+                "file_line_range": [
+                    30,
+                    36
+                ],
+                "resource": "aws_cloudtrail.target",
+                "evaluations": null,
+                "check_class": "checkov.terraform.checks.resource.aws.CloudtrailMultiRegion",
+                "fixed_definition": null,
+                "entity_tags": null,
+                "caller_file_path": null,
+                "caller_file_line_range": null,
+                "resource_address": null,
+                "severity": null,
+                "bc_category": null,
+                "benchmarks": null,
+                "description": null,
+                "short_description": null,
+                "vulnerability_details": null,
+                "connected_node": null,
+                "guideline": "https://docs.prismacloud.io/en/enterprise-edition/policy-reference/aws-policies/aws-logging-policies/logging-1",
+                "details": [],
+                "check_len": null,
+                "definition_context_file_path": "/input/main.tf",
+                "breadcrumbs": {
+                    "is_multi_region_trail": [
+                        {
+                            "type": "variable",
+                            "name": "research_mr_0",
+                            "path": "/input/main.tf",
+                            "module_connection": false
+                        }
+                    ],
+                    "name": [
+                        {
+                            "type": "variable",
+                            "name": "name_prefix",
+                            "path": "/input/variables.tf",
+                            "module_connection": false
+                        }
+                    ]
+                }
+            },
+            {
+                "check_id": "CKV_AWS_35",
+                "bc_check_id": "BC_AWS_LOGGING_7",
+                "check_name": "Ensure CloudTrail logs are encrypted at rest using KMS CMKs",
+                "check_result": {
+                    "result": "PASSED",
+                    "evaluated_keys": [
+                        "kms_key_id"
+                    ]
+                },
+                "code_block": [
+                    [
+                        30,
+                        "resource \"aws_cloudtrail\" \"target\" {\n"
+                    ],
+                    [
+                        31,
+                        "  name                       = \"${var.name_prefix}-mon-enc\"\n"
+                    ],
+                    [
+                        32,
+                        "  s3_bucket_name             = aws_s3_bucket.trail.id\n"
+                    ],
+                    [
+                        33,
+                        "  kms_key_id                 = aws_kms_key.trail.arn\n"
+                    ],
+                    [
+                        34,
+                        "  enable_log_file_validation = true\n"
+                    ],
+                    [
+                        35,
+                        "  is_multi_region_trail      = var.research_mr_0\n"
+                    ],
+                    [
+                        36,
+                        "}\n"
+                    ]
+                ],
+                "file_path": "/main.tf",
+                "file_abs_path": "/input/main.tf",
+                "repo_file_path": "/input/main.tf",
+                "file_line_range": [
+                    30,
+                    36
+                ],
+                "resource": "aws_cloudtrail.target",
+                "evaluations": null,
+                "check_class": "checkov.terraform.checks.resource.aws.CloudtrailEncryptionWithCMK",
+                "fixed_definition": null,
+                "entity_tags": null,
+                "caller_file_path": null,
+                "caller_file_line_range": null,
+                "resource_address": null,
+                "severity": null,
+                "bc_category": null,
+                "benchmarks": null,
+                "description": null,
+                "short_description": null,
+                "vulnerability_details": null,
+                "connected_node": null,
+                "guideline": "https://docs.prismacloud.io/en/enterprise-edition/policy-reference/aws-policies/aws-logging-policies/logging-7",
+                "details": [],
+                "check_len": null,
+                "definition_context_file_path": "/input/main.tf",
+                "breadcrumbs": {
+                    "is_multi_region_trail": [
+                        {
+                            "type": "variable",
+                            "name": "research_mr_0",
+                            "path": "/input/main.tf",
+                            "module_connection": false
+                        }
+                    ],
+                    "name": [
+                        {
+                            "type": "variable",
+                            "name": "name_prefix",
+                            "path": "/input/variables.tf",
+                            "module_connection": false
+                        }
+                    ]
+                }
+            },
+            {
+                "check_id": "CKV_AWS_20",
+                "bc_check_id": "BC_AWS_S3_1",
+                "check_name": "S3 Bucket has an ACL defined which allows public READ access.",
+                "check_result": {
+                    "result": "PASSED",
+                    "entity": {
+                        "aws_s3_bucket": {
+                            "trail": {
+                                "__end_line__": 22,
+                                "__start_line__": 20,
+                                "bucket": [
+                                    "iacsecbench-mon-enc-benchmark"
+                                ],
+                                "__address__": "aws_s3_bucket.trail"
+                            }
+                        }
+                    },
+                    "evaluated_keys": [
+                        "acl",
+                        "access_control_policy/grant/*/grantee/uri",
+                        "access_control_policy",
+                        "resource_type",
+                        "access_control_policy/grant"
+                    ]
+                },
+                "code_block": [
+                    [
+                        20,
+                        "resource \"aws_s3_bucket\" \"trail\" {\n"
+                    ],
+                    [
+                        21,
+                        "  bucket = \"${var.name_prefix}-mon-enc-${var.environment}\"\n"
+                    ],
+                    [
+                        22,
+                        "}\n"
+                    ]
+                ],
+                "file_path": "/main.tf",
+                "file_abs_path": "/input/main.tf",
+                "repo_file_path": "/input/main.tf",
+                "file_line_range": [
+                    20,
+                    22
+                ],
+                "resource": "aws_s3_bucket.trail",
+                "evaluations": null,
+                "check_class": "checkov.common.graph.checks_infra.base_check",
+                "fixed_definition": null,
+                "entity_tags": null,
+                "caller_file_path": null,
+                "caller_file_line_range": null,
+                "resource_address": null,
+                "severity": null,
+                "bc_category": null,
+                "benchmarks": null,
+                "description": null,
+                "short_description": null,
+                "vulnerability_details": null,
+                "connected_node": null,
+                "guideline": "https://docs.prismacloud.io/en/enterprise-edition/policy-reference/aws-policies/s3-policies/s3-1-acl-read-permissions-everyone",
+                "details": [],
+                "check_len": null,
+                "definition_context_file_path": "/input/main.tf",
+                "breadcrumbs": {
+                    "bucket": [
+                        {
+                            "type": "variable",
+                            "name": "environment",
+                            "path": "/input/variables.tf",
+                            "module_connection": false
+                        }
+                    ]
+                }
+            },
+            {
+                "check_id": "CKV_AWS_19",
+                "bc_check_id": "BC_AWS_S3_14",
+                "check_name": "Ensure all data stored in the S3 bucket is securely encrypted at rest",
+                "check_result": {
+                    "result": "PASSED",
+                    "entity": {
+                        "aws_s3_bucket": {
+                            "trail": {
+                                "__end_line__": 22,
+                                "__start_line__": 20,
+                                "bucket": [
+                                    "iacsecbench-mon-enc-benchmark"
+                                ],
+                                "__address__": "aws_s3_bucket.trail"
+                            }
+                        }
+                    },
+                    "evaluated_keys": [
+                        "resource_type",
+                        "rule/apply_server_side_encryption_by_default/sse_algorithm",
+                        "server_side_encryption_configuration/rule/apply_server_side_encryption_by_default/sse_algorithm"
+                    ]
+                },
+                "code_block": [
+                    [
+                        20,
+                        "resource \"aws_s3_bucket\" \"trail\" {\n"
+                    ],
+                    [
+                        21,
+                        "  bucket = \"${var.name_prefix}-mon-enc-${var.environment}\"\n"
+                    ],
+                    [
+                        22,
+                        "}\n"
+                    ]
+                ],
+                "file_path": "/main.tf",
+                "file_abs_path": "/input/main.tf",
+                "repo_file_path": "/input/main.tf",
+                "file_line_range": [
+                    20,
+                    22
+                ],
+                "resource": "aws_s3_bucket.trail",
+                "evaluations": null,
+                "check_class": "checkov.common.graph.checks_infra.base_check",
+                "fixed_definition": null,
+                "entity_tags": null,
+                "caller_file_path": null,
+                "caller_file_line_range": null,
+                "resource_address": null,
+                "severity": null,
+                "bc_category": null,
+                "benchmarks": null,
+                "description": null,
+                "short_description": null,
+                "vulnerability_details": null,
+                "connected_node": null,
+                "guideline": "https://docs.prismacloud.io/en/enterprise-edition/policy-reference/aws-policies/s3-policies/s3-14-data-encrypted-at-rest",
+                "details": [],
+                "check_len": null,
+                "definition_context_file_path": "/input/main.tf",
+                "breadcrumbs": {
+                    "bucket": [
+                        {
+                            "type": "variable",
+                            "name": "environment",
+                            "path": "/input/variables.tf",
+                            "module_connection": false
+                        }
+                    ]
+                }
+            },
+            {
+                "check_id": "CKV_AWS_57",
+                "bc_check_id": "BC_AWS_S3_2",
+                "check_name": "S3 Bucket has an ACL defined which allows public WRITE access.",
+                "check_result": {
+                    "result": "PASSED",
+                    "entity": {
+                        "aws_s3_bucket": {
+                            "trail": {
+                                "__end_line__": 22,
+                                "__start_line__": 20,
+                                "bucket": [
+                                    "iacsecbench-mon-enc-benchmark"
+                                ],
+                                "__address__": "aws_s3_bucket.trail"
+                            }
+                        }
+                    },
+                    "evaluated_keys": [
+                        "acl",
+                        "access_control_policy/grant/*/grantee/uri",
+                        "access_control_policy",
+                        "access_control_policy/grant/*/permission",
+                        "resource_type",
+                        "access_control_policy/grant"
+                    ]
+                },
+                "code_block": [
+                    [
+                        20,
+                        "resource \"aws_s3_bucket\" \"trail\" {\n"
+                    ],
+                    [
+                        21,
+                        "  bucket = \"${var.name_prefix}-mon-enc-${var.environment}\"\n"
+                    ],
+                    [
+                        22,
+                        "}\n"
+                    ]
+                ],
+                "file_path": "/main.tf",
+                "file_abs_path": "/input/main.tf",
+                "repo_file_path": "/input/main.tf",
+                "file_line_range": [
+                    20,
+                    22
+                ],
+                "resource": "aws_s3_bucket.trail",
+                "evaluations": null,
+                "check_class": "checkov.common.graph.checks_infra.base_check",
+                "fixed_definition": null,
+                "entity_tags": null,
+                "caller_file_path": null,
+                "caller_file_line_range": null,
+                "resource_address": null,
+                "severity": null,
+                "bc_category": null,
+                "benchmarks": null,
+                "description": null,
+                "short_description": null,
+                "vulnerability_details": null,
+                "connected_node": null,
+                "guideline": "https://docs.prismacloud.io/en/enterprise-edition/policy-reference/aws-policies/s3-policies/s3-2-acl-write-permissions-everyone",
+                "details": [],
+                "check_len": null,
+                "definition_context_file_path": "/input/main.tf",
+                "breadcrumbs": {
+                    "bucket": [
+                        {
+                            "type": "variable",
+                            "name": "environment",
+                            "path": "/input/variables.tf",
+                            "module_connection": false
+                        }
+                    ]
+                }
+            }
+        ],
+        "failed_checks": [
+            {
+                "check_id": "CKV_AWS_252",
+                "bc_check_id": "BC_AWS_GENERAL_175",
+                "check_name": "Ensure CloudTrail defines an SNS Topic",
+                "check_result": {
+                    "result": "FAILED",
+                    "evaluated_keys": [
+                        "sns_topic_name"
+                    ]
+                },
+                "code_block": [
+                    [
+                        30,
+                        "resource \"aws_cloudtrail\" \"target\" {\n"
+                    ],
+                    [
+                        31,
+                        "  name                       = \"${var.name_prefix}-mon-enc\"\n"
+                    ],
+                    [
+                        32,
+                        "  s3_bucket_name             = aws_s3_bucket.trail.id\n"
+                    ],
+                    [
+                        33,
+                        "  kms_key_id                 = aws_kms_key.trail.arn\n"
+                    ],
+                    [
+                        34,
+                        "  enable_log_file_validation = true\n"
+                    ],
+                    [
+                        35,
+                        "  is_multi_region_trail      = var.research_mr_0\n"
+                    ],
+                    [
+                        36,
+                        "}\n"
+                    ]
+                ],
+                "file_path": "/main.tf",
+                "file_abs_path": "/input/main.tf",
+                "repo_file_path": "/input/main.tf",
+                "file_line_range": [
+                    30,
+                    36
+                ],
+                "resource": "aws_cloudtrail.target",
+                "evaluations": null,
+                "check_class": "checkov.terraform.checks.resource.aws.CloudtrailDefinesSNSTopic",
+                "fixed_definition": null,
+                "entity_tags": null,
+                "caller_file_path": null,
+                "caller_file_line_range": null,
+                "resource_address": null,
+                "severity": null,
+                "bc_category": null,
+                "benchmarks": null,
+                "description": null,
+                "short_description": null,
+                "vulnerability_details": null,
+                "connected_node": null,
+                "guideline": "https://docs.prismacloud.io/en/enterprise-edition/policy-reference/aws-policies/aws-general-policies/ensure-aws-cloudtrail-defines-an-sns-topic",
+                "details": [],
+                "check_len": null,
+                "definition_context_file_path": "/input/main.tf",
+                "breadcrumbs": {
+                    "is_multi_region_trail": [
+                        {
+                            "type": "variable",
+                            "name": "research_mr_0",
+                            "path": "/input/main.tf",
+                            "module_connection": false
+                        }
+                    ],
+                    "name": [
+                        {
+                            "type": "variable",
+                            "name": "name_prefix",
+                            "path": "/input/variables.tf",
+                            "module_connection": false
+                        }
+                    ]
+                }
+            },
+            {
+                "check_id": "CKV_AWS_144",
+                "bc_check_id": "BC_AWS_GENERAL_72",
+                "check_name": "Ensure that S3 bucket has cross-region replication enabled",
+                "check_result": {
+                    "result": "FAILED",
+                    "entity": {
+                        "aws_s3_bucket": {
+                            "trail": {
+                                "__end_line__": 22,
+                                "__start_line__": 20,
+                                "bucket": [
+                                    "iacsecbench-mon-enc-benchmark"
+                                ],
+                                "__address__": "aws_s3_bucket.trail"
+                            }
+                        }
+                    },
+                    "evaluated_keys": [
+                        "resource_type",
+                        "rule/*/status",
+                        "replication_configuration/rules/*/status"
+                    ]
+                },
+                "code_block": [
+                    [
+                        20,
+                        "resource \"aws_s3_bucket\" \"trail\" {\n"
+                    ],
+                    [
+                        21,
+                        "  bucket = \"${var.name_prefix}-mon-enc-${var.environment}\"\n"
+                    ],
+                    [
+                        22,
+                        "}\n"
+                    ]
+                ],
+                "file_path": "/main.tf",
+                "file_abs_path": "/input/main.tf",
+                "repo_file_path": "/input/main.tf",
+                "file_line_range": [
+                    20,
+                    22
+                ],
+                "resource": "aws_s3_bucket.trail",
+                "evaluations": null,
+                "check_class": "checkov.common.graph.checks_infra.base_check",
+                "fixed_definition": null,
+                "entity_tags": null,
+                "caller_file_path": null,
+                "caller_file_line_range": null,
+                "resource_address": null,
+                "severity": null,
+                "bc_category": null,
+                "benchmarks": null,
+                "description": null,
+                "short_description": null,
+                "vulnerability_details": null,
+                "connected_node": null,
+                "guideline": "https://docs.prismacloud.io/en/enterprise-edition/policy-reference/aws-policies/aws-general-policies/ensure-that-s3-bucket-has-cross-region-replication-enabled",
+                "details": [],
+                "check_len": null,
+                "definition_context_file_path": "/input/main.tf",
+                "breadcrumbs": {
+                    "bucket": [
+                        {
+                            "type": "variable",
+                            "name": "environment",
+                            "path": "/input/variables.tf",
+                            "module_connection": false
+                        }
+                    ]
+                }
+            },
+            {
+                "check_id": "CKV_AWS_145",
+                "bc_check_id": "BC_AWS_GENERAL_56",
+                "check_name": "Ensure that S3 buckets are encrypted with KMS by default",
+                "check_result": {
+                    "result": "FAILED",
+                    "entity": {
+                        "aws_s3_bucket": {
+                            "trail": {
+                                "__end_line__": 22,
+                                "__start_line__": 20,
+                                "bucket": [
+                                    "iacsecbench-mon-enc-benchmark"
+                                ],
+                                "__address__": "aws_s3_bucket.trail"
+                            }
+                        }
+                    },
+                    "evaluated_keys": [
+                        "resource_type",
+                        "rule/apply_server_side_encryption_by_default/sse_algorithm",
+                        "server_side_encryption_configuration/rule/apply_server_side_encryption_by_default/sse_algorithm"
+                    ]
+                },
+                "code_block": [
+                    [
+                        20,
+                        "resource \"aws_s3_bucket\" \"trail\" {\n"
+                    ],
+                    [
+                        21,
+                        "  bucket = \"${var.name_prefix}-mon-enc-${var.environment}\"\n"
+                    ],
+                    [
+                        22,
+                        "}\n"
+                    ]
+                ],
+                "file_path": "/main.tf",
+                "file_abs_path": "/input/main.tf",
+                "repo_file_path": "/input/main.tf",
+                "file_line_range": [
+                    20,
+                    22
+                ],
+                "resource": "aws_s3_bucket.trail",
+                "evaluations": null,
+                "check_class": "checkov.common.graph.checks_infra.base_check",
+                "fixed_definition": null,
+                "entity_tags": null,
+                "caller_file_path": null,
+                "caller_file_line_range": null,
+                "resource_address": null,
+                "severity": null,
+                "bc_category": null,
+                "benchmarks": null,
+                "description": null,
+                "short_description": null,
+                "vulnerability_details": null,
+                "connected_node": null,
+                "guideline": "https://docs.prismacloud.io/en/enterprise-edition/policy-reference/aws-policies/aws-general-policies/ensure-that-s3-buckets-are-encrypted-with-kms-by-default",
+                "details": [],
+                "check_len": null,
+                "definition_context_file_path": "/input/main.tf",
+                "breadcrumbs": {
+                    "bucket": [
+                        {
+                            "type": "variable",
+                            "name": "environment",
+                            "path": "/input/variables.tf",
+                            "module_connection": false
+                        }
+                    ]
+                }
+            },
+            {
+                "check_id": "CKV2_AWS_62",
+                "bc_check_id": "BC_AWS_LOGGING_36",
+                "check_name": "Ensure S3 buckets should have event notifications enabled",
+                "check_result": {
+                    "result": "FAILED",
+                    "entity": {
+                        "aws_s3_bucket": {
+                            "trail": {
+                                "__end_line__": 22,
+                                "__start_line__": 20,
+                                "bucket": [
+                                    "iacsecbench-mon-enc-benchmark"
+                                ],
+                                "__address__": "aws_s3_bucket.trail"
+                            }
+                        }
+                    },
+                    "evaluated_keys": [
+                        "resource_type"
+                    ]
+                },
+                "code_block": [
+                    [
+                        20,
+                        "resource \"aws_s3_bucket\" \"trail\" {\n"
+                    ],
+                    [
+                        21,
+                        "  bucket = \"${var.name_prefix}-mon-enc-${var.environment}\"\n"
+                    ],
+                    [
+                        22,
+                        "}\n"
+                    ]
+                ],
+                "file_path": "/main.tf",
+                "file_abs_path": "/input/main.tf",
+                "repo_file_path": "/input/main.tf",
+                "file_line_range": [
+                    20,
+                    22
+                ],
+                "resource": "aws_s3_bucket.trail",
+                "evaluations": null,
+                "check_class": "checkov.common.graph.checks_infra.base_check",
+                "fixed_definition": null,
+                "entity_tags": null,
+                "caller_file_path": null,
+                "caller_file_line_range": null,
+                "resource_address": null,
+                "severity": null,
+                "bc_category": null,
+                "benchmarks": null,
+                "description": null,
+                "short_description": null,
+                "vulnerability_details": null,
+                "connected_node": null,
+                "guideline": "https://docs.prismacloud.io/en/enterprise-edition/policy-reference/aws-policies/aws-logging-policies/bc-aws-2-62",
+                "details": [],
+                "check_len": null,
+                "definition_context_file_path": "/input/main.tf",
+                "breadcrumbs": {
+                    "bucket": [
+                        {
+                            "type": "variable",
+                            "name": "environment",
+                            "path": "/input/variables.tf",
+                            "module_connection": false
+                        }
+                    ]
+                }
+            },
+            {
+                "check_id": "CKV2_AWS_61",
+                "bc_check_id": "BC_AWS_LOGGING_35",
+                "check_name": "Ensure that an S3 bucket has a lifecycle configuration",
+                "check_result": {
+                    "result": "FAILED",
+                    "entity": {
+                        "aws_s3_bucket": {
+                            "trail": {
+                                "__end_line__": 22,
+                                "__start_line__": 20,
+                                "bucket": [
+                                    "iacsecbench-mon-enc-benchmark"
+                                ],
+                                "__address__": "aws_s3_bucket.trail"
+                            }
+                        }
+                    },
+                    "evaluated_keys": [
+                        "resource_type",
+                        "lifecycle_rule"
+                    ]
+                },
+                "code_block": [
+                    [
+                        20,
+                        "resource \"aws_s3_bucket\" \"trail\" {\n"
+                    ],
+                    [
+                        21,
+                        "  bucket = \"${var.name_prefix}-mon-enc-${var.environment}\"\n"
+                    ],
+                    [
+                        22,
+                        "}\n"
+                    ]
+                ],
+                "file_path": "/main.tf",
+                "file_abs_path": "/input/main.tf",
+                "repo_file_path": "/input/main.tf",
+                "file_line_range": [
+                    20,
+                    22
+                ],
+                "resource": "aws_s3_bucket.trail",
+                "evaluations": null,
+                "check_class": "checkov.common.graph.checks_infra.base_check",
+                "fixed_definition": null,
+                "entity_tags": null,
+                "caller_file_path": null,
+                "caller_file_line_range": null,
+                "resource_address": null,
+                "severity": null,
+                "bc_category": null,
+                "benchmarks": null,
+                "description": null,
+                "short_description": null,
+                "vulnerability_details": null,
+                "connected_node": null,
+                "guideline": "https://docs.prismacloud.io/en/enterprise-edition/policy-reference/aws-policies/aws-logging-policies/bc-aws-2-61",
+                "details": [],
+                "check_len": null,
+                "definition_context_file_path": "/input/main.tf",
+                "breadcrumbs": {
+                    "bucket": [
+                        {
+                            "type": "variable",
+                            "name": "environment",
+                            "path": "/input/variables.tf",
+                            "module_connection": false
+                        }
+                    ]
+                }
+            },
+            {
+                "check_id": "CKV2_AWS_10",
+                "bc_check_id": "BC_AWS_LOGGING_27",
+                "check_name": "Ensure CloudTrail trails are integrated with CloudWatch Logs",
+                "check_result": {
+                    "result": "FAILED",
+                    "entity": {
+                        "aws_cloudtrail": {
+                            "target": {
+                                "__end_line__": 36,
+                                "__start_line__": 30,
+                                "enable_log_file_validation": [
+                                    true
+                                ],
+                                "is_multi_region_trail": [
+                                    true
+                                ],
+                                "kms_key_id": [
+                                    "aws_kms_key.trail.arn"
+                                ],
+                                "name": [
+                                    "iacsecbench-mon-enc"
+                                ],
+                                "s3_bucket_name": [
+                                    "aws_s3_bucket.trail.id"
+                                ],
+                                "__address__": "aws_cloudtrail.target"
+                            }
+                        }
+                    },
+                    "evaluated_keys": [
+                        "resource_type",
+                        "cloud_watch_logs_group_arn"
+                    ]
+                },
+                "code_block": [
+                    [
+                        30,
+                        "resource \"aws_cloudtrail\" \"target\" {\n"
+                    ],
+                    [
+                        31,
+                        "  name                       = \"${var.name_prefix}-mon-enc\"\n"
+                    ],
+                    [
+                        32,
+                        "  s3_bucket_name             = aws_s3_bucket.trail.id\n"
+                    ],
+                    [
+                        33,
+                        "  kms_key_id                 = aws_kms_key.trail.arn\n"
+                    ],
+                    [
+                        34,
+                        "  enable_log_file_validation = true\n"
+                    ],
+                    [
+                        35,
+                        "  is_multi_region_trail      = var.research_mr_0\n"
+                    ],
+                    [
+                        36,
+                        "}\n"
+                    ]
+                ],
+                "file_path": "/main.tf",
+                "file_abs_path": "/input/main.tf",
+                "repo_file_path": "/input/main.tf",
+                "file_line_range": [
+                    30,
+                    36
+                ],
+                "resource": "aws_cloudtrail.target",
+                "evaluations": null,
+                "check_class": "checkov.common.graph.checks_infra.base_check",
+                "fixed_definition": null,
+                "entity_tags": null,
+                "caller_file_path": null,
+                "caller_file_line_range": null,
+                "resource_address": null,
+                "severity": null,
+                "bc_category": null,
+                "benchmarks": null,
+                "description": null,
+                "short_description": null,
+                "vulnerability_details": null,
+                "connected_node": null,
+                "guideline": "https://docs.prismacloud.io/en/enterprise-edition/policy-reference/aws-policies/aws-logging-policies/ensure-cloudtrail-trails-are-integrated-with-cloudwatch-logs",
+                "details": [],
+                "check_len": null,
+                "definition_context_file_path": "/input/main.tf",
+                "breadcrumbs": {
+                    "is_multi_region_trail": [
+                        {
+                            "type": "variable",
+                            "name": "research_mr_0",
+                            "path": "/input/main.tf",
+                            "module_connection": false
+                        }
+                    ],
+                    "name": [
+                        {
+                            "type": "variable",
+                            "name": "name_prefix",
+                            "path": "/input/variables.tf",
+                            "module_connection": false
+                        }
+                    ]
+                }
+            },
+            {
+                "check_id": "CKV2_AWS_64",
+                "bc_check_id": "BC_AWS_IAM_76",
+                "check_name": "Ensure KMS key Policy is defined",
+                "check_result": {
+                    "result": "FAILED",
+                    "entity": {
+                        "aws_kms_key": {
+                            "trail": {
+                                "__end_line__": 28,
+                                "__start_line__": 24,
+                                "deletion_window_in_days": [
+                                    7
+                                ],
+                                "description": [
+                                    "Benchmark trail key"
+                                ],
+                                "enable_key_rotation": [
+                                    true
+                                ],
+                                "__address__": "aws_kms_key.trail"
+                            }
+                        }
+                    },
+                    "evaluated_keys": [
+                        "resource_type",
+                        "policy"
+                    ]
+                },
+                "code_block": [
+                    [
+                        24,
+                        "resource \"aws_kms_key\" \"trail\" {\n"
+                    ],
+                    [
+                        25,
+                        "  description             = \"Benchmark trail key\"\n"
+                    ],
+                    [
+                        26,
+                        "  enable_key_rotation     = true\n"
+                    ],
+                    [
+                        27,
+                        "  deletion_window_in_days = 7\n"
+                    ],
+                    [
+                        28,
+                        "}\n"
+                    ]
+                ],
+                "file_path": "/main.tf",
+                "file_abs_path": "/input/main.tf",
+                "repo_file_path": "/input/main.tf",
+                "file_line_range": [
+                    24,
+                    28
+                ],
+                "resource": "aws_kms_key.trail",
+                "evaluations": null,
+                "check_class": "checkov.common.graph.checks_infra.base_check",
+                "fixed_definition": null,
+                "entity_tags": null,
+                "caller_file_path": null,
+                "caller_file_line_range": null,
+                "resource_address": null,
+                "severity": null,
+                "bc_category": null,
+                "benchmarks": null,
+                "description": null,
+                "short_description": null,
+                "vulnerability_details": null,
+                "connected_node": null,
+                "guideline": "https://docs.prismacloud.io/en/enterprise-edition/policy-reference/aws-policies/aws-iam-policies/bc-aws-2-64",
+                "details": [],
+                "check_len": null,
+                "definition_context_file_path": "/input/main.tf"
+            },
+            {
+                "check_id": "CKV2_AWS_6",
+                "bc_check_id": "BC_AWS_NETWORKING_52",
+                "check_name": "Ensure that S3 bucket has a Public Access block",
+                "check_result": {
+                    "result": "FAILED",
+                    "entity": {
+                        "aws_s3_bucket": {
+                            "trail": {
+                                "__end_line__": 22,
+                                "__start_line__": 20,
+                                "bucket": [
+                                    "iacsecbench-mon-enc-benchmark"
+                                ],
+                                "__address__": "aws_s3_bucket.trail"
+                            }
+                        }
+                    },
+                    "evaluated_keys": [
+                        "resource_type",
+                        "block_public_policy",
+                        "block_public_acls"
+                    ]
+                },
+                "code_block": [
+                    [
+                        20,
+                        "resource \"aws_s3_bucket\" \"trail\" {\n"
+                    ],
+                    [
+                        21,
+                        "  bucket = \"${var.name_prefix}-mon-enc-${var.environment}\"\n"
+                    ],
+                    [
+                        22,
+                        "}\n"
+                    ]
+                ],
+                "file_path": "/main.tf",
+                "file_abs_path": "/input/main.tf",
+                "repo_file_path": "/input/main.tf",
+                "file_line_range": [
+                    20,
+                    22
+                ],
+                "resource": "aws_s3_bucket.trail",
+                "evaluations": null,
+                "check_class": "checkov.common.graph.checks_infra.base_check",
+                "fixed_definition": null,
+                "entity_tags": null,
+                "caller_file_path": null,
+                "caller_file_line_range": null,
+                "resource_address": null,
+                "severity": null,
+                "bc_category": null,
+                "benchmarks": null,
+                "description": null,
+                "short_description": null,
+                "vulnerability_details": null,
+                "connected_node": null,
+                "guideline": "https://docs.prismacloud.io/en/enterprise-edition/policy-reference/aws-policies/aws-networking-policies/s3-bucket-should-have-public-access-blocks-defaults-to-false-if-the-public-access-block-is-not-attached",
+                "details": [],
+                "check_len": null,
+                "definition_context_file_path": "/input/main.tf",
+                "breadcrumbs": {
+                    "bucket": [
+                        {
+                            "type": "variable",
+                            "name": "environment",
+                            "path": "/input/variables.tf",
+                            "module_connection": false
+                        }
+                    ]
+                }
+            },
+            {
+                "check_id": "CKV_AWS_18",
+                "bc_check_id": "BC_AWS_S3_13",
+                "check_name": "Ensure the S3 bucket has access logging enabled",
+                "check_result": {
+                    "result": "FAILED",
+                    "entity": {
+                        "aws_s3_bucket": {
+                            "trail": {
+                                "__end_line__": 22,
+                                "__start_line__": 20,
+                                "bucket": [
+                                    "iacsecbench-mon-enc-benchmark"
+                                ],
+                                "__address__": "aws_s3_bucket.trail"
+                            }
+                        }
+                    },
+                    "evaluated_keys": [
+                        "resource_type",
+                        "logging"
+                    ]
+                },
+                "code_block": [
+                    [
+                        20,
+                        "resource \"aws_s3_bucket\" \"trail\" {\n"
+                    ],
+                    [
+                        21,
+                        "  bucket = \"${var.name_prefix}-mon-enc-${var.environment}\"\n"
+                    ],
+                    [
+                        22,
+                        "}\n"
+                    ]
+                ],
+                "file_path": "/main.tf",
+                "file_abs_path": "/input/main.tf",
+                "repo_file_path": "/input/main.tf",
+                "file_line_range": [
+                    20,
+                    22
+                ],
+                "resource": "aws_s3_bucket.trail",
+                "evaluations": null,
+                "check_class": "checkov.common.graph.checks_infra.base_check",
+                "fixed_definition": null,
+                "entity_tags": null,
+                "caller_file_path": null,
+                "caller_file_line_range": null,
+                "resource_address": null,
+                "severity": null,
+                "bc_category": null,
+                "benchmarks": null,
+                "description": null,
+                "short_description": null,
+                "vulnerability_details": null,
+                "connected_node": null,
+                "guideline": "https://docs.prismacloud.io/en/enterprise-edition/policy-reference/aws-policies/s3-policies/s3-13-enable-logging",
+                "details": [],
+                "check_len": null,
+                "definition_context_file_path": "/input/main.tf",
+                "breadcrumbs": {
+                    "bucket": [
+                        {
+                            "type": "variable",
+                            "name": "environment",
+                            "path": "/input/variables.tf",
+                            "module_connection": false
+                        }
+                    ]
+                }
+            },
+            {
+                "check_id": "CKV_AWS_21",
+                "bc_check_id": "BC_AWS_S3_16",
+                "check_name": "Ensure all data stored in the S3 bucket have versioning enabled",
+                "check_result": {
+                    "result": "FAILED",
+                    "entity": {
+                        "aws_s3_bucket": {
+                            "trail": {
+                                "__end_line__": 22,
+                                "__start_line__": 20,
+                                "bucket": [
+                                    "iacsecbench-mon-enc-benchmark"
+                                ],
+                                "__address__": "aws_s3_bucket.trail"
+                            }
+                        }
+                    },
+                    "evaluated_keys": [
+                        "resource_type",
+                        "versioning_configuration/status",
+                        "versioning/enabled"
+                    ]
+                },
+                "code_block": [
+                    [
+                        20,
+                        "resource \"aws_s3_bucket\" \"trail\" {\n"
+                    ],
+                    [
+                        21,
+                        "  bucket = \"${var.name_prefix}-mon-enc-${var.environment}\"\n"
+                    ],
+                    [
+                        22,
+                        "}\n"
+                    ]
+                ],
+                "file_path": "/main.tf",
+                "file_abs_path": "/input/main.tf",
+                "repo_file_path": "/input/main.tf",
+                "file_line_range": [
+                    20,
+                    22
+                ],
+                "resource": "aws_s3_bucket.trail",
+                "evaluations": null,
+                "check_class": "checkov.common.graph.checks_infra.base_check",
+                "fixed_definition": null,
+                "entity_tags": null,
+                "caller_file_path": null,
+                "caller_file_line_range": null,
+                "resource_address": null,
+                "severity": null,
+                "bc_category": null,
+                "benchmarks": null,
+                "description": null,
+                "short_description": null,
+                "vulnerability_details": null,
+                "connected_node": null,
+                "guideline": "https://docs.prismacloud.io/en/enterprise-edition/policy-reference/aws-policies/s3-policies/s3-16-enable-versioning",
+                "details": [],
+                "check_len": null,
+                "definition_context_file_path": "/input/main.tf",
+                "breadcrumbs": {
+                    "bucket": [
+                        {
+                            "type": "variable",
+                            "name": "environment",
+                            "path": "/input/variables.tf",
+                            "module_connection": false
+                        }
+                    ]
+                }
+            }
+        ],
+        "skipped_checks": [],
+        "parsing_errors": []
+    },
+    "summary": {
+        "passed": 11,
+        "failed": 10,
+        "skipped": 0,
+        "parsing_errors": 0,
+        "resource_count": 3,
+        "checkov_version": "3.4.11"
+    },
+    "url": "Add an api key '--bc-api-key <api-key>' to see more detailed insights via https://bridgecrew.cloud"
+}

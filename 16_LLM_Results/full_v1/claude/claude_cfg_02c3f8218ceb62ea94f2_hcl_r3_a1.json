@@ -1,0 +1,64 @@
+{
+  "job_id": "claude_cfg_02c3f8218ceb62ea94f2_hcl_r3",
+  "attempt": 1,
+  "provider": "claude",
+  "input_id": "cfg_02c3f8218ceb62ea94f2",
+  "representation": "hcl",
+  "repetition": 3,
+  "requested_model": "claude-haiku-5-5",
+  "prompt_sha256": "2a2b49e184e28b5209c22c1b9839b6c9ea1d5aaf735306ba13db830d769b1229",
+  "accounted_usd": 0.0002292,
+  "status": "COMPLETED",
+  "utc": "2026-12-02T17:12:17.967338+00:00",
+  "raw_response": {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011ChdGkcuPDMjk8xTaDrpcr",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "thinking",
+        "thinking": "",
+        "signature": "CAQS+gcKEAgUGAI4AUIIdGhpbmtpbmcSDLXn5IIp+as57Jm1uBoM/9BrruoSUdcLICX4IjB7w3mgxicXPvo9a+kSgWADOaUMmSvvJODW4SjP75b7i+9LFQa+9tHoyvL3fNQleUIqlwcAVs//h7yPIgezQmeiOR9Sax3FVBJgaWhzOqLZcvN/ZrRZv94TeX0v+mzSPSfvnuuAByanKS6f/RREL5IRDSG8WQJlpvRYN2KY+zf1DY4V8jaJ7rmTCdTAZhfHS0+Y5tWFEwDly0ur/dnssIgasHtq954UQ/kdPYeXymOJez0OryR50Cd/pSXqXqfiQ3gmofp5Q2NMYuVIr8yvY7lmQnyoAKtLxrTBzRZm/p2B/tZlFTOGImX9p2Ai4sH0sWtjTsvuXB/VYnUoNRHbzI9YDGwC649VJAaPeu48s6RG+vBgiKMsyn+3U4Q7Cn+plUQnE5bylIUG5YJna0jvEEXu6mlUDyNho+WFc45x8vfaXapFXWeOYzaH4CKjlE5N7A52CC9YVsuK5gH1RBDsoNPQd1C1fu5P8Idp3HsoOQZ5wxL3QHnIRQb+Dyzjlr3QrJ8GZSP6pGxvclDkr/DfEEXIgHpVQoOVfnfe44nXD3FGSSuAPkaI9hPmNnBWBoS1Er6v47YefHDsaaFbIsglbOywmytXBSWCwZr8M3m+zV8jxLbG0Ntns+w+6RZ49pbIADvIiU+rIqrZl2D+mlWWF/iQQYaAw6TRO6fUxgh0PP1NWTtfWO+iqPoQH+qmcr/IT5E3ot6jkW53ecn948qUtYZVmhBjBvYTxPkTvnGx7oEMp8w6CKMNG80GBxBiItjI7Vl3YaZdyFRQ6kqOYSM1JTRxsZTyLSQGDSY+V+kbJrjVJ0ct9RqOYcCiHm2Xh3dxC0CR29lj53T2/5qk79IpShE+p/BNry2/cZwGQLkh5qZ7cZwo5RkIM6bMpTF5Q2JzI+W7XnY1bISQcIb/PIa+CoWJfhZ6XdlW+bTTn3DCehGJLwIQyRn5wiElSLebPNqMNr1UTxRiGvv2H4e4HKZQ6wu4ySaiRWq5Iy/Jty3govA1NbmNywTOptLmVmSGXoyzVduL3yQEQEnMCNDLe/BHu5uuMO4IHOhVRHKFGerOGq1ueIk9nR/ayIyHLgvhBkyHhML7LV4NjvKpCqkSix60XgeCnl4k84CuHU728Vjqp5uxVK32thEu7ckLR03RTj1jKof0SahiyEoGSYEkLFWjvxCopBk6+ega8TB4M1FZBxEFCeuY749W4dr1d8LNu2ijRAI+fGKeks6xAk7AN/s78Tva9KLTVl3Sd3/AmAfkJGWLK3915b+xN1CmplaOxxIc3dThj53Qos1919EQGAE="
+      },
+      {
+        "type": "text",
+        "text": "{\"verdict\":\"FAIL\",\"resource_address\":\"aws_lb.target\",\"property\":\"drop_invalid_header_fields\",\"observed_value\":false,\"explanation\":\"drop_invalid_header_fields is set to var.research_mr_0, which is declared in file_02.tf with default = false. No other value assignment for this variable is supplied, so the resolved value is false, which violates the policy requiring true.\"}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 872,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 284,
+      "output_tokens_details": {
+        "thinking_tokens": 153
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  },
+  "latency_seconds": 1.7791931999381632,
+  "input_tokens": 872,
+  "output_tokens": 284,
+  "returned_model": "claude-haiku-5-5",
+  "estimated_usd": 0.0002292,
+  "response_text": "{\"verdict\":\"FAIL\",\"resource_address\":\"aws_lb.target\",\"property\":\"drop_invalid_header_fields\",\"observed_value\":false,\"explanation\":\"drop_invalid_header_fields is set to var.research_mr_0, which is declared in file_02.tf with default = false. No other value assignment for this variable is supplied, so the resolved value is false, which violates the policy requiring true.\"}",
+  "verdict": {
+    "verdict": "FAIL",
+    "resource_address": "aws_lb.target",
+    "property": "drop_invalid_header_fields",
+    "observed_value": false,
+    "explanation": "drop_invalid_header_fields is set to var.research_mr_0, which is declared in file_02.tf with default = false. No other value assignment for this variable is supplied, so the resolved value is false, which violates the policy requiring true."
+  }
+}

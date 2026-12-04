@@ -1,0 +1,64 @@
+{
+  "job_id": "claude_cfg_e46e823c17c6c653ab18_resolved_r1",
+  "attempt": 1,
+  "provider": "claude",
+  "input_id": "cfg_e46e823c17c6c653ab18",
+  "representation": "resolved",
+  "repetition": 1,
+  "requested_model": "claude-haiku-5-5",
+  "prompt_sha256": "8b39598e4ef673840cb2d8155baa1c496a5babc27318317b88f344e37f365c43",
+  "accounted_usd": 0.0002745,
+  "status": "COMPLETED",
+  "utc": "2026-12-02T17:32:25.664146+00:00",
+  "raw_response": {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011ChdJHeFyqzxgZXzAg9VWL",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "thinking",
+        "thinking": "",
+        "signature": "CAQS9wYKEAgUGAI4AUIIdGhpbmtpbmcSDBpFWycm8XQFQlvWQRoMuhoihuviLU8+McaQIjDpbubwZ6aKJ5x3b9sorehGp/o3baCS07UIcj1pNmFWvV2lWan6rUu0VW9P9mcix38qlAbRaql9Ao/KZ+4gHt9d7ImEZxlmc9O88iNTGY4GWwSqkMfzFauyTFS7+EwphLKO1bqEV65Fcfx4+DiVf7BC/wIjEEePo90Hs4ZejkDx6RDka6GQTz96v/7vz13XQTQDFns/dZiZtfJsUloY147yuu44iFWcE2hyORqOY19v6xu5xP9KkI7vgOMuER1l5G/eBpcSQNCWVNApzc5fR2p9XNkpgKYyGIYXEWOj8V+lCT2W4m9P2Te479FoVDTmSKdBIhyXzxcEY9AYqD9LsaEuRHkqGjJZOz/5gQz1E89RWxzDGJdVmDru8kZWMC/DH69ZoSYbkVdxDnhnTm09KIi/PukIMnZaYxchvJgP8OrNaG04SJTPwhZlSr08IcbZCynVaNlT89OALbba3pjVvps5GguX076KAi4r7kp0D4UPnOiNlY1dPJfJWJpkXSfwVzLatwC8N6r8hpq+xf7dMmSD1DSz34ou2L2BQLh758HwdlIyEr00OlARj+tqaubvHm4m0XjbnJP3qWiObdtPNYDtaQfXLNOSDPl4glN4Hz0na/4ER6fJDG2N3NimcBn62L+Oz4vLRJDIqLyyt27GSOcx9z0iLc67mjf6FPpIXXZZ833f6snsWFj+fb+NT6XXrsVSEXtGUXuh9QFX/jpBoPnbQ//EiG9MzpUHmOxrcbrs5GQEDNL1p8MD1KheS/Ah+Je90SiGDLZfudjehYHl98t6h0lxtxbw/wEh4w7ozkMG/8JTnrA2m+bXCzd9A+/cSlgZaPh89Jpey91S/q7+wnPJcrA0HnxDk1C8Yf9KkoUhQORhwYcVAhpMxdbBW6jvgmzlbOetcLksnZ3WnTNMuDTjeY9ucbUGTsD/1FKMeNMv0PZc6pmxMjfRDeLcvGbyqBud6TqfrDXWv8zuSzKEwkQIKXnb7uQ8Ag53azf36XPCLQcrFC9XwPe4KH2K8/CakjufPJp+FrBWmoW++Yarx+/koRbr5UbVzbXsfNngI94nQLjujxeVm097ybvMTqwxQAzvqOEekS5VT8NpSFO0T9+ObpOFH0QV2RgB"
+      },
+      {
+        "type": "text",
+        "text": "{\"verdict\":\"FAIL\",\"resource_address\":\"aws_api_gateway_method.target\",\"property\":\"authorization\",\"observed_value\":\"NONE\",\"explanation\":\"The API Gateway method's authorization is set to NONE rather than AWS_IAM. The method's resource_id and rest_api_id references resolve to aws_api_gateway_resource.target and aws_api_gateway_rest_api.target, but the policy violation is determined by the method's own authorization value.\"}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 1440,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 261,
+      "output_tokens_details": {
+        "thinking_tokens": 109
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  },
+  "latency_seconds": 1.4250825000926852,
+  "input_tokens": 1440,
+  "output_tokens": 261,
+  "returned_model": "claude-haiku-5-5",
+  "estimated_usd": 0.0002745,
+  "response_text": "{\"verdict\":\"FAIL\",\"resource_address\":\"aws_api_gateway_method.target\",\"property\":\"authorization\",\"observed_value\":\"NONE\",\"explanation\":\"The API Gateway method's authorization is set to NONE rather than AWS_IAM. The method's resource_id and rest_api_id references resolve to aws_api_gateway_resource.target and aws_api_gateway_rest_api.target, but the policy violation is determined by the method's own authorization value.\"}",
+  "verdict": {
+    "verdict": "FAIL",
+    "resource_address": "aws_api_gateway_method.target",
+    "property": "authorization",
+    "observed_value": "NONE",
+    "explanation": "The API Gateway method's authorization is set to NONE rather than AWS_IAM. The method's resource_id and rest_api_id references resolve to aws_api_gateway_resource.target and aws_api_gateway_rest_api.target, but the policy violation is determined by the method's own authorization value."
+  }
+}

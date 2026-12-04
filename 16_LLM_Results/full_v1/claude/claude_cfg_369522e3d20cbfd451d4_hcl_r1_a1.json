@@ -1,0 +1,64 @@
+{
+  "job_id": "claude_cfg_369522e3d20cbfd451d4_hcl_r1",
+  "attempt": 1,
+  "provider": "claude",
+  "input_id": "cfg_369522e3d20cbfd451d4",
+  "representation": "hcl",
+  "repetition": 1,
+  "requested_model": "claude-haiku-5-5",
+  "prompt_sha256": "8dbeea124d0077da89d607fdd23c020da84e6e7c4c86a0d76cc10ddf03e5c9e7",
+  "accounted_usd": 0.000233,
+  "status": "COMPLETED",
+  "utc": "2026-12-02T17:22:41.646929+00:00",
+  "raw_response": {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011ChdHYbKBbFQvj4BEoMYMx",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "thinking",
+        "thinking": "",
+        "signature": "CAQSqQkKEAgUGAI4AUIIdGhpbmtpbmcSDCn6zXWxSGn+ZBJgshoMm8D0vsCavjcO5uovIjD0Nqhc+VrgBn1IP6PHnu2ZqJTbq/XRzjSvSMEWU3mvRoa5VWgoc5WYD5YXjOOutrQqxghowUdZ+tzrDgNQUhTuf3ZljeZ+4OYzxsKfKobUj3642Q+9kHdaVJV0etlZIzLfpslrk0Ar7bU3VmE2zG5sjVpNeSvo8maxnwkvKjSzxl5TQhEosthKNRYBE2wxzGR6igVXFQNUd1a5G9x1oDQ5mkurxSoFH8L2ADyHq/3iNON2RaZKOsFu1MtAB0irp8YYvbzq+q8PHLto23vCOz0xkXFRqVT4XHuPq98xzE3U7dDre9+xtPn+O00jhFzZ7R2lbIEF7mGKVR8kCbUxMIlKzIykO2hRk7Y/pH7Ilv4UZODiSdzLDTa48sMFrS0xA7VFKnY2F6QHrP0LQUsoY2F15+AU7UEdwduTv1Gqxs9HPugRpBxUGJBokIHjztjXklJLoWmC06V90OAGBtgWJW98OgTh7NwGoZbYgh6LU9vmOdstqkgd5mgTUL6M07BqhilAZTI3R/loVjUY/2Ja3OkCVCYo2MiGxoNZjGKil1+5vuYw5H5HQH3DrNQmELYkgoeME2Gacj1FO/oZh7Wlqcuy15M8rEcD3K9euVUhp6792HUgIwWoE05aRsgjIMit9VEujriGoaz/0b1vp0AIZcEwv2aBgCPieLFyJQlbOoD+StDY+akRZT36pAhSWgJTxgVZOjqd5qnCSvK+dMrf5LS5MeifnIaZfNazB4ylvFL0p1lePhAhC+WaxWuXCGoDMNtK5ZD+6KAUGrdFslwpPZRFpHVvV4xV8P3FeRvNq/5uO2Yorv+xWrpsOC/A5NeTEe/M2pHjXjuokN9eIUvReBL1Xpjt4yGqZSSS5Wxw2wmJpBMVCpSTf+yDfWGHWrWL0Nt/nEs7kirQmrFmz851d94HMLFsbQq6jHSVPD/pmEYal/2a2YllEZVp6aBSQaUk1+DpIUEwzbBQkFb5yF+mgEYtIPJyWOEeTjPaVxCuaRo89N2sDimyfMm9u4PvBSyC4z8HnzIwrlRGVv7HIwY1zFGipVEhTsVU7x/l34AgrI+7BvkFrj8aEz3Ief+3c2tI2+pYhK2fHByaDlkueM/Wos45mwMblsLrwDpxaBti2sfrng8WAHhmtYJijxoYv4K2KIFaapu1DSRsqUt3rlwgNuX6A/DEcLFapRbhgYMiW7PEd/lOwFUs5CIlsr073lOLKAvznOrjkPh2DuAsXXieINc/ItUiI8w4hdWpbK5VFR8uUQo836ydINo9F3erhYURXODyPP33LOALAzpSUNyX7+uh8cPop0uxC5Mr6ak9FPoiJisj+h0cqF8WXpnbjOdDjNF9hwUCE9aO1X6SX3Iula2hli0Qy493h5hi6sDgYToPucG9Ra4Dp4A8vxFymddyJE80+FbUpqYMkfYAD6l3BOncVa97IuWxY7sTKKp6UcH9YHA7sbdXitF/+V5gvvSVW9Mz1c/67wWVN7WCsMR8BjTU++umgAz0vct9yWyuAcpJ5aLopVuSQAgD2hgB"
+      },
+      {
+        "type": "text",
+        "text": "{\"verdict\":\"FAIL\",\"resource_address\":\"aws_instance.target\",\"property\":\"metadata_options.http_tokens\",\"observed_value\":\"optional\",\"explanation\":\"metadata_options.http_tokens references var.research_mr_0, whose only supplied value is the default \\\"optional\\\". No override was supplied, so the effective setting is optional rather than required, violating the policy.\"}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 725,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 321,
+      "output_tokens_details": {
+        "thinking_tokens": 199
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  },
+  "latency_seconds": 1.8785967000294477,
+  "input_tokens": 725,
+  "output_tokens": 321,
+  "returned_model": "claude-haiku-5-5",
+  "estimated_usd": 0.000233,
+  "response_text": "{\"verdict\":\"FAIL\",\"resource_address\":\"aws_instance.target\",\"property\":\"metadata_options.http_tokens\",\"observed_value\":\"optional\",\"explanation\":\"metadata_options.http_tokens references var.research_mr_0, whose only supplied value is the default \\\"optional\\\". No override was supplied, so the effective setting is optional rather than required, violating the policy.\"}",
+  "verdict": {
+    "verdict": "FAIL",
+    "resource_address": "aws_instance.target",
+    "property": "metadata_options.http_tokens",
+    "observed_value": "optional",
+    "explanation": "metadata_options.http_tokens references var.research_mr_0, whose only supplied value is the default \"optional\". No override was supplied, so the effective setting is optional rather than required, violating the policy."
+  }
+}

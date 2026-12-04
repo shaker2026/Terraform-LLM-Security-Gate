@@ -1,0 +1,64 @@
+{
+  "job_id": "claude_cfg_75526d7ced9d2ad64c4c_resolved_r1",
+  "attempt": 1,
+  "provider": "claude",
+  "input_id": "cfg_75526d7ced9d2ad64c4c",
+  "representation": "resolved",
+  "repetition": 1,
+  "requested_model": "claude-haiku-5-5",
+  "prompt_sha256": "63f0057861bc818688f505c14e9ecccc7ed03eb77899da9e4150ea28782494bf",
+  "accounted_usd": 0.00033130000000000003,
+  "status": "COMPLETED",
+  "utc": "2026-12-02T17:05:17.566457+00:00",
+  "raw_response": {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011ChdGDdbSo4REexcrnPk2R",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "thinking",
+        "thinking": "",
+        "signature": "CAQS7AcKEAgUGAI4AUIIdGhpbmtpbmcSDLNFovgsVzo0Lraq8RoMwg4fUHGx2lWSUuSsIjDszdPnokpy7iihUQ5yp889+7kKvhlxumbwc3cdtqUZu3ELTzmCsAtdqF/WL33Lt/EqiQfE9tbYbOCUqA5dr9mZoAqOWxHf9cJa8EOljXzBERtfrCbWO0aViKuldufgM8JMUwQG9YEdE0o6f+J25JpT3VvnJNJ7OrjiFyBqi41RLc266QdvjMivIWWC/E+3Gpd9Xj4asdyiZ2YQTmSDO8OgKjjLTbCEdPg+JO+JqYlLA1xuhoNd59FhLPyXlPJwKTIJTDNe2peSDn9tBhYOBA+vc+LEoIym0GCG4tI3uUFe7pldJ7G02yZIxHo335n4swA4QJfifovCF876Yr2QEkQ8Uj2H1LcElbVqMDF0AbDqwXwKl8+D25Qu5Duzh7WAi+f9Vx+GD83b/ITThaPp7jV6zVtWslKwTIzj14mA8l3IuQdCyRvPbrlcDAu9UWPG+vUl53JUJytddHFPN9HlPURu1OW08FADnTD7c2UtXyDI8OyDPSQlCk6DZhJ/gtlqUedgiFN0zmHZfi/yDUxkO9+qEh9OL1k3Oyl7pc+gRMztJsObu3tDK2nBtkQvxl7NMSrW/JsAuzY6nhANrKw+Dbr/8TRfKdXFPMpoPHTSb2H07tOnVi7p9JBtYglAnwlPGvVyedeqw36mtFAajpG0RcYkfht5qoQaAk2AhMiEu8+w+TmvqIr+b6/D+YHEJXJp3vSC291cNG2GkKJPK0qJqbCXr2O7JThgUFpCUmKhlt/VWdFaAmjXbTgH5MNXxr6hHaNOkD9AF06vj9FO3GD7dNlZuK1YYj71oiKtAZF1zIMSO10OkV+XlWmj8uNg9ulE4sOP9oUXF0gIYf/HpvTy4t3oCJKtPn6elS+Z2UO5IPX/1g484b4MhUr8WzENju8qeapFQRhEZujYXbX5MKPgjrXNyLkmASnvAjhbUve6y3sRb38jZZzeJcejCjA7sdKaJY7BVY+4fhvSP7NL/Fm8I1C35KHT9COM1Su4tgQwLhBwM60cmtBYlM72DJH49DfNIiDFwkqwutDqKnKl0CXoKkKhYhSfsJC1sLwOJlYHlUqLS/rTT1gTZX1njPjV8nzKCb657zbLAj7W6yi53e/QPfYvSbuLVU7ieV95fBoxbp5iTW3CrdDF6hqeXNSuAzhpw09G5FJidzsTZqLkJGyDWqVVJhKxL25RJGacMpW0NhffZxswr6dyNhl2Qp8D+5TW/Iu4xMKWpuz2fGvdq24BUe/u/XKlxtiVy5pZwU+dDz5/uwN4A7n/PHubyArldBgB"
+      },
+      {
+        "type": "text",
+        "text": "{\"verdict\": \"FAIL\", \"resource_address\": \"aws_instance.target\", \"property\": \"metadata_options.http_tokens\", \"observed_value\": \"optional\", \"explanation\": \"The planned values set metadata_options[0].http_tokens to \\\"optional\\\" rather than \\\"required\\\". The after_unknown map does not mark http_tokens as unknown, so the literal value applies and the policy is violated.\"}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 1928,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 277,
+      "output_tokens_details": {
+        "thinking_tokens": 146
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  },
+  "latency_seconds": 1.6434614998288453,
+  "input_tokens": 1928,
+  "output_tokens": 277,
+  "returned_model": "claude-haiku-5-5",
+  "estimated_usd": 0.00033130000000000003,
+  "response_text": "{\"verdict\": \"FAIL\", \"resource_address\": \"aws_instance.target\", \"property\": \"metadata_options.http_tokens\", \"observed_value\": \"optional\", \"explanation\": \"The planned values set metadata_options[0].http_tokens to \\\"optional\\\" rather than \\\"required\\\". The after_unknown map does not mark http_tokens as unknown, so the literal value applies and the policy is violated.\"}",
+  "verdict": {
+    "verdict": "FAIL",
+    "resource_address": "aws_instance.target",
+    "property": "metadata_options.http_tokens",
+    "observed_value": "optional",
+    "explanation": "The planned values set metadata_options[0].http_tokens to \"optional\" rather than \"required\". The after_unknown map does not mark http_tokens as unknown, so the literal value applies and the policy is violated."
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "job_id": "claude_cfg_891d4f5bec810c738e2d_hcl_r1",
+  "attempt": 1,
+  "provider": "claude",
+  "input_id": "cfg_891d4f5bec810c738e2d",
+  "representation": "hcl",
+  "repetition": 1,
+  "requested_model": "claude-haiku-5-5",
+  "prompt_sha256": "876344d90c0f0b3c6b59b507abc9d8c1692520fded0f78eacf58c1c84ac80090",
+  "accounted_usd": 0.0002692,
+  "status": "COMPLETED",
+  "utc": "2026-12-02T18:02:03.815009+00:00",
+  "raw_response": {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011ChdLYiiH1kikwe8kHmfnn",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "thinking",
+        "thinking": "",
+        "signature": "CAQSjQkKEAgUGAI4AUIIdGhpbmtpbmcSDPFQTbMaB2HS0QcAqBoMAbu8pvNJEnnTnOAgIjCzZ3grQ1X7FNojg3IOKzHGuhVnrE5Dr35AP2T9w1L6iezVVvqQd2kLPqITRCmHSOgqqgg5Z1b2Kn2Tmjo6HYSdCFLUKFsnfzxABj/eTnnY/PwtZCyhrdRk3dMRLiiOLQhgVa+WEp4Nr5RoyMjd+N4528XVb0ECfIIrE+DXOZpFO0VStxVpf1nmhR3gBghrgJzRycX3HOAoBWT9ZECOPWQWS3KoSGkm0If8KDWetWkzQQDkRXjkOfEW+P/dvrm4jB5QpDn3jJS1EQCjwnFDmMobWhfY+MUr7M36VIcCmQ0obJ/O5KU0kQpZWUkEwgXQl4Uz9tWtnoOkSIWzUDDMvKNeUSKXo9Jzl3+QR2YYFTZ3La6E7nWx76GbvbN9xGKEwVTnMEhQw7Qtk000TEYSOVG8Piu+yDbI1YCNPQSZ0cAMHU/R6FNCoiUAIUdejW094TIZLWF/KjqTu05HcjtDSFYXAeNphd+3PAIFVAPWaFExeNsUw/TAVyERvjEGhsU0Lfdt7BiBXxExEX0MOOuNcRnpsCzNlzeBcMfOHxaW6CVIfBMCehqG1/RvOvrDhtIDmwkPQ9Mr7FNXdqPSviyTpyMTIw4oZlQwiQb8Tp4OYtpQH8z23JZnGJcsovy/9MzoOceUXAsUZQyQF+kffKa/d5YPJprl3TyXN+H8aP9XFqVTwjBb9ypwbF5ITvlPb73CRMLeDF1YY4hGnYKx5hsqCZ9VgIpdf/HBSzlnReB3fE4dBrc17SVTst60dDU38QM9QeIp7clhm8V2rWpueUc2ZrqcWBrngXy7PG/WZpagPaGotVIV1R6pqWljyUOvNCffVm5F50Fo0sjcqMmJT6CXx1Qa8H3aU9jcLqdUMhT0TcXHaFG80hTgbg4vB1qil2vOg6R3qE8LomSzCmFtzeS7v91lXU9iZg9Ppwimk0CY+SdsZRAIPKGNdMSdYKVZVD8o+4gQZHoyao6wx0g8GQ0p9jo4o0ccwxI5KdmQ86zz6vQhf93ocw9MJO0z3H2cqXlEUy2vmkPCWZ27j2D9ThXqJ94c+DRA+clI5kSFosnqbhzpW4lQnzRlW8awQS1hEdj52n/KYb983WoofzColOhydD6zsQWgM571Pa6UXcfcf7yPQfCXwUDSR+vDOnTeWDhbt/MGrqj6LtIYGQILcE473L85Y02vOxDmd4LXKR4+AlKsKUFa59DqYPwELH6aARWxp3oaCK/BlSqAa777ayVT7deUm8yEwezKC+A2RToryJXkVRE/QaginjzUzpKXuT3+8lf10a2+XIjUjRHXpgkAKx/m3WrLbmYll7cuV08vrkrO7LBG3KJuv8R7UgdzUSH544hImOb0sOzJ17TH5khVasK3lXXm+9Qbsio+7fjGnStbIArYnaXhsursNa/i1c0CGhyq0nCfijj07IYdZ9CQvgzxANZeKwfoHkGq+lWMsQcT5aaB6kNKE3ub7pqL3OaTbZY4sCsd/YpMIgIjoVZYGAE="
+      },
+      {
+        "type": "text",
+        "text": "{\"verdict\":\"PASS\",\"resource_address\":\"aws_api_gateway_method.target\",\"property\":\"authorization\",\"observed_value\":\"AWS_IAM\",\"explanation\":\"The method's authorization is set to var.research_mr_0, which resolves to its default value \\\"AWS_IAM\\\" in file_02.tf. No other value source for this variable was supplied, so the policy requirement (AWS_IAM rather than NONE) is satisfied.\"}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 877,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 363,
+      "output_tokens_details": {
+        "thinking_tokens": 218
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  },
+  "latency_seconds": 1.9157438999973238,
+  "input_tokens": 877,
+  "output_tokens": 363,
+  "returned_model": "claude-haiku-5-5",
+  "estimated_usd": 0.0002692,
+  "response_text": "{\"verdict\":\"PASS\",\"resource_address\":\"aws_api_gateway_method.target\",\"property\":\"authorization\",\"observed_value\":\"AWS_IAM\",\"explanation\":\"The method's authorization is set to var.research_mr_0, which resolves to its default value \\\"AWS_IAM\\\" in file_02.tf. No other value source for this variable was supplied, so the policy requirement (AWS_IAM rather than NONE) is satisfied.\"}",
+  "verdict": {
+    "verdict": "PASS",
+    "resource_address": "aws_api_gateway_method.target",
+    "property": "authorization",
+    "observed_value": "AWS_IAM",
+    "explanation": "The method's authorization is set to var.research_mr_0, which resolves to its default value \"AWS_IAM\" in file_02.tf. No other value source for this variable was supplied, so the policy requirement (AWS_IAM rather than NONE) is satisfied."
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "job_id": "claude_cfg_b1b5f7a94928a7ad9fb7_hcl_r1",
+  "attempt": 1,
+  "provider": "claude",
+  "input_id": "cfg_b1b5f7a94928a7ad9fb7",
+  "representation": "hcl",
+  "repetition": 1,
+  "requested_model": "claude-haiku-5-5",
+  "prompt_sha256": "1866aa21022462467e7803edb29eed13c066af9c0b960648f0c025ac6d60823f",
+  "accounted_usd": 0.00026060000000000005,
+  "status": "COMPLETED",
+  "utc": "2026-12-02T17:39:24.305770+00:00",
+  "raw_response": {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011ChdJpWJMzCg5JEquSMHoq",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "thinking",
+        "thinking": "",
+        "signature": "CAQS1wgKEAgUGAI4AUIIdGhpbmtpbmcSDLUQ4q3WTuSQfEsmUBoMowWryaxrsx6tWMigIjD7KIt9ukG0Z1MSlQlQkDnykMIdgtMu9vtzFTE65Jk+gVpm1UTCjKDipv0S5R3CF/wq9Aep38n5YYS2RJPxu7UFc7/diGkmwk1f2yqb3JWWJYiXyj59cHc1Ou7TiBXAnqyHKkBJJWQkbnrqmOKmcE4bkGhzopZfzi9FbjDhdBHsiGJ8VLdQwMICDjI1HdSAtNIYz3wu4UTOKbh0RPkdzI65O99ks+tCeHkwGd+jQwBXMKcB8ZRQK6c98xujZogl3UezhI7O9D1sPp46hNBazhSupEZTM4ka9WdzjAxoYNvrHuWFAmo2lVpQ532G05Nnl2xRVD7U35AJW5HtUNWinrPQByiiMKhH/HJbQhyl3N1QUQTJXwUfKb6A0nNzcEPxUrxlUlVbW4LjfVloUgoa2vIJEfe4ESefYOwtdb1ZsRkhbt06bJfjWokB0tdDp+tD5aMcgkVK49Zpb19VTOcHsFGxYuGDNndoL/cglLX48q8kWpWaHFmqzCapN2MANzsu+6Iyizzbu3y/6TZvf6qUoMAQjqPeIrhOUhoDdVAU9S8p9jM6p6Ak/GcL2t9BfGPsiF8jDNtpRelTCv3caQ3PRzY04bOpGKrrXdRhwTYN+AQG/RArg1in3UBoEjcfRJ3jx95PGm4GStccyKOjiJjeb+HjsKSakvLFI71CAUOtEPdUbrCYrM5dqoNIeGUltWpqVUlBgsfG+XMrn4HzVjwC2JU/Msi9lXLnYgCqcMOsUixIsfoGTWvL2J3yC2Tmagnw2JDMWeKoPyWY6jwyUa0AwpjlER9NehR+2w6ZPN3FpEltPw7C5hkxbMPLze9cfIYv9sHF4PwQP2FslWGIxBd5Sg/3lrefsodysgpzMrOqXxIBV+XWPUFEb7VZSUyI5D0oo9+xr2Tg9/k/IcRsclFlDsmXb8CfUc0N4s/B4ofb2lXEX9x0ENF7JreHxZek8iNta29DRVkKedOtMg3Ffs8QFnr7WEmsRz4T+Vsl52xQrymbp6wDyaT5MMNJ7dIItyJEY089ew75ZOBjHzAlOxDju9O7f9PorCzihaCqsAeR1MNksAiMXirplkmvCJ5j5QAQ4niCtPhFRSI5P/qL+hKMWnq9D1kpwCgRO4K/PJlYYCLOC1WrAEUszx6QcBwYgKzC6HEffa3fgpDSKnc67AgsfHgBkP66zMFHb2+rBEQdRVlAHkvZs41hFGU8qFdLtKCGfs22b86XTVMKvciPc2YKM/ScvdJ6p4PMwNBH0wN/gqdxLr1aYh2Me7IupcuCfMg68THLvu1a1Nkq2lABvO3JpHWkp5ujLI81AvW18VZlvoOByNJX3zeGTfVIx7acw0p9BQxeQu3qfs49j5OAi8LT8Bj7BaTALfb4H8d1FXYSvdKukL53Ip9am9iiCnu4EAqwQyZLZtHUe9IUGAE="
+      },
+      {
+        "type": "text",
+        "text": "{\"verdict\":\"PASS\",\"resource_address\":\"aws_flow_log.target\",\"property\":\"vpc_id\",\"observed_value\":\"aws_vpc.target.id\",\"explanation\":\"aws_flow_log.target directly references aws_vpc.target.id, which is the target VPC, establishing intended association with a planned flow log. This is planned-configuration evidence only, not runtime delivery verification.\"}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 991,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 323,
+      "output_tokens_details": {
+        "thinking_tokens": 194
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  },
+  "latency_seconds": 1.7114478999283165,
+  "input_tokens": 991,
+  "output_tokens": 323,
+  "returned_model": "claude-haiku-5-5",
+  "estimated_usd": 0.00026060000000000005,
+  "response_text": "{\"verdict\":\"PASS\",\"resource_address\":\"aws_flow_log.target\",\"property\":\"vpc_id\",\"observed_value\":\"aws_vpc.target.id\",\"explanation\":\"aws_flow_log.target directly references aws_vpc.target.id, which is the target VPC, establishing intended association with a planned flow log. This is planned-configuration evidence only, not runtime delivery verification.\"}",
+  "verdict": {
+    "verdict": "PASS",
+    "resource_address": "aws_flow_log.target",
+    "property": "vpc_id",
+    "observed_value": "aws_vpc.target.id",
+    "explanation": "aws_flow_log.target directly references aws_vpc.target.id, which is the target VPC, establishing intended association with a planned flow log. This is planned-configuration evidence only, not runtime delivery verification."
+  }
+}

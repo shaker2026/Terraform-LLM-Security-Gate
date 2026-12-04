@@ -1,0 +1,64 @@
+{
+  "job_id": "claude_cfg_b9a12eaa03aca9a44415_hcl_r3",
+  "attempt": 1,
+  "provider": "claude",
+  "input_id": "cfg_b9a12eaa03aca9a44415",
+  "representation": "hcl",
+  "repetition": 3,
+  "requested_model": "claude-haiku-5-5",
+  "prompt_sha256": "faeaea6e6765fa945c8b7b2d4bb8a4938e524ee7150115dc761682812d67a2ff",
+  "accounted_usd": 0.0002456,
+  "status": "COMPLETED",
+  "utc": "2026-12-02T17:12:28.237978+00:00",
+  "raw_response": {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011ChdGmNmrfhWRYeueiyuHe",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "thinking",
+        "thinking": "",
+        "signature": "CAQSnQkKEAgUGAI4AUIIdGhpbmtpbmcSDDe8bp0VKQRAaAdGvBoMnyqEZVirhQDNqOdEIjAA0QECcxBBHP9ZyOFnnPACy4owxbnMjf0lo8eMUqiXAiusnv+kuyKdfnlIM3x/Wg8qughDWlwt/xlcm8lnQ4tRrC8kxjKViZGDyZln7/vi5q4Vjz9HiioSSR43lHuSPlHBJ45c4kVivw1NksMIfWpTLvlkkD5yZ2g+OFG8fp7O077WzktL9fWYVpzp363GwSz5rOt9FBKd5n+vTgjqCAjnyrtaox0F5xW8A6FyfBa1Y/uCItb30FOvVcicZ33oxeHjsW92GDmKGUhtVlZ2BrV+0Qo5SfuQ6HLgSgou2o9mum6pcZQ25YHInWXYqk0X1n5yEDJiJ1kL7N3c7GOOquhb2+Gv3EU+BWQpIObptqgtvZg+ifLJmAag3c7gQBtodfaqQpw+64dYwZ8qk47yxpiNOhuyL2eOR6Z+mLtiFCJSwkFYmERzr8onifEMAPLV4C2L+pchJgwi+edRkCB2igD+byk0dOb5re3B8dbX0F/j/9HRt5vMqyWuwuRsOFUW+GxyeaMgTIr5aKGbwCFLxon/RB62gSlsuomeGSlRdw0IUigGi1EgTGR+E7cRQQe5UEoa2OJKwPQnpSkkOJHrqbB/Fomu6RVWwyQlOik0I1/XvUcRqhDwIACU+fwYYlu14th3pnj93J2l+XrzE3WMcyhIn5eHI+oaTsIbeX3fyZRMVHYnv5qKj9FBNqjJFJB2bBJc445nvkymE2ImS4tbPzvmGeum+UXeP68eEsR+347gqX7x2AM9/dZrpKJf+mDhPIeAfn1kFymhF6H7cJLBUpkycx7p9PosEVmDN3d+PLqzeDMTd7kosOEhOmWLVqqJ+T291bBp42GuA0K+Z/xNIP97O0hf+le1o5eF1NOfgri04hTbvuCEB6BOEovBw6Y9f/X1QtLrySiQ/de4jBLOEN50lVvj0AYKLgQV6B+C9IYPJyAgcfDJNHJ7yva0epBZUaXJf6u90YgZy51u7DCKQ5iK9n0d40ZyK4Q5HPuqwVm1e+m4/C+kLxhDwHArjnqkCWSxmjO9p5lFSHMEdiIvWtRq4xvApiBnEeHT+obDFpADcI8HAqNMtX05iPN+lcyfoVw0rNDUssMfw8/ytZQWYTPaZ/K/KEB8/t8apMyNr7njqM4nKgiiLzzXdU4TG6qm3DInt1VXZyo9zEUbbvqjvvJHs2bNqa0/bgbaghS2wFVE1ZAfFQF0c1XPn09UVAlIeO7ggbFRDc5V/rIyRmUz4tnmt08JbYW2NVFTpgUXoZED3kkj+GI93MlsWBKSjEbkBDOLE6EdJbSQ+XqLXm2Msxczmm1bUNgwu6nxE5npwgqqlZMVqOcbRGiFW1gVY5JECdqJs9m5q9+dZjgV3uFiaMDWxxMgKZbaruZqq9nHrS4NKym8+lcymtNrKyTklBSsmhAF3hKOpt/BLepoiZKphWgPynrRA3xmwL5xzzV4HUHWS1NLPvW4P2vgHtWuzHhGkT4DfK4Ws7RsXq7qmbhqQcioa/xZ9KR9NZMdoBWKhRgB"
+      },
+      {
+        "type": "text",
+        "text": "{\"verdict\":\"PASS\",\"resource_address\":\"aws_ebs_volume.target\",\"property\":\"encrypted\",\"observed_value\":true,\"explanation\":\"The encrypted argument references var.research_mr_0, which is a bool variable with default true and no other supplied value source. The volume therefore resolves to encrypted = true, and it also sets kms_key_id to aws_kms_key.target.arn.\"}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 741,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 343,
+      "output_tokens_details": {
+        "thinking_tokens": 212
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  },
+  "latency_seconds": 1.836163700092584,
+  "input_tokens": 741,
+  "output_tokens": 343,
+  "returned_model": "claude-haiku-5-5",
+  "estimated_usd": 0.0002456,
+  "response_text": "{\"verdict\":\"PASS\",\"resource_address\":\"aws_ebs_volume.target\",\"property\":\"encrypted\",\"observed_value\":true,\"explanation\":\"The encrypted argument references var.research_mr_0, which is a bool variable with default true and no other supplied value source. The volume therefore resolves to encrypted = true, and it also sets kms_key_id to aws_kms_key.target.arn.\"}",
+  "verdict": {
+    "verdict": "PASS",
+    "resource_address": "aws_ebs_volume.target",
+    "property": "encrypted",
+    "observed_value": true,
+    "explanation": "The encrypted argument references var.research_mr_0, which is a bool variable with default true and no other supplied value source. The volume therefore resolves to encrypted = true, and it also sets kms_key_id to aws_kms_key.target.arn."
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "job_id": "claude_cfg_f5b46a2bee387b8fa30a_hcl_r3",
+  "attempt": 1,
+  "provider": "claude",
+  "input_id": "cfg_f5b46a2bee387b8fa30a",
+  "representation": "hcl",
+  "repetition": 3,
+  "requested_model": "claude-haiku-5-5",
+  "prompt_sha256": "6f44acafc1ccbf452943c0447b9f9ad73c342d9dbd8ce3274784319a282cd58c",
+  "accounted_usd": 0.0001833,
+  "status": "COMPLETED",
+  "utc": "2026-12-02T16:28:11.142687+00:00",
+  "raw_response": {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011ChdDPWUzgLFVVwpNdsX3B",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "thinking",
+        "thinking": "",
+        "signature": "CAQSiwcKEAgUGAI4AUIIdGhpbmtpbmcSDD572FzSGEkrzawmKhoMc9BBtp64uymHmhviIjDTgV7sy76Pte1679E4gQ9JlgT6qAVGzA1TNoOtmUwnkxJP21a/uY67ihqNFMTw3jcqqAY5+tMm8yHlpoGay8yjTu+pxzRygJVKNPHAFMNOI6lcBlw59CuuQbPzN1CgEuTayu00eIV8coXi6WMjWA++k+/7kFuCxETMIdbzDMLCN09nQpFOlr/seo5fs8pzdZq2UR+pG/oYfGwuBDrEskKsMpzVcDY+9mc3uR9DMXFRemSCNhdw6vpxA6llM8VE1iCwAHsu4jHNRNl+HEeSYrupn5tZN073zPESp1rICn+nNNvUVKsbKt/sRuj1QpaPgedXtr1eB0927mnOhpNcg/kLFTVklng6ijZIRteEfGt2vJT4ip7/2MoEqmCLZnjpfG+Kz2nUQg4Hme7AB1s56rveLnXipo6viDdCBnxdvdtiRPbfHCfQQ5AGWDP1KbryXd1OEg3krUrWDh/a+qoGAsZwf8MBoLcFWRymhI2aZ1wAb1I8qQQHH8BTrIR2lYjz6ZoTO+OwtRZlfsr7V5/dA2mEH4GQHaLmkj1jUNmTWv0miv+g7wA4i2WT9fnkKAfR6mJaMo/hJ1gk2yewaiE5lEtEAGMtLnM07E+T5Q4X+bYUhmLYLoRsQJF+Ws3l4Gzisf2OiNHBq9LslWRJhVuiP7TUPbLJQ8R9o2POTnhLjOkRblpnZ6usHm9BhQ5vgQ7Ywd3a6azVr9dyiGTcoNn2anSXJacHt6YCzVIR5A7Hn5dYfMXj3SpQkPt6pQ6nPt1IPHLMUZpiII12Meg93YErWj6ofR64nidbPnhxORmEIK/p9tutx4ar9/xyFbZqKp/r9NiGPBMIFn/aF/nw0GrFwWSEZnEG2IX0k3NAjUjE98eZfFxnHDA0Ki85jKdvn5KCIXBz0xZnbqEbkFXdgG8uhGEcqLIra15GYo+nd0r1Mr6QgtxYONptujEUMO67L903i1QYN1M71GMlho4T4hXJCKe4KjoYNbtb/Ix0fPryalAe717KM0JsnecevsZ2h3fK/qp1MiNU16uh8fsp+sXp2oxife1yDbrWZRpTpvnJ5PkUrdglvZ8OGOYG022sp7zQxtJyWqn1r0l1fZHOFjwZwqv7mEv+9B2+3iZ3n0xDZejud2ZoIGJJtjDv3htPGAE="
+      },
+      {
+        "type": "text",
+        "text": "{\"verdict\":\"PASS\",\"resource_address\":\"aws_instance.target\",\"property\":\"metadata_options.http_tokens\",\"observed_value\":\"required\",\"explanation\":\"The aws_instance.target resource in file_01.tf sets metadata_options.http_tokens to \\\"required\\\", which satisfies the policy. No variables or masks affect this literal value.\"}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 693,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 228,
+      "output_tokens_details": {
+        "thinking_tokens": 114
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  },
+  "latency_seconds": 1.3612087001092732,
+  "input_tokens": 693,
+  "output_tokens": 228,
+  "returned_model": "claude-haiku-5-5",
+  "estimated_usd": 0.0001833,
+  "response_text": "{\"verdict\":\"PASS\",\"resource_address\":\"aws_instance.target\",\"property\":\"metadata_options.http_tokens\",\"observed_value\":\"required\",\"explanation\":\"The aws_instance.target resource in file_01.tf sets metadata_options.http_tokens to \\\"required\\\", which satisfies the policy. No variables or masks affect this literal value.\"}",
+  "verdict": {
+    "verdict": "PASS",
+    "resource_address": "aws_instance.target",
+    "property": "metadata_options.http_tokens",
+    "observed_value": "required",
+    "explanation": "The aws_instance.target resource in file_01.tf sets metadata_options.http_tokens to \"required\", which satisfies the policy. No variables or masks affect this literal value."
+  }
+}

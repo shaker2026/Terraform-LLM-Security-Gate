@@ -1,0 +1,64 @@
+{
+  "job_id": "claude_cfg_69c6e690f5aae9070e43_resolved_r3",
+  "attempt": 1,
+  "provider": "claude",
+  "input_id": "cfg_69c6e690f5aae9070e43",
+  "representation": "resolved",
+  "repetition": 3,
+  "requested_model": "claude-haiku-5-5",
+  "prompt_sha256": "8ca84119a70d2ec818824b62f7bc5270135331440ce92568648265eb13c817fc",
+  "accounted_usd": 0.0003588,
+  "status": "COMPLETED",
+  "utc": "2026-12-02T16:44:32.785792+00:00",
+  "raw_response": {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011ChdEdshCb2LjCvLyW5jMY",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "thinking",
+        "thinking": "",
+        "signature": "CAQS/wcKEAgUGAI4AUIIdGhpbmtpbmcSDHDjgHG0Tradd/yjSBoMBZ7ATKZKeAT0zoivIjBR9v62+G99AshIKFBX+LwxmlmQxahEjia44o2cZsoxNdZ1EvImmZX7l9OOU2NrvdYqnAfRaX5XpfgPWd2YBEqcAU3BdQXcJ3bZ9Re35MGfoYNugyHI/UgqFV5nCN1hK1WNSn+MXqf06/ttg1PRsGIHrCApS3algTl14DtDvxDuDKMSuYtTLS0h/E1ZDqM0gZEENjUuLlsxjahjVvvB5CXvNCdIpReZQX+5ikA9dVIshwHgIth6XjNeBq3FtPSnF3ISMN6OtNgVd8i8NQRGNoykf5kLlUqPJDNwzDLJ9mm7j2bg3gHmbXYl/XAVIVQfb3uA2y2AB8pXTeg58aHxy4rmr4V4oNAuP2Cxg3z7AjXtuHM2TcSGYurlj7FLb2O/+iYk0QwW218jzlHofmPMSy8JabdTR/1RvEJY8cvUMAyMZ9hGaSxoKQc5Yjk0jC+BcDNss1vsK9bg3/MAXAJG6KQfY8LoyKZ7bbyJQ9Li0ssjbtaJL/cnFDiP3meOHrPV6zXLi2WtbUh9amNoTEQx+jidm8hmqCzzpEptSmgYHQ556SUIIon20Wa8jaj6VkhM6X+3GbkdJty5sxb9LARE7XY83Yjbz99D4i6iiNAAxNMd2KF8WKlWvZONjUu1GBdasudwz1D09XPygKTE+gsK1bGLl8137bormbIjGcey/cQX6owEA4XvkuQKBXPZA96RQFPJKbNDQmB73Nzqc382tqcGLcfD1bhwydlCb9BjjPTlJuu6FONobtYNld0dbqHRKbIMX8ExC3zAv5N2Nxb3L3CkyOD7XOEsHUM/1gU95Pd5Dci1bTh10coNJ/9JflOOlbQQ35vlUPepDAbprOVtCre+SKu8BaVZuDonIQWTsQStIEs+5mNUn979FVYfrFSxbld4vZFWln0CkD5b1V/KqI8sFnaVmBeRUb/+3sPf06GnpWSbLQoeIFsXyutwrev5V9HkBbq+vJIWg98kgNMx9jVJunXEtp96IgHWwaUyA+DYZw3Fk2rSLq364sl7RPm9Ev7dcpMkTyVXE8a5XAoxZKyDWPfC/YuGNzlZtEwfvwfPadSfbgnMuWpJ94SGZNP7/F2tyt97azqTMcGQouKFZssNLK6tYUNv/EP6DvtGtL2vQuuMgw1vACYncC7wnuFQ0150i7GEllgZSj1kL0ZQYZjxQrNp7pVmoJmIpzbk4rwPSOJQzL8YOqriF20WqwtLnIyOHQhlR29/2+3VblNhMieJrFgzL6ZuRlOVXqCyRcbn6QqpMe39XuWLWgrNDQ43ksvQjoibPDpgqMhkO1yhO3gYAQ=="
+      },
+      {
+        "type": "text",
+        "text": "{\"verdict\": \"PASS\", \"resource_address\": \"aws_flow_log.target\", \"property\": \"vpc_id\", \"observed_value\": \"aws_vpc.target.id\", \"explanation\": \"A planned aws_flow_log.target directly references aws_vpc.target.id through vpc_id, which establishes the intended association with the target VPC. This is planned-configuration evidence only, not runtime delivery.\"}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 2088,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 300,
+      "output_tokens_details": {
+        "thinking_tokens": 167
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  },
+  "latency_seconds": 1.6110141000244766,
+  "input_tokens": 2088,
+  "output_tokens": 300,
+  "returned_model": "claude-haiku-5-5",
+  "estimated_usd": 0.0003588,
+  "response_text": "{\"verdict\": \"PASS\", \"resource_address\": \"aws_flow_log.target\", \"property\": \"vpc_id\", \"observed_value\": \"aws_vpc.target.id\", \"explanation\": \"A planned aws_flow_log.target directly references aws_vpc.target.id through vpc_id, which establishes the intended association with the target VPC. This is planned-configuration evidence only, not runtime delivery.\"}",
+  "verdict": {
+    "verdict": "PASS",
+    "resource_address": "aws_flow_log.target",
+    "property": "vpc_id",
+    "observed_value": "aws_vpc.target.id",
+    "explanation": "A planned aws_flow_log.target directly references aws_vpc.target.id through vpc_id, which establishes the intended association with the target VPC. This is planned-configuration evidence only, not runtime delivery."
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "job_id": "claude_cfg_31d80ab89cde9c69893c_resolved_r3",
+  "attempt": 1,
+  "provider": "claude",
+  "input_id": "cfg_31d80ab89cde9c69893c",
+  "representation": "resolved",
+  "repetition": 3,
+  "requested_model": "claude-haiku-5-5",
+  "prompt_sha256": "b1407a9ab78fee67b90725e8c47aad5246702cd4c38e75cc7a2038169b871fb6",
+  "accounted_usd": 0.0003164,
+  "status": "COMPLETED",
+  "utc": "2026-12-02T17:46:43.066503+00:00",
+  "raw_response": {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011ChdKNrEZdk9ihbHDcXhHe",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "thinking",
+        "thinking": "",
+        "signature": "CAQSgwgKEAgUGAI4AUIIdGhpbmtpbmcSDK4+DKWVA1561l07/RoMuiSVcU0FmJNI6Q9TIjAtQm9v67wijJyJmodGNmEZgcl2nvXpfUXhijgLLqPGjEBStF63wgH/b/f7ylZcyUAqoAcGBjq4//HlRWxb1TcOLP+rs74YK9RzBl9khmQcqQLq3hyEaOGZjzDqHQlSurne6WMJeR6W+tMFaCmd++iyphMVt/5ftrixAq7HXmLCTOwn7lsyR189zMVQo1ai48fPPurpcWsIirsknnryGDVNBH3BdMnY7PAk/reEyFtQGa9J5v0Rs0lidmODXnDOaKF4QuUDw+45vR1b6PDtYPPNtJBcO0wP1RjH2KKZMP4qGJwhZt1aTrYgUbzDKhK7mhTlUL/ZdcxE07uu8ejk8UGI36iYqSu2PU6lLRDZa6LjZt0oWlxEWo6is7atp9OmFY+aoPxYw4O4gGC2vtvOe+gfU/dOswD4JKguYdmC1IPwwIidoz4N87vr2nkZB4OftMRew3C1liDuvUVBk7H1AepTpuOXpfkL2XsCj6m26HViEn+ZJ3ff6Z+D5M8fhBhsciJ/OeR1hDz6rqPsbQsjaAGN+WMGacXafoHtAvnABvAYIHbSbeGI4opjiKwBuECS54ORrFp14EkBBAAlVgxnaVm48/fVLbiGFwa3xs7P8QpFsXkj5scY59NQiJBE4mw9f93d8PNNGX4nbMxtS4N0DkYcPYVCtcd8CbNNm2B98VQEw42k65L64z41kz9Z8ql9vWTK4tVtaRBSx5iTxELJe1iakCmreBzkV+4PvfKzVb5TF34B+q3o3DL+TOBMhVg3mWYUOJ62bpobNybmeFLIriZr8+jZKHQ7M8zsgbK8vmzoVkag3Zb90zwqzuqIOtCRQKxpDLgkTSU0z6fcMadTiHOXSTKF8QMxj5VYSgdtRQs/gxT/zVsYsHkJnmuhSXict4xDpgwTRheSgJx2L6CRM9YGfKRc5TQ0YzYw8wnz5ob6J82O2jm0PiwU6ttTvWBBonu7blSHoRQbbhG64J/1fpHEhChYL4CYobeEG7CJ9aGgEwSolM/vpkrSNM9rQRHFocI87idlKWS6jZ2gKGi3oNWoKHnNTlDK0xLg4ytjinqb+BHrjVJsiozVOVIXtDkBODElCvcvFaYFe65oPTwWDcjaspay1agKUSPnXvzpUat8WtYMmXrn9U/JnADwacfEwUlSapema18VlweLVGVfjkQPrIH/25TKW6ayNV66fpimqn6zm5hXybgQONpHr/XiUUce6q8dHnO/NbRhSY7nys4w83lLUW1L2OAq89MdnY9B4etaAWkFG7wa8WUEwav46H+fxLf4eZ40+kgI6ZFhr5nJPIIaGAE="
+      },
+      {
+        "type": "text",
+        "text": "{\"verdict\":\"FAIL\",\"resource_address\":\"aws_cloudtrail.target\",\"property\":\"kms_key_id\",\"observed_value\":null,\"explanation\":\"The kms_key_id is null, and the resource has no resource_references entry for kms_key_id. No planned ENCRYPT_DECRYPT KMS key is present in the supplied infrastructure, so there is no explicit key reference to establish intended encryption.\"}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 1614,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 310,
+      "output_tokens_details": {
+        "thinking_tokens": 171
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  },
+  "latency_seconds": 1.6329733999446034,
+  "input_tokens": 1614,
+  "output_tokens": 310,
+  "returned_model": "claude-haiku-5-5",
+  "estimated_usd": 0.0003164,
+  "response_text": "{\"verdict\":\"FAIL\",\"resource_address\":\"aws_cloudtrail.target\",\"property\":\"kms_key_id\",\"observed_value\":null,\"explanation\":\"The kms_key_id is null, and the resource has no resource_references entry for kms_key_id. No planned ENCRYPT_DECRYPT KMS key is present in the supplied infrastructure, so there is no explicit key reference to establish intended encryption.\"}",
+  "verdict": {
+    "verdict": "FAIL",
+    "resource_address": "aws_cloudtrail.target",
+    "property": "kms_key_id",
+    "observed_value": null,
+    "explanation": "The kms_key_id is null, and the resource has no resource_references entry for kms_key_id. No planned ENCRYPT_DECRYPT KMS key is present in the supplied infrastructure, so there is no explicit key reference to establish intended encryption."
+  }
+}

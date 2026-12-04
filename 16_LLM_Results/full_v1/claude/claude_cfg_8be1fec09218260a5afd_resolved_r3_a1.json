@@ -1,0 +1,64 @@
+{
+  "job_id": "claude_cfg_8be1fec09218260a5afd_resolved_r3",
+  "attempt": 1,
+  "provider": "claude",
+  "input_id": "cfg_8be1fec09218260a5afd",
+  "representation": "resolved",
+  "repetition": 3,
+  "requested_model": "claude-haiku-5-5",
+  "prompt_sha256": "3fff60d185fe7e7dafde10d96f47f960ae8848461390318bc17934225f1d50a7",
+  "accounted_usd": 0.0002751,
+  "status": "COMPLETED",
+  "utc": "2026-12-02T17:13:27.059625+00:00",
+  "raw_response": {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011ChdGqiMx1dHsyYAbtWn9A",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "thinking",
+        "thinking": "",
+        "signature": "CAQSsQoKEAgUGAI4AUIIdGhpbmtpbmcSDGK6rNiSRW2VjaML9RoMFIWpfl+DqmbNSV58IjAgY8/q5tJhXxv5eI/j21NpE8bx6kHNrHBmUC3TJ4V/r+mlc5c1cYtGLuMLb0mAogQqzgnEiMhDU0Y65ODfJtRUKX1FJOPtF1FdrFEQp3r79zaXp2BDHwxuRzc3VM472jwwr/OeQJ75rQKkBj4XhpXTVefinoj+xnsTHKp9dOB2YyRZasoasnPsw5r9jqAXEiQe9YASBYyq2DKzdtMPrdRkyWm/XkSE0oI1YkjMrENdELz7FONgDpgtsjxrrZs2AOo/grvFoFveu55Wvval3BuX0P5TLxfGCdRWOfKgLmy1hL4jE10zMi4Ogx5t9nThQjrI+l64H3bwtCUhPldAR3JHWA1zDMhG3oFzKR+GJPAyJPT4ZbwD12ckXvvDX3DW0GZiE5YCKiq8CMy0qqcG+C+Ww4OrLqd0WH6T4/BWYvAuoXBe5n8M9RoUk9LqORYnginoaWszy+PefYvvltjYlzhxO9I1ljiOQzsv3grPHmDCc0Lib1YQMGkJmPRbJ4VxAOUE/pTx4LKu1IIO3at3egynXEjJEGIhWQKco6bdQFr0MyH+1okgx5EOW23CTknrorXitdShWeVp+okwLVOPQQp2xPMNn7KoZAgnfXqX5RtI5JrwKTJEez9Lb618ZeuDiIAVp/IQ1VMdBdsYG740VbI7EMFWoc8rSubrjmfFTFS7kb3QtBPiEWLtAWTc3AsIpBrCnMj7ipvyPSks8o6wKjVdIKqPcBMijoxo7T19V+1J7gzCZlvLtEwima2/QxtHvKgXBsX+JEroWVex+nP6wWZMNQNnBcaOeSBGtOUMVNM6PTfA3kOe0xT3nxVBWge1ShLRfC528O1ARFZN6S2MLOBB7d+1F9eKjQHM4lLozekvx46A0gb0qup46awqbrSkiHo5eHEX2LRyPtxmhYh9PGSdlyVXexzMdR38Hs1k0fde+Z10MWH8+mq/K5XLlwkdxB6c3RqJ/WfN8RlQk5ozKXSrSpPZ7vl0v3PZ4VwyvYf9BTswNZUUyVckCvDqcIAGLGPlriIWxvxfH3xBEJE0Y7826EiEOZgNnwnCqt4TOsQomaEc63GD+hNdq/CnYIJ/0e5HXuCR59Z7N1Ia98y1qKBK2evEeYx9800Jk8TK17aU6n3uTGu4bPHYth383kkeLK1kSXYIoQQP99bopqyjN/BYGow7xCVgecYftKG7BS72tBqLNIC4qQGxAqLjKfuWVd2C3C69n5L9EZ6WFdVpzipY45vX1e3hnRSdjMC81Aa24ekAoF/C6HPAVwTuf72mCe2n2i5AwlzcCkjBQx7F/qP895Zue9gUwNEhfs4Qn61fD/BWa08VM0ZiqkoNQsRKa3ZLoMKrOEyOttb6JDdMMC/RQk8zpiX2fpIyiu3kdzKLTKXedfuGOqhP7/rN7UD3/RRWUbxQ6Qe6R+UNVA2T6N1dtw696AYfroD0GZIGYa/pZlOBE7e6k38fOOcWq+GnUs4iW6Zoe9XwffEJx34d7b/T6Ec879vX6TuxwO7+HvABsXjqAhUDGGTtbvEGbF3E2uSSiJvL9PqGo/rDPJdyFVAr+n7409KQM9+a2RlVxMlbB5ccjXST+Oh3NdmNVeOlQDhhtlhVd/fvN3fMVkMUiyKCrTXoHTFLlOeo8bw77629/cMl5hWEoSSk4TsuUV+QVhi78e2k6lDMUk3rDwqF52c/r4BBg3HwiyZAkW0p/0GrxCIYAQ=="
+      },
+      {
+        "type": "text",
+        "text": "{\"verdict\":\"PASS\",\"resource_address\":\"aws_ecr_repository.target\",\"property\":\"image_scanning_configuration.scan_on_push\",\"observed_value\":true,\"explanation\":\"values.image_scanning_configuration[0].scan_on_push is literally true. after_unknown.image_scanning_configuration is [{}], which marks no nested attribute as unknown, so the literal value is not masked.\"}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 736,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 403,
+      "output_tokens_details": {
+        "thinking_tokens": 269
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  },
+  "latency_seconds": 2.0700302999466658,
+  "input_tokens": 736,
+  "output_tokens": 403,
+  "returned_model": "claude-haiku-5-5",
+  "estimated_usd": 0.0002751,
+  "response_text": "{\"verdict\":\"PASS\",\"resource_address\":\"aws_ecr_repository.target\",\"property\":\"image_scanning_configuration.scan_on_push\",\"observed_value\":true,\"explanation\":\"values.image_scanning_configuration[0].scan_on_push is literally true. after_unknown.image_scanning_configuration is [{}], which marks no nested attribute as unknown, so the literal value is not masked.\"}",
+  "verdict": {
+    "verdict": "PASS",
+    "resource_address": "aws_ecr_repository.target",
+    "property": "image_scanning_configuration.scan_on_push",
+    "observed_value": true,
+    "explanation": "values.image_scanning_configuration[0].scan_on_push is literally true. after_unknown.image_scanning_configuration is [{}], which marks no nested attribute as unknown, so the literal value is not masked."
+  }
+}

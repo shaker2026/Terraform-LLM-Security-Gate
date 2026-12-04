@@ -1,0 +1,64 @@
+{
+  "job_id": "claude_cfg_e97d28459bec86b7ba10_hcl_r3",
+  "attempt": 1,
+  "provider": "claude",
+  "input_id": "cfg_e97d28459bec86b7ba10",
+  "representation": "hcl",
+  "repetition": 3,
+  "requested_model": "claude-haiku-5-5",
+  "prompt_sha256": "336a7724b75da4554ef4de96916bfd9ea3b5d30a1e8b44f30202d8c848bb2734",
+  "accounted_usd": 0.0002253,
+  "status": "COMPLETED",
+  "utc": "2026-12-02T17:01:40.400721+00:00",
+  "raw_response": {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011ChdFwcvpRg9iGHrwdhPQt",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "thinking",
+        "thinking": "",
+        "signature": "CAQSmggKEAgUGAI4AUIIdGhpbmtpbmcSDNDfRHl7mU5obNP2ARoM9iyZu7jmy+RpQmZRIjCaknJPc5UhWJuyDw/HPgwvCBsQzT/bVsVVpm0t0e8OIyD/LFwBwOi7WpYXHZUdi6sqtwd6gcJD0GVkyeDlSD09+kIpXEsJQoTrxaSYZsXNfnoNYMtJ55zn8QRydQv0JfYqNL7UHlmNKLx9X+G1zvOC0+ZtfwOMQtxp7eDsM0VZJEfdriPXI71vI0VUFO/xXPIFUQcZU8ZjiCdZ+gPL0HdEw56Mb7ypuOWlWHpnqObUHlazk73mygGO1lEzC2mxjZ5A3hjLj75lmzBKfbyklAZx0fuHvjXkUmiJ05yOCpRGuGdEjFEsIp2EMFbC2alTtx+gy1+Orc+UnsywOgu0royL9Yb0GhsvDV/ZXm1xyHpxJBo8blwA8XggjxJ8y6uGvwhA2mc22xYtv8xVzY3cWTXqgBeBz41ncVBaTPgTNyHbe3Z0qLFJ8lh88MjnZd6zEzHuwgG2jp9ZZ9PTeV2hMn04t9tr9b8sFU+3Un84uVHv9B1JYBQ0g99rNltPKCpuD8PT/QQld/TxEuTna6DmcwmFkFYu3OQPz/dSN/1jue42Z5SmqShbbR3kyAx4QpA80HBNyAuA2lxkn+P7eoAAwSeHpbPFwgXgwRaDemacp5bYZyYZkhZOUWphQWjfgWLCLmES0pLdBCKr5Hc+duHCLJHcVbVsrUNzQItE3+HuYloxz8ZITNDklwNBj14j08zQVsL9QGZfP3EUqKtkble8X67tfxUA2TspyJA7GC/chYKRfQjD4Oowt5XNYbfY/SGEz0p3zTaKl+dEAaBQfhkE6JC37sFSQ8zRh6RSLu577D7vBCOjnj43Q5mLUfZV3KbB5TAExziExQfhrliZFXZf99eaalVikKmD7qvBluNrQF9WSAZ10am6R29SIOk2FFh4lFT0VBNgNzHIbCWvN0XcT2Q49sLfkoplSxCZdWdzegOvj7h/LUB6vRZOD+JTK2cCakBkNtZcn0nQu+11G7BVvlqwah77pAw2pt4DYe54hOjalD/a+dYaDFFxfOj0KTD+DoR8r6BVkmDwnQzDrG53as4y2CKbOuTr+o+Xp1PFhjFYa1XxnSRi+tX1JWbx/gAsS6etRjvAPUIziCmCdfacScRO/OFEUulKJeAaXibmeLzKvLLMcOuiHO6z/47m5Y+I8rT3d1W7L3XZs3ccCjoLXAExZ4sLSqioZhsSWEaYBmkOUE9vVIpNzymA6q37xGxHl3KlqzxEM0YqeR5NIwJ4jDBRajlHldywVFOHrh2EAEUuaUreRJNGf8p0neCkQSyXooOYJ1TzldIa7XsO7/CG9tPnmSoF258tFsYKBbiH7C4wbky8sEFs+TzmAVcYAQ=="
+      },
+      {
+        "type": "text",
+        "text": "{\"verdict\":\"FAIL\",\"resource_address\":\"aws_vpc.target\",\"property\":\"aws_flow_log (no associated flow log resource with vpc_id referencing aws_vpc.target)\",\"observed_value\":null,\"explanation\":\"aws_vpc.target is defined, but the supplied configuration contains no aws_flow_log resource referencing it. Absence of a planned flow log violates the policy.\"}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 708,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 309,
+      "output_tokens_details": {
+        "thinking_tokens": 175
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  },
+  "latency_seconds": 1.6620758001226932,
+  "input_tokens": 708,
+  "output_tokens": 309,
+  "returned_model": "claude-haiku-5-5",
+  "estimated_usd": 0.0002253,
+  "response_text": "{\"verdict\":\"FAIL\",\"resource_address\":\"aws_vpc.target\",\"property\":\"aws_flow_log (no associated flow log resource with vpc_id referencing aws_vpc.target)\",\"observed_value\":null,\"explanation\":\"aws_vpc.target is defined, but the supplied configuration contains no aws_flow_log resource referencing it. Absence of a planned flow log violates the policy.\"}",
+  "verdict": {
+    "verdict": "FAIL",
+    "resource_address": "aws_vpc.target",
+    "property": "aws_flow_log (no associated flow log resource with vpc_id referencing aws_vpc.target)",
+    "observed_value": null,
+    "explanation": "aws_vpc.target is defined, but the supplied configuration contains no aws_flow_log resource referencing it. Absence of a planned flow log violates the policy."
+  }
+}

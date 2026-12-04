@@ -1,0 +1,64 @@
+{
+  "job_id": "claude_cfg_9f68acb8d25388135273_hcl_r3",
+  "attempt": 1,
+  "provider": "claude",
+  "input_id": "cfg_9f68acb8d25388135273",
+  "representation": "hcl",
+  "repetition": 3,
+  "requested_model": "claude-haiku-5-5",
+  "prompt_sha256": "09944c583f972ea49b1873b42df08f9e33d6d7440de05ac9b98b42f0b6c0371b",
+  "accounted_usd": 0.0002638,
+  "status": "COMPLETED",
+  "utc": "2026-12-02T18:06:57.210437+00:00",
+  "raw_response": {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011ChdLvLxwCdxDNkFy2oyPq",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "thinking",
+        "thinking": "",
+        "signature": "CAQSqgoKEAgUGAI4AUIIdGhpbmtpbmcSDHFlZy4g8Pnn+jRs7RoMEhFZT+37TCfdi/jkIjBr3FWqTpxcVPlmAk73RFaz+NoKqSViHuQK3QbQ5xCg1QfXndCnRVKx+wdqsGRbx8IqxwnyAYo70azqcMx/irNulHNKDm6R3tTx0Wl8rj0CEhHIBT570NjvJ/FEUXa/TrkP4c1/KjZmf895IGKZMelwt6v5pIuIa+aDdZUIZv1mOHyLi9IszBBBCbNv1tzZF282bAszYpn1IkXEkprcIpy1Lv5FAB76vyLo60+6MqV7ghnDkSXLGftKEctw2YTbclej/W7opAmbAQhV/sRIbkZ2+b/C94zR7pBU9Oe+K6+6AjXVzlqTuvTFjSdwW7W/M1xgoAf9B1ifyc6sua1+erciQGxKOp08lbrJcAS2GmxRMtqjHbLgYUAEcUg36YKt4affVaoZs9E1ThnBNhSMIweLj5E6omXSUNVjqpnU25saVvEJoTerQeaY/XUnsEV9ordRWDthxm6opwAqSTRFxQygcWFyg676uozIMQUKmRevpKJ/Ou/CtalMu3LeQsNJcy3k2OPBe5iyLYK+/RjzuWJA7WbIdosPwplw8rA9mWaBFeIKMyvRWetHBzrKOr79bJYKurim7bnrZFhpvjvi0CmwqWOTRlnJdyMajVe9aQdgYlZkO5XDlODxUFWTP3WgFC/CmGvmB6ah9hiDdx49OX/T0iEvNoH0gpwSiL+L0Qcms5C3da6LIs7D42qpy4PPMvbE5CCwg9u3fK0L8J2vSktCpRzxhweeiOACbeexkrXpteA5WFRSzNi6/3C0ElWH6dIpcqDxfiuuayJpACly6XRkVQOwaQ34xCWF1k9kd/9FtE2YDRlPtNLDIwwSKt/KMzLnCWtgJlK8PHmx1MRtu7J2B7rJXnm4KJRa42h9yEubQs1ohwrWrEa2CsJMJsxRqg0JIxx71FkhC6dTbJqFKLsovrQd/YOsvs2iaQaFy3dz6xt68DexjeXGa6e5cUNt9KFitbPKBnmEwyBbsWsX0cVCrhz/g6Wgiym+Yq2Rxtw+a4BdjSbxwKn9PM+dFw0HSvMrfbjW3djMu3xXGt3lVIXVfMGOan05ZtHVVlcLW7e5qT1YMwPm+E8qgnI6tWH58VRZILNYI2SZiFt0T9Qjvvu6Lb4IZo772Ws26rvY0hMBTJoOZSNncEHjwyh8Gb32ef7cYoO4OTNtJ2SUEVIcbbHQ0CBQvhjEaCm2QTI1VkUVRuzVLn59sT0uNbyFBdnNiaCckmfRZePmW2ow5s2xm5PoRhOzJXCH1sv8ia+x6pcHLOp1rYavbT+nPxw/ZL6RLD26fzcdjO6VwlrW+LaP33+pLbeBeJDNtgJc39/4PCkPQr4OsvCrFmCxCKYJvGU4JOPhVE8RH35DTG88bOceS5pFYBiV2yhhxFWQktc2yxHM6i3zLaCT+pq+J4CYudnS0DSvsE0PNbj6Z07fmMkHVgeWUm5fgQ3yq5fhcDlRru5d+nfpuwBGZsbMRL+H+uJwDc1xZJXfGs71ShOZSI67rnQBlpu7/V8BebnBM/RrZUMaUnLJF1n36zH31cFeHRzUZLvGNYi2Mr0Stt+di/iPD6gl9Ij7y5BXub2tNk5RPMyeJDjz0vUXTr2hCiHHnIoiIPOxheBEnNUXSZVomgu+ecrM6A0rE0UnZ1Vgbbb5toCsct1l1/dopR4A9VvYTQqr+hXWJFtrlOZf1O/v5Nyxe/AU6KB+tQAKPEvDuxgB"
+      },
+      {
+        "type": "text",
+        "text": "{\"verdict\":\"PASS\",\"resource_address\":\"aws_ecr_repository.target\",\"property\":\"image_scanning_configuration.scan_on_push\",\"observed_value\":true,\"explanation\":\"scan_on_push is set to var.research_mr_0, which has a declared default of true and no other value is supplied in the provided files. The configuration therefore resolves to true in the supplied evidence, though this is not a runtime verification.\"}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 708,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 386,
+      "output_tokens_details": {
+        "thinking_tokens": 249
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  },
+  "latency_seconds": 2.155213499907404,
+  "input_tokens": 708,
+  "output_tokens": 386,
+  "returned_model": "claude-haiku-5-5",
+  "estimated_usd": 0.0002638,
+  "response_text": "{\"verdict\":\"PASS\",\"resource_address\":\"aws_ecr_repository.target\",\"property\":\"image_scanning_configuration.scan_on_push\",\"observed_value\":true,\"explanation\":\"scan_on_push is set to var.research_mr_0, which has a declared default of true and no other value is supplied in the provided files. The configuration therefore resolves to true in the supplied evidence, though this is not a runtime verification.\"}",
+  "verdict": {
+    "verdict": "PASS",
+    "resource_address": "aws_ecr_repository.target",
+    "property": "image_scanning_configuration.scan_on_push",
+    "observed_value": true,
+    "explanation": "scan_on_push is set to var.research_mr_0, which has a declared default of true and no other value is supplied in the provided files. The configuration therefore resolves to true in the supplied evidence, though this is not a runtime verification."
+  }
+}

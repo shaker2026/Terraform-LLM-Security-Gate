@@ -1,0 +1,64 @@
+{
+  "job_id": "claude_cfg_e580494013922a2f86db_resolved_r3",
+  "attempt": 1,
+  "provider": "claude",
+  "input_id": "cfg_e580494013922a2f86db",
+  "representation": "resolved",
+  "repetition": 3,
+  "requested_model": "claude-haiku-5-5",
+  "prompt_sha256": "3fff60d185fe7e7dafde10d96f47f960ae8848461390318bc17934225f1d50a7",
+  "accounted_usd": 0.00026660000000000003,
+  "status": "COMPLETED",
+  "utc": "2026-12-02T17:29:49.451635+00:00",
+  "raw_response": {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011ChdJ6CmFcXUmQKEFFjFwH",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "thinking",
+        "thinking": "",
+        "signature": "CAQS/wkKEAgUGAI4AUIIdGhpbmtpbmcSDJrNe9Ek7uexZoxhhRoM+tU/UXgsnrr7P9qEIjDzHWhvF2quhk9NOj5StFmbsYSmE+Xvu07V6I1KRJUMA9IkmjnJnJNKkn0YZcTFekMqnAm2jSBnVJjBPMxp6LeBIstVK3//ts7hJdjMe7ZSJvosQGKpRj0sBtYpQNdC3MfuDgBg3KPeAq21sem1PRvSetJ9A+zOJvYQLRXu4hkyC/t2Kdh3j+LKFQP/5KIlMAvX+HNU9DDQvjkPO36IXR789XUTPmWMPjbrHooJ3oNvzoshfGbHd9G0lX8em64wR9Me4HzimCHfZoE4kZoEMVNEUagcnkTGC0Q37SDPe18fZJNosg2sCvQ4cfdLlO0+SOHt2EUMfFqdFsoLOzzuL0q1tAHFtcoecdj0gOJxuZbM0pppUAi05pQ1FrGlPZfah9Bgn/b/GhYx+3zNxLGJgi/ljqfw59rdrfu6XxFAfVhgjynVPr0aNAPcDHy8G7lQes87kcImfFIonzJFnPJxVgusdkTV7FcfZ3InxjmjUBLJMzM5C/rfJCAdB9g5HIX/RlH+ZY3jP471affcsAecI8SrXz0duNHHsAekrlZ26GlNB57Gg1FZbG4vMzvom6cJ0c4P/myqZwqZUQthA5Mr3MIoO0j1m5Mvfb89kUfBTH/yLtZ038c/nPi9tcj/IuLDJFA90kldumSvYRs2zfJx2A/UD5aGuC9KZLByC3ZBm8y1Dh8wMKSFuC2QUGbGVuV/OjOgDqFxCmrB3srwO+h0CqElH0GerR9xH5Mrm+2xRdCBmCQXIh4wPir4aVTGaV2VKDsBaZQqYvSHfKmI1pa1LdcYXGcu1Pjr6rhYV/KjPwgWeisviau2O0UKG4SMt1w7sQy+tn0k56PHarP7f9H80Gx3dIzuVgRthmmogJ7jhL+cdZo6HYhZlLiUgiEIQarKcMQ4ENdAzx72V+IV/cSsz6a2MyM4MU2VE1s2vM5qyZDBIATXpi37Oz3QkHOODVG5VEnCc8Bpj0yAoDjKXD1bcfxuSzInBG3vkaYM09i7wu18Ud6y2WB5D3uGu8WJ8+QfmtfsC/dW0IiWN6Ieb0sggab+HZ1hrb72DjBmQ5TZAziG9M4XXgdz8cKDIrsKXz50xBCBRa1vk05qjfIsd3bsN4jK0uPNr6h4R9hHN8IIMekXIqdPq2YgUSRRON/9qqk5xvM4DcwdGApWuji0xGlK69aryCJ9W8yjNleO9Hwtz+mXdN26P7UvIilK8C1dOnJigoqwkJ5v4i8sDuURW0YHuX/fSWbGL5CAwiZybVoT429NOA1gRIyx0xRa2KjvrV/6B9YD+vf178H9qqD9Pegs/RUO8lXCpLRua1X8ZZ6ns01uxU8m6RONcSVgVI7nHUUFDKWlFvrKC4KYXJKkcJT/jQqwZA/dK+421+wUfL9dO9ekcVsKjBfSIJmD77P7nfiMBcmgLZQDbrG78WSJmkY8+JbAonyTaGfyBH6RyAKK8NNI82A0CKNUVW4k+U88Dc4WtTZ6Erpg4lLnC3NTvgH/aovYCqy29uHUR0bQIc1Fn571JHdwHtLCC8FJvY6rdz8CcSyx2TxiqVjPp5XYRU+LyZuoBqcmjh1XncjwZW2eZ60YzBPHj8VcZhBZOw4O7Hjj9J16tlbxR4joR2qqejVsM+0QnTLcIJ0sYqwL7zEyjyVgGAE="
+      },
+      {
+        "type": "text",
+        "text": "{\"verdict\":\"PASS\",\"resource_address\":\"aws_ecr_repository.target\",\"property\":\"image_scanning_configuration.scan_on_push\",\"observed_value\":true,\"explanation\":\"values.image_scanning_configuration[0].scan_on_push is literally true. after_unknown and after_sensitive for the nested block are empty objects, so scan_on_push is not masked as unknown or sensitive and the literal value stands.\"}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 736,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 386,
+      "output_tokens_details": {
+        "thinking_tokens": 245
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  },
+  "latency_seconds": 3.025956700090319,
+  "input_tokens": 736,
+  "output_tokens": 386,
+  "returned_model": "claude-haiku-5-5",
+  "estimated_usd": 0.00026660000000000003,
+  "response_text": "{\"verdict\":\"PASS\",\"resource_address\":\"aws_ecr_repository.target\",\"property\":\"image_scanning_configuration.scan_on_push\",\"observed_value\":true,\"explanation\":\"values.image_scanning_configuration[0].scan_on_push is literally true. after_unknown and after_sensitive for the nested block are empty objects, so scan_on_push is not masked as unknown or sensitive and the literal value stands.\"}",
+  "verdict": {
+    "verdict": "PASS",
+    "resource_address": "aws_ecr_repository.target",
+    "property": "image_scanning_configuration.scan_on_push",
+    "observed_value": true,
+    "explanation": "values.image_scanning_configuration[0].scan_on_push is literally true. after_unknown and after_sensitive for the nested block are empty objects, so scan_on_push is not masked as unknown or sensitive and the literal value stands."
+  }
+}

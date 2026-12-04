@@ -1,0 +1,64 @@
+{
+  "job_id": "claude_cfg_fa2b72cebb5ac4bed809_resolved_r2",
+  "attempt": 1,
+  "provider": "claude",
+  "input_id": "cfg_fa2b72cebb5ac4bed809",
+  "representation": "resolved",
+  "repetition": 2,
+  "requested_model": "claude-haiku-5-5",
+  "prompt_sha256": "8b39598e4ef673840cb2d8155baa1c496a5babc27318317b88f344e37f365c43",
+  "accounted_usd": 0.0002435,
+  "status": "COMPLETED",
+  "utc": "2026-12-02T17:19:34.080495+00:00",
+  "raw_response": {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011ChdHJme9cpPFCwZTewwgc",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "thinking",
+        "thinking": "",
+        "signature": "CAQSzAYKEAgUGAI4AUIIdGhpbmtpbmcSDFBITym2ds7mjCSLKBoMlB1ntv9uVvz66x5HIjCQUHN5Ig88THG9QT8wI8IaqaWM1jwpHTw7GmJTFvA2lMNUiO3KrO/eRbboBV1N9mEq6QVHA2DgyzAO5J+OH14Ynohw1TielKqR6NZJ026SwHAE/LpHlB29eAQ/hK3ZmA7+PwE0XVtw6kCfR6Sgzo+P71f1HUmrheANV2ZahBhfLuuneoUHlaXEIax5T78bRC+YFCkICTgoN2rNz9/fcdYR/wuO7H2Lv9nPIC9/peoWzpIcpn65MX+5xFd8OGbJAuFD/GPI8P9BOwefP489aTaLsoVMUA0ff9F+ZOyUNCIl5fvehaCsIEOX/QcWCT7p24zHGG2W1nGsbKGRidYG3EnG51VBURiqeIHDcYqRUSjh6V+J0tmYvQC9Bzgkpa9LfV5ZZjALPmvOqcI8YLdfSxriHmjfcJh1glY8pEtZU+MD6HxJ1unuM72udmORvoHrqM5e68fZ8EWcg5sku2H+DkYfRJRWBr0Br4fT/SbT2j1GVNrR92ciAJQ/INgfkZO5vkBJQkm7Co1eJwUGThm41/l6A3ngw1A2lRnocwe9KkBU2iGl49oOuSyyJALrDUsvI6wQziCAHDzcLNGr8bqqcBpk+BmOnfwJBmBumm5mUqQdlXQmrFkAPsSvf0fBWEZqhtWVtQg8sX+082y3h3sBjdzo5CSKkpSZRQx9p7XoLnTlAx408dEMB1muiH7P5FOncX0no9xyUlMWRh2dOp/c2giT2Hy4Ei3iEI3BKNb29eLENm9ngjHxkRF47uBzu74Wx9c862CONBa2n2df7r4ZagZO8IDvn4K/ooOEdJmaI5eC0d6auhE6OE8ctKjtdXwpDn0oz4bWaSrTEnoIUX1nGvYWKtsmugzVhTX5MoXOG2n18zRv4LgcwjwbxkQvzaz++/j0ahKGi5rNJK4hITvYYgNRIRvJMmjMa5qrba2JNOK3VDAg52XzB01gTml5SifYFo3vPD4/7s4C041yV8Z4Rg8QOxZZalTqJWLEnNsgr5yEzHyyeGzqpHT0Aiw3N1OARi721u6GjXFnLVQ/nXFG+1pRz5lR8FdUzx14y8gMGAE="
+      },
+      {
+        "type": "text",
+        "text": "{\"verdict\": \"FAIL\", \"resource_address\": \"aws_api_gateway_method.target\", \"property\": \"authorization\", \"observed_value\": \"NONE\", \"explanation\": \"The API Gateway method sets authorization to NONE instead of AWS_IAM. The value is a literal, not unknown, so the policy is violated.\"}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 1440,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 199,
+      "output_tokens_details": {
+        "thinking_tokens": 92
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  },
+  "latency_seconds": 1.3052868000231683,
+  "input_tokens": 1440,
+  "output_tokens": 199,
+  "returned_model": "claude-haiku-5-5",
+  "estimated_usd": 0.0002435,
+  "response_text": "{\"verdict\": \"FAIL\", \"resource_address\": \"aws_api_gateway_method.target\", \"property\": \"authorization\", \"observed_value\": \"NONE\", \"explanation\": \"The API Gateway method sets authorization to NONE instead of AWS_IAM. The value is a literal, not unknown, so the policy is violated.\"}",
+  "verdict": {
+    "verdict": "FAIL",
+    "resource_address": "aws_api_gateway_method.target",
+    "property": "authorization",
+    "observed_value": "NONE",
+    "explanation": "The API Gateway method sets authorization to NONE instead of AWS_IAM. The value is a literal, not unknown, so the policy is violated."
+  }
+}

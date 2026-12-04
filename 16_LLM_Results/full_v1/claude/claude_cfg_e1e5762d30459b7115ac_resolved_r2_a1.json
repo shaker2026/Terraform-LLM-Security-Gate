@@ -1,0 +1,64 @@
+{
+  "job_id": "claude_cfg_e1e5762d30459b7115ac_resolved_r2",
+  "attempt": 1,
+  "provider": "claude",
+  "input_id": "cfg_e1e5762d30459b7115ac",
+  "representation": "resolved",
+  "repetition": 2,
+  "requested_model": "claude-haiku-5-5",
+  "prompt_sha256": "89e22d133599d8c62a4df28bd33ed95982dfdc1212080f15c23aa2d52ceb29ca",
+  "accounted_usd": 0.00035210000000000005,
+  "status": "COMPLETED",
+  "utc": "2026-12-02T17:39:53.599926+00:00",
+  "raw_response": {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011ChdJrfWZ2XCEn6ySE8YQh",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "thinking",
+        "thinking": "",
+        "signature": "CAQSqwcKEAgUGAI4AUIIdGhpbmtpbmcSDMIYd4x8Tctn0h5zqBoMSGEPTf5x90v6hEvuIjBqtGMlcbVtdRH9gH2aaYHB0cOiouLYZp5iUgtmcPLzO8SI2tMS4WziBKk/ncrcgzgqyAZviutz8iOwHAY7FtYiYmRpNDzIzNBis4/OCyGM6GzVC63k/+foE3DG+TKvUIJA53MmjMfrx8SvtwobQTexVgznM8zvyuiCUdcHXMxY4UgcFbHD9MLCOIQtpSy1Yz5FdHkRyNIDTHah4fgfLHzA2b5fvaqaA+xHHeDHpvAVA++KM/ORIVrndQsi8Sn9sC6BWa5NQ/H78q6vTECZeZtqI+aANBxufW7tMv7re5oe21w8zqw8RsohF8MRcr/24a3vVEl/EvQEytdS1RSkFGg1iUNYrq1BM8+zracCIV17Q/x7s2JA+p14PaVsaiMKA9G4IDOVYxNrhhB3YDE60GXN5/DUieXeSE1GxwwAMkMKhyQ3BQ52a013YH8Aza8p0ferGswx59v6iuqDiH/kRT5TCZ7hAG+Mut3CTCfmup/uFF0NUzzX9SnLw+5OKHVPz4Nm73cHe43nsnDrmDN7GM6Aa8BywuEyzgszhR3mOGKiLJd5aW9UCZL7KPfI9lLvObzuHqKXQD2lxBBFs3m+5RsqP3jlR/wfzMeLuktaUZqSW7IFgtQAbTvmn79TWfZM67WQy+RPNbFpI1YwuwBzpByJr6Q8r23rfHXcotCf+VAmhZay/61khdwphJa4y9kcml5BDTQ26MeQPdyCk55se4HKAp/RxauF6XLcjq1NTtLQfV2DM9kiPEPl0KMFqSJZ4xdum/gSsD/y87Mz5Eu9WzdoCSLUtU0yCv0z8D2YJ2D3oCf9dPQKGY9rVDGwpMFuEFM231HugEORa6ntflcWQkmE+WiA9SFny9Yzbkb3QAvO4vvvMvzlco7dnmVVCxNSfvqDkKqv0W459nntIxXBB8/GJ13wPgZgL29aR1LThjuGWq1LFwyUultPVkr2ruCa2/IVB44g7njMLSWrqzI848/YZKvCu5WRNsuzGhr4b5p4dAi8a9PAyi+gtXntjhgXdPjbBhS15TtKrB5zYnl9vZaXneDP/rm9EVfSm34IaLAaigMvqpL1Cyy0CsKcCbER7SnAD4ghTfvFYka0kUClR7x4wqL3rGpFWBDk+Mks8h2D0hLtX0WrxleBOWNF2rNO+WtSY1+cim7+PEGfPo1wOspUbzGnhQtl806T2xsYAQ=="
+      },
+      {
+        "type": "text",
+        "text": "{\"verdict\":\"FAIL\",\"resource_address\":\"aws_db_instance.target\",\"property\":\"storage_encrypted\",\"observed_value\":false,\"explanation\":\"The planned values for aws_db_instance.target set storage_encrypted to false, which violates the requirement that RDS storage_encrypted be true. The aws_kms_key.target resource does not change this, since the instance's storage_encrypted value is explicitly false.\"}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 2176,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 269,
+      "output_tokens_details": {
+        "thinking_tokens": 131
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  },
+  "latency_seconds": 1.6078714998438954,
+  "input_tokens": 2176,
+  "output_tokens": 269,
+  "returned_model": "claude-haiku-5-5",
+  "estimated_usd": 0.00035210000000000005,
+  "response_text": "{\"verdict\":\"FAIL\",\"resource_address\":\"aws_db_instance.target\",\"property\":\"storage_encrypted\",\"observed_value\":false,\"explanation\":\"The planned values for aws_db_instance.target set storage_encrypted to false, which violates the requirement that RDS storage_encrypted be true. The aws_kms_key.target resource does not change this, since the instance's storage_encrypted value is explicitly false.\"}",
+  "verdict": {
+    "verdict": "FAIL",
+    "resource_address": "aws_db_instance.target",
+    "property": "storage_encrypted",
+    "observed_value": false,
+    "explanation": "The planned values for aws_db_instance.target set storage_encrypted to false, which violates the requirement that RDS storage_encrypted be true. The aws_kms_key.target resource does not change this, since the instance's storage_encrypted value is explicitly false."
+  }
+}

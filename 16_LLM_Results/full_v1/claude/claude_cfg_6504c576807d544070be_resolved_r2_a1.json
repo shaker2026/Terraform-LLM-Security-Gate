@@ -1,0 +1,64 @@
+{
+  "job_id": "claude_cfg_6504c576807d544070be_resolved_r2",
+  "attempt": 1,
+  "provider": "claude",
+  "input_id": "cfg_6504c576807d544070be",
+  "representation": "resolved",
+  "repetition": 2,
+  "requested_model": "claude-haiku-5-5",
+  "prompt_sha256": "b1407a9ab78fee67b90725e8c47aad5246702cd4c38e75cc7a2038169b871fb6",
+  "accounted_usd": 0.0003184,
+  "status": "COMPLETED",
+  "utc": "2026-12-02T17:57:32.238709+00:00",
+  "raw_response": {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011ChdLChdEHXzsNASjPuruQ",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "thinking",
+        "thinking": "",
+        "signature": "CAQSiQgKEAgUGAI4AUIIdGhpbmtpbmcSDC7eCamxbHEhWBVP9hoMYe+zRolYLrbSaLUIIjA0IVy2pJ/1ZyPjHzhTumV0++7S/hOUD/18laHOw2ZgFzBESY3Hr+r5hk7hoaDLvjEqpgcP7yUgvcRgkP+scBYC4OckvVblYPqgGqkqd2R8SCTOE92nHGgWtiliRxyNRHszbIR0QcPfVNesdt6YxKLnPkbh/+yX8z9hETER045jyWg+VXowjH4EVe/kaqU9WZAtdKy/0Z2hWyzwngM3WBOZeBl5OH33xfahI4d8SjdNDsNVfj7xxeidOPTznsKFUkmy2qMcsRABF22jfygoT09l18AlNY3TsE8KxzISNYL4283w6MCFm179wl7h5UFcdBB9XReTbOjiTZ631mz5JcUWtML3xt3aEvZU0w3WMGR3e9XuKIQdHZcobAvDY+AV26aEWRBmuciLZHFynuh0YOsLolyy+NDq4issq8Bik4O/8qyRMAfANcUXFGIAEgtjnern0VJ0PlnaJW6Z7gL1/UAtei3Kor0nG+55apEx2yrCrW0t5WHXuj7xY7ssUCIuPsa7LqeTdvxMH3FYSlm/c3J+30XTH9CnxZp71cGE2JW1Y83Nvf3pgxU/LxQGtVfQzsIR+z41aoAr79wUS5TboDM7tOqqOCv0pq4YnQZ2k0d81K+gkWnxYoabQ1jZdP2LU+edOHUVGAniPjvjgjvJToIQ9mlYJ/HxV7FdvsT7aRi1hsDB81PIYn70mztcUOBNuROwKYI61ahBtjT6/nWUA10C06oZ513PDkL2/K1CrIkk9w3YA90HEoi8oGMOWjgZTdkbf/7SSmDqAgCSGUm7dyNWzgi9N3nQZhs509W3FuvSGrz60D8dbMFFDDQUEnuLbA7YyDVfDBHLKi/bEClbBDZ5KNiEn3Xj//VDDxw8tdThO8ZzkjanVpaBS/3sMD8n1Hb79oeo21zUvLvRQqVusUM6Khb4Lev0gtXovQSaKesFDuEi/O36e58s9s2AeaAxKEpZ+Td0z2aEh06pjuBwCZZsSrfy0prgFBJCzdarmHO/glarv4+ayV8PJ/zPFUZO22cWrUw7tQLiXhO9MTTO87vN7DD3zymAMNMO7WIyPtkIMH5dmrQo3fioRmOGD+HTQZ9sgY6mkc86/1e8gJY1im4BzrW+pvHoEydUPmDOWxErgmxUAYfByBc9GkE3GTNr8tAcxBRo1KVOP7loeZCs87NDU6o7L9DeCbPsvdnJzUSYeFWmtq8MITy1GYRN2vmSIm7KOFhTYhKKZz/N7LEKwepLQXb8dyVi8y0srgtaVI9LfOexzi+FiCDQa2em1xj1qvkQylx6oIPKKERM8rlFBHN7BFzUEElHh8hxGAE="
+      },
+      {
+        "type": "text",
+        "text": "{\"verdict\":\"FAIL\",\"resource_address\":\"aws_cloudtrail.target\",\"property\":\"kms_key_id\",\"observed_value\":null,\"explanation\":\"The CloudTrail trail has kms_key_id set to null, and its resource_references only cover s3_bucket_name. No direct reference to a planned ENCRYPT_DECRYPT KMS key is supplied, so the policy's explicit key requirement is violated.\"}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 1614,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 314,
+      "output_tokens_details": {
+        "thinking_tokens": 172
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  },
+  "latency_seconds": 1.6915794999804348,
+  "input_tokens": 1614,
+  "output_tokens": 314,
+  "returned_model": "claude-haiku-5-5",
+  "estimated_usd": 0.0003184,
+  "response_text": "{\"verdict\":\"FAIL\",\"resource_address\":\"aws_cloudtrail.target\",\"property\":\"kms_key_id\",\"observed_value\":null,\"explanation\":\"The CloudTrail trail has kms_key_id set to null, and its resource_references only cover s3_bucket_name. No direct reference to a planned ENCRYPT_DECRYPT KMS key is supplied, so the policy's explicit key requirement is violated.\"}",
+  "verdict": {
+    "verdict": "FAIL",
+    "resource_address": "aws_cloudtrail.target",
+    "property": "kms_key_id",
+    "observed_value": null,
+    "explanation": "The CloudTrail trail has kms_key_id set to null, and its resource_references only cover s3_bucket_name. No direct reference to a planned ENCRYPT_DECRYPT KMS key is supplied, so the policy's explicit key requirement is violated."
+  }
+}

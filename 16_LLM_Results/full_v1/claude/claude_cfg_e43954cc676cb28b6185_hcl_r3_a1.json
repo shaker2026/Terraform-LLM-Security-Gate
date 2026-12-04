@@ -1,0 +1,64 @@
+{
+  "job_id": "claude_cfg_e43954cc676cb28b6185_hcl_r3",
+  "attempt": 1,
+  "provider": "claude",
+  "input_id": "cfg_e43954cc676cb28b6185",
+  "representation": "hcl",
+  "repetition": 3,
+  "requested_model": "claude-haiku-5-5",
+  "prompt_sha256": "4cc6c45340f70587b1292d01bc5cf3246f103ee283ae26d64c2b0e0ac0a59ab5",
+  "accounted_usd": 0.0001889,
+  "status": "COMPLETED",
+  "utc": "2026-12-02T18:07:02.303206+00:00",
+  "raw_response": {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011ChdLviykwCFLUco9ugBBd",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "thinking",
+        "thinking": "",
+        "signature": "CAQSgwcKEAgUGAI4AUIIdGhpbmtpbmcSDAKbNjjN2HJgN+bk3BoMXo0P8YpBl4FfWotuIjAa/ZhzS3Mme25f80OQzRcjsnSbOdSYWtKuO5GmmiDnDS3V2Q4A7lTdyF44JkY/yH4qoAY4YrPMHH78+LDhdnC0/AIM+BV4p3Rv48SYoNtrprm4UCxOK51IOaKXvxhBdevx7DRbDpXMqVXeGaPCGbZLnH5NoqfeKslul7D3cOlUd23m+x7nP/eybjawjNTpqyQjBb+hjbVD9ZInoHpdvCJ+qRRvEclZBQfLuqos6CX2Ik+V8A+DylnWERvDdLzqAmnyYaNurY1YCrRuuR90Lz9JapWHXR3X8ZYp47Rz3YnPr5MCgRCGPHXJChZYPvef1OPjj9jC8w45V5Vubc0Qs8WpMnRYiMnOB4d2bnFBsRjbDV3JCg19wT0uXqzUNxjrTJoKOFh+GwJWraPYNYqNYl/s3tVbiH9jEcPhscrETMrLnMQHYgfmTw/cYYAFNzKFe/IGtdoLBpWkX6X350eIm8+dUr1vSzzdwroiAIRkWjH151UPpZxYgQaEzbIWFWLEHZk5CUpELy6E7cmIbXHe4OEQrxuuGv5bv8HgYJzHSyJrw7/D2eQl++S2Tn0FZR6qCRwzrYCVpx8TDQnNYOu7bLMZbsAJdNsvvnuYbCSNa1Mc/H37vd+/HFt5nSyRo4EBIFblyV9H1tupxz9b/bySVsfeng/D5KCqRsWfHDiHYyUTiyi6RNeZNVc67U7B+/KYQixFYoFoSSO4fC/thR2ubF+L27wMUZ4g24JccA4sBSvrMJOewjDV5trwFKQVwXfPGgNpHPxza6iSSaS1er9fmyvsYFqTMfvq54tVwf7dkbvNKXKeD+NxphD5oUs790owE9nf38OQokutdnaATWJJlz5aim5ov1JCxEZMCYD1zjlW6vcWvDG/bvR6SCBjMEiF9KjlxjsR5DD6wxdXhHtbsNG8KJnYHu5siR1BqtYdWZghpV8U2aNe9j30E9eV2LeAcvkxeR69kgyTZIZyk6NcG31yK3G2HCG2X3jMRi3urL5Z0vjF6sfvyRcsbWWyt2V+/CUU35AwYGBU3BKtCxOxd0o0LICrexUrStNxwiLFzibf3oPeiU4e8jOzzHOu8Fda/syYjPjJ3fR1c6FzMhBThx4CWJleQ43cgluVTi9OuimyPK4FJhgB"
+      },
+      {
+        "type": "text",
+        "text": "{\"verdict\":\"FAIL\",\"resource_address\":\"aws_db_instance.target\",\"property\":\"storage_encrypted\",\"observed_value\":false,\"explanation\":\"storage_encrypted is set to the conditional expression 'true ? false : true', which evaluates to false. The policy requires storage_encrypted to be true, so the requirement is violated.\"}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 784,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 221,
+      "output_tokens_details": {
+        "thinking_tokens": 108
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  },
+  "latency_seconds": 1.2662114999257028,
+  "input_tokens": 784,
+  "output_tokens": 221,
+  "returned_model": "claude-haiku-5-5",
+  "estimated_usd": 0.0001889,
+  "response_text": "{\"verdict\":\"FAIL\",\"resource_address\":\"aws_db_instance.target\",\"property\":\"storage_encrypted\",\"observed_value\":false,\"explanation\":\"storage_encrypted is set to the conditional expression 'true ? false : true', which evaluates to false. The policy requires storage_encrypted to be true, so the requirement is violated.\"}",
+  "verdict": {
+    "verdict": "FAIL",
+    "resource_address": "aws_db_instance.target",
+    "property": "storage_encrypted",
+    "observed_value": false,
+    "explanation": "storage_encrypted is set to the conditional expression 'true ? false : true', which evaluates to false. The policy requires storage_encrypted to be true, so the requirement is violated."
+  }
+}

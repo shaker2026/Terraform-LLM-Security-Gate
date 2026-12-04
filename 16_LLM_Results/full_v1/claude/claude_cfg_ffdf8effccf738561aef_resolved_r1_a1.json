@@ -1,0 +1,59 @@
+{
+  "job_id": "claude_cfg_ffdf8effccf738561aef_resolved_r1",
+  "attempt": 1,
+  "provider": "claude",
+  "input_id": "cfg_ffdf8effccf738561aef",
+  "representation": "resolved",
+  "repetition": 1,
+  "requested_model": "claude-haiku-5-5",
+  "prompt_sha256": "3c6665e1f4773b012f1fff211937fa8c3236f53f9a929fe9ba50a382ede1c7d4",
+  "accounted_usd": 0.00025889999999999995,
+  "status": "COMPLETED",
+  "utc": "2026-12-02T16:38:12.533104+00:00",
+  "raw_response": {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011ChdE9qhd19FKFCepXutVq",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"verdict\": \"FAIL\", \"resource_address\": \"aws_cloudtrail.target\", \"property\": \"is_multi_region_trail\", \"observed_value\": false, \"explanation\": \"The aws_cloudtrail.target resource has is_multi_region_trail set to false in its configured values, and no unknown mask overrides this literal value, so the policy requirement of true is violated.\"}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 1974,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 123,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  },
+  "latency_seconds": 0.9424233997706324,
+  "input_tokens": 1974,
+  "output_tokens": 123,
+  "returned_model": "claude-haiku-5-5",
+  "estimated_usd": 0.00025889999999999995,
+  "response_text": "{\"verdict\": \"FAIL\", \"resource_address\": \"aws_cloudtrail.target\", \"property\": \"is_multi_region_trail\", \"observed_value\": false, \"explanation\": \"The aws_cloudtrail.target resource has is_multi_region_trail set to false in its configured values, and no unknown mask overrides this literal value, so the policy requirement of true is violated.\"}",
+  "verdict": {
+    "verdict": "FAIL",
+    "resource_address": "aws_cloudtrail.target",
+    "property": "is_multi_region_trail",
+    "observed_value": false,
+    "explanation": "The aws_cloudtrail.target resource has is_multi_region_trail set to false in its configured values, and no unknown mask overrides this literal value, so the policy requirement of true is violated."
+  }
+}

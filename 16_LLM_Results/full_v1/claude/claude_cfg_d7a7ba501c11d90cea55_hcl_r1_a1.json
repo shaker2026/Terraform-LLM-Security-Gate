@@ -1,0 +1,64 @@
+{
+  "job_id": "claude_cfg_d7a7ba501c11d90cea55_hcl_r1",
+  "attempt": 1,
+  "provider": "claude",
+  "input_id": "cfg_d7a7ba501c11d90cea55",
+  "representation": "hcl",
+  "repetition": 1,
+  "requested_model": "claude-haiku-5-5",
+  "prompt_sha256": "b6de1e4ffc86b08fb640060f44511a0b0155991d58f258ff258943fe8dd8ceb1",
+  "accounted_usd": 0.00027160000000000004,
+  "status": "COMPLETED",
+  "utc": "2026-12-02T16:26:58.383368+00:00",
+  "raw_response": {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011ChdDJ9RqUgkBWrYTWen6v",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "thinking",
+        "thinking": "",
+        "signature": "CAQSkAoKEAgUGAI4AUIIdGhpbmtpbmcSDLFENLlSpCYinrTp4hoMuBl4pwhhbadMqdJMIjCmerZPTL2Af+iKh15NAidNuopw3mG82TwRBPxYrARc3eO/30gfQj5sutEQoEpeH/4qrQnp0bx5mk6We6NAeQY5nb15nR0luPUJBrIZeLOryYQpRRygA6wLmNglFQFaJnfwKk5C4l83aBgwqU4Jr8aObV1zTbYXw1iOziPoPKfT0qfQt16/vFr9AYFNVG8/eYFTh5+v1KdZgv6ku4wIH4QmcilBPI4ev1sEThGxCYO+X+pOxZRhkMJhlyXYdK1Sj28a80zLqR7H+UIOol2GoMSuraWXiY2M8+7RE20LeJ4ee9XN9Su7XJ2yYYieAoI+FAs5FdXLSuYoUyG6u9O8e5W0SeOzKbp+qhlo2oGxZgI/+YYiXMqBwhuRodtd9BPJ1i9Vht4/tpNNB4QeyI3XM7fbsPbrKHU8BANPeKbX/2p1XuC3ZjdZBUWVWz7io3utFXvWW9BjNZsJmcousndoeatM5b6DdfpRb00cibFRZGH1H6BVPVAplu1wp0dlJH1ZqdepbDn0SE62QPNEmDywkR56JbBHB77yGFGubCA1E8ZuzfA8dR5PLAPGi0igKyLHU6mpYbGRDSGN45Gy1AhrAsJJtVHijD7riHfWawCRiKXo27MIzxUve0OEr+pc7K8wzdm8qekvK6fm9Cb9BmUGT4fQjIiggiRFn7Zuf9KzPnujdO+KSU8Qz0jgurE/LkJ3IeYYq9y4Wo8R1CykdcTZB7SE15PTMK79lZt4oz/A8WMu5xcCrrri5Yon5TCanXO2egUIYZxXzIe2Bw36LVMpM5pzExkfO64oLvsl30PjQxt+/VbYG0TI05Xeme/7999C7Hg2OtLZP1eRg2trJvRUQOKJzd+Cb2V8Az/bwQu5z0oXVo+VFGoMPziPjIkblmaB2YEOqgl8NRDAc8QPotEsNYQtGDRT1bfdjfe1w/v9e2hs2xwSIPQMfTik+t5UQ7X0gwy46+zfivdtCPNVo9LcjSfT7lPizPpaH3SCNzijmxs3DLyKlyql74C6Y7yOcvNbMiT7sHPINmi4MrEPS2fSS2nUplIOOKD6pqN8QVPFD8LRA+n58pXvuVmxvVFjkcT0MHvslGiDAMqvioLdZ9VsMs2YHE9JY9GbP4AO8fxt7F2QTCZvT9anGzhaBhbb3HEZ7ra8tulhv8xvLQuYlTmYq9E14ZsWbynihYlyAGyzqRLy9TmXJ8m3Nm4edP+khLHM6o/f555I7TDfCJoU1DHlmayBo4gLYdRPaDRGrtCHF0KxVcs1WT3YljSoFD57ALlTWuOfXcwxds5Wj4LpKtyEwptylZIg7no4bpBvtikKavk8qV6PHRRj1Rg6HwAZlYk0RXyLCnyLbZUU/YTR3kXIvaq+AXxV2w0CUG6d0KYR36CJCrJb2IgI2sOYezwMuX8sSqAcerLrM2QTasniB63W79rLjU1FIU7r087ZShkiH/MdUjMM1GlaGuH5j9hkUatSaNApuCM/d46TdbYu3EPhQn5aK/bEjfp/7iIiD/XOR9Oj6rw3wrcM6OFESXB7zAsyTnLuhU/sg0n2jVwtYM9Nqh9ERsC9xb1+cZ9yEDzQRadW14w8a57ksCbVgXfR2aNbTN+zPA4kCpsgdRjeLkHQ0HFOKm+W+lcwRnRLd3sVA5j+Cs1fIzyztD0d3RYW+bdUKqcYAQ=="
+      },
+      {
+        "type": "text",
+        "text": "{\"verdict\":\"PASS\",\"resource_address\":\"aws_cloudtrail.target\",\"property\":\"enable_log_file_validation\",\"observed_value\":true,\"explanation\":\"enable_log_file_validation references var.research_mr_0, which is defined in file_02.tf with default true and no other value source is supplied, so the resolved value is true. This is based on the supplied declarations only and does not verify runtime values.\"}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 856,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 372,
+      "output_tokens_details": {
+        "thinking_tokens": 240
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  },
+  "latency_seconds": 2.0085809000302106,
+  "input_tokens": 856,
+  "output_tokens": 372,
+  "returned_model": "claude-haiku-5-5",
+  "estimated_usd": 0.00027160000000000004,
+  "response_text": "{\"verdict\":\"PASS\",\"resource_address\":\"aws_cloudtrail.target\",\"property\":\"enable_log_file_validation\",\"observed_value\":true,\"explanation\":\"enable_log_file_validation references var.research_mr_0, which is defined in file_02.tf with default true and no other value source is supplied, so the resolved value is true. This is based on the supplied declarations only and does not verify runtime values.\"}",
+  "verdict": {
+    "verdict": "PASS",
+    "resource_address": "aws_cloudtrail.target",
+    "property": "enable_log_file_validation",
+    "observed_value": true,
+    "explanation": "enable_log_file_validation references var.research_mr_0, which is defined in file_02.tf with default true and no other value source is supplied, so the resolved value is true. This is based on the supplied declarations only and does not verify runtime values."
+  }
+}

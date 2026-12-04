@@ -1,0 +1,136 @@
+{
+  "job_id": "gpt_cfg_64fa79cf5ec9ab0e89cc_hcl_r3",
+  "attempt": 1,
+  "provider": "gpt",
+  "input_id": "cfg_64fa79cf5ec9ab0e89cc",
+  "representation": "hcl",
+  "repetition": 3,
+  "requested_model": "gpt-5.4-mini-2026-03-17",
+  "prompt_sha256": "23ae7253c4d0d391dea67a930375a650fecf8a515f4af787044ff80462e7ed75",
+  "accounted_usd": 0.00075225,
+  "status": "COMPLETED",
+  "utc": "2026-12-02T16:56:25.018651+00:00",
+  "raw_response": {
+    "access_programs": null,
+    "background": false,
+    "billing": {
+      "payer": "developer"
+    },
+    "completed_at": 1796230586,
+    "created_at": 1796230585,
+    "error": null,
+    "frequency_penalty": 0.0,
+    "id": "resp_0ce5c6e87ede25ab016b104db9141087d180a6a5fd137b5e34",
+    "image": {
+      "context_compression": "disabled"
+    },
+    "incomplete_details": null,
+    "input_transformations": [],
+    "instructions": null,
+    "max_output_tokens": 1024,
+    "max_tool_calls": null,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "moderation": null,
+    "object": "response",
+    "output": [
+      {
+        "content": [],
+        "encrypted_content": "gAAAAABrEE25Dl3P3Czxjuse9clMIGHZVFjOW7ytZ5erOZuGM_2BGJyKfSEg8TUPC9YEcB7-jEzvyyhxhiipT5KE1px_yCGpvGjA1XA06irOEpOzq10hQ8m3zBtMfFmWAY_PCHOUeQtM9WQEoy5jnGpsSQAE7YIZxSUH_FtpI6TUf_L4r78u_DySJ_fs4N3MZuRzSseI2Kcd1eZLIdKWwd7xUdBS9V3wyFImPUlQg0j-FxMHo6vdZ5tmj1IX7njtPtxixGfCi78gWowee4rOr-8QXUbulF1U861rcoM69Scdv5errQvp5n79nTm8ZLTymgPtgXBvjuTxZlt-FQk2OlYLqv5e9b647hhZsz2HNVu5RKbNh9a2OSgRdNS41YENYn5IVaVv2UvS0f31fstIJKU_bTcX1liRCSN_w9EtpuaoVjudN_iVVGCiasLVGuqm5pOaiX_EGZTjtcBUYPVqwKiSVJZS5eT5hr-mSVVCcZcjnJPmWuygIPCopB5zsG3gIHKKicbXUTqUPo-3Cfm0mUa33B9Qn8_g1T63bDGK0HkOo4RMnBQEt8d7MCfofLI9LoVXMUuMQmpAmoyaCW--RWfEyHVoIgSEVcEgA_ajk0G7L4JtGFLY6CNxFXt6l4VWEAe5plv46nJzv9oWEYkpY4zjbrqnB27RQRevQyCO5-5bRJfinlqYhqS6rUK0Yp1R2Kxv72eg0Vl6DGEJUIxQiv8zw6mDamp23VeG7Cb8pA0eIS8hyJGqmdBooqjEXDbD1YVIqb7b3onF2mJxiQUjo-PE3S-w9OkwVHgomfRnXdRneya92NryNvp4t-NblsxFvJMxJJN7FEu9OnN4glCP-kGgUJPxJ4scy3l6g2_CsROyC7fRPOJskxcaQ77ANI9DZ6Sh3WFHRq2f08c-_nDd8DG3jJCwgp8leZ9Qdu5uxivDTV21OZ9QxitTHDSeUgLuirBVNDRb1BvdjPsf7DkOZZzMW6M1WCjGT33ZVGqgqSnp2QRI2qIbHgiZrkHUpZINlNNkPlR_r2JlOVKaF6KMZiNIw_rFYEdNt01F1Hfzn3wg0FAW4ETxgdc-3YfAzjoNrYimuXegrRhFgCNYbqLP6b3zWKM5EK6wfFLMVBpi3HkbuLrgFEMcbGJRTeR4S6XK7yVvdXOefdj8iWQIF_iUgM0weL6zuE27XMZxHg8gi1JMKUVlN4SF2z2g_dJEGw3uW1w0sbyliSW50rXm1ZXO7fK4YGCeH0nJv_NyEqvgq7tNSTYCAu-s-OhLUBLXij6fHn-SslPFgAprIgjK-LlfqpKEFvf3i_ibQLO-st2ACXjWCcypG3Ui9Dz_SVkpRi01FNqGCYROCI_p6yeZVMY5YThpiFhoLg2ETMun5YMNuzjOLMeu8JeejgzIJzv_-k5FKecoT3JaCRNSkJ9KEIU3TEXs7EjSw0S9lmx60usKGpqfL04jxCG3l3tiJrPhm3xN9tLRAYYJUA53QdCxeY1X2gq_-oZb3Iu3J3pUcsmYCW0CY0OclSvTzQDn2g1-bfLcsj4U7hh7JxIkYT50G5kuDXdtKXY8FB6JPeNQTTC-BDjNk1PywXf1-GiS-CJjB4bWaA8xI0XL-OJrMaDhvQI90hDMNFp3sp7lQ5KHzCgP8btmFf7MsWDFjuCP384EiF7KofkOcykXsu1YRX7eRnpFYK0Ge-8_U1wcLEOMei079ZNWr1hvOVFHV8hCM9Hl-QR5Sd8IkCd3XIr5CyoFV0x3oZW-p0a6bmdCM3fSPR4Kh6ML6FMbkZ4Txc9ne4XDSaSh1tGx9QJqy2JsAqQrounTyaZuRqKFLosITPN-Ov8bHmwwgwhfWJMUWU1aohb56Gsp6kx_IWTUX_VneJQWC8iIrhLwh1sm6jvArJx8-DBXCwCNowdy_iQHTd9zf-P3SvRRC8cuCTTXlvY55eoxjXvxcsn-xY2fWvDolyIGG7TUXjRvu9LBMwcCpcuiQr5GGgG6Hk4DhmD5G5CzyjhyVkSBQCW2IpOZP9gC1G14GnphwKx7ZQukMkPZDr956VL1hHVwVfKO2KL773Pl1EDFB1uRro-8SDWCv0E2w_dcFS5SUdCJnROqlr3yYloKtL_V8aWm-ie72qPOZxkmzESNdS5Bw5ko6HqGjGL-MzNBaQ_xsYeHRGGJ8MF3zKMO7Bdmt5mdbhrliNTc_srG1lLsT-IctZJ6CrsKwfd7czUVLGjIYAaWevild1JrJGnMEqz86hNHkURP-1wsDNMlmtuf8q3K_97Y54saoSZ0S1jvTxeAORK7cHrgs-KvbAQ_YI8xhuPTxXHbe30gBZoiv1Bj7vWiN4ecW7k1MRbHoZB5qc0Np0X68AAI0sZrnyQRV7gpmGhXb3VqVBoUnnx35v8xSiDmah5lKxzSp8d1DlD16rao9jEjXO_9mh9SjK4-jYWy5674-Itt-_iJhk-AkoSX5KzgefDwthE3dZlkHk9xxLKFd3Cc2y2N9oJjFrEtTr1rAXKmBcd9JVxZBR1EM0s2nR-8tNJVCYDREsPmAlHaqzhd6KnJIXZTXoAyC-PzFL-dI51l-WBk7YxzXzd62uzfqJOYEwgAGxK51d6A4Hmuir-urb3C2315uwU5mOnnZIJQSvVmMZnvD39GghXf8WFH3pm8Owph7tnVYdUkmJysKUYUyv3rQYsE97-K6aEj9l1RUtt6q7pNqyoRhMt9ELForqPS0BTTZGw_OIhS4pSpr04ooyD8oUnDDp6JzMbNmL67ddwN6tU5a_zvkG09",
+        "id": "rs_0ce5c6e87ede25ab016b104db98e2487d1a9fc8771e0733311",
+        "summary": [],
+        "type": "reasoning"
+      },
+      {
+        "content": [
+          {
+            "annotations": [],
+            "logprobs": [],
+            "text": "{\"verdict\":\"FAIL\",\"resource_address\":\"aws_ecr_repository.target\",\"property\":\"image_scanning_configuration.scan_on_push\",\"observed_value\":false,\"explanation\":\"The ECR repository sets scan_on_push via local.research_mr_0_next, which resolves to false, not true.\"}",
+            "type": "output_text"
+          }
+        ],
+        "id": "msg_0ce5c6e87ede25ab016b104db9a37c87d1b6af9d2d386e9d7a",
+        "phase": "final_answer",
+        "role": "assistant",
+        "status": "completed",
+        "type": "message"
+      }
+    ],
+    "parallel_tool_calls": true,
+    "presence_penalty": 0.0,
+    "previous_response_id": null,
+    "prompt_cache_key": null,
+    "prompt_cache_retention": "24h",
+    "reasoning": {
+      "context": "current_turn",
+      "effort": "low",
+      "mode": "standard",
+      "summary": null
+    },
+    "safety_identifier": null,
+    "service_tier": "default",
+    "status": "completed",
+    "store": false,
+    "temperature": 1.0,
+    "text": {
+      "format": {
+        "type": "json_object"
+      },
+      "verbosity": "medium"
+    },
+    "tool_choice": "auto",
+    "tool_usage": {
+      "image_gen": {
+        "input_tokens": 0,
+        "input_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 0
+        },
+        "output_tokens": 0,
+        "output_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 0
+        },
+        "total_tokens": 0
+      },
+      "web_search": {
+        "num_requests": 0
+      }
+    },
+    "tools": [],
+    "top_logprobs": 0,
+    "top_p": 0.98,
+    "truncation": "disabled",
+    "usage": {
+      "input_tokens": 439,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        },
+        "cached_tokens": 0
+      },
+      "output_tokens": 94,
+      "output_tokens_details": {
+        "reasoning_tokens": 24
+      },
+      "total_tokens": 533
+    },
+    "user": null,
+    "metadata": {}
+  },
+  "latency_seconds": 1.2658576001413167,
+  "input_tokens": 439,
+  "output_tokens": 94,
+  "returned_model": "gpt-5.4-mini-2026-03-17",
+  "estimated_usd": 0.00075225,
+  "response_text": "{\"verdict\":\"FAIL\",\"resource_address\":\"aws_ecr_repository.target\",\"property\":\"image_scanning_configuration.scan_on_push\",\"observed_value\":false,\"explanation\":\"The ECR repository sets scan_on_push via local.research_mr_0_next, which resolves to false, not true.\"}",
+  "verdict": {
+    "verdict": "FAIL",
+    "resource_address": "aws_ecr_repository.target",
+    "property": "image_scanning_configuration.scan_on_push",
+    "observed_value": false,
+    "explanation": "The ECR repository sets scan_on_push via local.research_mr_0_next, which resolves to false, not true."
+  }
+}

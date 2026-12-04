@@ -1,0 +1,64 @@
+{
+  "job_id": "claude_cfg_b1b5f7a94928a7ad9fb7_hcl_r3",
+  "attempt": 1,
+  "provider": "claude",
+  "input_id": "cfg_b1b5f7a94928a7ad9fb7",
+  "representation": "hcl",
+  "repetition": 3,
+  "requested_model": "claude-haiku-5-5",
+  "prompt_sha256": "1866aa21022462467e7803edb29eed13c066af9c0b960648f0c025ac6d60823f",
+  "accounted_usd": 0.00026260000000000004,
+  "status": "COMPLETED",
+  "utc": "2026-12-02T17:32:27.093091+00:00",
+  "raw_response": {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011ChdJHkN64PqPahG76RoGL",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "thinking",
+        "thinking": "",
+        "signature": "CAQSzQgKEAgUGAI4AUIIdGhpbmtpbmcSDCWLazfOVHyaMKa8jRoMoIDHP5u3qT4U69hSIjAUjIua0WRszpcWy8gtMpgHl7fmJsNnNkmG79RmBuLocNGjouFYbPqY4nZ5KPuaCNEq6gete+PpeEAbE8LuPEuKv4y/FAIYaGFDEh3NDFw8vttNPb4AUXk4v+ySVbr3RUNZLhfIDAUl/p+tPLW2MwVuAm6JO3hedzAhzdU3f+vF05Qqi/3YAqBwxlr4jmY39HJWjgP7yYRp2IHqw/2dlZTxzJ5ps0IFBLsHGqTg6LXdndwCrdK927q0IciWoFAwO3K1ed7K7V5E6nxuCFhBVJXt/uqIkkW92/xjtggi5KiTl3gf3pYSwUCaZcgF5sJB2sv0iOSJH5vJBAslEEOVon+d3NEsJ45VvGHUi/R5CVH5MmCSqdbCrk/ZU1sy0cusQNNC9OH7go14pzRPiNtRYooGLmr0EQ2lUBHgQLxLAlmv0PahK/VQwnQsQcMaVKAHMf1vLByqaLoNtO9SPuQ2gl56q4M/aL1iukzf/dic99eoWm42wmqw4cFgRzqHH+aZm5omrBVcfEN1PeebnqOS04YI0NFNtP9piMH1lYaEAiKUkTBSSNmHgMnHii21cOKTFE86fBNIjBPgpBPcd2fwZI2gZeTVib27bOPTyGTPG1ye47VDXbU1RmL0Uk5Zo+ubCcUtTpkAj0/aN5yvOdK/kGmFHs3B1UNjKBVXKnET2bGPm95wrWEPZdmNk3O/5ElRaarAOqvAZUo5n+cmQLnRNny7yC0/PykBqp/Qo4+tQ4QU4Ygpd888c8t+roc8n9fhX46jIp0OUp0o+/50f0yH/VlYmTzQ0j9eHy6YPg9FP0mwxd8P+ad9vOyQna5mWzTDr1FUEuiRnYpZsmAg0ETEO1Gv2pTm9rYGYoKU4chjDbpJr3fi26oHj4TdslaCfJZXx5NgK00+yaOwO0cEcRaPoVEBx2YMWPF8En3cL3lZfu+tgISftN37Qa4rKcdwSYJHR+A2owmDrAlOZQOZiljEgcMO+OCzv9Ydf0fCmFyEZlBfqMouVZ65Nq9J0nDH4SkZWCF45cOjV+HBOVRVRPynk1krCzPtANNGe7c6E+J79Pk+aMq52L6loz/4NSrexynGg/VCnv1JLtmqO9UDFriIV892H6I7UnHlGUC7KKy7YWJn5kLkZCTz93gsIhrNd1I9HIa1rqIcvqNOSu17Dh6vmOl7q1f0ugPNtPj0uvwLeiLUQSpDAumHMlysSb6F8T5+bHKddKPPz2PXtPdHuoDKSgck6w43q5EBHMGrzxaMp+7JblWg0WCunHhVrDXkvR3/oZTYdkGGyC+eaKxIgBrdO/qAj79N7zMKr+GozsiKamPw/3LuMvo9ALGjgYBOMtgY2alEuBqKCcJsNAvnoguvUtxY0bN6NMdiLwaka/i0NGYv68ZTcku0mWpZqbHfx3oYAQ=="
+      },
+      {
+        "type": "text",
+        "text": "{\"verdict\":\"PASS\",\"resource_address\":\"aws_flow_log.target\",\"property\":\"vpc_id\",\"observed_value\":\"aws_vpc.target.id\",\"explanation\":\"aws_flow_log.target directly references aws_vpc.target.id, which establishes intended association with the target VPC. The conditional traffic_type resolves to \\\"ALL\\\". This is planned configuration evidence only, not runtime delivery verification.\"}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 991,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 327,
+      "output_tokens_details": {
+        "thinking_tokens": 187
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  },
+  "latency_seconds": 1.6916166001465172,
+  "input_tokens": 991,
+  "output_tokens": 327,
+  "returned_model": "claude-haiku-5-5",
+  "estimated_usd": 0.00026260000000000004,
+  "response_text": "{\"verdict\":\"PASS\",\"resource_address\":\"aws_flow_log.target\",\"property\":\"vpc_id\",\"observed_value\":\"aws_vpc.target.id\",\"explanation\":\"aws_flow_log.target directly references aws_vpc.target.id, which establishes intended association with the target VPC. The conditional traffic_type resolves to \\\"ALL\\\". This is planned configuration evidence only, not runtime delivery verification.\"}",
+  "verdict": {
+    "verdict": "PASS",
+    "resource_address": "aws_flow_log.target",
+    "property": "vpc_id",
+    "observed_value": "aws_vpc.target.id",
+    "explanation": "aws_flow_log.target directly references aws_vpc.target.id, which establishes intended association with the target VPC. The conditional traffic_type resolves to \"ALL\". This is planned configuration evidence only, not runtime delivery verification."
+  }
+}

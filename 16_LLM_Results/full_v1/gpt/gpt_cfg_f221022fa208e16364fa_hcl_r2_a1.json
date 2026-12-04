@@ -1,0 +1,136 @@
+{
+  "job_id": "gpt_cfg_f221022fa208e16364fa_hcl_r2",
+  "attempt": 1,
+  "provider": "gpt",
+  "input_id": "cfg_f221022fa208e16364fa",
+  "representation": "hcl",
+  "repetition": 2,
+  "requested_model": "gpt-5.4-mini-2026-03-17",
+  "prompt_sha256": "bc4e3c5a99fbbe612bdf741944186a0c46f7dd6b47945af3e1343964f43e156f",
+  "accounted_usd": 0.00074775,
+  "status": "COMPLETED",
+  "utc": "2026-12-02T16:45:10.097940+00:00",
+  "raw_response": {
+    "access_programs": null,
+    "background": false,
+    "billing": {
+      "payer": "developer"
+    },
+    "completed_at": 1796229911,
+    "created_at": 1796229910,
+    "error": null,
+    "frequency_penalty": 0.0,
+    "id": "resp_087272eff7d73a93016b104b167bc087d1874c0559e95887a8",
+    "image": {
+      "context_compression": "disabled"
+    },
+    "incomplete_details": null,
+    "input_transformations": [],
+    "instructions": null,
+    "max_output_tokens": 1024,
+    "max_tool_calls": null,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "moderation": null,
+    "object": "response",
+    "output": [
+      {
+        "content": [],
+        "encrypted_content": "gAAAAABrEEsWbK9PuXw3PiaJN365P3qJfGqB5486bi4pmnlYereYYUQHk3ovM5rqWwsiUlrhidp72fKqynT4VHDhGVZ-7OAPPls7SM1lvlcvNQvoCOoNtanuBSOVoe7voSFe7BkDzCpZ0uBqzt3S79O5iysrg-1934GH3ZV5cEK6SnND8I_suFIXXyLqhqGXWE2S8XVo5uy3YIK8Ykq1wY5hgAqLK0GfAdD2JA-F240Hrkt-WIQEEZ2noZz87XGG6OHbIPOW-A-4D0vfbybdl9pZVBGtCW-CByt15I0rNY3YSCDQmCZVE0lutQIN_ulER4_9QFkat8Tpspnze_g2MoifCajo7leuxq610tKdixvzqEikl2dvvftcH-GyOg96f9olGDb8MZHonm7RatIWCwKUcgaiUGCX-RcALf6E2UWC4wY6k9X-T19MTLNXPqaMWaZdNOEjbSPX-W5dmprkMB-AsbqiDzaF2Z9PE6JZ30hw7wzFI61y73Apcs4p0wpZbwiOlomEZKJstMLRN3IUCNyGFqTDeqFpowV0qNPstRobxQ0vgmVTwr8T07z8zK8unECiGN72hX0eXm8dS3ZE4whvbZ6_hlRL3FCwtX0584CUBIqfzi0JrxB49FYbWR3yodnyKb_zhUMUlR8lusOsj7kDHL6ESPLNQTD1Z4w5A6uVNmquGE8IdOO9Ta2p5ZhaRO9scGQyK4yVF7d5k7GY4rwJdb18yQ0E01PT3aJ9Uo_8Ej_iHK5SDLjlyYNUl4XsaFdDtz8OFU-pFAni-DOOoefZEiyBuZ7Sg312xWpSMcKspDOL1cuJvkxfNFaEMn7PVcELtyZmdC4d5kWGfHZPqK0yK5NRMpWCg3n6QKeE3jPdS8eIetMtsRujOYvpXjUf59jAAuPmAPK_eHNORS_N1qVNpShNHhy8iqEjFboCY9S2JK_6dnFbsuiGSfUqrxT_jfEe2C58irY-_nwjYxxDGm0lHNLDH2dkQ8rJWYtWzbFJ1jTtA23SJ8d0Y_lvsfT1IAi88wKXfKpm3EUIKj5qJfWTRlgD26L0OhYaV0cAWADLdNxSq5FO-JQaTG7H0t9ZaL3KzMa6HFc6KVhwl3qeq81Npmhs-RLo9iuUjngGhkffQH2Yqu0Gk4uoKyEiJd7R4-SnWXZc3AmERF_Y6oBP8wGteLY1bQ7W9QIrd_XgssO80MVPMXfAnAf91MheFgqIyAgcPK9D_7K-3JtIyMu5hBU0Jnb6Lv3TVgfFSDBS2-ZFZuVb6xRgYXdR5YpBxrmmcK__xCnAQZsDPwtu1t_MaamLYKvQFqP8ZBB_Pca52tUjTcMP-bMJc92u2KNJPGRXSyhAGTOGwGcU81_lRsgvxCmffmr3GTeAJHelNQmAWVJwG575xGWju0LOwjLooHdQTrr39ENarAa_LRabqpZlU6ZA7zZb2T4JLcXHW5gR1iYAA33YPRAsQLOzhGuM_tScHTQfBbbWuusrn20p-E85qQ0c1yFaOlhKyl18dOlfkC7ueIG3EqYkUF84YPI-z4r8yzizh4mr4ZWS3GVdjjaQNB_-Evlf5WI7uioFd2P29fAI1YlkxkICgltlGFOFdZC_gskWpbx3ABBMQR_SF79w4Zyzx4I1MrYaupCDH3ZPlxqsRarGmq2DvauFlN75ISedIPa_1Xl0skGb27sBldvWWe6AEo-hRcfQ-v8uInWb3PwcuuZriKlp8FaW0-5EBUkr1A_pLMKTB6Ic3VtWnnltmg4B6Oq71KQQRmUYGfFDytWJ7Q8M8EZxGl__193l1hrLXLuZbem6Al2-3vqefsAv4pugCKPe4tgMykAhkfemwR1thyq128KNrlacbCHc0sle2QulgPktqD-OBXoluEajMR54p5zmo1zzacE91-k3aJu4_CGrvJ6Lki6Jm8NpBEZeaSCG1VAakB0XR8bs3zVaQVBdI0qTdHfSqSDiUIgkTocJme9KSjA4qlJh8WInrmmRphCcVoQoe4cIKPUVZZ7Bm3wnLo158gOo6KLE4R80r6Ub0D3nzLOVSz79LzWNGPhz0u9cjXl5OLpYf0zikBhsVhikPr5_j1lTDHotKYuaPhZXYGRhdhJI0_4TImIWQl0jby5JyhKiM_KQk6B2LQNrTZJ8xKgUeWFs7ZB2JSBqT_5L2fJh8cFC9BjTLkWmRF9gyAlUIn4VHLbKK6trqG8iIMjHDYNqGbYOv87BYOQ3sEgwjRG0PoQD9N3ldC9mUM0bGErzf2fUz-EB_n60wPPvZjIajKPvwyGwv2Qzdf2P4zrIZyn-r1vhEBSldn0hn8IKJ_V2lCsQcM1sg33TdsBEJ3YacOCHfAzrCEFTyBCgjjzLspCZzIkC0SvaiE-9krbf-Gs0TJvP8LybK9O8dMANphxUVagdN_H-0yKku64RZCg3R1x62UCcEH7M9XfRlP6aU0FgEgwZV07l5gf1EqV-AZToEywWRjK4CM8ibYvTQlpVCyUwSRe5tYtaFZYwcQf3TNIrg4Fe2NZsjN06Myf4wRM1xnrkXhO7nSgnnoefYICwUN-aau0cqVioBMDtnOYNMNjydVqmmws2kAIASowMQJG_310Um_rAHTAYVw23GiVtb6qsoSUm0dus7eSkPxZapkR4PbHso769m0bxKa4lLcfeXhL0X9eDUcwoUMW1Qo-RoWESwg9E_hmUaR89i6Z9OqiP6iOaUmWc1dOArmIu4lB7I0zmYrUIyHUB4KQBAL-9uiATNsGnxZ0DVJy_BQ_pWjiaGkV7gSmR",
+        "id": "rs_087272eff7d73a93016b104b16d2b487d1b4b500c53127eb20",
+        "summary": [],
+        "type": "reasoning"
+      },
+      {
+        "content": [
+          {
+            "annotations": [],
+            "logprobs": [],
+            "text": "{\"verdict\":\"PASS\",\"resource_address\":\"aws_instance.target\",\"property\":\"metadata_options.http_tokens\",\"observed_value\":\"required\",\"explanation\":\"The EC2 instance sets metadata_options.http_tokens to var.research_mr_0, and that variable's default value resolves to \\\"required\\\".\"}",
+            "type": "output_text"
+          }
+        ],
+        "id": "msg_087272eff7d73a93016b104b16e3d487d18970f7aabd94bba1",
+        "phase": "final_answer",
+        "role": "assistant",
+        "status": "completed",
+        "type": "message"
+      }
+    ],
+    "parallel_tool_calls": true,
+    "presence_penalty": 0.0,
+    "previous_response_id": null,
+    "prompt_cache_key": null,
+    "prompt_cache_retention": "24h",
+    "reasoning": {
+      "context": "current_turn",
+      "effort": "low",
+      "mode": "standard",
+      "summary": null
+    },
+    "safety_identifier": null,
+    "service_tier": "default",
+    "status": "completed",
+    "store": false,
+    "temperature": 1.0,
+    "text": {
+      "format": {
+        "type": "json_object"
+      },
+      "verbosity": "medium"
+    },
+    "tool_choice": "auto",
+    "tool_usage": {
+      "image_gen": {
+        "input_tokens": 0,
+        "input_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 0
+        },
+        "output_tokens": 0,
+        "output_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 0
+        },
+        "total_tokens": 0
+      },
+      "web_search": {
+        "num_requests": 0
+      }
+    },
+    "tools": [],
+    "top_logprobs": 0,
+    "top_p": 0.98,
+    "truncation": "disabled",
+    "usage": {
+      "input_tokens": 445,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        },
+        "cached_tokens": 0
+      },
+      "output_tokens": 92,
+      "output_tokens_details": {
+        "reasoning_tokens": 23
+      },
+      "total_tokens": 537
+    },
+    "user": null,
+    "metadata": {}
+  },
+  "latency_seconds": 1.479138100054115,
+  "input_tokens": 445,
+  "output_tokens": 92,
+  "returned_model": "gpt-5.4-mini-2026-03-17",
+  "estimated_usd": 0.00074775,
+  "response_text": "{\"verdict\":\"PASS\",\"resource_address\":\"aws_instance.target\",\"property\":\"metadata_options.http_tokens\",\"observed_value\":\"required\",\"explanation\":\"The EC2 instance sets metadata_options.http_tokens to var.research_mr_0, and that variable's default value resolves to \\\"required\\\".\"}",
+  "verdict": {
+    "verdict": "PASS",
+    "resource_address": "aws_instance.target",
+    "property": "metadata_options.http_tokens",
+    "observed_value": "required",
+    "explanation": "The EC2 instance sets metadata_options.http_tokens to var.research_mr_0, and that variable's default value resolves to \"required\"."
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "job_id": "claude_cfg_7f4c3b35fd3053e64810_hcl_r1",
+  "attempt": 1,
+  "provider": "claude",
+  "input_id": "cfg_7f4c3b35fd3053e64810",
+  "representation": "hcl",
+  "repetition": 1,
+  "requested_model": "claude-haiku-5-5",
+  "prompt_sha256": "44897c029ae01fcd02513d53b4294e404a50f183eba88c14a3aaf51c075f8145",
+  "accounted_usd": 0.0001753,
+  "status": "COMPLETED",
+  "utc": "2026-12-02T17:37:29.846885+00:00",
+  "raw_response": {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011ChdJg4ysvsZYooqdXmfTs",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "thinking",
+        "thinking": "",
+        "signature": "CAQSuAYKEAgUGAI4AUIIdGhpbmtpbmcSDEffbtm7JzGJH+4JnRoMA72RvR0J6thBAoHJIjBzAa4BW+IL13wTUqATDebR1nKPOPr+XBFHMSiGdn3qxw/RZlMRBQoZzo6S076CIF8q1QUf/qpamm7+VtUJwHD7O68qtTE47FISDR5cz4q3M3y3hijOV7hSm/UFYdzpUxW43Hfw6rHBb3wfAZiXZA3pY1eSKc4fmp/+cyCU6Pj8JGs0S+07F+By+3KgwbFQAGwu0UAdyXlkXzNblPrGGqZbmxotjr/CLrfSKVtfJkDO7MGWsRdPA9IgzGW0ai+GhS6pddwfirCbod4AMgEEgFacX6x7iGxxJDstUVhanCPZAtCqGOa9RPJyF8thnN0/ulP8QSJ4vuYPMvb9mjpv1/60RfO2kFSfNQfRk6KCN7JYVFLvRwmGKZL3QgmOR25NCkOtFHoHETul7PmEGULia6IKxuM66aXHlvk0kPH71gWJnZAn2QAFuQruY5uwvn1l5vltP5IV1ol4cK5vm2FXyksH179aucBjk79YVQnmveVNC+AbmPFBl+Cdfg2jD/i8GyBBqX629MA2++rnp0zMIY+wRUojAvQVJGN/y0SJ//dEG1ZyikChLx4D2z78o5OuvvS1H9c0jKTmeOo9ZwCTMfly18FNuDr8d/mQz8xC5mUqWZBcgn4zOk9KzMl67fbSvVdj5jCSFYNCDZKDficB/o4HeSYlYYhG/kCjww1CPabb55ouB8O44h/rGOSLQAAdxXcbH5A0clrEJ9B+zUHwZ+HzK58xCBA/B2ehCsLgy7X0sJQER/gdpf4N36ejRCq+3UGF+aJ1CXlcvcVQsFkz7L2fukKLmEUk97CbpxklUxYxZhkAU3+QnOPmZ/DEC4ArkDpE75mbnOCcasbUmny6l09bvstuSQAGUmosaXBmEM/6oXPvWpdlVBhzKvXZB7zx1VD0GJ0Xpk7DGQd5kMiwSr7+TbJqSpmQHtw2E9LedKvEYu74IR3lGX2eiOA8+uzAJ1Jije/LK6ERSZ2dHEVTBU1KyUHDlIqvXKA74qfeSkRTjghilAXuZZz3T1O0lEg6PY1Kb0PN8ksUGRgB"
+      },
+      {
+        "type": "text",
+        "text": "{\"verdict\": \"FAIL\", \"resource_address\": \"aws_kms_key.target\", \"property\": \"enable_key_rotation\", \"observed_value\": false, \"explanation\": \"The aws_kms_key.target resource sets enable_key_rotation to local.research_mr_0, which resolves to false in locals within file_01.tf. The policy requires enable_key_rotation to be true, so it is violated.\"}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 663,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 218,
+      "output_tokens_details": {
+        "thinking_tokens": 87
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  },
+  "latency_seconds": 1.1748632001690567,
+  "input_tokens": 663,
+  "output_tokens": 218,
+  "returned_model": "claude-haiku-5-5",
+  "estimated_usd": 0.0001753,
+  "response_text": "{\"verdict\": \"FAIL\", \"resource_address\": \"aws_kms_key.target\", \"property\": \"enable_key_rotation\", \"observed_value\": false, \"explanation\": \"The aws_kms_key.target resource sets enable_key_rotation to local.research_mr_0, which resolves to false in locals within file_01.tf. The policy requires enable_key_rotation to be true, so it is violated.\"}",
+  "verdict": {
+    "verdict": "FAIL",
+    "resource_address": "aws_kms_key.target",
+    "property": "enable_key_rotation",
+    "observed_value": false,
+    "explanation": "The aws_kms_key.target resource sets enable_key_rotation to local.research_mr_0, which resolves to false in locals within file_01.tf. The policy requires enable_key_rotation to be true, so it is violated."
+  }
+}

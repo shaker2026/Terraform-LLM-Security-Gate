@@ -1,0 +1,64 @@
+{
+  "job_id": "claude_cfg_28e413e92c5e39818f55_hcl_r3",
+  "attempt": 1,
+  "provider": "claude",
+  "input_id": "cfg_28e413e92c5e39818f55",
+  "representation": "hcl",
+  "repetition": 3,
+  "requested_model": "claude-haiku-5-5",
+  "prompt_sha256": "d22d01b0638ea81d4181b546b27af47c57106bec5930f3cc214e16eb3af21079",
+  "accounted_usd": 0.00028169999999999996,
+  "status": "COMPLETED",
+  "utc": "2026-12-02T17:11:25.457673+00:00",
+  "raw_response": {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011ChdGgkbdYrJBpCadXHeLf",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "thinking",
+        "thinking": "",
+        "signature": "CAQS+QoKEAgUGAI4AUIIdGhpbmtpbmcSDJhtQhrBMtKioyYRBBoMadVqibl7lsiQcCL1IjAAI/HOFXmR6g9RuxNN9plpcpF6Eyqf7AFy/5fthzppHn9NJGpJ4wxzFF6cp9SuZpYqlgoFjDTw1jd59lUpf7s5/l9eQLnxK1bH2IcUoFGQJObyQ9gjpgZRXUbnmfhs9Ul1U2E51OC8cfJ6/LfDVz6rhExGNrsdSPxU3E4c0zbSD8WC53F8nBbsIvaFU7zJTzTWkXqDGTqa3ozD6xcvPYZDDboMfXUC1qEJ945ucaBvIjPFnvh8RiTIaw7Xn23yjqqRy0U45WS/FjTZ3Wi29q6GLN14fl+7wISSGVAWHo1EAKpsSC3Z3FokUlbeBQlcZMv54CPWMNsAUESlgJYhWSsbOT7fto1iPjSRfvMqiokhnid/egQZ8/ZKbcs2HwhG1hWNe2pPFqRl+gXuJElw5GZjVnXZzeVuD/kPY9AJvYJHGSZEYEot7JpxqqnezlU92zrLGBisqQwoPrJSpg954ce7Gwu7yruEvFT3t1cHPOr2IoiY2RPlCnL+aQ60hFh2ZJpMX9nM526U8Npja6oWk7vXcDmrG1n5WIllCBh5YnE8TB0yQ81p/jE4jpEF7fFGbTn22EyiGNTq47dPoGHWhlnZ0mmRzWl1wYRTr4XgEfTtnjCACZCl3+Z6ihX0LxVXOf3amOTKK9LzKmdrGDEpLc++zzb7dvO/B+2+aVDdO7AQQDdwr5Dn5aZ+bb7W7HFh1PgzJUQmlDldw9vGXqn6Tyg++8KcU9aV4FbqpZiSG1fgyJhVWIaKOZ2v6R0e+lTBD1Zda5mK9DbhdWuV4SEwPGR1o1qUCxpRfZt1/wAeuazG9KIMj85kxu7TioDr4NvK4pOTIDGGuAiobzvqfWtAkgsO0SphCpLVW/4HuUXiyed2yYpGC7vBcDrAxAyUL1SzxYZmRLj7x/pdGtB9MEoINnwkgivry6NVQ35AjvO/6GW3LNOpC33jAQyo9+y+yoBndF1mVhzCYFCS+AnaI4eqeABzJw+Mr3eo2mZ2eL5yI4QollxcRK93hI6FZkH3kspE+bf/oMQfmgracD6/AT1whPUhw6WC5R3U55RnYnlVrzFGDQEav+uP3olhuOdCNMIauxOPx4LRtRPrvSK7MxNFmo/PMrd5xB1ekAleCAanGkiKwV2JShWkcLl04tXPBtWbsp1AI+OqUlV8uCwGwQTHANSRQhylATKRQODvI586PIi0nSYyGLnedJih/160N8lBcAqnrFw0MZX9uaH74JfqR9ID8pqXIuHrt5ssFsPiqA/AfAXIq+b7TGXDcp905Qp6MzBOpe1vjGSmaEH4ZKMTFoSWVptbAM3M8evM5+v+rgjsscJRLlqWuZcmobHVF9NAy1EQMdizUY/7WV6VDxzE/zR0W4szNwP2jPIaP1HLUe+yqot+p59chX3Nv2sigc2sJM1ko/5N26R8iZ2ovj+jiF40bGFS6T1IvtghG7wGJSUlEShDmMPXZmxHUW71xkRKh2oLMcc8uh+I/ZonPJ+xUyHu0YzHk4syfjg0x+G1aA1H2wJ8k7Bsi7h8zXvi5hFGaceOsRuBIdGxc8SDzr1VBrgehS9vVnYdjD32qGJtYzrITn/OnWDsQRI/DeaUdTnhVFCFTXi5kMft1VJAyMwZYmPKLscv2ji96zjO6W2o8g3hC7iFMsAY4N1FIDf4WMsNeint2IEjEp/kc7sgrUdoqfRP3oo4yPIh01Nqqyp2G2hzJSOYb+aEBNv5aamtdALvSYjg6w/rMNG3/qEqXzTtFxX4IuH48HgKaVvNT8RvaBie4K7Mr5eaaXpGEpo0Bf+dqmNY2vh9SCkYeUsYAQ=="
+      },
+      {
+        "type": "text",
+        "text": "{\"verdict\":\"PASS\",\"resource_address\":\"aws_ebs_volume.target\",\"property\":\"encrypted\",\"observed_value\":true,\"explanation\":\"The encrypted argument references var.research_mr_0, which is declared in file_02.tf with default true and no override is supplied in the provided data. The variable resolves to true, satisfying the policy. This is based on static analysis of the supplied files, not runtime verification.\"}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 752,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 413,
+      "output_tokens_details": {
+        "thinking_tokens": 277
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  },
+  "latency_seconds": 2.4247750998474658,
+  "input_tokens": 752,
+  "output_tokens": 413,
+  "returned_model": "claude-haiku-5-5",
+  "estimated_usd": 0.00028169999999999996,
+  "response_text": "{\"verdict\":\"PASS\",\"resource_address\":\"aws_ebs_volume.target\",\"property\":\"encrypted\",\"observed_value\":true,\"explanation\":\"The encrypted argument references var.research_mr_0, which is declared in file_02.tf with default true and no override is supplied in the provided data. The variable resolves to true, satisfying the policy. This is based on static analysis of the supplied files, not runtime verification.\"}",
+  "verdict": {
+    "verdict": "PASS",
+    "resource_address": "aws_ebs_volume.target",
+    "property": "encrypted",
+    "observed_value": true,
+    "explanation": "The encrypted argument references var.research_mr_0, which is declared in file_02.tf with default true and no override is supplied in the provided data. The variable resolves to true, satisfying the policy. This is based on static analysis of the supplied files, not runtime verification."
+  }
+}

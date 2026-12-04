@@ -1,0 +1,64 @@
+{
+  "job_id": "claude_cfg_2cc93773369d2097913d_hcl_r2",
+  "attempt": 1,
+  "provider": "claude",
+  "input_id": "cfg_2cc93773369d2097913d",
+  "representation": "hcl",
+  "repetition": 2,
+  "requested_model": "claude-haiku-5-5",
+  "prompt_sha256": "455d38b705e697297c366a0d45e714ace9458ce51ba83ab959c8601d054d61ef",
+  "accounted_usd": 0.000275,
+  "status": "COMPLETED",
+  "utc": "2026-12-02T16:31:58.979964+00:00",
+  "raw_response": {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011ChdDgJvCUVPjktr6ozLqp",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "thinking",
+        "thinking": "",
+        "signature": "CAQSjwgKEAgUGAI4AUIIdGhpbmtpbmcSDMIeSOpAJCr4I5S+qxoM3Ost19KnXdGTwLGMIjDHbTmP3MWU9JICchfpiHhxAwft6YxtFvMowGsPGPaWnFDda4tqdqfrvPM8LzxJStYqrAeJ6tTiJJpEHZ3WI7v5roHTIUU3URBnfgjPjUKLwFBAKZbBJ7rSY5tjfGB9yG97jj6KwYao6ZWiUbTvuyDJglt8YK5m/npUZBMw1vpVLfJLGUrEGKFmClSP1uyZzIli3SGd7cyHPXyh4EgwSu71IYvfXqS8dxME6tH6kTFDko465K6V58/UCYlOJa5Gl1XgQGB3xw8z4txqLR/8nEfV5H3RaloFEVK9iU4SMn5hmi4sElkL2L9YlLnysJLMOrLQzm/jvbAr923skxfWY+1nMbJ8wwX/o89l05wlMstHfM8xY0m/+VIzjszjqV0Eq/TxoEgji9D316pH/9Js3bbxqP5Ktyy8Vi+yGlibt1eXM+aqP8JVtdngyirPCH9bKVDOaTHyEcqIRvsVxIQObS72VFdnLQPpmh/fQXE/x0ourg/QBc+ZKLnyckNt5sU7wCR9lq9newQAdVplU6cgIX3npbPlEG+Imiel9Y2bpIuSA94uIKpMNxWuQIZlAWmUnyePlDkrcoWGs0ky6dhQkBIj/EVMm05NsqU1nbx/Qo4PH1k2sCR7BQp8AWk1yzzJFRRKymRivXbe/e3hQSGUARvY8rFAvJirjzXByJmwsRvbyZ7w89HlCpzfwYzTtqUWWu03roV7viNrSpWWwR6Rko6Mml8lm8BTdNpKKB/KTma63+zJFbbhlhG9TCDLVkPSJx0rga4MpLQlk6ltENUPm2zOQNFNb3RxBnBMollv5ZRayRLqsagio7E1xAw0YOv+qbcWGJBMkj5c0TkdPHaCxzYBCdnCxM0nNUbl784sK+loOYFNR+RKo0oPJMFkQuMoh1LUGtsdLnoR7yuZIkfceMudhIH5bP1eYbtRXhJXmYzghWMYmfqLOqZC3+dQnF09iL8FEuG8uzhuJW1rZMth5+SAosFlgS5AeklwFXZC8Z9dhD5SAymGUolC3R3joXo3wAMj3+fUICToQ2N6h+dFUO8yrA3fspPAW5Q6YViPOjM0GeGf/qejol5DYHRnTyumQCZpJhz3ULQwbSxJUd2OfT1Ju62HGjs9lfhaNytIKfJWJ24CY6wRKQDreX8mP6meeesAH4R3N/XeYDnOkSTBvE2hAuCF/ag5HSMLdnadDPOj4mrNqW0/j6PE8OvT2AvxjQs3/oWVD4Nb/9nc8/g90Pcco5yi/xnIB09mlZGPpgEQpCrkGT9dORL97G74Aj6uRCjPaYcuGQkq4TppBlPjixNzv0GCtwkZtVX4ada8tfTIGAE="
+      },
+      {
+        "type": "text",
+        "text": "{\"verdict\":\"PASS\",\"resource_address\":\"aws_flow_log.target\",\"property\":\"vpc_id\",\"observed_value\":\"aws_vpc.target.id\",\"explanation\":\"aws_flow_log.target is planned with vpc_id referencing aws_vpc.target.id, establishing intended association with the target VPC. The flow log's traffic_type resolves to ALL and its log_destination references a CloudWatch log group, so a planned flow log exists for the VPC. This is planning-level evidence only, not runtime delivery.\"}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 1025,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 345,
+      "output_tokens_details": {
+        "thinking_tokens": 171
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  },
+  "latency_seconds": 1.7911525000818074,
+  "input_tokens": 1025,
+  "output_tokens": 345,
+  "returned_model": "claude-haiku-5-5",
+  "estimated_usd": 0.000275,
+  "response_text": "{\"verdict\":\"PASS\",\"resource_address\":\"aws_flow_log.target\",\"property\":\"vpc_id\",\"observed_value\":\"aws_vpc.target.id\",\"explanation\":\"aws_flow_log.target is planned with vpc_id referencing aws_vpc.target.id, establishing intended association with the target VPC. The flow log's traffic_type resolves to ALL and its log_destination references a CloudWatch log group, so a planned flow log exists for the VPC. This is planning-level evidence only, not runtime delivery.\"}",
+  "verdict": {
+    "verdict": "PASS",
+    "resource_address": "aws_flow_log.target",
+    "property": "vpc_id",
+    "observed_value": "aws_vpc.target.id",
+    "explanation": "aws_flow_log.target is planned with vpc_id referencing aws_vpc.target.id, establishing intended association with the target VPC. The flow log's traffic_type resolves to ALL and its log_destination references a CloudWatch log group, so a planned flow log exists for the VPC. This is planning-level evidence only, not runtime delivery."
+  }
+}

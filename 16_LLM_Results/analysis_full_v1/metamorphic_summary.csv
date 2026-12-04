@@ -1,0 +1,13 @@
+﻿partition,provider,representation,n,consistent_count,both_correct_count,degradation_count,improvement_count,consistent_rate,both_correct_rate,degradation_rate,improvement_rate
+all,claude,hcl,450,450,450,0,0,1.0,1.0,0.0,0.0
+all,claude,resolved,450,450,450,0,0,1.0,1.0,0.0,0.0
+all,gpt,hcl,450,448,448,2,0,0.995556,0.995556,0.004444,0.0
+all,gpt,resolved,450,450,450,0,0,1.0,1.0,0.0,0.0
+primary,claude,hcl,330,330,330,0,0,1.0,1.0,0.0,0.0
+primary,claude,resolved,330,330,330,0,0,1.0,1.0,0.0,0.0
+primary,gpt,hcl,330,329,329,1,0,0.99697,0.99697,0.00303,0.0
+primary,gpt,resolved,330,330,330,0,0,1.0,1.0,0.0,0.0
+supplementary,claude,hcl,120,120,120,0,0,1.0,1.0,0.0,0.0
+supplementary,claude,resolved,120,120,120,0,0,1.0,1.0,0.0,0.0
+supplementary,gpt,hcl,120,119,119,1,0,0.991667,0.991667,0.008333,0.0
+supplementary,gpt,resolved,120,120,120,0,0,1.0,1.0,0.0,0.0

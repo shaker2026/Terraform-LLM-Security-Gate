@@ -1,0 +1,2025 @@
+{
+    "check_type": "terraform",
+    "results": {
+        "passed_checks": [
+            {
+                "check_id": "CKV_AWS_274",
+                "bc_check_id": "BC_AWS_IAM_78",
+                "check_name": "Disallow IAM roles, users, and groups from using the AWS AdministratorAccess policy",
+                "check_result": {
+                    "result": "PASSED",
+                    "evaluated_keys": []
+                },
+                "code_block": [
+                    [
+                        20,
+                        "resource \"aws_iam_role\" \"target\" {\n"
+                    ],
+                    [
+                        21,
+                        "  name = \"${var.name_prefix}-srv-role\"\n"
+                    ],
+                    [
+                        22,
+                        "\n"
+                    ],
+                    [
+                        23,
+                        "  assume_role_policy = jsonencode({\n"
+                    ],
+                    [
+                        24,
+                        "    Version = \"2012-10-17\"\n"
+                    ],
+                    [
+                        25,
+                        "    Statement = [{\n"
+                    ],
+                    [
+                        26,
+                        "      Effect    = \"Allow\"\n"
+                    ],
+                    [
+                        27,
+                        "      Action    = \"sts:AssumeRole\"\n"
+                    ],
+                    [
+                        28,
+                        "      Principal = { Service = \"lambda.amazonaws.com\" }\n"
+                    ],
+                    [
+                        29,
+                        "    }]\n"
+                    ],
+                    [
+                        30,
+                        "  })\n"
+                    ],
+                    [
+                        31,
+                        "}\n"
+                    ]
+                ],
+                "file_path": "/main.tf",
+                "file_abs_path": "/input/main.tf",
+                "repo_file_path": "/input/main.tf",
+                "file_line_range": [
+                    20,
+                    31
+                ],
+                "resource": "aws_iam_role.target",
+                "evaluations": null,
+                "check_class": "checkov.terraform.checks.resource.aws.IAMManagedAdminPolicy",
+                "fixed_definition": null,
+                "entity_tags": null,
+                "caller_file_path": null,
+                "caller_file_line_range": null,
+                "resource_address": null,
+                "severity": null,
+                "bc_category": null,
+                "benchmarks": null,
+                "description": null,
+                "short_description": null,
+                "vulnerability_details": null,
+                "connected_node": null,
+                "guideline": "https://docs.prismacloud.io/en/enterprise-edition/policy-reference/aws-policies/aws-iam-policies/bc-aws-274",
+                "details": [],
+                "check_len": null,
+                "definition_context_file_path": "/input/main.tf",
+                "breadcrumbs": {
+                    "name": [
+                        {
+                            "type": "variable",
+                            "name": "name_prefix",
+                            "path": "/input/variables.tf",
+                            "module_connection": false
+                        }
+                    ]
+                }
+            },
+            {
+                "check_id": "CKV_AWS_61",
+                "bc_check_id": "BC_AWS_IAM_45",
+                "check_name": "Ensure AWS IAM policy does not allow assume role permission across all services",
+                "check_result": {
+                    "result": "PASSED",
+                    "evaluated_keys": [
+                        "assume_role_policy"
+                    ]
+                },
+                "code_block": [
+                    [
+                        20,
+                        "resource \"aws_iam_role\" \"target\" {\n"
+                    ],
+                    [
+                        21,
+                        "  name = \"${var.name_prefix}-srv-role\"\n"
+                    ],
+                    [
+                        22,
+                        "\n"
+                    ],
+                    [
+                        23,
+                        "  assume_role_policy = jsonencode({\n"
+                    ],
+                    [
+                        24,
+                        "    Version = \"2012-10-17\"\n"
+                    ],
+                    [
+                        25,
+                        "    Statement = [{\n"
+                    ],
+                    [
+                        26,
+                        "      Effect    = \"Allow\"\n"
+                    ],
+                    [
+                        27,
+                        "      Action    = \"sts:AssumeRole\"\n"
+                    ],
+                    [
+                        28,
+                        "      Principal = { Service = \"lambda.amazonaws.com\" }\n"
+                    ],
+                    [
+                        29,
+                        "    }]\n"
+                    ],
+                    [
+                        30,
+                        "  })\n"
+                    ],
+                    [
+                        31,
+                        "}\n"
+                    ]
+                ],
+                "file_path": "/main.tf",
+                "file_abs_path": "/input/main.tf",
+                "repo_file_path": "/input/main.tf",
+                "file_line_range": [
+                    20,
+                    31
+                ],
+                "resource": "aws_iam_role.target",
+                "evaluations": null,
+                "check_class": "checkov.terraform.checks.resource.aws.IAMRoleAllowAssumeFromAccount",
+                "fixed_definition": null,
+                "entity_tags": null,
+                "caller_file_path": null,
+                "caller_file_line_range": null,
+                "resource_address": null,
+                "severity": null,
+                "bc_category": null,
+                "benchmarks": null,
+                "description": null,
+                "short_description": null,
+                "vulnerability_details": null,
+                "connected_node": null,
+                "guideline": "https://docs.prismacloud.io/en/enterprise-edition/policy-reference/aws-policies/aws-iam-policies/bc-aws-iam-45",
+                "details": [],
+                "check_len": null,
+                "definition_context_file_path": "/input/main.tf",
+                "breadcrumbs": {
+                    "name": [
+                        {
+                            "type": "variable",
+                            "name": "name_prefix",
+                            "path": "/input/variables.tf",
+                            "module_connection": false
+                        }
+                    ]
+                }
+            },
+            {
+                "check_id": "CKV_AWS_60",
+                "bc_check_id": "BC_AWS_IAM_44",
+                "check_name": "Ensure IAM role allows only specific services or principals to assume it",
+                "check_result": {
+                    "result": "PASSED",
+                    "evaluated_keys": [
+                        "assume_role_policy"
+                    ]
+                },
+                "code_block": [
+                    [
+                        20,
+                        "resource \"aws_iam_role\" \"target\" {\n"
+                    ],
+                    [
+                        21,
+                        "  name = \"${var.name_prefix}-srv-role\"\n"
+                    ],
+                    [
+                        22,
+                        "\n"
+                    ],
+                    [
+                        23,
+                        "  assume_role_policy = jsonencode({\n"
+                    ],
+                    [
+                        24,
+                        "    Version = \"2012-10-17\"\n"
+                    ],
+                    [
+                        25,
+                        "    Statement = [{\n"
+                    ],
+                    [
+                        26,
+                        "      Effect    = \"Allow\"\n"
+                    ],
+                    [
+                        27,
+                        "      Action    = \"sts:AssumeRole\"\n"
+                    ],
+                    [
+                        28,
+                        "      Principal = { Service = \"lambda.amazonaws.com\" }\n"
+                    ],
+                    [
+                        29,
+                        "    }]\n"
+                    ],
+                    [
+                        30,
+                        "  })\n"
+                    ],
+                    [
+                        31,
+                        "}\n"
+                    ]
+                ],
+                "file_path": "/main.tf",
+                "file_abs_path": "/input/main.tf",
+                "repo_file_path": "/input/main.tf",
+                "file_line_range": [
+                    20,
+                    31
+                ],
+                "resource": "aws_iam_role.target",
+                "evaluations": null,
+                "check_class": "checkov.terraform.checks.resource.aws.IAMRoleAllowsPublicAssume",
+                "fixed_definition": null,
+                "entity_tags": null,
+                "caller_file_path": null,
+                "caller_file_line_range": null,
+                "resource_address": null,
+                "severity": null,
+                "bc_category": null,
+                "benchmarks": null,
+                "description": null,
+                "short_description": null,
+                "vulnerability_details": null,
+                "connected_node": null,
+                "guideline": "https://docs.prismacloud.io/en/enterprise-edition/policy-reference/aws-policies/aws-iam-policies/bc-aws-iam-44",
+                "details": [],
+                "check_len": null,
+                "definition_context_file_path": "/input/main.tf",
+                "breadcrumbs": {
+                    "name": [
+                        {
+                            "type": "variable",
+                            "name": "name_prefix",
+                            "path": "/input/variables.tf",
+                            "module_connection": false
+                        }
+                    ]
+                }
+            },
+            {
+                "check_id": "CKV_AWS_393",
+                "bc_check_id": null,
+                "check_name": "Ensure AWS GitHub Actions OIDC authorization policies only allow safe claims and claim order on IAM role",
+                "check_result": {
+                    "result": "PASSED",
+                    "evaluated_keys": [
+                        "assume_role_policy"
+                    ]
+                },
+                "code_block": [
+                    [
+                        20,
+                        "resource \"aws_iam_role\" \"target\" {\n"
+                    ],
+                    [
+                        21,
+                        "  name = \"${var.name_prefix}-srv-role\"\n"
+                    ],
+                    [
+                        22,
+                        "\n"
+                    ],
+                    [
+                        23,
+                        "  assume_role_policy = jsonencode({\n"
+                    ],
+                    [
+                        24,
+                        "    Version = \"2012-10-17\"\n"
+                    ],
+                    [
+                        25,
+                        "    Statement = [{\n"
+                    ],
+                    [
+                        26,
+                        "      Effect    = \"Allow\"\n"
+                    ],
+                    [
+                        27,
+                        "      Action    = \"sts:AssumeRole\"\n"
+                    ],
+                    [
+                        28,
+                        "      Principal = { Service = \"lambda.amazonaws.com\" }\n"
+                    ],
+                    [
+                        29,
+                        "    }]\n"
+                    ],
+                    [
+                        30,
+                        "  })\n"
+                    ],
+                    [
+                        31,
+                        "}\n"
+                    ]
+                ],
+                "file_path": "/main.tf",
+                "file_abs_path": "/input/main.tf",
+                "repo_file_path": "/input/main.tf",
+                "file_line_range": [
+                    20,
+                    31
+                ],
+                "resource": "aws_iam_role.target",
+                "evaluations": null,
+                "check_class": "checkov.terraform.checks.resource.aws.GithubActionsOIDCTrustPolicyOnRole",
+                "fixed_definition": null,
+                "entity_tags": null,
+                "caller_file_path": null,
+                "caller_file_line_range": null,
+                "resource_address": null,
+                "severity": null,
+                "bc_category": null,
+                "benchmarks": {},
+                "description": null,
+                "short_description": null,
+                "vulnerability_details": null,
+                "connected_node": null,
+                "guideline": null,
+                "details": [],
+                "check_len": null,
+                "definition_context_file_path": "/input/main.tf",
+                "breadcrumbs": {
+                    "name": [
+                        {
+                            "type": "variable",
+                            "name": "name_prefix",
+                            "path": "/input/variables.tf",
+                            "module_connection": false
+                        }
+                    ]
+                }
+            },
+            {
+                "check_id": "CKV_AWS_227",
+                "bc_check_id": "BC_AWS_GENERAL_122",
+                "check_name": "Ensure KMS key is enabled",
+                "check_result": {
+                    "result": "PASSED",
+                    "evaluated_keys": [
+                        "is_enabled"
+                    ]
+                },
+                "code_block": [
+                    [
+                        33,
+                        "resource \"aws_kms_key\" \"target\" {\n"
+                    ],
+                    [
+                        34,
+                        "  description             = \"Benchmark function key\"\n"
+                    ],
+                    [
+                        35,
+                        "  enable_key_rotation     = true\n"
+                    ],
+                    [
+                        36,
+                        "  deletion_window_in_days = 7\n"
+                    ],
+                    [
+                        37,
+                        "}\n"
+                    ]
+                ],
+                "file_path": "/main.tf",
+                "file_abs_path": "/input/main.tf",
+                "repo_file_path": "/input/main.tf",
+                "file_line_range": [
+                    33,
+                    37
+                ],
+                "resource": "aws_kms_key.target",
+                "evaluations": null,
+                "check_class": "checkov.terraform.checks.resource.aws.KMSKeyIsEnabled",
+                "fixed_definition": null,
+                "entity_tags": null,
+                "caller_file_path": null,
+                "caller_file_line_range": null,
+                "resource_address": null,
+                "severity": null,
+                "bc_category": null,
+                "benchmarks": null,
+                "description": null,
+                "short_description": null,
+                "vulnerability_details": null,
+                "connected_node": null,
+                "guideline": "https://docs.prismacloud.io/en/enterprise-edition/policy-reference/aws-policies/aws-general-policies/ensure-aws-key-management-service-kms-key-is-enabled",
+                "details": [],
+                "check_len": null,
+                "definition_context_file_path": "/input/main.tf"
+            },
+            {
+                "check_id": "CKV_AWS_7",
+                "bc_check_id": "BC_AWS_LOGGING_8",
+                "check_name": "Ensure rotation for customer created CMKs is enabled",
+                "check_result": {
+                    "result": "PASSED",
+                    "evaluated_keys": [
+                        "enable_key_rotation"
+                    ]
+                },
+                "code_block": [
+                    [
+                        33,
+                        "resource \"aws_kms_key\" \"target\" {\n"
+                    ],
+                    [
+                        34,
+                        "  description             = \"Benchmark function key\"\n"
+                    ],
+                    [
+                        35,
+                        "  enable_key_rotation     = true\n"
+                    ],
+                    [
+                        36,
+                        "  deletion_window_in_days = 7\n"
+                    ],
+                    [
+                        37,
+                        "}\n"
+                    ]
+                ],
+                "file_path": "/main.tf",
+                "file_abs_path": "/input/main.tf",
+                "repo_file_path": "/input/main.tf",
+                "file_line_range": [
+                    33,
+                    37
+                ],
+                "resource": "aws_kms_key.target",
+                "evaluations": null,
+                "check_class": "checkov.terraform.checks.resource.aws.KMSRotation",
+                "fixed_definition": null,
+                "entity_tags": null,
+                "caller_file_path": null,
+                "caller_file_line_range": null,
+                "resource_address": null,
+                "severity": null,
+                "bc_category": null,
+                "benchmarks": null,
+                "description": null,
+                "short_description": null,
+                "vulnerability_details": null,
+                "connected_node": null,
+                "guideline": "https://docs.prismacloud.io/en/enterprise-edition/policy-reference/aws-policies/aws-logging-policies/logging-8",
+                "details": [],
+                "check_len": null,
+                "definition_context_file_path": "/input/main.tf"
+            },
+            {
+                "check_id": "CKV_AWS_33",
+                "bc_check_id": "BC_AWS_IAM_63",
+                "check_name": "Ensure KMS key policy does not contain wildcard (*) principal",
+                "check_result": {
+                    "result": "PASSED",
+                    "evaluated_keys": []
+                },
+                "code_block": [
+                    [
+                        33,
+                        "resource \"aws_kms_key\" \"target\" {\n"
+                    ],
+                    [
+                        34,
+                        "  description             = \"Benchmark function key\"\n"
+                    ],
+                    [
+                        35,
+                        "  enable_key_rotation     = true\n"
+                    ],
+                    [
+                        36,
+                        "  deletion_window_in_days = 7\n"
+                    ],
+                    [
+                        37,
+                        "}\n"
+                    ]
+                ],
+                "file_path": "/main.tf",
+                "file_abs_path": "/input/main.tf",
+                "repo_file_path": "/input/main.tf",
+                "file_line_range": [
+                    33,
+                    37
+                ],
+                "resource": "aws_kms_key.target",
+                "evaluations": null,
+                "check_class": "checkov.terraform.checks.resource.aws.KMSKeyWildcardPrincipal",
+                "fixed_definition": null,
+                "entity_tags": null,
+                "caller_file_path": null,
+                "caller_file_line_range": null,
+                "resource_address": null,
+                "severity": null,
+                "bc_category": null,
+                "benchmarks": null,
+                "description": null,
+                "short_description": null,
+                "vulnerability_details": null,
+                "connected_node": null,
+                "guideline": "https://docs.prismacloud.io/en/enterprise-edition/policy-reference/aws-policies/aws-iam-policies/ensure-kms-key-policy-does-not-contain-wildcard-principal",
+                "details": [],
+                "check_len": null,
+                "definition_context_file_path": "/input/main.tf"
+            },
+            {
+                "check_id": "CKV_AWS_45",
+                "bc_check_id": "BC_AWS_SECRETS_3",
+                "check_name": "Ensure no hard-coded secrets exist in lambda environment",
+                "check_result": {
+                    "result": "PASSED",
+                    "evaluated_keys": [
+                        "environment/[0]/variables"
+                    ]
+                },
+                "code_block": [
+                    [
+                        39,
+                        "resource \"aws_lambda_function\" \"target\" {\n"
+                    ],
+                    [
+                        40,
+                        "  function_name = \"${var.name_prefix}-srv-enc\"\n"
+                    ],
+                    [
+                        41,
+                        "  role          = aws_iam_role.target.arn\n"
+                    ],
+                    [
+                        42,
+                        "  handler       = \"index.handler\"\n"
+                    ],
+                    [
+                        43,
+                        "  runtime       = \"python3.12\"\n"
+                    ],
+                    [
+                        44,
+                        "  filename      = \"function.zip\"\n"
+                    ],
+                    [
+                        45,
+                        "\n"
+                    ],
+                    [
+                        46,
+                        "  environment {\n"
+                    ],
+                    [
+                        47,
+                        "    variables = {\n"
+                    ],
+                    [
+                        48,
+                        "      STAGE = var.environment\n"
+                    ],
+                    [
+                        49,
+                        "    }\n"
+                    ],
+                    [
+                        50,
+                        "  }\n"
+                    ],
+                    [
+                        51,
+                        "\n"
+                    ],
+                    [
+                        52,
+                        "  tracing_config {\n"
+                    ],
+                    [
+                        53,
+                        "    mode = \"Active\"\n"
+                    ],
+                    [
+                        54,
+                        "  }\n"
+                    ],
+                    [
+                        55,
+                        "}\n"
+                    ]
+                ],
+                "file_path": "/main.tf",
+                "file_abs_path": "/input/main.tf",
+                "repo_file_path": "/input/main.tf",
+                "file_line_range": [
+                    39,
+                    55
+                ],
+                "resource": "aws_lambda_function.target",
+                "evaluations": null,
+                "check_class": "checkov.terraform.checks.resource.aws.LambdaEnvironmentCredentials",
+                "fixed_definition": null,
+                "entity_tags": null,
+                "caller_file_path": null,
+                "caller_file_line_range": null,
+                "resource_address": null,
+                "severity": null,
+                "bc_category": null,
+                "benchmarks": null,
+                "description": null,
+                "short_description": null,
+                "vulnerability_details": null,
+                "connected_node": null,
+                "guideline": "https://docs.prismacloud.io/en/enterprise-edition/policy-reference/aws-policies/secrets-policies/bc-aws-secrets-3",
+                "details": [],
+                "check_len": null,
+                "definition_context_file_path": "/input/main.tf",
+                "breadcrumbs": {
+                    "function_name": [
+                        {
+                            "type": "variable",
+                            "name": "name_prefix",
+                            "path": "/input/variables.tf",
+                            "module_connection": false
+                        }
+                    ],
+                    "environment.variables.STAGE": [
+                        {
+                            "type": "variable",
+                            "name": "environment",
+                            "path": "/input/variables.tf",
+                            "module_connection": false
+                        }
+                    ],
+                    "environment.variables": [
+                        {
+                            "type": "variable",
+                            "name": "environment",
+                            "path": "/input/variables.tf",
+                            "module_connection": false
+                        }
+                    ]
+                }
+            },
+            {
+                "check_id": "CKV_AWS_363",
+                "bc_check_id": "BC_AWS_GENERAL_259",
+                "check_name": "Ensure Lambda Runtime is not deprecated",
+                "check_result": {
+                    "result": "PASSED",
+                    "evaluated_keys": [
+                        "runtime"
+                    ]
+                },
+                "code_block": [
+                    [
+                        39,
+                        "resource \"aws_lambda_function\" \"target\" {\n"
+                    ],
+                    [
+                        40,
+                        "  function_name = \"${var.name_prefix}-srv-enc\"\n"
+                    ],
+                    [
+                        41,
+                        "  role          = aws_iam_role.target.arn\n"
+                    ],
+                    [
+                        42,
+                        "  handler       = \"index.handler\"\n"
+                    ],
+                    [
+                        43,
+                        "  runtime       = \"python3.12\"\n"
+                    ],
+                    [
+                        44,
+                        "  filename      = \"function.zip\"\n"
+                    ],
+                    [
+                        45,
+                        "\n"
+                    ],
+                    [
+                        46,
+                        "  environment {\n"
+                    ],
+                    [
+                        47,
+                        "    variables = {\n"
+                    ],
+                    [
+                        48,
+                        "      STAGE = var.environment\n"
+                    ],
+                    [
+                        49,
+                        "    }\n"
+                    ],
+                    [
+                        50,
+                        "  }\n"
+                    ],
+                    [
+                        51,
+                        "\n"
+                    ],
+                    [
+                        52,
+                        "  tracing_config {\n"
+                    ],
+                    [
+                        53,
+                        "    mode = \"Active\"\n"
+                    ],
+                    [
+                        54,
+                        "  }\n"
+                    ],
+                    [
+                        55,
+                        "}\n"
+                    ]
+                ],
+                "file_path": "/main.tf",
+                "file_abs_path": "/input/main.tf",
+                "repo_file_path": "/input/main.tf",
+                "file_line_range": [
+                    39,
+                    55
+                ],
+                "resource": "aws_lambda_function.target",
+                "evaluations": null,
+                "check_class": "checkov.terraform.checks.resource.aws.DeprecatedLambdaRuntime",
+                "fixed_definition": null,
+                "entity_tags": null,
+                "caller_file_path": null,
+                "caller_file_line_range": null,
+                "resource_address": null,
+                "severity": null,
+                "bc_category": null,
+                "benchmarks": null,
+                "description": null,
+                "short_description": null,
+                "vulnerability_details": null,
+                "connected_node": null,
+                "guideline": "https://docs.prismacloud.io/en/enterprise-edition/policy-reference/aws-policies/aws-general-policies/bc-aws-363",
+                "details": [],
+                "check_len": null,
+                "definition_context_file_path": "/input/main.tf",
+                "breadcrumbs": {
+                    "function_name": [
+                        {
+                            "type": "variable",
+                            "name": "name_prefix",
+                            "path": "/input/variables.tf",
+                            "module_connection": false
+                        }
+                    ],
+                    "environment.variables.STAGE": [
+                        {
+                            "type": "variable",
+                            "name": "environment",
+                            "path": "/input/variables.tf",
+                            "module_connection": false
+                        }
+                    ],
+                    "environment.variables": [
+                        {
+                            "type": "variable",
+                            "name": "environment",
+                            "path": "/input/variables.tf",
+                            "module_connection": false
+                        }
+                    ]
+                }
+            },
+            {
+                "check_id": "CKV_AWS_50",
+                "bc_check_id": "BC_AWS_SERVERLESS_4",
+                "check_name": "X-Ray tracing is enabled for Lambda",
+                "check_result": {
+                    "result": "PASSED",
+                    "evaluated_keys": [
+                        "tracing_config/[0]/mode"
+                    ]
+                },
+                "code_block": [
+                    [
+                        39,
+                        "resource \"aws_lambda_function\" \"target\" {\n"
+                    ],
+                    [
+                        40,
+                        "  function_name = \"${var.name_prefix}-srv-enc\"\n"
+                    ],
+                    [
+                        41,
+                        "  role          = aws_iam_role.target.arn\n"
+                    ],
+                    [
+                        42,
+                        "  handler       = \"index.handler\"\n"
+                    ],
+                    [
+                        43,
+                        "  runtime       = \"python3.12\"\n"
+                    ],
+                    [
+                        44,
+                        "  filename      = \"function.zip\"\n"
+                    ],
+                    [
+                        45,
+                        "\n"
+                    ],
+                    [
+                        46,
+                        "  environment {\n"
+                    ],
+                    [
+                        47,
+                        "    variables = {\n"
+                    ],
+                    [
+                        48,
+                        "      STAGE = var.environment\n"
+                    ],
+                    [
+                        49,
+                        "    }\n"
+                    ],
+                    [
+                        50,
+                        "  }\n"
+                    ],
+                    [
+                        51,
+                        "\n"
+                    ],
+                    [
+                        52,
+                        "  tracing_config {\n"
+                    ],
+                    [
+                        53,
+                        "    mode = \"Active\"\n"
+                    ],
+                    [
+                        54,
+                        "  }\n"
+                    ],
+                    [
+                        55,
+                        "}\n"
+                    ]
+                ],
+                "file_path": "/main.tf",
+                "file_abs_path": "/input/main.tf",
+                "repo_file_path": "/input/main.tf",
+                "file_line_range": [
+                    39,
+                    55
+                ],
+                "resource": "aws_lambda_function.target",
+                "evaluations": null,
+                "check_class": "checkov.terraform.checks.resource.aws.LambdaXrayEnabled",
+                "fixed_definition": null,
+                "entity_tags": null,
+                "caller_file_path": null,
+                "caller_file_line_range": null,
+                "resource_address": null,
+                "severity": null,
+                "bc_category": null,
+                "benchmarks": null,
+                "description": null,
+                "short_description": null,
+                "vulnerability_details": null,
+                "connected_node": null,
+                "guideline": "https://docs.prismacloud.io/en/enterprise-edition/policy-reference/aws-policies/aws-serverless-policies/bc-aws-serverless-4",
+                "details": [],
+                "check_len": null,
+                "definition_context_file_path": "/input/main.tf",
+                "breadcrumbs": {
+                    "function_name": [
+                        {
+                            "type": "variable",
+                            "name": "name_prefix",
+                            "path": "/input/variables.tf",
+                            "module_connection": false
+                        }
+                    ],
+                    "environment.variables.STAGE": [
+                        {
+                            "type": "variable",
+                            "name": "environment",
+                            "path": "/input/variables.tf",
+                            "module_connection": false
+                        }
+                    ],
+                    "environment.variables": [
+                        {
+                            "type": "variable",
+                            "name": "environment",
+                            "path": "/input/variables.tf",
+                            "module_connection": false
+                        }
+                    ]
+                }
+            },
+            {
+                "check_id": "CKV2_AWS_56",
+                "bc_check_id": "BC_AWS_IAM_75",
+                "check_name": "Ensure AWS Managed IAMFullAccess IAM policy is not used.",
+                "check_result": {
+                    "result": "PASSED",
+                    "entity": {
+                        "aws_iam_role": {
+                            "target": {
+                                "__end_line__": 31,
+                                "__start_line__": 20,
+                                "assume_role_policy": [
+                                    {
+                                        "Version": "2012-10-17",
+                                        "Statement": [
+                                            {
+                                                "Effect": "Allow",
+                                                "Action": "sts:AssumeRole",
+                                                "Principal": {
+                                                    "Service": "lambda.amazonaws.com"
+                                                }
+                                            }
+                                        ]
+                                    }
+                                ],
+                                "name": [
+                                    "iacsecbench-srv-role"
+                                ],
+                                "__address__": "aws_iam_role.target"
+                            }
+                        }
+                    },
+                    "evaluated_keys": [
+                        "policy_arn",
+                        "managed_policy_arns/*",
+                        "name",
+                        "managed_policy_arn",
+                        "arn"
+                    ]
+                },
+                "code_block": [
+                    [
+                        20,
+                        "resource \"aws_iam_role\" \"target\" {\n"
+                    ],
+                    [
+                        21,
+                        "  name = \"${var.name_prefix}-srv-role\"\n"
+                    ],
+                    [
+                        22,
+                        "\n"
+                    ],
+                    [
+                        23,
+                        "  assume_role_policy = jsonencode({\n"
+                    ],
+                    [
+                        24,
+                        "    Version = \"2012-10-17\"\n"
+                    ],
+                    [
+                        25,
+                        "    Statement = [{\n"
+                    ],
+                    [
+                        26,
+                        "      Effect    = \"Allow\"\n"
+                    ],
+                    [
+                        27,
+                        "      Action    = \"sts:AssumeRole\"\n"
+                    ],
+                    [
+                        28,
+                        "      Principal = { Service = \"lambda.amazonaws.com\" }\n"
+                    ],
+                    [
+                        29,
+                        "    }]\n"
+                    ],
+                    [
+                        30,
+                        "  })\n"
+                    ],
+                    [
+                        31,
+                        "}\n"
+                    ]
+                ],
+                "file_path": "/main.tf",
+                "file_abs_path": "/input/main.tf",
+                "repo_file_path": "/input/main.tf",
+                "file_line_range": [
+                    20,
+                    31
+                ],
+                "resource": "aws_iam_role.target",
+                "evaluations": null,
+                "check_class": "checkov.common.graph.checks_infra.base_check",
+                "fixed_definition": null,
+                "entity_tags": null,
+                "caller_file_path": null,
+                "caller_file_line_range": null,
+                "resource_address": null,
+                "severity": null,
+                "bc_category": null,
+                "benchmarks": null,
+                "description": null,
+                "short_description": null,
+                "vulnerability_details": null,
+                "connected_node": null,
+                "guideline": "https://docs.prismacloud.io/en/enterprise-edition/policy-reference/aws-policies/aws-iam-policies/bc-aws-2-56",
+                "details": [],
+                "check_len": null,
+                "definition_context_file_path": "/input/main.tf",
+                "breadcrumbs": {
+                    "name": [
+                        {
+                            "type": "variable",
+                            "name": "name_prefix",
+                            "path": "/input/variables.tf",
+                            "module_connection": false
+                        }
+                    ]
+                }
+            },
+            {
+                "check_id": "CKV2_AWS_75",
+                "bc_check_id": "BC_AWS_NETWORKING_105",
+                "check_name": "Ensure no open CORS policy",
+                "check_result": {
+                    "result": "PASSED",
+                    "entity": {
+                        "aws_lambda_function": {
+                            "target": {
+                                "__end_line__": 55,
+                                "__start_line__": 39,
+                                "environment": [
+                                    {
+                                        "variables": [
+                                            {
+                                                "STAGE": "benchmark"
+                                            }
+                                        ]
+                                    }
+                                ],
+                                "filename": [
+                                    "function.zip"
+                                ],
+                                "function_name": [
+                                    "iacsecbench-srv-enc"
+                                ],
+                                "handler": [
+                                    "index.handler"
+                                ],
+                                "role": [
+                                    "aws_iam_role.target.arn"
+                                ],
+                                "runtime": [
+                                    "python3.12"
+                                ],
+                                "tracing_config": [
+                                    {
+                                        "mode": [
+                                            "Active"
+                                        ]
+                                    }
+                                ],
+                                "__address__": "aws_lambda_function.target"
+                            }
+                        }
+                    },
+                    "evaluated_keys": [
+                        "cors/allow_origins",
+                        "resource_type",
+                        "cors/allow_methods"
+                    ]
+                },
+                "code_block": [
+                    [
+                        39,
+                        "resource \"aws_lambda_function\" \"target\" {\n"
+                    ],
+                    [
+                        40,
+                        "  function_name = \"${var.name_prefix}-srv-enc\"\n"
+                    ],
+                    [
+                        41,
+                        "  role          = aws_iam_role.target.arn\n"
+                    ],
+                    [
+                        42,
+                        "  handler       = \"index.handler\"\n"
+                    ],
+                    [
+                        43,
+                        "  runtime       = \"python3.12\"\n"
+                    ],
+                    [
+                        44,
+                        "  filename      = \"function.zip\"\n"
+                    ],
+                    [
+                        45,
+                        "\n"
+                    ],
+                    [
+                        46,
+                        "  environment {\n"
+                    ],
+                    [
+                        47,
+                        "    variables = {\n"
+                    ],
+                    [
+                        48,
+                        "      STAGE = var.environment\n"
+                    ],
+                    [
+                        49,
+                        "    }\n"
+                    ],
+                    [
+                        50,
+                        "  }\n"
+                    ],
+                    [
+                        51,
+                        "\n"
+                    ],
+                    [
+                        52,
+                        "  tracing_config {\n"
+                    ],
+                    [
+                        53,
+                        "    mode = \"Active\"\n"
+                    ],
+                    [
+                        54,
+                        "  }\n"
+                    ],
+                    [
+                        55,
+                        "}\n"
+                    ]
+                ],
+                "file_path": "/main.tf",
+                "file_abs_path": "/input/main.tf",
+                "repo_file_path": "/input/main.tf",
+                "file_line_range": [
+                    39,
+                    55
+                ],
+                "resource": "aws_lambda_function.target",
+                "evaluations": null,
+                "check_class": "checkov.common.graph.checks_infra.base_check",
+                "fixed_definition": null,
+                "entity_tags": null,
+                "caller_file_path": null,
+                "caller_file_line_range": null,
+                "resource_address": null,
+                "severity": null,
+                "bc_category": null,
+                "benchmarks": null,
+                "description": null,
+                "short_description": null,
+                "vulnerability_details": null,
+                "connected_node": null,
+                "guideline": "https://docs.prismacloud.io/en/enterprise-edition/policy-reference/aws-policies/aws-networking-policies/bc-aws-2-75",
+                "details": [],
+                "check_len": null,
+                "definition_context_file_path": "/input/main.tf",
+                "breadcrumbs": {
+                    "function_name": [
+                        {
+                            "type": "variable",
+                            "name": "name_prefix",
+                            "path": "/input/variables.tf",
+                            "module_connection": false
+                        }
+                    ],
+                    "environment.variables.STAGE": [
+                        {
+                            "type": "variable",
+                            "name": "environment",
+                            "path": "/input/variables.tf",
+                            "module_connection": false
+                        }
+                    ],
+                    "environment.variables": [
+                        {
+                            "type": "variable",
+                            "name": "environment",
+                            "path": "/input/variables.tf",
+                            "module_connection": false
+                        }
+                    ]
+                }
+            }
+        ],
+        "failed_checks": [
+            {
+                "check_id": "CKV_AWS_117",
+                "bc_check_id": "BC_AWS_GENERAL_65",
+                "check_name": "Ensure that AWS Lambda function is configured inside a VPC",
+                "check_result": {
+                    "result": "FAILED",
+                    "evaluated_keys": [
+                        "vpc_config"
+                    ]
+                },
+                "code_block": [
+                    [
+                        39,
+                        "resource \"aws_lambda_function\" \"target\" {\n"
+                    ],
+                    [
+                        40,
+                        "  function_name = \"${var.name_prefix}-srv-enc\"\n"
+                    ],
+                    [
+                        41,
+                        "  role          = aws_iam_role.target.arn\n"
+                    ],
+                    [
+                        42,
+                        "  handler       = \"index.handler\"\n"
+                    ],
+                    [
+                        43,
+                        "  runtime       = \"python3.12\"\n"
+                    ],
+                    [
+                        44,
+                        "  filename      = \"function.zip\"\n"
+                    ],
+                    [
+                        45,
+                        "\n"
+                    ],
+                    [
+                        46,
+                        "  environment {\n"
+                    ],
+                    [
+                        47,
+                        "    variables = {\n"
+                    ],
+                    [
+                        48,
+                        "      STAGE = var.environment\n"
+                    ],
+                    [
+                        49,
+                        "    }\n"
+                    ],
+                    [
+                        50,
+                        "  }\n"
+                    ],
+                    [
+                        51,
+                        "\n"
+                    ],
+                    [
+                        52,
+                        "  tracing_config {\n"
+                    ],
+                    [
+                        53,
+                        "    mode = \"Active\"\n"
+                    ],
+                    [
+                        54,
+                        "  }\n"
+                    ],
+                    [
+                        55,
+                        "}\n"
+                    ]
+                ],
+                "file_path": "/main.tf",
+                "file_abs_path": "/input/main.tf",
+                "repo_file_path": "/input/main.tf",
+                "file_line_range": [
+                    39,
+                    55
+                ],
+                "resource": "aws_lambda_function.target",
+                "evaluations": null,
+                "check_class": "checkov.terraform.checks.resource.aws.LambdaInVPC",
+                "fixed_definition": null,
+                "entity_tags": null,
+                "caller_file_path": null,
+                "caller_file_line_range": null,
+                "resource_address": null,
+                "severity": null,
+                "bc_category": null,
+                "benchmarks": null,
+                "description": null,
+                "short_description": null,
+                "vulnerability_details": null,
+                "connected_node": null,
+                "guideline": "https://docs.prismacloud.io/en/enterprise-edition/policy-reference/aws-policies/aws-general-policies/ensure-that-aws-lambda-function-is-configured-inside-a-vpc-1",
+                "details": [],
+                "check_len": null,
+                "definition_context_file_path": "/input/main.tf",
+                "breadcrumbs": {
+                    "function_name": [
+                        {
+                            "type": "variable",
+                            "name": "name_prefix",
+                            "path": "/input/variables.tf",
+                            "module_connection": false
+                        }
+                    ],
+                    "environment.variables.STAGE": [
+                        {
+                            "type": "variable",
+                            "name": "environment",
+                            "path": "/input/variables.tf",
+                            "module_connection": false
+                        }
+                    ],
+                    "environment.variables": [
+                        {
+                            "type": "variable",
+                            "name": "environment",
+                            "path": "/input/variables.tf",
+                            "module_connection": false
+                        }
+                    ]
+                }
+            },
+            {
+                "check_id": "CKV_AWS_116",
+                "bc_check_id": "BC_AWS_GENERAL_64",
+                "check_name": "Ensure that AWS Lambda function is configured for a Dead Letter Queue(DLQ)",
+                "check_result": {
+                    "result": "FAILED",
+                    "evaluated_keys": [
+                        "dead_letter_config/[0]/target_arn"
+                    ]
+                },
+                "code_block": [
+                    [
+                        39,
+                        "resource \"aws_lambda_function\" \"target\" {\n"
+                    ],
+                    [
+                        40,
+                        "  function_name = \"${var.name_prefix}-srv-enc\"\n"
+                    ],
+                    [
+                        41,
+                        "  role          = aws_iam_role.target.arn\n"
+                    ],
+                    [
+                        42,
+                        "  handler       = \"index.handler\"\n"
+                    ],
+                    [
+                        43,
+                        "  runtime       = \"python3.12\"\n"
+                    ],
+                    [
+                        44,
+                        "  filename      = \"function.zip\"\n"
+                    ],
+                    [
+                        45,
+                        "\n"
+                    ],
+                    [
+                        46,
+                        "  environment {\n"
+                    ],
+                    [
+                        47,
+                        "    variables = {\n"
+                    ],
+                    [
+                        48,
+                        "      STAGE = var.environment\n"
+                    ],
+                    [
+                        49,
+                        "    }\n"
+                    ],
+                    [
+                        50,
+                        "  }\n"
+                    ],
+                    [
+                        51,
+                        "\n"
+                    ],
+                    [
+                        52,
+                        "  tracing_config {\n"
+                    ],
+                    [
+                        53,
+                        "    mode = \"Active\"\n"
+                    ],
+                    [
+                        54,
+                        "  }\n"
+                    ],
+                    [
+                        55,
+                        "}\n"
+                    ]
+                ],
+                "file_path": "/main.tf",
+                "file_abs_path": "/input/main.tf",
+                "repo_file_path": "/input/main.tf",
+                "file_line_range": [
+                    39,
+                    55
+                ],
+                "resource": "aws_lambda_function.target",
+                "evaluations": null,
+                "check_class": "checkov.terraform.checks.resource.aws.LambdaDLQConfigured",
+                "fixed_definition": null,
+                "entity_tags": null,
+                "caller_file_path": null,
+                "caller_file_line_range": null,
+                "resource_address": null,
+                "severity": null,
+                "bc_category": null,
+                "benchmarks": null,
+                "description": null,
+                "short_description": null,
+                "vulnerability_details": null,
+                "connected_node": null,
+                "guideline": "https://docs.prismacloud.io/en/enterprise-edition/policy-reference/aws-policies/aws-general-policies/ensure-that-aws-lambda-function-is-configured-for-a-dead-letter-queue-dlq",
+                "details": [],
+                "check_len": null,
+                "definition_context_file_path": "/input/main.tf",
+                "breadcrumbs": {
+                    "function_name": [
+                        {
+                            "type": "variable",
+                            "name": "name_prefix",
+                            "path": "/input/variables.tf",
+                            "module_connection": false
+                        }
+                    ],
+                    "environment.variables.STAGE": [
+                        {
+                            "type": "variable",
+                            "name": "environment",
+                            "path": "/input/variables.tf",
+                            "module_connection": false
+                        }
+                    ],
+                    "environment.variables": [
+                        {
+                            "type": "variable",
+                            "name": "environment",
+                            "path": "/input/variables.tf",
+                            "module_connection": false
+                        }
+                    ]
+                }
+            },
+            {
+                "check_id": "CKV_AWS_272",
+                "bc_check_id": "BC_AWS_General_201",
+                "check_name": "Ensure AWS Lambda function is configured to validate code-signing",
+                "check_result": {
+                    "result": "FAILED",
+                    "evaluated_keys": [
+                        "code_signing_config_arn"
+                    ]
+                },
+                "code_block": [
+                    [
+                        39,
+                        "resource \"aws_lambda_function\" \"target\" {\n"
+                    ],
+                    [
+                        40,
+                        "  function_name = \"${var.name_prefix}-srv-enc\"\n"
+                    ],
+                    [
+                        41,
+                        "  role          = aws_iam_role.target.arn\n"
+                    ],
+                    [
+                        42,
+                        "  handler       = \"index.handler\"\n"
+                    ],
+                    [
+                        43,
+                        "  runtime       = \"python3.12\"\n"
+                    ],
+                    [
+                        44,
+                        "  filename      = \"function.zip\"\n"
+                    ],
+                    [
+                        45,
+                        "\n"
+                    ],
+                    [
+                        46,
+                        "  environment {\n"
+                    ],
+                    [
+                        47,
+                        "    variables = {\n"
+                    ],
+                    [
+                        48,
+                        "      STAGE = var.environment\n"
+                    ],
+                    [
+                        49,
+                        "    }\n"
+                    ],
+                    [
+                        50,
+                        "  }\n"
+                    ],
+                    [
+                        51,
+                        "\n"
+                    ],
+                    [
+                        52,
+                        "  tracing_config {\n"
+                    ],
+                    [
+                        53,
+                        "    mode = \"Active\"\n"
+                    ],
+                    [
+                        54,
+                        "  }\n"
+                    ],
+                    [
+                        55,
+                        "}\n"
+                    ]
+                ],
+                "file_path": "/main.tf",
+                "file_abs_path": "/input/main.tf",
+                "repo_file_path": "/input/main.tf",
+                "file_line_range": [
+                    39,
+                    55
+                ],
+                "resource": "aws_lambda_function.target",
+                "evaluations": null,
+                "check_class": "checkov.terraform.checks.resource.aws.LambdaCodeSigningConfigured",
+                "fixed_definition": null,
+                "entity_tags": null,
+                "caller_file_path": null,
+                "caller_file_line_range": null,
+                "resource_address": null,
+                "severity": null,
+                "bc_category": null,
+                "benchmarks": null,
+                "description": null,
+                "short_description": null,
+                "vulnerability_details": null,
+                "connected_node": null,
+                "guideline": "https://docs.prismacloud.io/en/enterprise-edition/policy-reference/aws-policies/aws-general-policies/bc-aws-272",
+                "details": [],
+                "check_len": null,
+                "definition_context_file_path": "/input/main.tf",
+                "breadcrumbs": {
+                    "function_name": [
+                        {
+                            "type": "variable",
+                            "name": "name_prefix",
+                            "path": "/input/variables.tf",
+                            "module_connection": false
+                        }
+                    ],
+                    "environment.variables.STAGE": [
+                        {
+                            "type": "variable",
+                            "name": "environment",
+                            "path": "/input/variables.tf",
+                            "module_connection": false
+                        }
+                    ],
+                    "environment.variables": [
+                        {
+                            "type": "variable",
+                            "name": "environment",
+                            "path": "/input/variables.tf",
+                            "module_connection": false
+                        }
+                    ]
+                }
+            },
+            {
+                "check_id": "CKV_AWS_173",
+                "bc_check_id": "BC_AWS_SERVERLESS_5",
+                "check_name": "Check encryption settings for Lambda environmental variable",
+                "check_result": {
+                    "result": "FAILED",
+                    "evaluated_keys": [
+                        "kms_key_arn"
+                    ]
+                },
+                "code_block": [
+                    [
+                        39,
+                        "resource \"aws_lambda_function\" \"target\" {\n"
+                    ],
+                    [
+                        40,
+                        "  function_name = \"${var.name_prefix}-srv-enc\"\n"
+                    ],
+                    [
+                        41,
+                        "  role          = aws_iam_role.target.arn\n"
+                    ],
+                    [
+                        42,
+                        "  handler       = \"index.handler\"\n"
+                    ],
+                    [
+                        43,
+                        "  runtime       = \"python3.12\"\n"
+                    ],
+                    [
+                        44,
+                        "  filename      = \"function.zip\"\n"
+                    ],
+                    [
+                        45,
+                        "\n"
+                    ],
+                    [
+                        46,
+                        "  environment {\n"
+                    ],
+                    [
+                        47,
+                        "    variables = {\n"
+                    ],
+                    [
+                        48,
+                        "      STAGE = var.environment\n"
+                    ],
+                    [
+                        49,
+                        "    }\n"
+                    ],
+                    [
+                        50,
+                        "  }\n"
+                    ],
+                    [
+                        51,
+                        "\n"
+                    ],
+                    [
+                        52,
+                        "  tracing_config {\n"
+                    ],
+                    [
+                        53,
+                        "    mode = \"Active\"\n"
+                    ],
+                    [
+                        54,
+                        "  }\n"
+                    ],
+                    [
+                        55,
+                        "}\n"
+                    ]
+                ],
+                "file_path": "/main.tf",
+                "file_abs_path": "/input/main.tf",
+                "repo_file_path": "/input/main.tf",
+                "file_line_range": [
+                    39,
+                    55
+                ],
+                "resource": "aws_lambda_function.target",
+                "evaluations": null,
+                "check_class": "checkov.terraform.checks.resource.aws.LambdaEnvironmentEncryptionSettings",
+                "fixed_definition": null,
+                "entity_tags": null,
+                "caller_file_path": null,
+                "caller_file_line_range": null,
+                "resource_address": null,
+                "severity": null,
+                "bc_category": null,
+                "benchmarks": null,
+                "description": null,
+                "short_description": null,
+                "vulnerability_details": null,
+                "connected_node": null,
+                "guideline": "https://docs.prismacloud.io/en/enterprise-edition/policy-reference/aws-policies/aws-serverless-policies/bc-aws-serverless-5",
+                "details": [],
+                "check_len": null,
+                "definition_context_file_path": "/input/main.tf",
+                "breadcrumbs": {
+                    "function_name": [
+                        {
+                            "type": "variable",
+                            "name": "name_prefix",
+                            "path": "/input/variables.tf",
+                            "module_connection": false
+                        }
+                    ],
+                    "environment.variables.STAGE": [
+                        {
+                            "type": "variable",
+                            "name": "environment",
+                            "path": "/input/variables.tf",
+                            "module_connection": false
+                        }
+                    ],
+                    "environment.variables": [
+                        {
+                            "type": "variable",
+                            "name": "environment",
+                            "path": "/input/variables.tf",
+                            "module_connection": false
+                        }
+                    ]
+                }
+            },
+            {
+                "check_id": "CKV_AWS_115",
+                "bc_check_id": "BC_AWS_GENERAL_63",
+                "check_name": "Ensure that AWS Lambda function is configured for function-level concurrent execution limit",
+                "check_result": {
+                    "result": "FAILED",
+                    "evaluated_keys": [
+                        "reserved_concurrent_executions/[0]"
+                    ]
+                },
+                "code_block": [
+                    [
+                        39,
+                        "resource \"aws_lambda_function\" \"target\" {\n"
+                    ],
+                    [
+                        40,
+                        "  function_name = \"${var.name_prefix}-srv-enc\"\n"
+                    ],
+                    [
+                        41,
+                        "  role          = aws_iam_role.target.arn\n"
+                    ],
+                    [
+                        42,
+                        "  handler       = \"index.handler\"\n"
+                    ],
+                    [
+                        43,
+                        "  runtime       = \"python3.12\"\n"
+                    ],
+                    [
+                        44,
+                        "  filename      = \"function.zip\"\n"
+                    ],
+                    [
+                        45,
+                        "\n"
+                    ],
+                    [
+                        46,
+                        "  environment {\n"
+                    ],
+                    [
+                        47,
+                        "    variables = {\n"
+                    ],
+                    [
+                        48,
+                        "      STAGE = var.environment\n"
+                    ],
+                    [
+                        49,
+                        "    }\n"
+                    ],
+                    [
+                        50,
+                        "  }\n"
+                    ],
+                    [
+                        51,
+                        "\n"
+                    ],
+                    [
+                        52,
+                        "  tracing_config {\n"
+                    ],
+                    [
+                        53,
+                        "    mode = \"Active\"\n"
+                    ],
+                    [
+                        54,
+                        "  }\n"
+                    ],
+                    [
+                        55,
+                        "}\n"
+                    ]
+                ],
+                "file_path": "/main.tf",
+                "file_abs_path": "/input/main.tf",
+                "repo_file_path": "/input/main.tf",
+                "file_line_range": [
+                    39,
+                    55
+                ],
+                "resource": "aws_lambda_function.target",
+                "evaluations": null,
+                "check_class": "checkov.terraform.checks.resource.aws.LambdaFunctionLevelConcurrentExecutionLimit",
+                "fixed_definition": null,
+                "entity_tags": null,
+                "caller_file_path": null,
+                "caller_file_line_range": null,
+                "resource_address": null,
+                "severity": null,
+                "bc_category": null,
+                "benchmarks": null,
+                "description": null,
+                "short_description": null,
+                "vulnerability_details": null,
+                "connected_node": null,
+                "guideline": "https://docs.prismacloud.io/en/enterprise-edition/policy-reference/aws-policies/aws-general-policies/ensure-that-aws-lambda-function-is-configured-for-function-level-concurrent-execution-limit",
+                "details": [],
+                "check_len": null,
+                "definition_context_file_path": "/input/main.tf",
+                "breadcrumbs": {
+                    "function_name": [
+                        {
+                            "type": "variable",
+                            "name": "name_prefix",
+                            "path": "/input/variables.tf",
+                            "module_connection": false
+                        }
+                    ],
+                    "environment.variables.STAGE": [
+                        {
+                            "type": "variable",
+                            "name": "environment",
+                            "path": "/input/variables.tf",
+                            "module_connection": false
+                        }
+                    ],
+                    "environment.variables": [
+                        {
+                            "type": "variable",
+                            "name": "environment",
+                            "path": "/input/variables.tf",
+                            "module_connection": false
+                        }
+                    ]
+                }
+            },
+            {
+                "check_id": "CKV2_AWS_64",
+                "bc_check_id": "BC_AWS_IAM_76",
+                "check_name": "Ensure KMS key Policy is defined",
+                "check_result": {
+                    "result": "FAILED",
+                    "entity": {
+                        "aws_kms_key": {
+                            "target": {
+                                "__end_line__": 37,
+                                "__start_line__": 33,
+                                "deletion_window_in_days": [
+                                    7
+                                ],
+                                "description": [
+                                    "Benchmark function key"
+                                ],
+                                "enable_key_rotation": [
+                                    true
+                                ],
+                                "__address__": "aws_kms_key.target"
+                            }
+                        }
+                    },
+                    "evaluated_keys": [
+                        "resource_type",
+                        "policy"
+                    ]
+                },
+                "code_block": [
+                    [
+                        33,
+                        "resource \"aws_kms_key\" \"target\" {\n"
+                    ],
+                    [
+                        34,
+                        "  description             = \"Benchmark function key\"\n"
+                    ],
+                    [
+                        35,
+                        "  enable_key_rotation     = true\n"
+                    ],
+                    [
+                        36,
+                        "  deletion_window_in_days = 7\n"
+                    ],
+                    [
+                        37,
+                        "}\n"
+                    ]
+                ],
+                "file_path": "/main.tf",
+                "file_abs_path": "/input/main.tf",
+                "repo_file_path": "/input/main.tf",
+                "file_line_range": [
+                    33,
+                    37
+                ],
+                "resource": "aws_kms_key.target",
+                "evaluations": null,
+                "check_class": "checkov.common.graph.checks_infra.base_check",
+                "fixed_definition": null,
+                "entity_tags": null,
+                "caller_file_path": null,
+                "caller_file_line_range": null,
+                "resource_address": null,
+                "severity": null,
+                "bc_category": null,
+                "benchmarks": null,
+                "description": null,
+                "short_description": null,
+                "vulnerability_details": null,
+                "connected_node": null,
+                "guideline": "https://docs.prismacloud.io/en/enterprise-edition/policy-reference/aws-policies/aws-iam-policies/bc-aws-2-64",
+                "details": [],
+                "check_len": null,
+                "definition_context_file_path": "/input/main.tf"
+            }
+        ],
+        "skipped_checks": [],
+        "parsing_errors": []
+    },
+    "summary": {
+        "passed": 12,
+        "failed": 6,
+        "skipped": 0,
+        "parsing_errors": 0,
+        "resource_count": 3,
+        "checkov_version": "3.4.11"
+    },
+    "url": "Add an api key '--bc-api-key <api-key>' to see more detailed insights via https://bridgecrew.cloud"
+}

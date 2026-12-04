@@ -1,0 +1,64 @@
+{
+  "job_id": "claude_cfg_5601a51ebac6ee742eb4_hcl_r1",
+  "attempt": 1,
+  "provider": "claude",
+  "input_id": "cfg_5601a51ebac6ee742eb4",
+  "representation": "hcl",
+  "repetition": 1,
+  "requested_model": "claude-haiku-5-5",
+  "prompt_sha256": "d46aa7af1523eed86b19bb91dda62dfabe76d86e939f9609fd1a7d812e942d09",
+  "accounted_usd": 0.00024890000000000003,
+  "status": "COMPLETED",
+  "utc": "2026-12-02T18:01:50.972863+00:00",
+  "raw_response": {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011ChdLXmmnXujF2EXZ7SzGf",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "thinking",
+        "thinking": "",
+        "signature": "CAQStQkKEAgUGAI4AUIIdGhpbmtpbmcSDM5qJjkm0SMyujk90hoM1KWiKCVvZmWFtRBxIjC9eOr69bkM9lLO2you70EUYpwC2ZGx7YsLNLzF74nJ36drwo09l2UupymyO7C7SpYq0ggOfAym6yd4ZgT0BUiofD83O/FX3Ik//Oiv/sFnU2Wx5T4N4n/cpZ2d4EZGn82ltJ1RYus4AHKgOS7EnOzYxcIhpmDsg41BJHYn4jgoBiq+lE9Lui9/tbR+72w7daUuf+/l881DGYItm4mWUulhg/e2e6NROr9MKuLnBmKsRFZQuz5osF4YPSmMJVZKKTkg13/3EX1KCiXTRQ1Fa5n51FjokEgfcjhlqEnZUYDuyev0HAkrb3ABnqMj+m5FCWcps6ZC1VYwU2Xf8+UdLpBLvN/y/dW5xpISFxhBkYecY8Z9zftMHQPqEicouTFCWqzCyWvE1c8MiQiKJlXx/Bk47S0m/ahbN9nVwR1qeP+TLAn6JVg85pBpagXw405XFdnyysbUPeZ/kPMZTnT1FqdZHwzle4gsGiDDsVPCrydXNBA2ed3gQ/WKoUvF0qR1sTdJQoXf9tnb/w7uCvoOp2jfQhRMnaKg/hLFdFMIBj/tUbXWeBXSErRujJhxkchPQufBLfaSxHPzQsjnYr9v2u2zzgAPGDGh/oLlo1aZZr+gh7g44esYa7Kkyptwz1EYdsHzPMrYeUZRZV2DWhEXw2ZcrkD6HQ9E7gZWySwg5NP6z+NarGYiYcj7IYoVPpdLUeITbEh0xRVjmAhYGKbFL56zI36iNMlcn5wPbe5Hc+0eAdw/xkGQVl8wO17PUVLx886J8tlFb0hOzwlQvjmI6+hOFUJszSsFGjqkJCGbsWwLCnuA8ejgO5Abkxq2NPhV1PQW4DdmUXUjCXFnStpzoTlVNWIk8hUnJKLjnPzNpr/AH6CwigP0oAly+92f4+ljKB5LJBz/yShaV3Q5+ScbOlUw8uXfCPl60Gh+vBztKvl7O5RH3CIDOmRbRi2JTYxd+PDheKVcPh/My4i/DW6ZN+RJqBh504IhrC24FKuDcyufIVBsRc8wI3zGxdF/688NJLjoEAszUZW9nCx665oSTvd64Cb6+vFvw71omOzcnIuSrOi3/E4OPbvDn9DKQW0Qa0nwfX87jzwpfCrTRxsd0eQZ66i7kkw1Uxzm8QDyB/koCWAPJGRtmnZE32jVLyXFyQK7SS7AS1jx/egtS4swTVznvuelfzd905QVcbuEierW6FjCHxuZB4PHCYjRN9mToC2Q+NNjZpolHAuyMufZcmWbb25Ueo13WR241xmDvNuO43Uxy3TNpF8nQtY/1/y9xr5xZL0ugKb6lFAcApWejTBTEVPy5rsXcehxQTUNslyVUXPjT4+sImgn1f7g4fUydZchyvUrL+KfbUgW8AmQVMn3jKRruTYbbeu3IwIyWxpqOilPI/kV83th3VvlVj3zklxdwvXydZ+W3VM9HQBSCMiQ0LSSDVAlLzBTCtFFb+AYFF9jvfx2Un8/TCVdqQJVV49D9nEXdXp129g/o1AHAKIjual4sVD1jpXZWsQECHIWenX0xOGzfyFcx/ux3oW3vVuq3+id1RgB"
+      },
+      {
+        "type": "text",
+        "text": "{\"verdict\":\"PASS\",\"resource_address\":\"aws_ebs_volume.target\",\"property\":\"encrypted\",\"observed_value\":true,\"explanation\":\"The encrypted expression 'true ? true : false' resolves deterministically to true, so the EBS volume is configured with encryption enabled. The volume also references aws_kms_key.target.arn via kms_key_id. This is static configuration evidence only, not runtime verification.\"}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 714,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 355,
+      "output_tokens_details": {
+        "thinking_tokens": 215
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  },
+  "latency_seconds": 1.833022000035271,
+  "input_tokens": 714,
+  "output_tokens": 355,
+  "returned_model": "claude-haiku-5-5",
+  "estimated_usd": 0.00024890000000000003,
+  "response_text": "{\"verdict\":\"PASS\",\"resource_address\":\"aws_ebs_volume.target\",\"property\":\"encrypted\",\"observed_value\":true,\"explanation\":\"The encrypted expression 'true ? true : false' resolves deterministically to true, so the EBS volume is configured with encryption enabled. The volume also references aws_kms_key.target.arn via kms_key_id. This is static configuration evidence only, not runtime verification.\"}",
+  "verdict": {
+    "verdict": "PASS",
+    "resource_address": "aws_ebs_volume.target",
+    "property": "encrypted",
+    "observed_value": true,
+    "explanation": "The encrypted expression 'true ? true : false' resolves deterministically to true, so the EBS volume is configured with encryption enabled. The volume also references aws_kms_key.target.arn via kms_key_id. This is static configuration evidence only, not runtime verification."
+  }
+}

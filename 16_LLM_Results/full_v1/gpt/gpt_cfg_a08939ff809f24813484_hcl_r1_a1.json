@@ -1,0 +1,136 @@
+{
+  "job_id": "gpt_cfg_a08939ff809f24813484_hcl_r1",
+  "attempt": 1,
+  "provider": "gpt",
+  "input_id": "cfg_a08939ff809f24813484",
+  "representation": "hcl",
+  "repetition": 1,
+  "requested_model": "gpt-5.4-mini-2026-03-17",
+  "prompt_sha256": "f5fa8030aca9a272641324b665d68d99d10db42686b26cae13cb1e456bd2f6c9",
+  "accounted_usd": 0.00069825,
+  "status": "COMPLETED",
+  "utc": "2026-12-02T16:54:48.563697+00:00",
+  "raw_response": {
+    "access_programs": null,
+    "background": false,
+    "billing": {
+      "payer": "developer"
+    },
+    "completed_at": 1796230489,
+    "created_at": 1796230488,
+    "error": null,
+    "frequency_penalty": 0.0,
+    "id": "resp_0744b8f14d1219b7016b104d58ab2c87d19f9a7fa2a1004f0e",
+    "image": {
+      "context_compression": "disabled"
+    },
+    "incomplete_details": null,
+    "input_transformations": [],
+    "instructions": null,
+    "max_output_tokens": 1024,
+    "max_tool_calls": null,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "moderation": null,
+    "object": "response",
+    "output": [
+      {
+        "content": [],
+        "encrypted_content": "gAAAAABrEE1Z570L6a-vLByD0dsH_n9vGM1jGaVEhM8JxJrnJrdqTpxcytMVpm68mHC0leQs1hOcnlYxh3by3tzifyvAPFRYKEz6Mj_9yqfNAkKc3qBUPFCUy5KEWVfN6fAz13CtFK6_zH5-n6iPwOy95caX9SJfKeuI9plrr55pMj8bHU0s0D8UEOQfyE-PBRAvWm8KDPSbjRko8WSqaSDsP1WX7iyB0JR2xNj56varDjFnJHc-sKb5s9usTz5HOKNRkrh-N6HzZzbRxOA9IKod_qz3l8ItlCoWjuEsV_JWAzySnSUeUGP9N9XrtFYY2n9LK3b3TAdAdr3XL3db22aCX7JdyjSFxV_azTdIu71TBR2VrcSsWztEGg6x_9cThq4lUw98OqSLZmAwMa5LFA2Z48caTWzuOgab_IZlmH4zho2wZ02yUH1tsxF2dSebKIxoboDWLOgiN5zhSaeKQZDhM6NN_GfzsKWivUcaZn-ebBnpoB5nVxyH287MYdv8Roqzrn9y2-g1PYTd1qtGqz3wknzLAmdEmny19Fg7Ydtq6VMwAEmE5b3wZuK66sDE4iV-ZfJF88Q2CUkDRub-ZPXOrO5n4zsFTK1fr4XMxjsDGRBY_ZNfR2aVokLQHWMwMJQsUG8yYwZvplDZtp7LF5WOP0tF6wyjzECXwbcJJA976zogelFHJyrExvlw4NaoSUDMynkQuw9K-sHHEe8WWVTrEx1mH397UEfI_nqM5pmnGefekwUdTZ_HZe3-LopSMh9oI6QguesF6fMLqg94ZQFOK3hmU8PTp8sTOvuQYeazlehk8nB5aZWC8nRiBiVhBk6gc2dVKdoDJfUVPkndf5XeeLUU9W2HeqIfOuoVQdPERgi3ZytCk6lt8RPjbFB9qN2KxyFJ6iccMDCdxD-O0D90ARSWQR7BKzFwsDN62OHquagvi2Azi0g-g-cYT_5Kems71iZ7DZLY_jI4CN0nicbEBG8DoKkTIDdeaw5_SmGiI_t8GelA5OUnJWWca8S4Ktcd_PhhPYkhay3fSUxoZjQLDtj49130XMibvajCPs82YLnuF_l7IRdgh54yK0dN3HaFmUi6OC_Cn3oV60ydZ-mdkiwc3TwiIJdjSwhoYAwE3znap20rCoVIUDcsSeh4fgw10EFT4Itl4Zb0lHiTenJZl8ovZpdyA4gUUhFmNZrbEB9eXF33_bSio_0wQFkr7eJq8jHWhMT-_yrsqSL8NLJuzALcS-zg5K2wPeN3fLdb74ldTdV5iuH-uQOu4H3G-hZlOhPWBF1ILNmDEOXURC8uE-Iuh2kyifvYOFjB4uHvzSBO_bjeoSoJy8OTXxlvbcmi0imUeH55thm_PEX4HiTTljL8r7PbLQClMnlxHoZ30aoXmFW9hZNhxtGRfBzYTmH34GB5bXOZ74iAb9ooxEe8Q-tjnMh88mmOI2D4bqZdUpMfp4pxNKPFL3i09Ixs9N7e0cv3A7mvKy7gPwMJshmVHs1tRC6IbC_Szk1sK1bqO1yD-9IJIistDxurqOK6a2QbFamj5rPsSqV6WkmftvVsoefmoOybdKIMH4ZRetGenSEOeu0vWhZRvN5R-S2qaQiUx9jp4ygvU28_mXQ6XcyICA42K2IllU5ucZZLY4r_mG9sbEKAC47XImH2blq6xxygZarVkzYt8Wg6N90uTI0lioY6-sex7s6g-o5lj4asxmzCYZl91Igz2kebNwzAFNvNCkrFEGLOpAKK4honPYckb96JphmtTQVIjbY4uSUnEOBaGQHAouMtYT9rVu31F0XJ4m3MLwYUTFPY_uCOm2EyLfQYLANOBuxAdmqIRF2HauRpeJsDX4SsK0facxOeDEd3T2sy7ZToGAjI6gPZyq-DpmYZ13zxSoIcpRf3lZKMmBHU5yHO10p5ciRIP7UW4kygg5AEZ9OM02SkFSj1uTARCvUL6kmXynjv5zDrKnKvQuRMhfHY8IcHGPmSsr6-pxroSozeYg3_M1QX4F7s85tZcw6RwL9_5afsb_E7C8Ozvsz2Tqq3xFW1wj7M8mqPFrZ4REmSIaBhQToBgUk2hW0y98I6q9dFuwOGY6f30vIBv_XNzSuXCk_PqLKL1tP78kXUkX_Ys78RldrZwv0ZYCxMHI_ZfrPLCrdlm2BJsogkHKQ8UbRfgC51tzHjC4_g72QxsoaIZlOru3kb1mtHtmKhLw_AtHnJZFN43fnYN-6XkEyFSwsFfSGrhJUpTc0E2_GT-qM1lJRHm95_bsfI58WQwpf3hTXDtcTNoAONkM7qKvWo7BdOoIioH7febmG3_dTJCjRyu5Ho38AlDXk3t0Ce6dfm6siyrGbF91eDDGZ-khhHYCbalEZbTOd0y8FoThist5o_M1Fchd0pJu1skEvVNtLYukeHOCUKGFvOXHQtlRzc-UDZzbnX1P7_j0fyMHvVETxWwRf7ejN2fzTjTcfL-ETa76yFT7QJVRy74LjSmeaAtKA5-8-8c_j9iKhW82304a83USwrZKYL5z8zhJETWYDZLJTKNHGpFsYTvZLBc8d00mdAGRlS9VEIoZMETXlTra_rHBLuIOqvU6A_YxqjDyqqx7EOkpFLSEtKObKmksw_tKIu6E5hTm3BjG_XuE59cfjuzaiX91cGpCI0VjpFHArHwtDxfj61p1LSsVHooEHUI4sQZvqhFgQ9PxTMBhG82IGN8pruH2CBlXYY3aMtc6jUxPAdww==",
+        "id": "rs_0744b8f14d1219b7016b104d59360c87d195d9960f63b4398a",
+        "summary": [],
+        "type": "reasoning"
+      },
+      {
+        "content": [
+          {
+            "annotations": [],
+            "logprobs": [],
+            "text": "{\"verdict\":\"PASS\",\"resource_address\":\"aws_cloudtrail.target\",\"property\":\"is_multi_region_trail\",\"observed_value\":true,\"explanation\":\"The CloudTrail resource explicitly sets is_multi_region_trail to true.\"}",
+            "type": "output_text"
+          }
+        ],
+        "id": "msg_0744b8f14d1219b7016b104d59499087d180998abd71d6101e",
+        "phase": "final_answer",
+        "role": "assistant",
+        "status": "completed",
+        "type": "message"
+      }
+    ],
+    "parallel_tool_calls": true,
+    "presence_penalty": 0.0,
+    "previous_response_id": null,
+    "prompt_cache_key": null,
+    "prompt_cache_retention": "24h",
+    "reasoning": {
+      "context": "current_turn",
+      "effort": "low",
+      "mode": "standard",
+      "summary": null
+    },
+    "safety_identifier": null,
+    "service_tier": "default",
+    "status": "completed",
+    "store": false,
+    "temperature": 1.0,
+    "text": {
+      "format": {
+        "type": "json_object"
+      },
+      "verbosity": "medium"
+    },
+    "tool_choice": "auto",
+    "tool_usage": {
+      "image_gen": {
+        "input_tokens": 0,
+        "input_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 0
+        },
+        "output_tokens": 0,
+        "output_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 0
+        },
+        "total_tokens": 0
+      },
+      "web_search": {
+        "num_requests": 0
+      }
+    },
+    "tools": [],
+    "top_logprobs": 0,
+    "top_p": 0.98,
+    "truncation": "disabled",
+    "usage": {
+      "input_tokens": 487,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        },
+        "cached_tokens": 0
+      },
+      "output_tokens": 74,
+      "output_tokens_details": {
+        "reasoning_tokens": 19
+      },
+      "total_tokens": 561
+    },
+    "user": null,
+    "metadata": {}
+  },
+  "latency_seconds": 1.15314339986071,
+  "input_tokens": 487,
+  "output_tokens": 74,
+  "returned_model": "gpt-5.4-mini-2026-03-17",
+  "estimated_usd": 0.00069825,
+  "response_text": "{\"verdict\":\"PASS\",\"resource_address\":\"aws_cloudtrail.target\",\"property\":\"is_multi_region_trail\",\"observed_value\":true,\"explanation\":\"The CloudTrail resource explicitly sets is_multi_region_trail to true.\"}",
+  "verdict": {
+    "verdict": "PASS",
+    "resource_address": "aws_cloudtrail.target",
+    "property": "is_multi_region_trail",
+    "observed_value": true,
+    "explanation": "The CloudTrail resource explicitly sets is_multi_region_trail to true."
+  }
+}

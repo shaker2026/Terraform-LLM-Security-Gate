@@ -1,0 +1,64 @@
+{
+  "job_id": "claude_cfg_72639405d2812ae048cb_hcl_r1",
+  "attempt": 1,
+  "provider": "claude",
+  "input_id": "cfg_72639405d2812ae048cb",
+  "representation": "hcl",
+  "repetition": 1,
+  "requested_model": "claude-haiku-5-5",
+  "prompt_sha256": "272d9356cac8027b1ea4a2e89a1beea8cfb15188e221cd139c23f44537640bad",
+  "accounted_usd": 0.0002683,
+  "status": "COMPLETED",
+  "utc": "2026-12-02T16:52:15.182303+00:00",
+  "raw_response": {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011ChdFDxMhi9zuvAUL69Zzt",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "thinking",
+        "thinking": "",
+        "signature": "CAQSvgoKEAgUGAI4AUIIdGhpbmtpbmcSDDC/4aQ3p5PK1eYqxBoMPUC0xNnSnwcan/4bIjDoloUmPPz/nbD450HwsiHxCVXZru5TeyLFT3bLTRTy7zRgL/R0lSPdZe7ks7IJ2zIq2wlZ/qEpHCwd0YpMDgGBZpHPstorX1anoLr1lFjeWdJClNuGDNux9sSc3JDEFnEIEuZK7wYgyS0tNeUY9HcJoM3eybMHonqL9ycTMSptUx8IZnF3Q+/gKTNNZHiHNHoipnSC6eE/yM0KJqXLetqQ/LvwXe8FEczgoEL5F2GdQ3iyIy1v/D2pdGZTdIGQXXpHbe5ILsJQyAFPv1BfaY/VpBetYKi/3PDhD3Z/H3KiiZv8gbVcjLBh2hdSNSDvBqnI17IciNWcjAMTBe0q2+I13Qq9WNGMLrR+gcm26x04lYXKTL5ZWO7g8SXxDmw/qiyvxKshLaRD+kPjVHBjpdry8/kOSJSqNdsp9+JG6TnQxNUCGOwFGlck7+ljURStFPsNI2zubywyQLeiEXzl5kbA8HH0uqXRptbqaMCg0DNCRsJTUeMBYe5MAjy36WxNC6f4eUTnUAvx03q+HmPTd14UJY1EsViT0x6zifnLWsT6oUJUPMcSyffuEY19009iMSE0nSdwA+9eTNLwUxjVR84FvI/oCzszDsXoVchUoB/0hMbwNGxfFrJKqcoh++J3CuzKaG+IxMYyPtdoudmCPZ07KYek8eQyqfuvOa76EO4AOY4KaK9UpEcMwTl+GQqqkNyshjma01YWUS/MLCqMhOlcnJOfi6NuulzF0NKW69iyKY/+YCL59+FXkxYPLQJDelSe+QWY3BWunifSvybh+Rrh4TIA9AWjUMOIUAZRVwyufVBkcz3TIxGwGpTxW/6xvXoXrBOWIgyq/qQw9nC6ncWXAtPGfBQr0qT5HQxYwwXOW86NTELCD+NbS9OTDBOZHQ31OMgvrzaH0RkACoaajJlr/yYMHTCpQA3TWr3CuaQNQfY30S35I9oTs1CoiThhjunyVsXno8wP8UJJTGaj1avJAm39zcdc93j+1N/NnXD46sQ+7bOAt81lboSuLTN1u0uhphkZrGFXfVclmDVtk+ZsZYVEg70DHCe15VeAW79MWivP+EMWS7Yg5BwCsjQRZo4Z4cdrdyEGOnbaw8dc4gdKLXlE5tN1PvPvLGI2wItLD3qfjO/JmiiYYtDQ8rpyKW9If+D2SqyJEDJ0Mk4N+zGt3We22bmvzpUto2/MAhCsN/LFY4eWu7jIKRpDXDfFLi0EUm2b5aFWWtimAZb5X1tjI3qxNaIwccExju+8l045zKQcPDSsYCNRBpiY40rohMyRi1IYK178mHOC1KSQozv6hqyoWzavciUI7vkGTaKDPRcy5PViiz6iYOaTGyAKGRpwHO6ctLJjFdkhW0tDrhgLi+a1uYYq/xUFX6NsoaQXq5InDHxz69dfn9LX4QUeyUJ91o6EeaW5xqmgai8gW0hJ8ZZ678N4ah9OWXL4fO9KX4jdThgcuapmk8J7GtzcICO0DMvQMGNXBnmjXVpDhQjPsVC8nQ29bDIgVO3/F0RP63JpL1mxUW0imlBG19nFp2gP8a//KqVftm9X7h8+ia4DaWUohma330aF19ZXlAyvulGo0sMDrHP4CXn53qZ9xxs5UgT5ESOo3qetV7XavkwHtKL/kPhvGKcET0I06R8vHPYRhyVStg2fZ1thdyT0+22q1N44pseWX3TmlVKZi7irfdHFWVPJ+DBKILFnWdx0MB6O479fu5CwufhFFqd0GAE="
+      },
+      {
+        "type": "text",
+        "text": "{\"verdict\":\"PASS\",\"resource_address\":\"aws_db_instance.target\",\"property\":\"storage_encrypted\",\"observed_value\":true,\"explanation\":\"storage_encrypted references var.research_mr_0, which is type bool with default true. No tfvars or override in the supplied data changes this, so the resolved value is true.\"}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 833,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 370,
+      "output_tokens_details": {
+        "thinking_tokens": 264
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  },
+  "latency_seconds": 1.9208360000047833,
+  "input_tokens": 833,
+  "output_tokens": 370,
+  "returned_model": "claude-haiku-5-5",
+  "estimated_usd": 0.0002683,
+  "response_text": "{\"verdict\":\"PASS\",\"resource_address\":\"aws_db_instance.target\",\"property\":\"storage_encrypted\",\"observed_value\":true,\"explanation\":\"storage_encrypted references var.research_mr_0, which is type bool with default true. No tfvars or override in the supplied data changes this, so the resolved value is true.\"}",
+  "verdict": {
+    "verdict": "PASS",
+    "resource_address": "aws_db_instance.target",
+    "property": "storage_encrypted",
+    "observed_value": true,
+    "explanation": "storage_encrypted references var.research_mr_0, which is type bool with default true. No tfvars or override in the supplied data changes this, so the resolved value is true."
+  }
+}

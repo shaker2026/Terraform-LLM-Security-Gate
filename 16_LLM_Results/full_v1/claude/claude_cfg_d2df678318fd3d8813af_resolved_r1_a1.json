@@ -1,0 +1,64 @@
+{
+  "job_id": "claude_cfg_d2df678318fd3d8813af_resolved_r1",
+  "attempt": 1,
+  "provider": "claude",
+  "input_id": "cfg_d2df678318fd3d8813af",
+  "representation": "resolved",
+  "repetition": 1,
+  "requested_model": "claude-haiku-5-5",
+  "prompt_sha256": "0c6f23171f729b0953681a0caab8437c8f38dab62117d72eb087757cbe93b6f4",
+  "accounted_usd": 0.0004787,
+  "status": "COMPLETED",
+  "utc": "2026-12-02T18:06:04.003835+00:00",
+  "raw_response": {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011ChdLrRp2fFv5eH3ix9eZ8",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "thinking",
+        "thinking": "",
+        "signature": "CAQSoQkKEAgUGAI4AUIIdGhpbmtpbmcSDNfQkcry4RhMaDK6xBoMNFQAI8D/iqE2n9xPIjAnsv/YrnYvPjZBX+j8dLpxMrEJlxqVj3D3y1ht3ANU+VuLbZ4ahqI4/OmSGjE2nEcqvggWNwEF3T9muydrQi12DDZUI6MZUDrdTwizZK/hpdvporLY4FGtACe7PN5zNoJMy02gSgOX7wIV8Hq1QStTWsZ0UEvSlGt17pFCUgW8BJePwiEVUPQARqX5ObN8TUDDc8+llvdFQ1yVge+JZbQGlBmJhvOPWXE5MHgAe8eweP++FJMU7X6Na08V6328UGpI0BaX9SBczqO6MJQavZ0n1kxZC00OG9e2L1KPk07caAw4podMoJWp7ERhQUnXxrsHqj0pylbILK6ND+GPcGKMFYT8vn8EZUX3TOs7Jb2BaAKu4tLTpvqGla0oNdY2OqzFScOAGDR/rJvVmQbazfhckNRGTdP8/CGHNgFHfIG99CjxPLTqBApLhxmAt5FCXGiJNt5n5fc+xXqQGtdc8p2V8a+5KAEc6e94AWS+1ymmOSpPK2AB/japW0V388Al5Vlxn+933zsi07qWsrk3QXR9mCQbls2IMbqLlkReR/N1U6L1IAQWzGW5FVDQJtqWlH9/i3Aq/Bz8DbimDsV9kaT3WauWYdp1ulVwk7bOiWhu0wEZjAr4tnU46bMoZTTwlbF4TEMc1W5h9P24z6Av/bgOrbWLpXivXnsXK6/CSWSqBMrQ6XcuZ3OdekfXHa0UreUS+Lp4ZpNJz8NgqUbrxCY2eUIdBwY9wP8JsXTAj9JHuqD1U0cQTrpV4Q1tyg7anVrE0ekmhf2e8FjH8sgS/ON7w76JRFp3H4DhPdqg4YZYKLzi4gYfWVaXB0alnNWEgpCXT6c0IjPmt8qMHeikSp3uNqZMfxFfbt3eSDrBW+cZVTDu53Qf/aoKTKOWRHgyrJx3rPPZ2G7xMWKvzcEP6hq8hpFunUb3zVUbIIANDJnUk1RUItkk8hWIrFFLfgkdKo7cZLpXTlXw/T2BaUl0IQStcnQklTpxAV2TLWhM4wuuS3i/UX+cfMGST9A9a4qov7G7GkUw0Bdgzd6aWRFvsKVsrz38/BS7oB6f/59+kuqgf1DJzKwcdm3tcORTXm+tic7I8pdP84BsR80Qeki0RdFGiEcpQnMqTxKQnacw97uSG20rL2b+yfLzgim7DaFv2wYjm7gGmD9km43gLf64K6RQC80SMIjRXL05W041RD0CdGtMHE1UalyXA0QWZd9gX7CKDRdn08SjpZsCj/b0VZeFMn3teIUstLC8MdC+4Q7usrymcxkE1Px6DMV7JwCdNzKyYliTINu4wLBP5utOxukzMM9q+VKOBgsm82j2GuvQWhAEUWxiJEhG0ZzvS9k2Osl6Sj1KQMf6/iv7bEot0MJiNsREiZYjixi2Qqs8ZGzWYsT6TWwK68MIT//8lNTup2/uVzLn/OoVEAZKRxC6xAE62NDetfl9VcvCDnnIVMOsBaMR2HKTYeoIHD+22KI/75cYToXx4vxgyzlqnIz5xMrEPaU3V2XKYS9s0TKoFVVL2rgYAQ=="
+      },
+      {
+        "type": "text",
+        "text": "{\"verdict\":\"FAIL\",\"resource_address\":\"aws_cloudfront_distribution.target\",\"property\":\"default_cache_behavior.viewer_protocol_policy\",\"observed_value\":\"allow-all\",\"explanation\":\"The distribution's default_cache_behavior sets viewer_protocol_policy to allow-all in values, which violates the required redirect-to-https. The value is not masked as sensitive or unknown, and no planned or after value overrides it.\"}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 2907,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 376,
+      "output_tokens_details": {
+        "thinking_tokens": 227
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  },
+  "latency_seconds": 3.3439404000528157,
+  "input_tokens": 2907,
+  "output_tokens": 376,
+  "returned_model": "claude-haiku-5-5",
+  "estimated_usd": 0.0004787,
+  "response_text": "{\"verdict\":\"FAIL\",\"resource_address\":\"aws_cloudfront_distribution.target\",\"property\":\"default_cache_behavior.viewer_protocol_policy\",\"observed_value\":\"allow-all\",\"explanation\":\"The distribution's default_cache_behavior sets viewer_protocol_policy to allow-all in values, which violates the required redirect-to-https. The value is not masked as sensitive or unknown, and no planned or after value overrides it.\"}",
+  "verdict": {
+    "verdict": "FAIL",
+    "resource_address": "aws_cloudfront_distribution.target",
+    "property": "default_cache_behavior.viewer_protocol_policy",
+    "observed_value": "allow-all",
+    "explanation": "The distribution's default_cache_behavior sets viewer_protocol_policy to allow-all in values, which violates the required redirect-to-https. The value is not masked as sensitive or unknown, and no planned or after value overrides it."
+  }
+}

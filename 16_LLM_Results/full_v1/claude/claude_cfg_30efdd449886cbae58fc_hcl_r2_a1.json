@@ -1,0 +1,64 @@
+{
+  "job_id": "claude_cfg_30efdd449886cbae58fc_hcl_r2",
+  "attempt": 1,
+  "provider": "claude",
+  "input_id": "cfg_30efdd449886cbae58fc",
+  "representation": "hcl",
+  "repetition": 2,
+  "requested_model": "claude-haiku-5-5",
+  "prompt_sha256": "ad501f7551296ef5dbd74b0e1b16ab4774869d68d708b1cd872fc0ce0a3c36a1",
+  "accounted_usd": 0.0002776,
+  "status": "COMPLETED",
+  "utc": "2026-12-02T16:58:38.037095+00:00",
+  "raw_response": {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011ChdFiBG7ANvG1mmodiuqw",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "thinking",
+        "thinking": "",
+        "signature": "CAQSywoKEAgUGAI4AUIIdGhpbmtpbmcSDDlxTbVw3tPB39KKIxoMuOSx7dPonFl0cr7dIjBi9lPRMyJZVVFfsVJln9GMxzGC6jUllM5tzLsrqE8Pkm20VLFIc3nxBwcUfUaW32wq6AnzFK/g9Vu9H5bH4hp1UMx84urBy9pLKNP2ejcdNHppB8S0ozgWR5W+hLfGm1tkPcz9XMOcR92qBCatA6vXcatuYAgJ5kuNLX7UlA/vkq/IsmVDoMdqNGeK3Y1Ei1uc4+MwGV9pKLpR7D6RiA7i85X+B6pUX/YWVDvt6YbDncKL/mPLZD8RPEyNbXPO4u22WRziqbAbWSXqMt9s5o22Qz5TDV1Vr76ZYfyI3FdrC9ceCIvNw9HPT1xSKwkphfmU7B/zqu81Ri03MLc4I4DXX2SX6C8E81/IryQtL/dWyhN27n0YI0nXoNyx6jmsrvxvg0vWZhnaGgZY2lsK6gNaJNoFvXSNwTv/OulQfnbRmBhvnMp04QynHPvcumF0QU+zFnKIpi2rHUfwrNsYOnIjdqgHZ7sSSMYxtcAUdSXCHz4GKP/uGrffAbBR5SkYgBf3g4TlhvZTz+m0MtMopsl0ahzZ1iRNDPGrGz1L3ryj3bGuW5ZOFoDiKhDJp1W/jW4aiPr53YUfZYR1nZZjX7BotQIfwbZpo5lu1YQ9oy64Prvj5oXksOTknDXadDKFlLX8aj4ICA2HNo+sGLRR2ARgeTzx6DnCqrcDrLlUrQjJL+wz47LiGMXM5O9c2+9fsnHYqpKvKNt2/B1lfQNH2uty9YeS3ecmZ8Oqv1GOGsC5zZjrqgV55Go2IMUfo0xCTQD4F2TaLrSieP5a9nPgq3hF5SpRfvqpo7yTAPlq8QGN5ipXhw6tSe1Ofenbp0GxnZgtuxBEHlyiWek1qIxwAE84X4troKxH8a4aE3RzSU9v9SwnSb4t/NMfDY+IB27aOqwxgsyLVmEPpT0+SSutJ7JibQz8eWj4gUMnBs6pEBJEbluIO7Gw/B3dtIH9uCjUN/jVMzvpZiQq9K0vBsIACn7m+KtjCycRakzTE4pjWTn1Hq3O3apunEjyROjehVjBGFVJk1K09mj+JtimGBFRR8wlCUF3BrEt/mALVyxMGtQKQ1pEhIhuwKBvYwmFHWMhM1MQ0oe+L/t+mNF3UGDvspiYLCqOlm6G4jKeWlBgxLT6NJrF66iCJMorLwjgcrzPyRuS9t51V3emxzVVb5nOql/pTrpseecPQ52ZCAZV6jq6Ux8Hq0BKM7NeqfovyJ/V0zbO7stAMmuWDnm9vlHd9PBFMVfJGPcXNTicnAqNpzLeEV5fmrQbVdL0MPCmvPNpRsJgAjqUWzgQ9XYgwglX9Lc77lD2gzGTu4+3iesTAVRfNzGPjIovDFgReaHGtNsdVRNAl6QzxgdJ07jmvEuvwwnqScC4Na3zc332XgZw18s+qusvxh+Rbg3Anq9+PguYDlVz4urqwEKSHyndi4VE37LMjB0LbwW7yXvxdFnT6qwfEhJ/1QwpHPX4wyxy3vcJH36CQ9YT1XqzSmauJ1pA9sIEEWXN8WU9Jzhk7kPIUBn/dETF2Gyk05SFxsv7q3dv9Db14OhdDXltTUBIKocF9KyWyhF3ry8OlSZGkVjp/7k4uIb+WJN/fGe4YplmzPEqChO7/SgJ7VPbfvFHLIRPRELwNGWsV/PQArd48HAhStUcaxfm4tdhjTmwn+A1e2CsJfuVK1RCgl/mnXqjviGoyPjkQaBoauj8K4QpaZARAiuUcZnz/SDp84V/XTVj8lvqV0qUGxkkPlctn3IWyRgB"
+      },
+      {
+        "type": "text",
+        "text": "{\"verdict\":\"PASS\",\"resource_address\":\"aws_lb.target\",\"property\":\"drop_invalid_header_fields\",\"observed_value\":true,\"explanation\":\"drop_invalid_header_fields references var.research_mr_0, which is declared in file_01.tf with type bool and default true. No other value for the variable is supplied, so the resolved value is true and the policy is satisfied.\"}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 861,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 383,
+      "output_tokens_details": {
+        "thinking_tokens": 257
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  },
+  "latency_seconds": 2.2267839999403805,
+  "input_tokens": 861,
+  "output_tokens": 383,
+  "returned_model": "claude-haiku-5-5",
+  "estimated_usd": 0.0002776,
+  "response_text": "{\"verdict\":\"PASS\",\"resource_address\":\"aws_lb.target\",\"property\":\"drop_invalid_header_fields\",\"observed_value\":true,\"explanation\":\"drop_invalid_header_fields references var.research_mr_0, which is declared in file_01.tf with type bool and default true. No other value for the variable is supplied, so the resolved value is true and the policy is satisfied.\"}",
+  "verdict": {
+    "verdict": "PASS",
+    "resource_address": "aws_lb.target",
+    "property": "drop_invalid_header_fields",
+    "observed_value": true,
+    "explanation": "drop_invalid_header_fields references var.research_mr_0, which is declared in file_01.tf with type bool and default true. No other value for the variable is supplied, so the resolved value is true and the policy is satisfied."
+  }
+}

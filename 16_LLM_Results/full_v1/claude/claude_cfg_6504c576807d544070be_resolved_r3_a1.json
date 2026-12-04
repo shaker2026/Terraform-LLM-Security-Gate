@@ -1,0 +1,64 @@
+{
+  "job_id": "claude_cfg_6504c576807d544070be_resolved_r3",
+  "attempt": 1,
+  "provider": "claude",
+  "input_id": "cfg_6504c576807d544070be",
+  "representation": "resolved",
+  "repetition": 3,
+  "requested_model": "claude-haiku-5-5",
+  "prompt_sha256": "b1407a9ab78fee67b90725e8c47aad5246702cd4c38e75cc7a2038169b871fb6",
+  "accounted_usd": 0.00032889999999999997,
+  "status": "COMPLETED",
+  "utc": "2026-12-02T17:10:31.304867+00:00",
+  "raw_response": {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011ChdGcm163hWHTSFJq1ec7",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "thinking",
+        "thinking": "",
+        "signature": "CAQStwgKEAgUGAI4AUIIdGhpbmtpbmcSDPl+q+id2h6rsdF7KRoMSBLvxDU+nbZ2h0m0IjC38twjJx+a+4RIZnLVGw5ScWtmR9RfTdcab2sQ/kwW3S2lqhXHPGvUS3RcxSepl9Aq1Afq68hZH78fHOaEplUcGctg8DdcvuXlUrwEdgpgAVk9X6Eo5oQMyz5SCGRU6BOoPlrzep2HaogVjtU8nsLvEHWDA2S+uAjTtNE5QbNWGq1aZ07CaVb/9wjKtBFFYUzr+tmHAZoJ//S9SFiAbswrpV6CUnPbz8JnsgCnn62wdcd8fQBb4NUcc2qMMDzle6f5Blp6xdupdiUrXQI4RjDdqMG3HlrAaJTqYzczWr1CxwF8HpMV9cdQO0EFpA7y1xSbHMr9hrz4XRVB6t+mcLAF8FTgvuTkkSzGdhp1OhfGFJOJEnWiLmCD+i1fH9Lnmd8c2kkozf9hh0ByB42cemuCJDv3HC+gT8mWKXQPYBemha/NjX1rztRSIuDqlFkX+fuUZx6J6MvBnXOhGYGv3Al4HK7fDK3OtDwkRUFfQ+fnzsibIkOsXBPfyJbIiXkIvCsdbDBeYij9Mi72xl9xT6rNYA3QpQA6o1yoKOyKtwwbpRLG9ZTCqpIVnEf8jPjlUF09pMuu3CAIgsGLmobypGvVLWMJ6l6KPEKn09ttsG+LCltEV1j1CUBMW8HVsYES4WMI168qf3ennKGScFYpQYIJ4Y4p5GLrbunvwYhhrpovW7ed6P0Frz7tYYOxUOrbikGz4+7r4g8q41DlNPdbPvX/lT4Z/8CrmPXbosCoShCG/6kpFo3LdqVN/ECcGsaSKggC/Ik+Afz3m+AX2hiAvkO7Sfx3KEeOEBKY4DS9TpDrEYI9DWUz1bXJ0oRD5h4wL1/4Yqy6v2dUy7UXMQWvIUxySG7HbMHfBTV2fBzWAVQ8OVMS78e0H0+hmbAaL9BgNIPfKgTFgEU2QmPZWZ064CGyEh3tUg/dCJ580BOeLJIMDZyetmAOhMfgKqjhLnceWfB2uEQIkvDv7tMOJgWTKna9fbu1stPVeJ7sPyImnkXgJrX0CWG9MDgbZAOQOsst0mwZ+ZtsZ4hK1zxWCjA2vxBLdcFIYYpHaQdJTJpReSFycE1qFMLn01Vvw9B58OcaldUdCZn+E2aFxX1MqN4MDWFLtAY2DhSSWHvgHovhhfViSK57mQ2fuG8xV5vFhfHJJadtUiHEGBTCTGOT3hiZYi9NLAJgDh3RXuW0GzcM+sd4lfw15lvzh8LRvTuoLlkk3Wmn0iui9eDpfS4SxOWO0QvNBuCrQ/oj6mkgK1e9HOLgbto49AAAhF1pbnBNrVgKgOBszH5qg0KM3cu6zZRi57KvpVY4/jiqRF9bIRwjMZ53SuhJha/k8y4tbhRQZkYDsxgaSHDN2xmk/sPc4ZqwZLzX1G3tNYMVshgB"
+      },
+      {
+        "type": "text",
+        "text": "{\"verdict\":\"FAIL\",\"resource_address\":\"aws_cloudtrail.target\",\"property\":\"kms_key_id\",\"observed_value\":null,\"explanation\":\"The CloudTrail kms_key_id is null, and its only resource reference is to the S3 bucket for s3_bucket_name. No direct reference to a planned ENCRYPT_DECRYPT KMS key is supplied, so the policy's explicit key requirement is violated.\"}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 1614,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 335,
+      "output_tokens_details": {
+        "thinking_tokens": 189
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  },
+  "latency_seconds": 1.6989117998164147,
+  "input_tokens": 1614,
+  "output_tokens": 335,
+  "returned_model": "claude-haiku-5-5",
+  "estimated_usd": 0.00032889999999999997,
+  "response_text": "{\"verdict\":\"FAIL\",\"resource_address\":\"aws_cloudtrail.target\",\"property\":\"kms_key_id\",\"observed_value\":null,\"explanation\":\"The CloudTrail kms_key_id is null, and its only resource reference is to the S3 bucket for s3_bucket_name. No direct reference to a planned ENCRYPT_DECRYPT KMS key is supplied, so the policy's explicit key requirement is violated.\"}",
+  "verdict": {
+    "verdict": "FAIL",
+    "resource_address": "aws_cloudtrail.target",
+    "property": "kms_key_id",
+    "observed_value": null,
+    "explanation": "The CloudTrail kms_key_id is null, and its only resource reference is to the S3 bucket for s3_bucket_name. No direct reference to a planned ENCRYPT_DECRYPT KMS key is supplied, so the policy's explicit key requirement is violated."
+  }
+}

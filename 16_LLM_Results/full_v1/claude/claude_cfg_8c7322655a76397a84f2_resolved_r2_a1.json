@@ -1,0 +1,64 @@
+{
+  "job_id": "claude_cfg_8c7322655a76397a84f2_resolved_r2",
+  "attempt": 1,
+  "provider": "claude",
+  "input_id": "cfg_8c7322655a76397a84f2",
+  "representation": "resolved",
+  "repetition": 2,
+  "requested_model": "claude-haiku-5-5",
+  "prompt_sha256": "6f673ed707da42143187efe24ff88a5b9e09586ae3d31b2279649070534eeb89",
+  "accounted_usd": 0.00023930000000000002,
+  "status": "COMPLETED",
+  "utc": "2026-12-02T17:06:19.146156+00:00",
+  "raw_response": {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011ChdGJBoJw4SJm9Pq5cUap",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "thinking",
+        "thinking": "",
+        "signature": "CAQS3wcKEAgUGAI4AUIIdGhpbmtpbmcSDOSvu4uWn4LtrBFeVhoMWpPaOSB6O3kzcbGBIjAc9qwVWBYVbjYHdN3zkGLTAPoPfNAbJcbJR19DajG2TxJxloat57v8zOw2xpT0Xi4q/AbYwGcF/DIq3Udmjq0AQX/vuajugIzXA1SITM/W2bxF9V/Fi/TKwiC6P2IEYPvaDaeONvJxm97KRpwmnMJeNrHOHQssWKX0MspE4u3hi7ySpWOeJLmKZFJuMp+5/Tu44R118NLunq71MvwyD/W0YTObMpgz0J6N7EmK5itp4FHT+QCdiyKDCU6zE4PJ0X/oQ/JkiNhv4dXRXFKYCWTQ/yOE4B516SgcACWzCx0p59jLQerBjwZmNmggpnBStCSQ1aVt3dtaeoitJv262oRZH+x7lbgS59jKncgTWjF9V74/uokwSnyiNg8z+fGYdo+f+qdvTwJ6TxTN7zjrcCqPyW/d0bWS33tWBMqez7yl2XBacKacVsTjq5ZODNEkjLhea2umRpHCZn1nGe9XISWLCnSpTUMBE5UBP+35FFuqupdQqUQ9Z/fHtAvzBqjzD3lSx8j9MP918Cfi4cKN4A3HnshiNvAo9ZLI6vVDXibM11OpO8u7Dfl/ozNd1HTRNEzYEVBpnPMhF/LJoThu+fQlm/Gka8jA02AM1KOWt/WKnOA94v6SS1qJlBTWNKuClEw+ePnioA7WIt+86H0Mv4F9TxWqDMhKblYki8SPFRnIF9xuyXuu+RJa1cFtiy3NI/0QrtT2wnJmx1Gx+GcfturKUH02l4FqiqxFOyXGBGrNm8diHdqJlG/q8FDwD7cU1tPzfJwsAURevMfysvKmrUZSeBLCYfTQwQESAoR+k0xDKmyWzEQuryFPYysO4LECQ+J6dtjtXf/8C4McD8boF/gwKqNcjNy4ECQmtNq+kjD7nn4FYUG1yRJYfZuabAGghyWbCrlegghzvKX6e+8tYcrN0A6Bjm0Hv6KDGKDM0yVo3Pp2urhqJROstiQHKAVfTZ9ov5hjOMJsrx0S3rcvkyk7dwxrCxu+alL1JtCXyU/1q1CVLq/lXbPLf14BGk2A8e77GT4OdcACDz/VFrU7yhLZ18vBhhyPTc+R4tMesfkaTF3k4ZYpQR3R1XbLdgKS7x/07FQ1Vwx5EweJUbeuwIytdfqoiJzIVgwx66iCKNZ/wcpId7mQv6Y/weLUUk7Y8Mo62yv6rBnzhz5CXaPnOCozCMswHeigAtXsPhheL66O+2gySGjo5/sNB8guCMba35D0X/VJwBlFQVw5UwuC3+d792zvsr0TSN2zgevWTdkWGAE="
+      },
+      {
+        "type": "text",
+        "text": "{\"verdict\":\"FAIL\",\"resource_address\":\"aws_ebs_volume.target\",\"property\":\"encrypted\",\"observed_value\":false,\"explanation\":\"The planned values for aws_ebs_volume.target explicitly set encrypted to false, which violates the policy requiring encrypted to be true. The aws_kms_key.target resource is not referenced by the volume and does not change this result.\"}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 988,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 281,
+      "output_tokens_details": {
+        "thinking_tokens": 154
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  },
+  "latency_seconds": 1.8327846000902355,
+  "input_tokens": 988,
+  "output_tokens": 281,
+  "returned_model": "claude-haiku-5-5",
+  "estimated_usd": 0.00023930000000000002,
+  "response_text": "{\"verdict\":\"FAIL\",\"resource_address\":\"aws_ebs_volume.target\",\"property\":\"encrypted\",\"observed_value\":false,\"explanation\":\"The planned values for aws_ebs_volume.target explicitly set encrypted to false, which violates the policy requiring encrypted to be true. The aws_kms_key.target resource is not referenced by the volume and does not change this result.\"}",
+  "verdict": {
+    "verdict": "FAIL",
+    "resource_address": "aws_ebs_volume.target",
+    "property": "encrypted",
+    "observed_value": false,
+    "explanation": "The planned values for aws_ebs_volume.target explicitly set encrypted to false, which violates the policy requiring encrypted to be true. The aws_kms_key.target resource is not referenced by the volume and does not change this result."
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "job_id": "claude_cfg_dcf19ca61fd82c3576c4_hcl_r1",
+  "attempt": 1,
+  "provider": "claude",
+  "input_id": "cfg_dcf19ca61fd82c3576c4",
+  "representation": "hcl",
+  "repetition": 1,
+  "requested_model": "claude-haiku-5-5",
+  "prompt_sha256": "c42bdf2140248c531ca9bb81d335a55e59c40d8a7dee57416d4c561556bee0b7",
+  "accounted_usd": 0.0001845,
+  "status": "COMPLETED",
+  "utc": "2026-12-02T16:37:21.972220+00:00",
+  "raw_response": {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011ChdE67XWpk3mRXXZTqgAe",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "thinking",
+        "thinking": "",
+        "signature": "CAQS5wYKEAgUGAI4AUIIdGhpbmtpbmcSDJSDb3f1nib5Q8IOphoMnP4z+5hTA6Ga2E4NIjDfxg7XL1HVZ58p7a936u7iPAOqhxCQxb65rCEYBvubseX6QFVBoMYRKkWl62FvFYgqhAbbszqT3lkQmsUcqhvcR/Tds3hK4jmvqiSXIgrGOYxINWycLIRxZIdoRuHepQyTJKmBdhCyuzpB6YvHhKCoBF64vI112BKSt7s4o+avN7iVn09LJzRGhEtWpcHJiaSRut7Wzfg7V0czY441FsbQoN1dPEgQHTykE+7N7JDStLyK/0h441ziy+fPY9TCiiCDpq4CY/nWOoKAFLZGMJvrEuNllRRlOFvIYJt5fiV71pRBq0rzkkIT1/Z7w+n6KGBmBqr9Ybr7yEMSdjmnhNlXnwcD/Br5k4vZDI1k7hBqPsz0SAMhS8suyvDABudkglQjA4munwc1Y4akf+21zT+4tAxT/k72JUE06+r/wsHVpXzRX/EaZu+sgnheLwxJXuiL+zmYM5EpsdGoNSJdKUuD1A3jnPEYaDgnm6QfRQ2i1966epznAhLli8gfswwsb0bUcJqk4mQPNkezE7k2/jNAxgEBmD3E/smb+DJmW+9jCbMH/Teyo1VRRzQpJZaYKkidRBwj0yLEMrIjqM3g0wUK5P+KEBVyxrW6b6XvKjphPsFHjvQJTiyqbHlq39Ab4gXUeOXGwVW25Ke+0AS/G5dN3S0fq6FTEu4jtimjH96ls1CBWP2e7beUT6Y5jBz1g2j9QnGIWlQqSWwmu27kEJkvW2pL/8Sssx0w5bOfWs7S8kcP5hiMbOiceaCul6lME4rx6P7jp3ehPhEDyLDxrYDeuIUwpr3eqi8Y/ht0UYw7+rRbgd2egM3KyFPU/PeyZsBVhbM9ZxEjViw/+sUdNLAfEO5mddZrCK3oiYyu3C4fVG+ir/ZjyVFn/rtlweim9fxhGLqVrht0QKIBpTr0u93+fwDOuyoMJIiwYVgv2t8pBUvYvROcQzqtj7mbl4tXiNOZkTlbj/DRW6QzH6ZrAEsgEe7njh3ZK/BLY471Nn4+TKx/cLPwtZ20ggcqk6SRtYV95+tGFHBJwzznu4Zw/iGKI/Y71YGsv5NffJlsGqVvvqXD+O+0q/0Dpv4bU50OyAjbOLstKCdAGAE="
+      },
+      {
+        "type": "text",
+        "text": "{\"verdict\":\"FAIL\",\"resource_address\":\"aws_instance.target\",\"property\":\"metadata_options.http_tokens\",\"observed_value\":\"optional\",\"explanation\":\"The http_tokens expression 'true ? \\\"optional\\\" : \\\"research_alternate\\\"' resolves to \\\"optional\\\" because the condition is literally true, so IMDSv2 is not required. The policy requires \\\"required\\\".\"}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 705,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 228,
+      "output_tokens_details": {
+        "thinking_tokens": 98
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  },
+  "latency_seconds": 1.2375428001396358,
+  "input_tokens": 705,
+  "output_tokens": 228,
+  "returned_model": "claude-haiku-5-5",
+  "estimated_usd": 0.0001845,
+  "response_text": "{\"verdict\":\"FAIL\",\"resource_address\":\"aws_instance.target\",\"property\":\"metadata_options.http_tokens\",\"observed_value\":\"optional\",\"explanation\":\"The http_tokens expression 'true ? \\\"optional\\\" : \\\"research_alternate\\\"' resolves to \\\"optional\\\" because the condition is literally true, so IMDSv2 is not required. The policy requires \\\"required\\\".\"}",
+  "verdict": {
+    "verdict": "FAIL",
+    "resource_address": "aws_instance.target",
+    "property": "metadata_options.http_tokens",
+    "observed_value": "optional",
+    "explanation": "The http_tokens expression 'true ? \"optional\" : \"research_alternate\"' resolves to \"optional\" because the condition is literally true, so IMDSv2 is not required. The policy requires \"required\"."
+  }
+}

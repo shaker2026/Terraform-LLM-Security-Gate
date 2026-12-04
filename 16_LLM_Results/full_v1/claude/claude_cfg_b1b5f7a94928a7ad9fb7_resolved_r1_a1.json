@@ -1,0 +1,64 @@
+{
+  "job_id": "claude_cfg_b1b5f7a94928a7ad9fb7_resolved_r1",
+  "attempt": 1,
+  "provider": "claude",
+  "input_id": "cfg_b1b5f7a94928a7ad9fb7",
+  "representation": "resolved",
+  "repetition": 1,
+  "requested_model": "claude-haiku-5-5",
+  "prompt_sha256": "8ca84119a70d2ec818824b62f7bc5270135331440ce92568648265eb13c817fc",
+  "accounted_usd": 0.0003678,
+  "status": "COMPLETED",
+  "utc": "2026-12-02T16:53:13.691946+00:00",
+  "raw_response": {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011ChdFJGYSv2zPZn5qWDHVv",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "thinking",
+        "thinking": "",
+        "signature": "CAQSwggKEAgUGAI4AUIIdGhpbmtpbmcSDLjqH6o0GKzVRrOGXBoM9wzCi+JGfBu/dy0kIjBb+ojpRuAbTLfTiT259sclr01/cM1GBXQHXPre8gYGl54W31+FremG37wbd1R8wbMq3weJ8CJ2wZYT1RsCs0OmHxi+YBR/sMAfIn9zWAweUZI6wACuKdlDJMfI2NjFGmDuIGmjN/cvqgcURc+ArtHL0J+v9iFV5sCALAjrhGXio3YHFeOnDjm9pdopruL69MwjYJBqZ7y+4KC5cerps+2TdIVpwI1q8xbnk83BEFJENc9HpbhyDDlKfzZdI36Tcg+KJJblU/ujzDd8/1eU0Wry2la/6zxwACrYSpNu+39VoXHoUfDepXRxGRXdKfXMkIYEdz2kxuiFKV1gRQ7LlDxrxWXgaMvDSwfVRcYQ2MDNCgM2qUr1SjoeBk2LsY0wQYh+bjyWWUDPuKFgnhi6wYBGvgq3Ct4W0klCQoTPVuJq4rhs14eLtS7fAcq7QQJmllarBIuSJHX70tYIJ8vZ0B1N5OBD3E2LS8eS9MQJ25xpp2Jk84C7bSASUYh6D6CK+rcghKlnSdpRwizF1dUSXEkwaw7SH0AziO66ED7iXYpmt13W5XMyjQtBFpShOhzuBJ4Vk2IC9S0o3STbubLYzqpyHFg8ehEDeTpxu914Mi+jaCHBw/FReTZuqhx6pGBEdijWw2L+AHJJ2VAvs1QyS+bNRT493thms3U8wVsOfkJGjvyra+egyfwB5OlfdUckOE/LPiqdAH8/dYmHOfDKXEjJuvamGahS8+01lJBPVHy/ZTB5WN0O/AajpB7CyL7BBmGA/2/vxnsHHG6hXIbKh6oPf7jaFCYQ8WfukBIeJl91yGhdPY+4bci34uarp4xuaFnb9xC3hvkuQX5IOaCiiPuYSz5N5Pawg5Q2VfHI/8qv5cz/pDOewodVteeE46vtskhEzR+acC+wWdWAAYBT3CVQ4c8MO+GD1nyJ/WIzTNwMOZHQH2e4M90h3m/e1pGyGTaUeQwbIsvnQVZe6HmwC5fxjH3aB2bCEtCGpIDSBWk4hZrRoZhniqnAX3Uf6N11bbFEjexbZtELlCgMQU3qG5XVpzALVKZ89Ep6v4qsUHweLCV/ylvFbSbJOV1UcBdVvqIvjShFQhpbjEhb3CH9yhR8aIVhBel932G0sKjFUldWAV1KRFwj9fYqiA4XfPBIfDevjpCo8xlZcrxH1d15dm3F5Eb60VGiTSYBtQR8HkdgcP1yILIOaMbpHKZncjNvZfwool42o1kn3bRocvZlYCPYBwWDU7Pgdhw5+xRRFi+l6WMEI5PbbwJdu2AACmTzmiG3EQGJKywhoAoV5zWNiWFpCjRBi7CaV0emZ9RXs4PeFfcvGzOSqv1UjsSLYMEUf63fmVW2QZJSg7vx9m1z5O4pI8JqRn5L5lvrbpD6TncLZy8eGAE="
+      },
+      {
+        "type": "text",
+        "text": "{\"verdict\":\"PASS\",\"resource_address\":\"aws_flow_log.target\",\"property\":\"vpc_id\",\"observed_value\":\"aws_vpc.target.id\",\"explanation\":\"The planned flow log aws_flow_log.target has a direct resource reference for vpc_id to aws_vpc.target.id, which establishes the intended association with the target VPC. This is planned-state evidence only and does not verify runtime delivery.\"}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 2088,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 318,
+      "output_tokens_details": {
+        "thinking_tokens": 179
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  },
+  "latency_seconds": 1.7188355000689626,
+  "input_tokens": 2088,
+  "output_tokens": 318,
+  "returned_model": "claude-haiku-5-5",
+  "estimated_usd": 0.0003678,
+  "response_text": "{\"verdict\":\"PASS\",\"resource_address\":\"aws_flow_log.target\",\"property\":\"vpc_id\",\"observed_value\":\"aws_vpc.target.id\",\"explanation\":\"The planned flow log aws_flow_log.target has a direct resource reference for vpc_id to aws_vpc.target.id, which establishes the intended association with the target VPC. This is planned-state evidence only and does not verify runtime delivery.\"}",
+  "verdict": {
+    "verdict": "PASS",
+    "resource_address": "aws_flow_log.target",
+    "property": "vpc_id",
+    "observed_value": "aws_vpc.target.id",
+    "explanation": "The planned flow log aws_flow_log.target has a direct resource reference for vpc_id to aws_vpc.target.id, which establishes the intended association with the target VPC. This is planned-state evidence only and does not verify runtime delivery."
+  }
+}

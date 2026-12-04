@@ -1,0 +1,64 @@
+{
+  "job_id": "claude_cfg_a5629ec395e37d3bfa3a_hcl_r3",
+  "attempt": 1,
+  "provider": "claude",
+  "input_id": "cfg_a5629ec395e37d3bfa3a",
+  "representation": "hcl",
+  "repetition": 3,
+  "requested_model": "claude-haiku-5-5",
+  "prompt_sha256": "80f440649a1efdc61571aebaac328560e710f62ca1e19a710ac55624ad3aa7b1",
+  "accounted_usd": 0.000267,
+  "status": "COMPLETED",
+  "utc": "2026-12-02T16:41:12.702675+00:00",
+  "raw_response": {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011ChdEP82kLFpUjXGePpMYS",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "thinking",
+        "thinking": "",
+        "signature": "CAQS+QoKEAgUGAI4AUIIdGhpbmtpbmcSDIFM9qkMyoURgWnX9xoMAbnV2Yl4i1QIdK7MIjBvkNPtH2Hj+AQbQty1znCNohLMEnYOS44scaT5Z+ZRxHIVS3I1sIFylynyv5RDOB0qlgr94i+bBrCav0X04DYPeXs0AbE9puOUC6CUMkB1VZzkTbRRwx99GkAB1UkKCu8YhEv9v3CAmalWFSV7P1bZwmajdLYYh+BOSLNi4aP8YMIOdVgrIvVEvE5zsRoOjFsEBkCwTbqGPAgoLY7g8o8yGwQtDwydVG/ojDhqaJsGkCue3ZIsWEhhBuZe+/38kaheNGWKNwYdAb12LQ9DtTg1tn9W/p8ZWwjjRa7OzsQTov+GCZEHt+RKifYWjR9sGJ8p4cmwmXao3C47Xd/mqCtrgkPJS613TNUr0F7pC1Xtjz83R/uvO+WsOB5cbECQhy93YUWPFjYxpRVphrRqacBsSJJllSAK5Ej6ua7vQWm3NWxGohFy6Qu5HmDhF9GJdVwYFExO+lLyQcdIEOCrKwAlgkZ1XGY1eO7onzlq2clGxld2RCcjO6zLSnEwXZqDL/Gf1p5lDP9zUs6nRMcmv27IF9F6LCRbJomHidVBkiKLpuGTfmE6y7dD0GDh0MNDjCk++HFsAqq9BsBPcg7JLFhPwXSiRbGgxrQ2cMJCoZdb5JzhUGeGkj+1la6Z3MEwGRuUp20sssnotMoi5Og3oNDsB44PsCXbIYNOFytaRyiBGoPLvSoOiZxozUiLqBwDEWhZR3mhY0KJLl0gdKEbRkmJqnMoVnCEuVRklzWSxHzb4cEtOFNxFGVshpvs3fftSSy3kEHuxfXRNYrlJjAWkROaouhKQ/G3vmLL1MrrHeKXDvXd7sIPM4PkUNtcpNVXCNimOkHPXopMLQZ68cUUcJnh7eq+Ynj8C7YZCPdvn7rQdI/og5ILMW+QAfLwHA9fnI6ZDiyOBtYqPO4PRGeO3i5AQxUtFEpEetRwd+lx55AuDJaFcn+hOAcAuGbCowHvnbHKI90MXvuw0HpzwMyiaUXpgBoCDrgRZe6VRmkqrlgonxkRT5U869MRZa3NCFl0InTcNwbtYfs4l179HSDRiPir8lSiLB/ITEMw9qjBRxT8J6Z8yGfeh1SxhTmHztnzWED6UpNpqfHu3Lx3fVWctEH2FWYaKMAPCF6uTh91Rkq7FK+xcZQ6VhKjCrqbEp9XiWaWrGOCIfxoFnZOXG2QPmSJjR+w4rtT5igK37KvCIhYDTAl2ve2T5UyyyPlkSupA8ga4KkrQ3u2COBOMP58xwFoR9ZaR6X9qYzC8OFrqxvTChYm8Hu9K8AagFl6BcLtI/vFSNuUfiz3EZfTmdlzq7pY4pYi9IVhVAwxXYSUmo66f38hsa3J4RXZBb2IGvAkz5XX/rY4tgK20PY2NtRfVayCcGg6+gcFj2Gk50kRW9XSZkYKZeZqn5XIIrHQPm6+rtd3hpR2t0RXBWc2nx06eSgx3cOeaSQ6+tqzZk3WAYkDSHk8CEuL2pSj8YRoRIPhhosoKGMFmKlR1Pn38NhbXXtjSo2dYcjKUqRVK3FR1dSXqduSLGeocrqGlM5DX1PJso22G8+h2iXJJdzDFOfKUoho/GG1vqHv+vlgppm115H5fSx+Sy3Y+YXnsTYHux7jSiL+1LfAvDmJAPWosVr5qJdaQrBVFd2V95bkOYUgfv+KSv4lrdYypRL+3PO3nM6k/os7Se5+NgFKCOG/g2n8wlf+n2f+wUjtNlVXx0WB6iIVkx6TzTNc1+ITPajrZLmgrW/hNd0AFOVAUH36A2oFA2lfGSIz4/GAf6QNmeABXnIJGj8eUhaBvbpXAYiHW9O9PGDA4KuF65L34WUYAQ=="
+      },
+      {
+        "type": "text",
+        "text": "{\"verdict\":\"FAIL\",\"resource_address\":\"aws_ebs_volume.target\",\"property\":\"encrypted\",\"observed_value\":false,\"explanation\":\"encrypted is set to var.research_mr_0, which resolves to its default value of false in file_02.tf. No tfvars or override values were supplied, so the effective value is false, violating the requirement that EBS encryption be true.\"}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 730,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 388,
+      "output_tokens_details": {
+        "thinking_tokens": 263
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  },
+  "latency_seconds": 2.1816317001357675,
+  "input_tokens": 730,
+  "output_tokens": 388,
+  "returned_model": "claude-haiku-5-5",
+  "estimated_usd": 0.000267,
+  "response_text": "{\"verdict\":\"FAIL\",\"resource_address\":\"aws_ebs_volume.target\",\"property\":\"encrypted\",\"observed_value\":false,\"explanation\":\"encrypted is set to var.research_mr_0, which resolves to its default value of false in file_02.tf. No tfvars or override values were supplied, so the effective value is false, violating the requirement that EBS encryption be true.\"}",
+  "verdict": {
+    "verdict": "FAIL",
+    "resource_address": "aws_ebs_volume.target",
+    "property": "encrypted",
+    "observed_value": false,
+    "explanation": "encrypted is set to var.research_mr_0, which resolves to its default value of false in file_02.tf. No tfvars or override values were supplied, so the effective value is false, violating the requirement that EBS encryption be true."
+  }
+}

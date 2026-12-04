@@ -1,0 +1,64 @@
+{
+  "job_id": "claude_cfg_45435a8b9d4d2cb77a5d_resolved_r1",
+  "attempt": 1,
+  "provider": "claude",
+  "input_id": "cfg_45435a8b9d4d2cb77a5d",
+  "representation": "resolved",
+  "repetition": 1,
+  "requested_model": "claude-haiku-5-5",
+  "prompt_sha256": "89e22d133599d8c62a4df28bd33ed95982dfdc1212080f15c23aa2d52ceb29ca",
+  "accounted_usd": 0.0003621,
+  "status": "COMPLETED",
+  "utc": "2026-12-02T17:32:23.895381+00:00",
+  "raw_response": {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011ChdJHWinvikU8AhwS9x9F",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "thinking",
+        "thinking": "",
+        "signature": "CAQS3gcKEAgUGAI4AUIIdGhpbmtpbmcSDPryYv1+fqEVja6C4BoMvQjvnbKxxkxFOozXIjDMex/BwI9MxP82HGyoHE6m36CXy7AWZCD0eiSGr7yqnFePDmv6FNzsNFmH6Gs48cEq+wb0NQGnH+RqMOoLWtnqUaeHUXiGr4xrXXjx7rt4DdyGagH0osCQRFVNQPBZ7QyE5Ts8M5DqvdyZZfcvj0pvbF43uDP3wOxBgI0j74jADbcOE3BXW8+tOePVpgmGjZ2Eb6pr3miKX7iXo1HERpccPNVPnPUHeibiRdpmSTeEzWOS1TPCpdPIr1a0gBrd+KOhmnuoOOuNwTiIN8fgyLXZwfCgu/SUHO8CBY+n3B7eUxxwu8o/71Zo0toOInbK2HU8vayaM+tQgD76poNbrepKonXbPKVK/UV+SDAMRjiFwMa5JTfEnCJzYTB4gjND/hovhDLUO3zukDzszyVbQ4qaUIIiwulj8lB2wrF5IpwfNs1x7q4uP1vNUH+wUdmy02VMTHKJ/9YaLl7vFz/JxDZHWwTQ7slTmYnEPrTaJNPeeW5iJRAXmdLFJehJG9frB1Esu8eajZkG9KBrLcJsniIq1D2WSQM0nEmjkzSxDUSXuDJGgrRxJy+mzUl0/MBinfMoSXOx1VU5xte6xu/a/4bo1Xe+RTmcxDe7QdrM9QjAfrQEZ+uvDscIl9wbkVmxg4+DZCa8WoaUNZSJZI6s/8/uBK1jxg6lOK0e0GjIetW0Z17UgTfd7m8REYZ0ezOuiaPe9Hb4Y2hxuk1Dmz4E6IQP4xYH0hCzR0IIXpEVxkVNCfqgvZfD73wjVdVj4eOfImlOYjAGvW6A5HtIsfpXMpSniiqOjoqdRT2Nh/x3AOAV/LnIHyIG1+fTRovyGYVQyJoLr+ztVUhZKRLmlDD/Cme9yM3wQfEFRyduU4SmCUANEBCtPSQTvdB6w0DSXNSG0HUfAeirXTBYokDp73WsszmrKY+fSL0WU0lArR1lt5ryOgcpDfnUuJZuUw78WbfGn+godJ3TdCI5JWZ+p3mSNhd2Jjkl+CF0Ev9e1rZnoVqp50hTndW5S5xXX3Oe68D7PU7Zc8iBhqQowcAzRqOn+1mgJur+5u/ZhF2n0nG0J2KiLQYy+dt6pchGI1Vklna2mUNgvJ4LurKSCEsrFV/kr6BM1c9fPuC+mR4ro5tJxddKCqs49mZ6NGRUxKJK24HRrka9Mn5yWgK7Vr5e9VLo9O+mfT9AK+BSIFNlFtdiI1YxNCmni3jItOQKR+yQpG/38bhNtArlnlbwPW1OA2Q71VIHrc7e8rjApjIil8SwlJAYAQ=="
+      },
+      {
+        "type": "text",
+        "text": "{\"verdict\":\"FAIL\",\"resource_address\":\"aws_db_instance.target\",\"property\":\"storage_encrypted\",\"observed_value\":false,\"explanation\":\"The planned values for aws_db_instance.target set storage_encrypted to false, which violates the requirement that RDS storage_encrypted be true. The kms_key_id is unknown and the instance has no resource references, so the KMS key is not evidenced as associated and does not affect this result.\"}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 2176,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 289,
+      "output_tokens_details": {
+        "thinking_tokens": 144
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  },
+  "latency_seconds": 1.7617938998155296,
+  "input_tokens": 2176,
+  "output_tokens": 289,
+  "returned_model": "claude-haiku-5-5",
+  "estimated_usd": 0.0003621,
+  "response_text": "{\"verdict\":\"FAIL\",\"resource_address\":\"aws_db_instance.target\",\"property\":\"storage_encrypted\",\"observed_value\":false,\"explanation\":\"The planned values for aws_db_instance.target set storage_encrypted to false, which violates the requirement that RDS storage_encrypted be true. The kms_key_id is unknown and the instance has no resource references, so the KMS key is not evidenced as associated and does not affect this result.\"}",
+  "verdict": {
+    "verdict": "FAIL",
+    "resource_address": "aws_db_instance.target",
+    "property": "storage_encrypted",
+    "observed_value": false,
+    "explanation": "The planned values for aws_db_instance.target set storage_encrypted to false, which violates the requirement that RDS storage_encrypted be true. The kms_key_id is unknown and the instance has no resource references, so the KMS key is not evidenced as associated and does not affect this result."
+  }
+}

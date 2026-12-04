@@ -1,0 +1,59 @@
+{
+  "job_id": "claude_cfg_d8b67f9b3cc5553c93f6_resolved_r1",
+  "attempt": 1,
+  "provider": "claude",
+  "input_id": "cfg_d8b67f9b3cc5553c93f6",
+  "representation": "resolved",
+  "repetition": 1,
+  "requested_model": "claude-haiku-5-5",
+  "prompt_sha256": "5ec3cc2ecc5d8058ca8ba208c4da6ac584781a093920933890bd57459517d69a",
+  "accounted_usd": 0.0001402,
+  "status": "COMPLETED",
+  "utc": "2026-12-02T17:56:54.998639+00:00",
+  "raw_response": {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011ChdL9xXpzU3sPqtMwepjF",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"verdict\": \"FAIL\", \"resource_address\": \"aws_ecr_repository.target\", \"property\": \"image_tag_mutability\", \"observed_value\": \"MUTABLE\", \"explanation\": \"The ECR repository aws_ecr_repository.target sets image_tag_mutability to MUTABLE, which violates the policy requiring IMMUTABLE. No unknown mask applies to this property.\"}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 742,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 132,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  },
+  "latency_seconds": 0.9429019999224693,
+  "input_tokens": 742,
+  "output_tokens": 132,
+  "returned_model": "claude-haiku-5-5",
+  "estimated_usd": 0.0001402,
+  "response_text": "{\"verdict\": \"FAIL\", \"resource_address\": \"aws_ecr_repository.target\", \"property\": \"image_tag_mutability\", \"observed_value\": \"MUTABLE\", \"explanation\": \"The ECR repository aws_ecr_repository.target sets image_tag_mutability to MUTABLE, which violates the policy requiring IMMUTABLE. No unknown mask applies to this property.\"}",
+  "verdict": {
+    "verdict": "FAIL",
+    "resource_address": "aws_ecr_repository.target",
+    "property": "image_tag_mutability",
+    "observed_value": "MUTABLE",
+    "explanation": "The ECR repository aws_ecr_repository.target sets image_tag_mutability to MUTABLE, which violates the policy requiring IMMUTABLE. No unknown mask applies to this property."
+  }
+}

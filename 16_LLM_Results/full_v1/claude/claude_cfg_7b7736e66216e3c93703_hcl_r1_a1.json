@@ -1,0 +1,64 @@
+{
+  "job_id": "claude_cfg_7b7736e66216e3c93703_hcl_r1",
+  "attempt": 1,
+  "provider": "claude",
+  "input_id": "cfg_7b7736e66216e3c93703",
+  "representation": "hcl",
+  "repetition": 1,
+  "requested_model": "claude-haiku-5-5",
+  "prompt_sha256": "c0679341c52bf0e4e7d2fe74ccde4c5937cce02cb8d4c0abe6e5d5fc596d13fa",
+  "accounted_usd": 0.00019240000000000001,
+  "status": "COMPLETED",
+  "utc": "2026-12-02T17:30:45.647369+00:00",
+  "raw_response": {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011ChdJAGcHhHMiYvwuEhNK3",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "thinking",
+        "thinking": "",
+        "signature": "CAQS8AYKEAgUGAI4AUIIdGhpbmtpbmcSDOYeRTqKb5ceMONvCRoMNRHwq2l3No1lmlx5IjBjXYK1bsdilHMP3FCnEJBTYjkigZ1rGpm4qSNOC9Rwoz+Uy03eOPQpx0+nQ3CNoO0qjQYmJxN3E960ZqxDBP8JwNVns7TnJLCoGodvEqLuf8vHwwP+KjRM3yvIYP3rOmnMSYYXBguDT4HTx93uiMDWe6JMhpTMC6DvcySve1uborCrx2Up/mWcX7HYP6Qe4vgIEuFaQbv7JS5/eKx8zORCANurQQPXX28LHA50ArzRr68tuBGNJI7F23M7t+pgKVlS5Jp1yXegMaw7pjRXphV9cxrSgMy3FTCjL5ApHlCk7LuXIkUffYUaMSTlPGFNZ090w0SSd4JqaI9+QU9ue2k0HxsRw91PDmSOjqxnd6RBGOFfEoc55A6pcBQ50VtbPtXS5pCrbswms4c3ya+bxVtfdg4KvzHtLYW4FKnFPXUCGdTPZYpGPHYtKZhBtasP2echhU5LsO2cZNuMvCTqoLI82sAsCrJYorohJGb/yPzLzIBgGW+ruGurZM6CC2dZfcMkewj2YE9P0JJ/tXXqDg5x3fT2jM1Y3wx6LdUpLBlSX1zG2WKUk6w8iGxBfpxRuLrMY8FZI+nNpEws1l/GJdaPAHa/86i/s3jb7M2NsL4W+baK766pw+g0sSGl7u7Q6MtYY6o5iDjJk1wSmAphgrZsthvXfye/cC/LX0HGC4dvyKqpKxziikNSPuUeVIddt1RFHxlYZFPPyVTHN6frkceic3j0MK1UGGMHKaxYpjEyhwSE0ZGJT+OW2xk5x3i28e9biIl5wTp3mGpe47kl2kY6r9pbW+okC0dIn8kgUfcrHSQm8gOLkIKXrr+v6reqM9nc6IvRpmtcqxiJ+Yr/Eu+TZqKE/BZT3SbdFz8x6LGsHyHqetiGOrNyriZam2A+HyqzJ9qnhg6o4Gn3nBIi0+0k6+QpsJV1pJlTMIcZtrbCTip2rSGDLD+eQi+yohpeT5BoG4Ao2vyll/BMtGcJB0fWcpCtDHVIebXXE7TylF1S2m56kdbzJM+1JtBV+6asJN9gmnaVaGxWG6AYtKRMxlMTSRM+BrWkQyvGA2xCGd/Mbh6UBaljGuRJxFGEGYUgk2KAQ/prJY9+yytF8VZpdqG5GAE="
+      },
+      {
+        "type": "text",
+        "text": "{\"verdict\":\"FAIL\",\"resource_address\":\"aws_db_instance.target\",\"property\":\"storage_encrypted\",\"observed_value\":false,\"explanation\":\"The aws_db_instance.target resource sets storage_encrypted to the literal value false, which violates the requirement that RDS storage be encrypted. No overriding mask or other supplied evidence changes this value.\"}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 779,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 229,
+      "output_tokens_details": {
+        "thinking_tokens": 108
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  },
+  "latency_seconds": 1.3591203999239951,
+  "input_tokens": 779,
+  "output_tokens": 229,
+  "returned_model": "claude-haiku-5-5",
+  "estimated_usd": 0.00019240000000000001,
+  "response_text": "{\"verdict\":\"FAIL\",\"resource_address\":\"aws_db_instance.target\",\"property\":\"storage_encrypted\",\"observed_value\":false,\"explanation\":\"The aws_db_instance.target resource sets storage_encrypted to the literal value false, which violates the requirement that RDS storage be encrypted. No overriding mask or other supplied evidence changes this value.\"}",
+  "verdict": {
+    "verdict": "FAIL",
+    "resource_address": "aws_db_instance.target",
+    "property": "storage_encrypted",
+    "observed_value": false,
+    "explanation": "The aws_db_instance.target resource sets storage_encrypted to the literal value false, which violates the requirement that RDS storage be encrypted. No overriding mask or other supplied evidence changes this value."
+  }
+}

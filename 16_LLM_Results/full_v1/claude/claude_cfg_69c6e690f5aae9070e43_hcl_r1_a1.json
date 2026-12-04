@@ -1,0 +1,64 @@
+{
+  "job_id": "claude_cfg_69c6e690f5aae9070e43_hcl_r1",
+  "attempt": 1,
+  "provider": "claude",
+  "input_id": "cfg_69c6e690f5aae9070e43",
+  "representation": "hcl",
+  "repetition": 1,
+  "requested_model": "claude-haiku-5-5",
+  "prompt_sha256": "529f06f62feb009422fb81a94b9cef8233f60754ab37f784a191c92135902fb5",
+  "accounted_usd": 0.0002454,
+  "status": "COMPLETED",
+  "utc": "2026-12-02T17:25:47.867228+00:00",
+  "raw_response": {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011ChdHnKamoXyPt8gn51ERn",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "thinking",
+        "thinking": "",
+        "signature": "CAQS2QcKEAgUGAI4AUIIdGhpbmtpbmcSDN8tXQG+3hSdC+HUDhoMYewkk/l7mFUcux2bIjAkv9VIQUzUj804lBPkyGeB8rSIgkhFC4hpgakMNfrKvbOGFLrYwtccA86SO+J9dl4q9gYIzIAfsZU/PJlo7MWEUMjw8Gva8LMyNPdt133J271bdH/g62545XZgFaNaVublY6PPNZqmkbAGaG3TfWwL7UaBENsOEupM2GAREoCe0DB7QVclN6iMI5Nwne361vPdcwhaMpYHeMyGx41f/ZpnC0T1ZJ9YxQX0sRnNvYsQ1fzwRQOj17663/afvfMIBz5IgkpZEyIbwZmoUqr98Ni9B6vBw9oyO3J4K+l1XX+Bo5DvQlh4AL3kpfPJTD8rvTULLR6FqnBfKSn8+CFFrD48y66nyR2AWx9bzf7l+g1WDuFIyqoF0828qN+okU/oIgmB+8/vDnEYmxjvMHkML8FUdasOGJ17nROUvOWcC+CnWwZrWwtobVWKlnUZoLWgLM/ozgZz098w8aOa9FGnDjwa6SVbO57qswjKkzSZ2eUnS8oc0bvaMhbTV92OpDo5aagk3/7xjoZ81EiRjWGnaexJMDhhuQ2pSfMXbmutDGyQhgyrQrlnDp0/D7qSlVg51/Ktknj0N2GOauPQhEYCkg+iHDTFJ2ruMm236YyonUUdFe6G6fY11FOT6UDY7V2tDGFxLhqOtSJ4dgj/76Z2fRn+tPO4hYGJAKdtKQxc9gkM6hzHJdlDBzDj06KYr4rP+tUocm85KOQdDV/veCerwOvBsKOQXzEg8lqhTMvFH3v3sv5I6nVCtKCTaPrebLzMnR8i1A1uawOk6Wh/tT4vH9tziAgCJDASdXW1cS+g+vXmLH6+yBto5df9xNE9+hgdA9TC+W3/0XpjifNDduvCnOX4NTZ3TPVX/KQrQ7+Qp7my5F0fKP3Fiyjoo+ATC9KCfiPoCMVilACobvLnpZF0MhU1SnwXrhncg8JqacF0rO3VXeCW96yVzfZlz+cxS6q7bYfa02UwuuT27DSZde2r2ptHfdbfTrkoIE2kazqHEUaJo3+LB8OGXQ6UvGYIYET4fEVy1SzI1cdDnz1FCHql9bcrgoRBPCBv9x+42QLsd2VSokFujHPDfrOY7SRMsGzmjV/i7JHfCFpdIJXp6JTI2G3G3FTTPEY5Lz99OM1nLBTW5g297Qg3mlEWf81G3/6AWnIYPsRo63F7MJboU2t4qoYwerkfLwzaCAek857r1dKIm4fDcFupuO77u21o8xTr9vB+0chVhSrXZLnIuVoOEwDe/vl53XMnzXdaGAE="
+      },
+      {
+        "type": "text",
+        "text": "{\"verdict\":\"PASS\",\"resource_address\":\"aws_flow_log.target\",\"property\":\"vpc_id\",\"observed_value\":\"aws_vpc.target.id\",\"explanation\":\"aws_flow_log.target directly references aws_vpc.target.id, establishing intended association with the target VPC. The flow log is configured with a CloudWatch log group destination and an IAM role. This is a configuration-level finding, not runtime verification of delivery.\"}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 1004,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 290,
+      "output_tokens_details": {
+        "thinking_tokens": 145
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  },
+  "latency_seconds": 1.6334100998938084,
+  "input_tokens": 1004,
+  "output_tokens": 290,
+  "returned_model": "claude-haiku-5-5",
+  "estimated_usd": 0.0002454,
+  "response_text": "{\"verdict\":\"PASS\",\"resource_address\":\"aws_flow_log.target\",\"property\":\"vpc_id\",\"observed_value\":\"aws_vpc.target.id\",\"explanation\":\"aws_flow_log.target directly references aws_vpc.target.id, establishing intended association with the target VPC. The flow log is configured with a CloudWatch log group destination and an IAM role. This is a configuration-level finding, not runtime verification of delivery.\"}",
+  "verdict": {
+    "verdict": "PASS",
+    "resource_address": "aws_flow_log.target",
+    "property": "vpc_id",
+    "observed_value": "aws_vpc.target.id",
+    "explanation": "aws_flow_log.target directly references aws_vpc.target.id, establishing intended association with the target VPC. The flow log is configured with a CloudWatch log group destination and an IAM role. This is a configuration-level finding, not runtime verification of delivery."
+  }
+}

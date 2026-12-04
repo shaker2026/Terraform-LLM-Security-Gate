@@ -1,0 +1,59 @@
+{
+  "job_id": "claude_cfg_40c7a6299bca72c70cb5_resolved_r2",
+  "attempt": 1,
+  "provider": "claude",
+  "input_id": "cfg_40c7a6299bca72c70cb5",
+  "representation": "resolved",
+  "repetition": 2,
+  "requested_model": "claude-haiku-5-5",
+  "prompt_sha256": "ab56f2ea0d6dbaf3a65d2bbee977f13eb65f64e43877b47d8abfe0a9d104b9cb",
+  "accounted_usd": 0.0002544,
+  "status": "COMPLETED",
+  "utc": "2026-12-02T17:46:44.893893+00:00",
+  "raw_response": {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011ChdKNytS2xNsfGVEw86jc",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"verdict\":\"PASS\",\"resource_address\":\"aws_cloudtrail.target\",\"property\":\"is_multi_region_trail\",\"observed_value\":true,\"explanation\":\"aws_cloudtrail.target sets is_multi_region_trail to the literal value true in its values, with no unknown mask on that property, so the policy requirement is satisfied.\"}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 1974,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 114,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  },
+  "latency_seconds": 0.8871770000550896,
+  "input_tokens": 1974,
+  "output_tokens": 114,
+  "returned_model": "claude-haiku-5-5",
+  "estimated_usd": 0.0002544,
+  "response_text": "{\"verdict\":\"PASS\",\"resource_address\":\"aws_cloudtrail.target\",\"property\":\"is_multi_region_trail\",\"observed_value\":true,\"explanation\":\"aws_cloudtrail.target sets is_multi_region_trail to the literal value true in its values, with no unknown mask on that property, so the policy requirement is satisfied.\"}",
+  "verdict": {
+    "verdict": "PASS",
+    "resource_address": "aws_cloudtrail.target",
+    "property": "is_multi_region_trail",
+    "observed_value": true,
+    "explanation": "aws_cloudtrail.target sets is_multi_region_trail to the literal value true in its values, with no unknown mask on that property, so the policy requirement is satisfied."
+  }
+}

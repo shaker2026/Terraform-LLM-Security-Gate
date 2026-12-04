@@ -1,0 +1,64 @@
+{
+  "job_id": "claude_cfg_41a33670a12f3f3dea7c_hcl_r3",
+  "attempt": 1,
+  "provider": "claude",
+  "input_id": "cfg_41a33670a12f3f3dea7c",
+  "representation": "hcl",
+  "repetition": 3,
+  "requested_model": "claude-haiku-5-5",
+  "prompt_sha256": "5757a1063f0cdf3cc9f3cd22f407dca5532f546eeca96d1ba0a6453c434d96a5",
+  "accounted_usd": 0.00019210000000000003,
+  "status": "COMPLETED",
+  "utc": "2026-12-02T17:37:24.189964+00:00",
+  "raw_response": {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011ChdJfedfBjtP5okv3t46Z",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "thinking",
+        "thinking": "",
+        "signature": "CAQSoQcKEAgUGAI4AUIIdGhpbmtpbmcSDCYjuDB/kziuJFluKRoMo+X9/rl2l0h7Tm5xIjAHBqZ9d45RKsOfa1KZjzxpow/LOf0rTJSkye89KZWeXAPdJ+eBc6SGj6bgyFDEiHEqvgZIGnRqbsEmavloPopCNpySbWPHU6CQBL3XbIpACaoqi0ToFB4P8jZkNv/VJF2KHzLtMHc5pzdSu6lmin3dMbKaAL1GWATOj8X6CtS7YRyD258DwVr4eAj1f8jshaXAEsujFvXfiqdHo+VHXDtIBhl10tj2gdp8E8gH5h3v0tyLiH5Wsozespo6SVxTlcXzCHlLN6zVA6k3+dyN/dgSxalDsWxzCGAnykUKc/2+1/GrbPhKP0/eLTacu4APxMc/1c0zILwIQfleih1h+slQ7KwHAor1U66dVVShNQ1MIqJKlvrucK9sbAeRIu8i3ExUn5LvSXsgd5i+c+ZoFNGlSnjDvBBF2eVibd6CdZuuPB+b81iCbswIeOCXhPYYc2UoyNR4pYq5JZm/bH7eLhPBTd+kZ3ufbXGKjI0r+s75w4YLMmdNYlDN1ZWz2WAxZlFrgjyz/YtGavbuKKUAl06mQqdc+Xaylhps86H9IzhO/SA/TSBotSpGKrm7vwvo8jIqgvRrYnfTWG8SDdEQdFCs9z1lRL0k1ffB5ePb2jL2XTsWpE0UEaKHHx4p0o0HNdoWeaXFIVtL2zo7D5locQBW8JFASgeZwHP4brXMV5KAyWSMW7KpjPsKvLX6VnH/fp5944m6rI1EpQMR25aI0bsbLYQrAnlk3wG6FObmSw++5KTr1w1OZ1vQdm18Htc8oRFVUG0p4sCTsozBNbxasnwuAkv9fQ71zmiXl2EAxPVe03MLhlxDc1FS4ucTURw9OY/azmdaiEGJW3ziEdTBA+hFWdDndqbFf5TKXHxxB4KLjdlbVNSngrHF/5WnaRZpwHFMMBLhai9fnEP8xYFLvgfTNMO8JPFXRtsU80G6UqzeABKPAG18UyR8oO0qJPCWf1mxDLpZSw4xPuIMZ1Fh+plfAuQSyQotJQ5HNedUMN2lC+BC6Q8Pa2cfdCNLYXIkQiGzSFjnOi99LvsXUjePy5ZUtRaD0aIgl2al4MNeyrgWegklWIDMl27RVwPIhIDWcD3CUPgXvqy7Az7TSbvvaAjhv3cd9ClzzsHhUSSTGq3jsAslN/EcNGJSsOx9B9NZRt4r/78004allTlSSU5AYTidQhgB"
+      },
+      {
+        "type": "text",
+        "text": "{\"verdict\":\"PASS\",\"resource_address\":\"aws_db_instance.target\",\"property\":\"storage_encrypted\",\"observed_value\":true,\"explanation\":\"aws_db_instance.target sets storage_encrypted to the literal value true, and no conflicting mask or override was found in the supplied configuration.\"}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 801,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 224,
+      "output_tokens_details": {
+        "thinking_tokens": 124
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  },
+  "latency_seconds": 1.3694763001985848,
+  "input_tokens": 801,
+  "output_tokens": 224,
+  "returned_model": "claude-haiku-5-5",
+  "estimated_usd": 0.00019210000000000003,
+  "response_text": "{\"verdict\":\"PASS\",\"resource_address\":\"aws_db_instance.target\",\"property\":\"storage_encrypted\",\"observed_value\":true,\"explanation\":\"aws_db_instance.target sets storage_encrypted to the literal value true, and no conflicting mask or override was found in the supplied configuration.\"}",
+  "verdict": {
+    "verdict": "PASS",
+    "resource_address": "aws_db_instance.target",
+    "property": "storage_encrypted",
+    "observed_value": true,
+    "explanation": "aws_db_instance.target sets storage_encrypted to the literal value true, and no conflicting mask or override was found in the supplied configuration."
+  }
+}

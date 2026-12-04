@@ -1,0 +1,1376 @@
+{
+  "cache_files_sha256": {
+    "policy/content/commands/config/kubelet_mapping.yaml": "fd9f27c3d0433b83509314405d6cb10e280888403b43c2d971c938a85b177bbe",
+    "policy/content/commands/config/node.yaml": "60c8c96a518becef1a08056787a8c37ce144876aa770c1803f23f105bfe0e7c4",
+    "policy/content/commands/kubernetes/adminConfFileOwnership.yaml": "150df65c845d8d1548eacc356a2287fab7b8188fd2e898511a62580b4bc9d24e",
+    "policy/content/commands/kubernetes/adminConfFilePermissions.yaml": "e2927c607eb89315bf79397c0fa68d4c09c15532e55ab190c819332e9101602b",
+    "policy/content/commands/kubernetes/certificateAuthoritiesFileOwnership.yaml": "a8df730a8d9488867ed03d550893368f804fe9d0f62f0b367bcc1ee3d951698d",
+    "policy/content/commands/kubernetes/certificateAuthoritiesFilePermissions.yaml": "56ba44e8f712e96a44e791af4076cff3c9974b0fa3f4d223977c0bd8b859defb",
+    "policy/content/commands/kubernetes/containerNetworkInterfaceFileOwnership.yaml": "f4d51ee5d982c400fa176a672829a4523a11b58f1b3fd156f03f4781eafa72de",
+    "policy/content/commands/kubernetes/containerNetworkInterfaceFilePermissions.yaml": "0e72c54f8f13fb3a6f8cf1ee20cae423f201d381917b346cd272b199bfbea7b1",
+    "policy/content/commands/kubernetes/controllerManagerConfFileOwnership.yaml": "55002230a30bc42249d5b1d3daf3e9d57e7b469e9d1086be63b3a3d88d3da014",
+    "policy/content/commands/kubernetes/controllerManagerConfFilePermissions.yaml": "010f4e9f94ae3ca0fc01f1e174e1c08a11c633bb9d717ff583c2570a95fd7926",
+    "policy/content/commands/kubernetes/etcdDataDirectoryOwnership.yaml": "63c15765965902055868465df81df5faaebdbef2b9da02b500fdbd2fa4aa25b6",
+    "policy/content/commands/kubernetes/etcdDataDirectoryOwnershipRancher.yaml": "84ccfb3c84361adbc50c29f7e18c87cc828b8c1daf80dd7d4781758295e645ec",
+    "policy/content/commands/kubernetes/etcdDataDirectoryPermissions.yaml": "b7b6d6c95d8ceedb47b39bdff7e173fd24eb0cd32234d5f2f40a23ce0574d7e4",
+    "policy/content/commands/kubernetes/etcdDataDirectoryPermissionsRancher.yaml": "8bd3d77b5ceec993088ea94cc609f88fea24c18e91b24338955151bc9d0af97e",
+    "policy/content/commands/kubernetes/kubeAPIServerSpecFileOwnership.yaml": "baeb3af51e797498ee9253ad7c79cb2b97d9a2cfd34615889365e39e34d6a596",
+    "policy/content/commands/kubernetes/kubeAPIServerSpecFilePermission.yaml": "966950bd1646bb81d5a7489a28a724ac6a86a054b9ee20c4a6758725188ce5bf",
+    "policy/content/commands/kubernetes/kubeControllerManagerSpecFileOwnership.yaml": "49a84ccae2faa18867e94a1f4a2b90ed78bf301f689be53e4cc91fe484b82ac3",
+    "policy/content/commands/kubernetes/kubeControllerManagerSpecFilePermission.yaml": "8bd8b973bf68741609c5e33ed2897f6a3a8d8b21da019f5cb83757abfa47a194",
+    "policy/content/commands/kubernetes/kubeEtcdSpecFileOwnership.yaml": "a08663676beb059945c7b9e24cd4ea15516056d1cab605eedd1aed9434355f12",
+    "policy/content/commands/kubernetes/kubeEtcdSpecFilePermission.yaml": "ec4034a5e1e9a338d9aa232c0c981e61235c824b8cb57d5148e63396174b20a3",
+    "policy/content/commands/kubernetes/kubePKIDirectoryFileOwnership.yaml": "93dea2538362b1696696416e7404284d560da7984ebd71f49c626f1863bcf376",
+    "policy/content/commands/kubernetes/kubePKIDirectoryFileOwnershipRancher.yaml": "ebea70530bbdf2cd594ab114df16234efa0bbee1a353829be4fd0704d126bea4",
+    "policy/content/commands/kubernetes/kubePKIKeyFilePermissions.yaml": "f15222233a0f61098091701983c0bba5a805f8ceabc8451e24c8b6e625208641",
+    "policy/content/commands/kubernetes/kubePKIKeyFilePermissionsRancher.yaml": "8eede69fd7f104c92e0503d8a669bb7ab71ea8ea2ffcbadb96024794326a2101",
+    "policy/content/commands/kubernetes/kubeSchedulerSpecFileOwnership.yaml": "ba941dbbab1912cc5e98a4605f56937f0d7bb4412a2f81e4750e786e9f77940c",
+    "policy/content/commands/kubernetes/kubeSchedulerSpecFilePermission.yaml": "ca33f1b56850c0126d08fff81528aa4723a7836e8e671e38fb1530410c0d7a3a",
+    "policy/content/commands/kubernetes/kubeconfigFileExistsOwnership.yaml": "2c5b3770abc868fd956a779a040b8277713cd69a9621896ede5ce751ef0c91c3",
+    "policy/content/commands/kubernetes/kubeconfigFileExistsPermissions.yaml": "0fcce391bb4124fc5d9d509a5f31aac3041e7ff3d2730acb1b93458b8969ee87",
+    "policy/content/commands/kubernetes/kubeletAnonymousAuthArgumentSet.yaml": "0e1e5a9436131b5b7c55728a15005a1dfa056fbd3f6738bbdaacbb12f21b0b65",
+    "policy/content/commands/kubernetes/kubeletAuthorizationModeArgumentSet.yaml": "efb8d7bf4bb66b2c7a8ca0feccaf22ca9b30f5a9a9b7611c592ef46b9a5f360c",
+    "policy/content/commands/kubernetes/kubeletClientCaFileArgumentSet.yaml": "d40620b1243908e9279f7090e3c9b20e0c8c8dfc5a1c8870ec73e8a4d5faa741",
+    "policy/content/commands/kubernetes/kubeletConfFileOwnership.yaml": "2c90f29483a036abbd1ef22ab6f6b0029afcd58af83b997fbffd02dc5a53b140",
+    "policy/content/commands/kubernetes/kubeletConfFilePermissions.yaml": "26ff6053d4de89c3da9d0545a59e5d22af5c120fa5b13651ec2c4ce7bc0b478d",
+    "policy/content/commands/kubernetes/kubeletConfigYamlConfigurationFileOwnership.yaml": "d81d874c344ac1d713b6b7abee4231edb874c9e2f0986e196d0888a0b95bbf3f",
+    "policy/content/commands/kubernetes/kubeletConfigYamlConfigurationFilePermission.yaml": "5182dc4f6572485c9e15a78b92975806a587b4a004d054e2aa70b458abec8718",
+    "policy/content/commands/kubernetes/kubeletEventQpsArgumentSet.yaml": "d5f0c550dca1b6973e6133044352eeb7e4d597159d60d32e500f445b860641aa",
+    "policy/content/commands/kubernetes/kubeletHostnameOverrideArgumentSet.yaml": "babde5311a99c7e808a04965b180a569fea1d9ecfb0e1aa283cb9159d69b2f0f",
+    "policy/content/commands/kubernetes/kubeletMakeIptablesUtilChainsArgumentSet.yaml": "f0b3d299dbc6c7700d8ef15be8d52fc9c7adcf3f640795dfe2025f4c8dfe90cb",
+    "policy/content/commands/kubernetes/kubeletOnlyUseStrongCryptographic.yaml": "4c144d000ce2659145dea98245873df3dbbeccd86dc57f09c064803d08c9fc8b",
+    "policy/content/commands/kubernetes/kubeletProtectKernelDefaultsArgumentSet.yaml": "382f7277195f390f9e428e0969760a4084866a90eda5ca3c946e8a14119f1864",
+    "policy/content/commands/kubernetes/kubeletReadOnlyPortArgumentSet.yaml": "ee846c20339bc8f31c139562858eec3a9d177610bfd1e3816258b00ead3b1c65",
+    "policy/content/commands/kubernetes/kubeletRotateCertificatesArgumentSet.yaml": "0bbc81791a20fb46c40c5f25e659d0180dcaffb3b410cf6c044cfb9a7c368b4a",
+    "policy/content/commands/kubernetes/kubeletRotateKubeletServerCertificateArgumentSet.yaml": "9686f23e16b68946989356d704d92d62b4c68fddd1825cedc8986bc91c8bb3ad",
+    "policy/content/commands/kubernetes/kubeletServiceFileOwnership.yaml": "de5c59c7cd691352dbb0e6ecd07a468890a08f509c700dc2149b39c7a13ff7e7",
+    "policy/content/commands/kubernetes/kubeletServiceFilePermissions.yaml": "7c5d318853c509560ae2446c65010f1750867f625c78f055c8e95f4aba341bb9",
+    "policy/content/commands/kubernetes/kubeletStreamingConnectionIdleTimeoutArgumentSet.yaml": "d4e1b6602af22bb6713ef20d83d70fde6404bc8bd1b5447774235dce87bad28c",
+    "policy/content/commands/kubernetes/kubeletTlsCertFileTlsArgumentSet.yaml": "91e957ddac8198adc359fbfeb1a849549af11dfef941d0e381b52449383c7e84",
+    "policy/content/commands/kubernetes/kubeletTlsPrivateKeyFileArgumentSet.yaml": "6eedd5c92c3fd826cb018b8679f7938d8b7d9cf83995cf36270679c7713633ac",
+    "policy/content/commands/kubernetes/kubernetesPKICertificateFilePermissions.yaml": "595eb02ae6103fb7151fa2734344856ead4cbbb58ed58fde9cef5363167130ab",
+    "policy/content/commands/kubernetes/kubernetesPKICertificateFilePermissionsRancher.yaml": "d79ec4b5cc12ed90cc426400a672c68692f93791ff1e35d2a000a44b949f227f",
+    "policy/content/commands/kubernetes/schedulerConfFileOwnership.yaml": "99c82a3ee58461dd9550d1d6b0d282abc122ad81368842292409601a89d59614",
+    "policy/content/commands/kubernetes/schedulerConfFilePermissions.yaml": "6d0a1ea9a3fec0627cd3aa1fd8eec441e5a07ff924cc8858d3a8a455cd718558",
+    "policy/content/policies/cloud/lib/aws_iam.rego": "3bfa6aeefcf9a3bae1249d3b56f12dcb2dce51697db1e9130c4c5868b8c4440b",
+    "policy/content/policies/cloud/lib/aws_s3.rego": "03e63d83f323514394b25074847e9ec3bd0a10d75e2fe82d568f5d0d9e3deae4",
+    "policy/content/policies/cloud/lib/aws_trails.rego": "77ff825c2c661f8099ac92ee911dd772b3156d21e40be641cc502d1f25e390dc",
+    "policy/content/policies/cloud/lib/azure_database.rego": "68fda93a5b3268fce4c6f3cee39efc9f2dd10ad4ace729fe643d25d0a9aa49e0",
+    "policy/content/policies/cloud/lib/datetime.rego": "6d3b03b9dc11373a7559e421ffacdd146035d9c12f3ae98f356edfc3cfa8f052",
+    "policy/content/policies/cloud/lib/google.rego": "7f50bedec4890500cdf0d6a072811b4ce04f21254d35e700bb0efef4d7bee857",
+    "policy/content/policies/cloud/lib/google_iam.rego": "60c7aa8685388d6bd5c871a7661d41574417593ee70f34fdd34469a2ed8e3c06",
+    "policy/content/policies/cloud/lib/metadata.rego": "09e1beab8e7bd7341c6940101e80cc568c52b381afcd5765a4e0c7b96cc9a47d",
+    "policy/content/policies/cloud/lib/net.rego": "c4e805d029997d2c19b5c5bcd7adf4392f813744892d0e51acfe95897a117d7c",
+    "policy/content/policies/cloud/lib/value.rego": "10e97e42590248092b6365868adeabc8bfb75e2315eb4f90a34524cfff8ccebf",
+    "policy/content/policies/cloud/policies/aws/accessanalyzer/enable_access_analyzer.rego": "134456b0e0c92c272607fb1f490d6876e15ce414de556e929354ff89b76cec5b",
+    "policy/content/policies/cloud/policies/aws/apigateway/enable_access_logging.rego": "9356b17d0a581704e47f1558ac51f7819f1a88332fdf9902f9a6b62bfce72ca5",
+    "policy/content/policies/cloud/policies/aws/apigateway/enable_cache.rego": "1a31926842f06db762edba6ce6ce7cfe765cad8ba4c9f1fb84f7788952047ff4",
+    "policy/content/policies/cloud/policies/aws/apigateway/enable_cache_encryption.rego": "6f8f2ea4cb4348b21926f9131ff8c934b75e1e634eb7925eee2e7eb2ed9824b2",
+    "policy/content/policies/cloud/policies/aws/apigateway/enable_tracing.rego": "39cf3ef7608e14955a19162b146a63c733afe920a0bf31e88062eddd9efa379e",
+    "policy/content/policies/cloud/policies/aws/apigateway/no_public_access.rego": "506f921d2f3907deb51e82752f9e4b632e2b91b6dc2e005edb85b4aab704a73c",
+    "policy/content/policies/cloud/policies/aws/apigateway/use_secure_tls_policy.rego": "1a8b0d166e9b231de4eadbf567c6c91cd0f475e0d267314c7f24a7457348018e",
+    "policy/content/policies/cloud/policies/aws/athena/enable_at_rest_encryption.rego": "9334d89da97ae7daec572dcd47aa10e15a53f005b2cf7499ef813d6255885fdf",
+    "policy/content/policies/cloud/policies/aws/athena/no_encryption_override.rego": "05fb4bba9a4216d4a1ebcf2c2c2cd3121588a24e1fff7fd693ba76bda8298aaa",
+    "policy/content/policies/cloud/policies/aws/cloudfront/enable_logging.rego": "aaffd673411cf9b4913dd4a6061218bab21186804461722f23b5fae29809676d",
+    "policy/content/policies/cloud/policies/aws/cloudfront/enable_waf.rego": "6896fd07e009bcc452456601852017fa58bb1f51937a36582d5a79579e46502b",
+    "policy/content/policies/cloud/policies/aws/cloudfront/enforce_https.rego": "97b10f02ebe22564d9ceca3d7207df8d0ade49c4e5ebf2c7404af61990d44657",
+    "policy/content/policies/cloud/policies/aws/cloudfront/use_secure_tls_policy.rego": "2cc99aab0bfca77a9229d218c2926d1c3956c882ac5674e66be98edbe04eca39",
+    "policy/content/policies/cloud/policies/aws/cloudtrail/enable_all_regions.rego": "52f8c277a0b179e9460b4c99ba020ef3a85cf40df54f70c4c8bfebc8ca7090ff",
+    "policy/content/policies/cloud/policies/aws/cloudtrail/enable_log_validation.rego": "be1a52c82f52d180713d696047ceeaa4eb72d79a32546778d626fac68f9d7d2b",
+    "policy/content/policies/cloud/policies/aws/cloudtrail/encryption_customer_key.rego": "267717935b8934b85101d5ad5a766901ad9ea5aacc7a0fb3e223c7482d77e2a3",
+    "policy/content/policies/cloud/policies/aws/cloudtrail/ensure_cloudwatch_integration.rego": "ef5cd7bbe02514356c550c616848d112e2ff86d5cf431663f436a23bc48afe48",
+    "policy/content/policies/cloud/policies/aws/cloudtrail/no_public_log_access.rego": "d7efceb330197a3cf1b73a8e907d5caca229fb4cde92c04e0c927091a6fe0365",
+    "policy/content/policies/cloud/policies/aws/cloudtrail/require_bucket_access_logging.rego": "3569de60af31a1e50c259061fb36a65385550d6cae98a366816ac36b78f5a802",
+    "policy/content/policies/cloud/policies/aws/cloudwatch/log_group_customer_key.rego": "e783a84d3b2fdfe1723bd71897ad9d167c956128e1ca6d525e17b72dbe845ae9",
+    "policy/content/policies/cloud/policies/aws/cloudwatch/require_cloudtrail_change_alarm.rego": "a9d57a5b015f26d26b9416710a9123162009dbf490b7379f3b7c8d0bd7fd203c",
+    "policy/content/policies/cloud/policies/aws/cloudwatch/require_cmk_disabled_alarm.rego": "97efdef7717b255ac1c223473a71c59e95b1bc153779c708598f8c0605ee5a89",
+    "policy/content/policies/cloud/policies/aws/cloudwatch/require_config_configuration_change_alarm.rego": "3b145eab5cb8c683b959b37b659813c6385390223d94c0b10d8a5d42651a9dc2",
+    "policy/content/policies/cloud/policies/aws/cloudwatch/require_console_login_failure_alarm.rego": "4b3f69a7ed2103344424803db830093b37904c2eda74f91c4c4bd001aedc6286",
+    "policy/content/policies/cloud/policies/aws/cloudwatch/require_iam_policy_change_alarm.rego": "5cc470ce884efc24b7ddc27fb4c7c3a5b802dafa4e71eccf9530a542f9c7f014",
+    "policy/content/policies/cloud/policies/aws/cloudwatch/require_nacl_change_alarm.rego": "980d3e715322e9d2b0a2ed3f207dab1b126939a6fd549614c80c273880e8a031",
+    "policy/content/policies/cloud/policies/aws/cloudwatch/require_network_gateway_change_alarm.rego": "d47e75c1a076dbe39c8a86a49bbce6a039bdc8a049940e695beb1e6ff7ddfd0c",
+    "policy/content/policies/cloud/policies/aws/cloudwatch/require_non_mfa_login_alarm.rego": "876c757286fe735bb124b65e66543c8747307bf99e50fb98faf8fd02fa9c1b07",
+    "policy/content/policies/cloud/policies/aws/cloudwatch/require_org_changes_alarm.rego": "d34ab7120aa08458585fd1ca2dac6ae5f7634cd2788b2f72bef63052a80b8351",
+    "policy/content/policies/cloud/policies/aws/cloudwatch/require_root_user_usage_alarm.rego": "d4e07507f80e8e19084d00afe7f14b5b9415d469e3e7c82c638670ecbb52f345",
+    "policy/content/policies/cloud/policies/aws/cloudwatch/require_route_table_change_alarm.rego": "bd7f0165bd2a1f0cd21e8c2c009537528c027a000aa5581b0ea9d6721cc20f00",
+    "policy/content/policies/cloud/policies/aws/cloudwatch/require_s3_bucket_policy_change_alarm.rego": "94e2bd6ab1977fec25e0326e623e9ecf6925fa9e886eb90979598c98ab33d5da",
+    "policy/content/policies/cloud/policies/aws/cloudwatch/require_security_group_change_alarm.rego": "5a71e05c2652010a3f6af7f145d92195ce067eeb587e388c82e9dec6911f08d8",
+    "policy/content/policies/cloud/policies/aws/cloudwatch/require_unauthorised_api_call_alarm.rego": "5e86e80fa4e34209001eda1b0c8c768d7dedfc5d39455ecd582a20ca21b26129",
+    "policy/content/policies/cloud/policies/aws/cloudwatch/require_vpc_change_alarm.rego": "f6c0ed247a85cee47222df008f3b3febb66c072e0edb527b88365c868d4c0b5a",
+    "policy/content/policies/cloud/policies/aws/codebuild/enable_encryption.rego": "167e54e09c3c78b70151d6e84957982cc97533ba64f8989ff41aff2af7c8acee",
+    "policy/content/policies/cloud/policies/aws/config/aggregate_all_regions.rego": "074e08d53b2bbdaa91cdc7c06a951e0b81e2f9ed911cd839532fd96fd4e36b53",
+    "policy/content/policies/cloud/policies/aws/documentdb/enable_log_export.rego": "6e2a3528e03e84d2e262ee9008a30b3d7b3bd5b49562e1bae59f6806d2731b28",
+    "policy/content/policies/cloud/policies/aws/documentdb/enable_storage_encryption.rego": "ed20924c81ec5c34fc3367e9664dd6c0f644e8e02539c378bb3bd3d42ab81fd0",
+    "policy/content/policies/cloud/policies/aws/documentdb/encryption_customer_key.rego": "3a96f5d946850721d82a1838892c5c0e1ba0eb0cc842d804565d372d1bccdc77",
+    "policy/content/policies/cloud/policies/aws/dynamodb/enable_at_rest_encryption.rego": "fb38a15d1afb3950ae01fac0bea3938a5387ea15019bd0eb7e8bb88b257aca4d",
+    "policy/content/policies/cloud/policies/aws/dynamodb/enable_recovery.rego": "50fe31a4ac7ff5d83d1258ed21479c97926d2bce11a281f94afe83ac17a7a9f9",
+    "policy/content/policies/cloud/policies/aws/dynamodb/table_customer_key.rego": "c887294effd4b6b586f4143e91f2bf13d2aa20f2b161a7bbf6d5aa03c3ee024d",
+    "policy/content/policies/cloud/policies/aws/ec2/add_description_to_security_group.rego": "6d5f9de7a83ed9129a15f009c56d9818774bb78a5317ebb184e7b4cb7a8e33d0",
+    "policy/content/policies/cloud/policies/aws/ec2/add_description_to_security_group_rule.rego": "c5a8a18f30365e7d0c8a73430fb47220adaa49343e128786ac5b723f270fb2de",
+    "policy/content/policies/cloud/policies/aws/ec2/as_enable_at_rest_encryption.rego": "c15f751fad704c56eaa7706a653191e2fcf8b072a734796cef2245c86304553b",
+    "policy/content/policies/cloud/policies/aws/ec2/as_enforce_http_token_imds.rego": "d4f12437ce2f3516f8e9d675dbd4007582a11d55083b6e1efc88de074080d887",
+    "policy/content/policies/cloud/policies/aws/ec2/as_no_secrets_in_user_data.rego": "ad4b5806bf739847f8dd9519887d3c03244512c839d82cd50099db4af0956973",
+    "policy/content/policies/cloud/policies/aws/ec2/enable_at_rest_encryption.rego": "b3391485925c289bc42eca789d549aaeae374f515dd5d8fcd9e6268a0045c0d3",
+    "policy/content/policies/cloud/policies/aws/ec2/enable_volume_encryption.rego": "008fdc0a7749fe63f623ad86f1adb9e87c41c974456dff7f2ec338bfd1438136",
+    "policy/content/policies/cloud/policies/aws/ec2/encryption_customer_key.rego": "f0fa26960a212831c99cc20a42843c1d13b7d180cb1a1c49054d47e73334cd23",
+    "policy/content/policies/cloud/policies/aws/ec2/enforce_http_token_imds.rego": "9a4a380903873a902fd8bb05b2d81b59bcef3ea704ee823573241a6f70dafca4",
+    "policy/content/policies/cloud/policies/aws/ec2/no_default_vpc.rego": "79f2f8bc84cb1637916200df116c76fb8728e47affae389e9dc53e2031d39da2",
+    "policy/content/policies/cloud/policies/aws/ec2/no_excessive_port_access.rego": "0eab0bdf4c42145d1adad79561b3b72f91dfe7e13cfe8902bd0f8a089804672f",
+    "policy/content/policies/cloud/policies/aws/ec2/no_public_egress_sgr.rego": "2120ee77dba36f694da6b8dab1dd767aa731d104ab992f841e2e6661fad1e9a0",
+    "policy/content/policies/cloud/policies/aws/ec2/no_public_ingress_acl.rego": "e735244b07008b0cc77d2e2f1d37eb57ddf06f19d0000a88ee7554caaebc0dc8",
+    "policy/content/policies/cloud/policies/aws/ec2/no_public_ingress_sgr.rego": "768a8f287cdce1f278951bda832986d15b5ca5fddaafc8ae41b66e5283d3b52e",
+    "policy/content/policies/cloud/policies/aws/ec2/no_public_ip.rego": "ac86ea79ecd6f49ec3c4d257a4ed50e7592e46b75eb3f1bc26daa332e0ab3b3f",
+    "policy/content/policies/cloud/policies/aws/ec2/no_public_ip_subnet.rego": "ba19e893fa3e31a8b2f9166f9b0a8ec3af56f86113bba7ae37e636e86c38af88",
+    "policy/content/policies/cloud/policies/aws/ec2/no_secrets_in_user_data.rego": "0f790d835a89f05d83c3be46dc6866ba97942ce02afc058ecbe474611f3b78d3",
+    "policy/content/policies/cloud/policies/aws/ec2/no_sensitive_info.rego": "55045c622e2d6a182010e72e4c0dd0a19636f8dd17c43ec3baa2f605b50bcc07",
+    "policy/content/policies/cloud/policies/aws/ec2/require_vpc_flow_logs_for_all_vpcs.rego": "1867d644a2937fa0cc7f30b1f85dce992a6c95bb60e554c1ef2282f8677a1f8f",
+    "policy/content/policies/cloud/policies/aws/ec2/restrict_all_in_default_sg.rego": "21cf406de3903ce6c4fff986144adb6eafd03af8a62b0ff7d0719bf2ba4d31d5",
+    "policy/content/policies/cloud/policies/aws/ec2/specify_ami_owners.rego": "e02facf16ff22923f56a44a119a663c81998d442c93816cfe08428c598802f68",
+    "policy/content/policies/cloud/policies/aws/ecr/enable_image_scans.rego": "22cfe01bdb6a7b10ec213f9798d5ca373d4494429dd3e36aa686cbb31132d1e1",
+    "policy/content/policies/cloud/policies/aws/ecr/enforce_immutable_repository.rego": "838ec577193b598760cc235af914a845a6dc1d3ed3bdf6fc7a0addabec47118c",
+    "policy/content/policies/cloud/policies/aws/ecr/no_public_access.rego": "f837393e79347fabe20412db8ac9fa6583c2360dbbff01c25ed71e483eb7b09e",
+    "policy/content/policies/cloud/policies/aws/ecr/repository_customer_key.rego": "e6eb78a68dbbfad91896986c2d3ff4bbf5476a4ede27978fc0aad78aa9a54b3a",
+    "policy/content/policies/cloud/policies/aws/ecs/enable_container_insight.rego": "f3c3ffafc9910a2442a48a4c3f1094f1ffc06194620707fa09ea5709840e424a",
+    "policy/content/policies/cloud/policies/aws/ecs/enable_in_transit_encryption.rego": "68424a03592eae28a24b6b9f86a7371c1b795b9757043631f9dc3b1cee24f9fc",
+    "policy/content/policies/cloud/policies/aws/ecs/no_plaintext_secrets.rego": "15644e3af9e3694c3c929459862080a4234591db94feb58a782f4ef8ad3d93f2",
+    "policy/content/policies/cloud/policies/aws/efs/enable_at_rest_encryption.rego": "505bae639a257f8f65bf8ae2ca9cd6ee77705068ce5f6f0a523a9a45ff5207e3",
+    "policy/content/policies/cloud/policies/aws/eks/enable_control_plane_logging.rego": "f1d7d5ffe70075b7e6c8258f930234a1b760dae8e72045e617b79e6e7907140b",
+    "policy/content/policies/cloud/policies/aws/eks/encrypt_secrets.rego": "a3e732e4361905ea43d7d99ed332e30838f76faf591e8bb712a80f649c1ea9fa",
+    "policy/content/policies/cloud/policies/aws/eks/no_public_cluster_access.rego": "0a200b344d3378bac760a5073e0a1b7cb996941904c4ac91b02e9439251a47b4",
+    "policy/content/policies/cloud/policies/aws/eks/no_public_cluster_access_to_cidr.rego": "01162901dbf028ef705f149fe0e8a2d1c9c39cdc0c6e62ba033878d7de557e3a",
+    "policy/content/policies/cloud/policies/aws/elasticache/add_description_for_security_group.rego": "ac6895e398dc2b5d59c9a415d2d6baa6fa698901f92984d7b5761c05fa21ab14",
+    "policy/content/policies/cloud/policies/aws/elasticache/enable_at_rest_encryption.rego": "7401b874e7f5d89a0ffe67c1d7eeb7bc41c00f3d5675ad6e6081651f48c35e30",
+    "policy/content/policies/cloud/policies/aws/elasticache/enable_backup_retention.rego": "a54846fc8d034786d93a80b802edf4167591389d77367e876b90ae2f4f78f2ca",
+    "policy/content/policies/cloud/policies/aws/elasticache/enable_in_transit_encryption.rego": "d06af514c7be60d76edf8b52f73ace1cbb7b8e990fb95ba9ebd4eb68e9e5a3a3",
+    "policy/content/policies/cloud/policies/aws/elasticsearch/enable_domain_encryption.rego": "755eced38159ed26b447455da2f4ec128b1016718438f4fefa7408d4be8650f1",
+    "policy/content/policies/cloud/policies/aws/elasticsearch/enable_domain_logging.rego": "8716b184766d302c9d95f5ac479ca5b39f61501b502d21134a5009f18e389870",
+    "policy/content/policies/cloud/policies/aws/elasticsearch/enable_in_transit_encryption.rego": "0e904d767bf9e963dd22018788931041cc6fa68fd81ebacbefc0982910ea10b7",
+    "policy/content/policies/cloud/policies/aws/elasticsearch/enforce_https.rego": "0b45ef7a5697ba03b35656ffd8dba0619525cb43796f95d3d9e2ba46b0181d77",
+    "policy/content/policies/cloud/policies/aws/elasticsearch/use_secure_tls_policy.rego": "c33e47b78eb22d66a87e33628f590ede61390bb3eebd040fa67a163cf4c802c0",
+    "policy/content/policies/cloud/policies/aws/elb/alb_not_public.rego": "22d8297f8a6765d58f6475019beed6c58c35712196519a96c72f4bd913a25091",
+    "policy/content/policies/cloud/policies/aws/elb/drop_invalid_headers.rego": "8e4c3213a5cc03ece88af7c182e81d9bacd2317454cfd212fa4d6216a90f7a76",
+    "policy/content/policies/cloud/policies/aws/elb/http_not_used.rego": "99fad3432ec56ad8b6257b185bcaf79ca8804a1c2e09c31453f203d468f9b338",
+    "policy/content/policies/cloud/policies/aws/elb/use_secure_tls_policy.rego": "41cf19efcbe23f615d86db56310daf44d990184bff46853ccf7bce359545464c",
+    "policy/content/policies/cloud/policies/aws/emr/enable_at_rest_encryption.rego": "d551c4b0917e81d9c5e284c173478538607131c2d845c6cd4207a6cd316eba49",
+    "policy/content/policies/cloud/policies/aws/emr/enable_in_transit_encryption.rego": "ccf4392ae16171de09e6cd8234ac6c5f58fef038774341c6219541db30aec775",
+    "policy/content/policies/cloud/policies/aws/emr/enable_local_disk_encryption.rego": "4ba6158129bb820661107d8f4706fffe1d4881e42a7f4cda09998bf73fe91882",
+    "policy/content/policies/cloud/policies/aws/iam/disable_unused_credentials.rego": "7939ffc3b8d54d7c92589205ed5e8d493d2b1d329cd63589ec408bac3f7e3c5e",
+    "policy/content/policies/cloud/policies/aws/iam/disable_unused_credentials_45.rego": "3ab078049df54d21cba1d25ee44f0dbf9e5453f2cb14bd2fbe6047db18a7b0b3",
+    "policy/content/policies/cloud/policies/aws/iam/enforce_group_mfa.rego": "e6d7ffa6fe39cf17e95d635c3fd3ec3aef57fd26bbf59031f9fd26af6907e6f9",
+    "policy/content/policies/cloud/policies/aws/iam/enforce_root_hardware_mfa.rego": "20d19e5116e7b488c0e8f9d62f627640f81d715a6a3592fc78c331caea3d5784",
+    "policy/content/policies/cloud/policies/aws/iam/enforce_root_mfa.rego": "a3c62bbd52829ed6f32a076d85fc1c8a8d7d4f74e9122a3d7eac6cb8c16aec06",
+    "policy/content/policies/cloud/policies/aws/iam/enforce_user_mfa.rego": "66a3908c7e3e0d9c3bacbdee398d2dabfcbb011cb6fe32b9d5ca41e4f60a33ec",
+    "policy/content/policies/cloud/policies/aws/iam/filter_iam_pass_role.rego": "a5c8b4b0a9f6f56b9a3b693ea5d9e6058c00b0e7d7be27a3ceebf8560088358a",
+    "policy/content/policies/cloud/policies/aws/iam/limit_root_account_usage.rego": "0d66c544a190ccc880a8afd4f4549a4b0b68aa4fa8010e0b83b4c1bcc8934a5c",
+    "policy/content/policies/cloud/policies/aws/iam/limit_s3_full_access.rego": "1f68cbee24ac2cf24b8096f1ffb2f61c88e5cef1fb97a9fbf34c6f7b4ad17fe8",
+    "policy/content/policies/cloud/policies/aws/iam/limit_user_access_keys.rego": "ccb0eb9be110b8b06f9fc0b8a45976d81b4e3b88d1008c40804c3b0937e25c70",
+    "policy/content/policies/cloud/policies/aws/iam/no_password_reuse.rego": "81f1b98d20830bbb7f43bdfe0973bb75bee23c2b35443bab84156927a05e5922",
+    "policy/content/policies/cloud/policies/aws/iam/no_policy_wildcards.rego": "84363344cc0ac2a7c305b48fee04dd2628ea592d978c631c667ea4a2dabdf89d",
+    "policy/content/policies/cloud/policies/aws/iam/no_root_access_keys.rego": "1e52c6ee19e870c975456ccd7ceddf2e51bda36359ade7cede0a34bbc3982c71",
+    "policy/content/policies/cloud/policies/aws/iam/no_user_attached_policies.rego": "b45521ed7ff43f984e67d47e754bcd82ae75d10f65dc6144da289af3588405c4",
+    "policy/content/policies/cloud/policies/aws/iam/remove_expired_certificates.rego": "132af0c37487a16044212b0185c7fbf10a64a96a621baca12fc9efe1f819afb1",
+    "policy/content/policies/cloud/policies/aws/iam/require_lowercase_in_passwords.rego": "505a6d08c4bd90699715de07ac8de4594e603abad11997cde83823a8ac19159e",
+    "policy/content/policies/cloud/policies/aws/iam/require_numbers_in_passwords.rego": "0c0b85c09499bfa93d0173dadc1baf16b4e734dde5d5e629ef0f60e80e8de191",
+    "policy/content/policies/cloud/policies/aws/iam/require_support_role.rego": "5d55c48f4b936188c5edd10fdaf325bf44b75d4c71fbfb441c5a42f3cb663776",
+    "policy/content/policies/cloud/policies/aws/iam/require_symbols_in_passwords.rego": "724b84c81ad95b19468c59e387b2108bf02722008ef0e92b58adf354e705e534",
+    "policy/content/policies/cloud/policies/aws/iam/require_uppercase_in_passwords.rego": "e04d9a3d1d35b561966d2eac3be33fe617b864def4aa257c2b263f68a3aea58f",
+    "policy/content/policies/cloud/policies/aws/iam/rotate_access_keys.rego": "0a33b8849e8d909bcfc81e3daaff0572c0330c1a7819ced2f3d66dbcc3b3632b",
+    "policy/content/policies/cloud/policies/aws/iam/set_max_password_age.rego": "430144f1e14b4a6fbbef292c44761e3a289987701fb7cdfef1ad4b3224a3ad44",
+    "policy/content/policies/cloud/policies/aws/iam/set_minimum_password_length.rego": "d7db4c99d888f946453dd823c12625543af93f8e3bc6cac035d4c601a45aea3e",
+    "policy/content/policies/cloud/policies/aws/iam/unauthorized_bucket_access.rego": "8fc0f531d1e807184e04da08cb0eaa79ea7ec73fd5bdcb950a0a58320900d19f",
+    "policy/content/policies/cloud/policies/aws/kinesis/enable_in_transit_encryption.rego": "5b399fe4e201325844e4fe1b75797eaa9717aecf352f9cb58ae1484462e5e493",
+    "policy/content/policies/cloud/policies/aws/kms/auto_rotate_keys.rego": "e2d048fca29026b0b477656dfabcf1601c219b65c79ae555c779dd07cef954de",
+    "policy/content/policies/cloud/policies/aws/lambda/enable_tracing.rego": "9c5ea867ff16174aed72e2a6144836d41051fcf72f2685bcfa8fca1c5bebeab3",
+    "policy/content/policies/cloud/policies/aws/lambda/restrict_source_arn.rego": "08d0f4ba87762a971e3eb5c5481e30ea8cb039658f356673a35dff0f6d05f648",
+    "policy/content/policies/cloud/policies/aws/mq/enable_audit_logging.rego": "0af7392b9b5a3d1453ffd221717ca64eba241f12d97df824254c874f5a2f73db",
+    "policy/content/policies/cloud/policies/aws/mq/enable_general_logging.rego": "a277d4ed7d6f4fb32f648af2d4f24a19365f27479694304dfcec06c56583e630",
+    "policy/content/policies/cloud/policies/aws/mq/no_public_access.rego": "373f8b89c2163baef31c9ddab3bebaeb6bd2d435736d71f74824ae7901408091",
+    "policy/content/policies/cloud/policies/aws/msk/enable_at_rest_encryption.rego": "6a840f62771d049242ce335f58ebf6c09b1b71441c8e53a4ed9ffc71fe9caf2a",
+    "policy/content/policies/cloud/policies/aws/msk/enable_in_transit_encryption.rego": "61649cb040d7b0ebaa379503b5d4386c7bf94ae5578fbee6de391e4e31a3d4f0",
+    "policy/content/policies/cloud/policies/aws/msk/enable_logging.rego": "11644e703b91ad30ecbe79312f1416776470870717ac01aa92e68a6e1b08088b",
+    "policy/content/policies/cloud/policies/aws/neptune/enable_log_export.rego": "f7089abb24facb06f4450f204bcc144af4756cd3948f7bb59df8b90b0d50efe3",
+    "policy/content/policies/cloud/policies/aws/neptune/enable_storage_encryption.rego": "12a2c0dc7aeaa2d0b6f02db0cbeef3bf8cba923ee0158af585a898bba0facbc7",
+    "policy/content/policies/cloud/policies/aws/neptune/encryption_customer_key.rego": "4c9f02bbcb373bc1d662af11e2a9368529205d37b990f321a6a6bbf3e7308cc2",
+    "policy/content/policies/cloud/policies/aws/rds/disable_public_access.rego": "34740efa159feeeb3427d88a660d950be7d5fe2bad8e6b994ed4714b093af861",
+    "policy/content/policies/cloud/policies/aws/rds/enable_cluster_deletion_protection.rego": "4d7b41f6cefc6dc4a5a2f65246200404dab45c121a84e66f755241884f8566d8",
+    "policy/content/policies/cloud/policies/aws/rds/enable_deletion_protection.rego": "c5db460fde2b69fdbaf69bcab677e6ea1ac8733ea80bc56cb235ebbd8e355449",
+    "policy/content/policies/cloud/policies/aws/rds/enable_iam_auth.rego": "f2825b349986ca3154b7ae9ce12310ced560c0e1c35d1e7bbdbb19f44a20f957",
+    "policy/content/policies/cloud/policies/aws/rds/enable_performance_insights.rego": "4114891a0208151080dc8ba9f50110fcf96ba2e85d8239b7f91a379f20fadea1",
+    "policy/content/policies/cloud/policies/aws/rds/encrypt_cluster_storage_data.rego": "fb4d2cec483dbdcd20760c7153f4405b375d05e535a6939311732ef05a83d7c3",
+    "policy/content/policies/cloud/policies/aws/rds/encrypt_instance_storage_data.rego": "5f01294785d59097e0cdbe04ea0f431950422098cb58d493ae016cdf5443f177",
+    "policy/content/policies/cloud/policies/aws/rds/performance_insights_encryption_customer_key.rego": "6c4f5aa54461bb1b52f55a61a39956ea72f1896d88f15045c681d8f5f99f641b",
+    "policy/content/policies/cloud/policies/aws/rds/specify_backup_retention.rego": "fd2c80401bb6c6626f131b02d7123e5b97d2dd989d6a4785ba09955d91476669",
+    "policy/content/policies/cloud/policies/aws/redshift/add_description_to_security_group.rego": "34a49b2d077ac4ca65d98c77f612d4f2785820af9e5d0447e083e67be82f60cd",
+    "policy/content/policies/cloud/policies/aws/redshift/encryption_customer_key.rego": "468fc866ec15b39ada51d32a537d06f002079e5f6843418098afaddf64675336",
+    "policy/content/policies/cloud/policies/aws/redshift/no_classic_resources.rego": "b52c66812c46cb13468667dca1641562bcf3f1d7567d53baa34dd94d511fa671",
+    "policy/content/policies/cloud/policies/aws/redshift/use_vpc.rego": "6d193e687e5d2e9ce207cf0a0a8faa5334cebfcd99dcf3ab64764469f28841fc",
+    "policy/content/policies/cloud/policies/aws/s3/block_public_acls.rego": "ceb079e51b7167a65f7832992c7166148a7cf8e3d36d74bdae0831098e88d4bc",
+    "policy/content/policies/cloud/policies/aws/s3/block_public_policy.rego": "1d9a8dcc381696b700bed417f5128bda9abb09ed4c1bb4f0c7b95db8bc64424e",
+    "policy/content/policies/cloud/policies/aws/s3/dns_compliant_name.rego": "175699406520def652361434784a7e02ab5511e60b5de3de8fd784e6e31ea0b3",
+    "policy/content/policies/cloud/policies/aws/s3/enable_bucket_encryption.rego": "b6460c7037ecfe61652b2ed6a0234d39131a2c384db3184d585fe649c56eaacc",
+    "policy/content/policies/cloud/policies/aws/s3/enable_logging.rego": "e997457864eadbdb64f0deffb76477d2217046e6b9a90c794fc7508417618aef",
+    "policy/content/policies/cloud/policies/aws/s3/enable_object_read_logging.rego": "07f7c77b9bcff027f89c5bd0c2f5f3ab6df6dbc9b3a217a4ce79ee9353f8f898",
+    "policy/content/policies/cloud/policies/aws/s3/enable_object_write_logging.rego": "7239a8a7f27df19fcf765e534d320f9cdc74e07e33808b41d9ae2f6c8d28131d",
+    "policy/content/policies/cloud/policies/aws/s3/enable_versioning.rego": "2fec757b895e6d6e2e3ee49e1310b1cc4c5d7cb2e0bf7d76daf22509e00b3722",
+    "policy/content/policies/cloud/policies/aws/s3/encryption_customer_key.rego": "07c6daf1495a69404e1af26e0886e3bf592d88fb0a3493a036397d92605b27d2",
+    "policy/content/policies/cloud/policies/aws/s3/ignore_public_acls.rego": "d9b140a957644da574cadfe78c90c41fc6ac08c73df05e06a069bc5d8677e929",
+    "policy/content/policies/cloud/policies/aws/s3/no_public_access_with_acl.rego": "7af4d53a6df6870228134665419989b856a48ca42c809a806981a8eae59c48b9",
+    "policy/content/policies/cloud/policies/aws/s3/no_public_buckets.rego": "cc9385625190abbd77269d69d3a82a8e7e9f4e6e38c93bc8230a3b482358aec2",
+    "policy/content/policies/cloud/policies/aws/s3/require_mfa_delete.rego": "c21d9f1551ec64d33ff85fc7d9c42f695506f332d7384693e560df8bfb3e1e37",
+    "policy/content/policies/cloud/policies/aws/s3/specify_public_access_block.rego": "9a912f68691b37d73994acb8c787f3f09c579096a2ac527a750f739aba2f8264",
+    "policy/content/policies/cloud/policies/aws/sam/api_use_secure_tls_policy.rego": "10145146a85909d323c23f6a0c99e048e456e01a7153a1ebb64eed5ce055457a",
+    "policy/content/policies/cloud/policies/aws/sam/enable_api_access_logging.rego": "71ef267fbb09531dbdd17e42431b9075c3e1f0cbb431489b732a371b5d031c76",
+    "policy/content/policies/cloud/policies/aws/sam/enable_api_cache_encryption.rego": "4ecd599102d209c7a3491e9128481bf5c38fddba361f7194922a62ab541d8d48",
+    "policy/content/policies/cloud/policies/aws/sam/enable_api_tracing.rego": "36b43f7f25c1c283e8eb0bad11d1bfeec9c0223f82073d9d8fea5664601dc2e9",
+    "policy/content/policies/cloud/policies/aws/sam/enable_function_tracing.rego": "0a8a5382af99803b011d0f7ebc97b77fd4239c1f47d9ca84d9b3ca66137a5642",
+    "policy/content/policies/cloud/policies/aws/sam/enable_http_api_access_logging.rego": "754487c226f72d77c301a4bf945a590b596b66007bf39253ab6e91c872b37486",
+    "policy/content/policies/cloud/policies/aws/sam/enable_state_machine_logging.rego": "be167bdabd497b17ac884fbe059276bc621a8ec1742d956bbd73d6402ea89cdd",
+    "policy/content/policies/cloud/policies/aws/sam/enable_state_machine_tracing.rego": "d9dd357cabb9813b946159457af5003375f2c70a68ee7b5a5cb104171dcbfb33",
+    "policy/content/policies/cloud/policies/aws/sam/enable_table_encryption.rego": "7343dbaa7eb0c7b311966d62051b78b3356a4404fb47a08286f1509333e35bcf",
+    "policy/content/policies/cloud/policies/aws/sam/no_function_policy_wildcards.rego": "00bdd8d453462f8711bdcdf64f7d8f88788daa8d507a10e5f39ae22de7a1061a",
+    "policy/content/policies/cloud/policies/aws/sam/no_state_machine_policy_wildcards.rego": "ff2df47c17c2bc028d9f61e98cc5d54b6039c9aa79ad9b128618c53dc0a6fa99",
+    "policy/content/policies/cloud/policies/aws/sns/enable_topic_encryption.rego": "d119f197717a8f9f399fcf0987fc2b9619fccc183dace8ba80b7f3a49be7d30e",
+    "policy/content/policies/cloud/policies/aws/sns/topic_encryption_with_cmk.rego": "a4ce64302963fabf6c95c95d427ce6eff485e85aba5d6956ebbdfeeb683391f7",
+    "policy/content/policies/cloud/policies/aws/sqs/enable_queue_encryption.rego": "94bb56ad0b8639a6bdf251f6cda6278c5a0f29b98827c0bea722ea4ee006b1bd",
+    "policy/content/policies/cloud/policies/aws/sqs/no_wildcards_in_policy_documents.rego": "1323d4ec9ec3580b4b5600f3d0e9ba3afbb95b941f1b86b44eb867b3e1d19052",
+    "policy/content/policies/cloud/policies/aws/sqs/queue_encryption_with_cmk.rego": "54a6c8807bd813bfd8119d67cc94663775db29367fdaca4014c87dbf0e3f05f6",
+    "policy/content/policies/cloud/policies/aws/ssm/avoid_leaks_via_http.rego": "b2905b844bd7f16aa6e54d87b0d8990baa8d9f3c46ab7ce717b1144427ec70d4",
+    "policy/content/policies/cloud/policies/aws/ssm/secret_use_customer_key.rego": "eac3957a10be811e02993308bfa4e3e90a81e48624e84e1dfa5c647fae6e8c51",
+    "policy/content/policies/cloud/policies/aws/workspaces/enable_disk_encryption.rego": "3cdcb00898d5a55c14ee4fdbb2889ab3837d9141a482ae8fd256f68814aa35b5",
+    "policy/content/policies/cloud/policies/azure/appservice/account_identity_registered.rego": "b04b71d43515cd52e04b221ccda848fff0200a8c4f601d97b4765331a0304bc2",
+    "policy/content/policies/cloud/policies/azure/appservice/authentication_enabled.rego": "ee6fa1548a1930b15910e24165917cec15671eea09dd5d01cb7aa5ce26b2ede3",
+    "policy/content/policies/cloud/policies/azure/appservice/enable_http2.rego": "e26a2a502e2c1c672de7b4544921ab32fff5ceef48a510225986a4241b56fb83",
+    "policy/content/policies/cloud/policies/azure/appservice/enforce_ftps.rego": "49a95ed1cd640119a9a20a81076f35ac9fb0da299134570cae052a6f90a11626",
+    "policy/content/policies/cloud/policies/azure/appservice/enforce_https.rego": "a34d7d5eb8d5da58d0bb7b9ba816b6cec39da1883fbd31e3a9e7b157165a4bd8",
+    "policy/content/policies/cloud/policies/azure/appservice/latest_php_version.rego": "6f47eaab21bc9af965f1e3fb3c379b836c870331e1134ee3e22c88c9b77ead01",
+    "policy/content/policies/cloud/policies/azure/appservice/latest_python_version.rego": "3ed63002bdc977d6b5b48b185361967a5d07c021d3e4c1071cab4b261bd2cf5b",
+    "policy/content/policies/cloud/policies/azure/appservice/require_client_cert.rego": "89780b92be79684f92b06cc4de3e1674b349a7343302f906266cad01eb63583d",
+    "policy/content/policies/cloud/policies/azure/appservice/use_secure_tls_policy.rego": "0f547830692cb59acc7a8f02da2abd93eab286e85eb55170717e3154330bb30e",
+    "policy/content/policies/cloud/policies/azure/appservice/web_app_https_only.rego": "4c15ba11b5a1efb9c4821d587e261e515796f810fe3d07872c2969b8d7f48d9c",
+    "policy/content/policies/cloud/policies/azure/authorization/limit_role_actions.rego": "8605a43497975d4815cb2397852a51cb89fa05e5cd4caa237ab689f04a371a98",
+    "policy/content/policies/cloud/policies/azure/authorization/prevent_custom_role_creation.rego": "310724c849aa3462a10462ec689981d0b0caed451210d0ab94965fe243edcb22",
+    "policy/content/policies/cloud/policies/azure/compute/disable_password_authentication.rego": "e28573860ff846814f271ddafadb15d0e9ae6852c296a49a02a3a3c09fdb3c44",
+    "policy/content/policies/cloud/policies/azure/compute/enable_disk_encryption.rego": "7496d6e84077eb5d620df336c8521402121488191e274bbfe7451fc3144c6dfe",
+    "policy/content/policies/cloud/policies/azure/compute/no_secrets_in_custom_data.rego": "c7fd25d4b2802da692fb4d6aaaf2f65bb3649de656b1ed76ae29536545c3e7c5",
+    "policy/content/policies/cloud/policies/azure/compute/vm_not_attached_to_network.rego": "c927c2e1f967b75ed1191753ab76098baf54c1e81be98294db567006e24098a7",
+    "policy/content/policies/cloud/policies/azure/container/configured_network_policy.rego": "a12d3f592eb169a6ec9284eb8743df1f8b5351c2ab7a181dd78295aaa0620dc4",
+    "policy/content/policies/cloud/policies/azure/container/enable_azure_policy_addon.rego": "0cb548353e2c198b3ac74c702331323914c6afab1b75e41020c98a3522ab1205",
+    "policy/content/policies/cloud/policies/azure/container/enable_disk_encryption.rego": "18b03b7730f2e75c5e48a0aeea068591859039f4ff853146394ccb558eeb81fd",
+    "policy/content/policies/cloud/policies/azure/container/enable_private_cluster.rego": "8cdbb95dcab03455685c77d95ec5c88b4d4cd07e97f23feccf5c6b965e2a7170",
+    "policy/content/policies/cloud/policies/azure/container/limit_authorized_ips.rego": "5bc8d18ffd7d1e1ce58ac149a3756aaa6543acb70accf244aaae513514aeb931",
+    "policy/content/policies/cloud/policies/azure/container/logging.rego": "4f5b0342338daa324529ad84e4534e6a0fd1b59f843e119f30efb88d0029ab13",
+    "policy/content/policies/cloud/policies/azure/container/use_rbac_permissions.rego": "e8c8b2769edb7e79a092d6275d59c275533a6aa09ddcfc9a4ddcfef96433ec9b",
+    "policy/content/policies/cloud/policies/azure/database/all_threat_alerts_enabled.rego": "2c989912ae555180092d25e9f756c73ed674174431af6dcc561b9d940b058a88",
+    "policy/content/policies/cloud/policies/azure/database/enable_audit.rego": "8fd0b60abc79961f5b28ee317fd8b39a782c483a1d6221ec304ac62c357acf96",
+    "policy/content/policies/cloud/policies/azure/database/enable_ssl_enforcement.rego": "bdd9cef7e73b8a589ddec4c2678377c7ce67c05e8bc77a62c63b65a90e7776b3",
+    "policy/content/policies/cloud/policies/azure/database/no_public_access.rego": "68e25496059655b9221a65663f10c53937d0d44ebb554d1391670e48f26c1e89",
+    "policy/content/policies/cloud/policies/azure/database/no_public_firewall_access.rego": "b907f6dedc5f7fdfe1bb460debe60770025142c3a4e78407d264e2c53b8c6a18",
+    "policy/content/policies/cloud/policies/azure/database/postgres_configuration_connection_throttling.rego": "ecb50d4bdd40308f82d23c46aca904074414053da8a7e6a802a11b1483954017",
+    "policy/content/policies/cloud/policies/azure/database/postgres_configuration_log_checkpoints.rego": "b8a61554f8de67d81db4cb03221d124ba6cdd5f0939a7aaa8cd1450351e63d6f",
+    "policy/content/policies/cloud/policies/azure/database/postgres_configuration_log_connections.rego": "912e46dbd62059fbb74b3b7c9ba81c7d0c0de0491c9223340cc499c4e0188ae0",
+    "policy/content/policies/cloud/policies/azure/database/retention_period_set.rego": "c7612f2f74663432ce8822d26df71177c04e142ff7f8872e9e5707f58394405f",
+    "policy/content/policies/cloud/policies/azure/database/secure_tls_policy.rego": "a50e99dba380a97b9a7d1b5f2e6b0167f8cf87f2f6c3c15e6bf9a25049ba4064",
+    "policy/content/policies/cloud/policies/azure/database/threat_alert_email_set.rego": "7b7ab52d2b657994c16dd5617b4c7e640bac66f235e049e8e68aa2c141f53734",
+    "policy/content/policies/cloud/policies/azure/database/threat_alert_email_to_owner.rego": "b699d1087cccba151158319f4e3fe14746b397bba494a54e8cf9e9a2ec38c660",
+    "policy/content/policies/cloud/policies/azure/datafactory/no_public_access.rego": "3c62d6b3d02ec7a43519fd9805a2b4fb0ffbb93eb03211e47850e9fd4b17ea9c",
+    "policy/content/policies/cloud/policies/azure/datalake/enable_at_rest_encryption.rego": "68e1c47c9d39a6474264f236aacf378a8a37dbafcf31df0b64ed7407683c28a4",
+    "policy/content/policies/cloud/policies/azure/keyvault/content_type_for_secret.rego": "0deeb02c5162ac77b405b358865fe0b7146ba560bd51c2c5d1858309d4e947b1",
+    "policy/content/policies/cloud/policies/azure/keyvault/ensure_key_expiry.rego": "f382d7f0414e927be0afb658c3d0f6e00efa47385386688928b4546cde1dc21b",
+    "policy/content/policies/cloud/policies/azure/keyvault/ensure_secret_expiry.rego": "8c2b50e57353ae4afded39ae749f5d7748947bab06a4597b54098da565ff26e9",
+    "policy/content/policies/cloud/policies/azure/keyvault/no_purge.rego": "e283c8ac64c8c9543c122b6c50eff2c46e6f2e802be2baf9bdbcf773c5e8dd82",
+    "policy/content/policies/cloud/policies/azure/keyvault/specify_network_acl.rego": "cc37796ab6291d3ef725c3d39c07fa81302d588e6b07f24d9a4cd8e4a44fa9ee",
+    "policy/content/policies/cloud/policies/azure/monitor/activity_log_retention_set.rego": "098b4aae56523460549996227f3bd302bf4fd558f0051dd1d2252531993114a2",
+    "policy/content/policies/cloud/policies/azure/monitor/capture_all_activities.rego": "d2ccb46bb2929d9942f3f937c9773dd18f810b0808974233c35869a2fdaf9bc9",
+    "policy/content/policies/cloud/policies/azure/monitor/capture_all_regions.rego": "183c361878ac1f6adf4a9c4e17aee8e1859977cbb8801c1ee02e4b5d7d77a8f1",
+    "policy/content/policies/cloud/policies/azure/network/disable_rdp_from_internet.rego": "f1151b22893c4b3c93cebfdad7b9afcd2391321de6dcade497fa71326f0092f8",
+    "policy/content/policies/cloud/policies/azure/network/network_interface_public_ip.rego": "3c3ae42efc51807dae6368626ca18808a323ab3c1b8ccf74db6e69c248ecb3d6",
+    "policy/content/policies/cloud/policies/azure/network/network_ip_forwarding_enabled.rego": "06546a6043e95f39c8ffcdfddb0ad079f78632d82e762e29781f72a7bb0990f4",
+    "policy/content/policies/cloud/policies/azure/network/network_watcher_flow_disabled.rego": "c2fdc3e529f3560fc879ed893bb1c5214b00e49256daf26b1ec3acfc030d9889",
+    "policy/content/policies/cloud/policies/azure/network/no_public_egress.rego": "89727660a8853d667b196a4b5bb577d0925344de7f69d4741737b095afe4cc9e",
+    "policy/content/policies/cloud/policies/azure/network/no_public_ingress.rego": "9b1a57c2098053d3bace625c9c7328e2f3d2af96ef0f7d0e1d641034e01715f9",
+    "policy/content/policies/cloud/policies/azure/network/retention_policy_set.rego": "eff7f2c54dd29f0c5ba3da8a5aad2f8a8cdeac1f8c0f08945b6e77e56ff3db22",
+    "policy/content/policies/cloud/policies/azure/network/sensitive_port_exposed_to_network.rego": "fea46524421593a485fdc6de4ba05d06470deac7912ff70bc5bf16bee296a070",
+    "policy/content/policies/cloud/policies/azure/network/ssh_blocked_from_internet.rego": "6ca68ab539a29200010412e90493c8d9a93dc8e5e3f2f0b48bef55de6b50be2b",
+    "policy/content/policies/cloud/policies/azure/securitycenter/alert_on_severe_notifications.rego": "110e015dd22ca835708f82e096dbc9c5826537e4b0a4d2ad518611fb91161b12",
+    "policy/content/policies/cloud/policies/azure/securitycenter/email_alerts_disabled.rego": "dc8a50a5af5b3043168e47e21d1c65cf7a865b3ea2cfd04b2cfbf8967b89c304",
+    "policy/content/policies/cloud/policies/azure/securitycenter/enable_standard_subscription.rego": "89f8581728d76b4bdeab58082b9f9fe066764bc204fa18edc58fcedc8e6b2a08",
+    "policy/content/policies/cloud/policies/azure/securitycenter/security_contact_disabled.rego": "129330355e6b492ec8b66288d058377111cfdb9db5dc94290394478d6d48d03a",
+    "policy/content/policies/cloud/policies/azure/securitycenter/security_contact_email.rego": "71f792332f4b378c9b05784b363b852000f34c71e38313cc72192bf2649654a1",
+    "policy/content/policies/cloud/policies/azure/securitycenter/set_required_contact_details.rego": "85aac2d5e204f71b0de85ef0398468c6261c80dde06633d8877fb1f04166070d",
+    "policy/content/policies/cloud/policies/azure/storage/allow_microsoft_service_bypass.rego": "27e15c93e847b83109ba3f38cf8c40d121905569f1856b1c4d044066a5d2d6c1",
+    "policy/content/policies/cloud/policies/azure/storage/blob_container_cmk_encrypted.rego": "d11c82668182c25aa296df52eec153ac5fa8084124ceafb96c0f15757e16a53e",
+    "policy/content/policies/cloud/policies/azure/storage/blobs_soft_deletion_enabled.rego": "c0b875c450d218748c590f995a7f781c64beb538021c0e5b67c2900bb9a4f5b4",
+    "policy/content/policies/cloud/policies/azure/storage/default_action_deny.rego": "3bbeda502a12f831f135e064310eb191f7a16cc03e283d42b312aa3c3458c34f",
+    "policy/content/policies/cloud/policies/azure/storage/enable_geo_redundant_backups.rego": "a52bf362c82fad51c69f4d3c73e2a3ce82c54c1dc3a82adced63e6e48cd2683a",
+    "policy/content/policies/cloud/policies/azure/storage/enforce_https.rego": "75d17ceaffd0ade160d03b3f8da75d20ecad2bba578875c0c016575e217d7126",
+    "policy/content/policies/cloud/policies/azure/storage/infrastructure_encryption_enabled.rego": "fb14c074e6a0cbd84b1ce20f002e60a7c5cf79aaf09bb1f5d240b7264829592f",
+    "policy/content/policies/cloud/policies/azure/storage/log_storage_encryption.rego": "fa9d446dc44a3d9e7f7b843dfe569661a4641190613394a33bec82a07a605328",
+    "policy/content/policies/cloud/policies/azure/storage/no_public_access.rego": "8ae5d2f85807c74946d6493cdf4dbf2b2494b8da480acc60251f00ba9a00e594",
+    "policy/content/policies/cloud/policies/azure/storage/queue_services_logging_enabled.rego": "105d85943d8a08e7790d089d51467962c0470472e5d30ec9cf0bf5b496e509fa",
+    "policy/content/policies/cloud/policies/azure/storage/storage_account_logging_enabled.rego": "3333797869d821488a75d2e4d6a65558946b479dd4f29a7c2f6076a133977b3d",
+    "policy/content/policies/cloud/policies/azure/storage/use_secure_tls_policy.rego": "9d983e2c628e1bf9edd99b3eeb4a85029425c782b9844784c182068f0c17dd2f",
+    "policy/content/policies/cloud/policies/azure/synapse/virtual_network_enabled.rego": "1ec71e5f63ac72426264f22663f9a49479334cb94e5ee9dc894f798aba6ae949",
+    "policy/content/policies/cloud/policies/cloudstack/compute/no_sensitive_info.rego": "0df978a68799beaae62126cef1963aa52550beea1ff3dc45461ca7a34693c6fd",
+    "policy/content/policies/cloud/policies/digitalocean/compute/auto_upgrade_no_maintenance_policy.rego": "e4fceee1f9399dc169af42431ef4f71ee89d756b93bba1cb4d909cb8ebf01123",
+    "policy/content/policies/cloud/policies/digitalocean/compute/enforce_https.rego": "21650921d279949c4361263082387c8e825d5e865518394f25ef8615a48b514c",
+    "policy/content/policies/cloud/policies/digitalocean/compute/kubernetes_surge_upgrades.rego": "20c5e755ae92f80cac6b0f432bdb3f82e00af8eab0744fa14f1512b1ae434cb8",
+    "policy/content/policies/cloud/policies/digitalocean/compute/no_public_egress.rego": "e9360162644cce244e894015139c80c76fe99c6de8faef6252362a2187ed0088",
+    "policy/content/policies/cloud/policies/digitalocean/compute/no_public_ingress.rego": "aa10850c652042acecf76053de9ab81d57c77b1e928cb8459f32daca80011ca1",
+    "policy/content/policies/cloud/policies/digitalocean/compute/use_ssh_keys.rego": "4d1f89f9a239d5fb6a283610a70fac7b7982cba3971219c1e2cc12b2543fc5f4",
+    "policy/content/policies/cloud/policies/digitalocean/spaces/acl_no_public_read.rego": "220bd0591d0f3c0188752764b0ef179bc9b2d8a1fdadf3a7920e33e06a96528c",
+    "policy/content/policies/cloud/policies/digitalocean/spaces/disable_force_destroy.rego": "ac9ad9fa410c9d8532ca26e361733d3a30cc61ea9798b454fcfb6e5eac39cb3e",
+    "policy/content/policies/cloud/policies/digitalocean/spaces/versioning_enabled.rego": "7feecc08a52e69b0ed634ca8dd585a47ac4eec5c21113c6d46fb9003c5657b6c",
+    "policy/content/policies/cloud/policies/github/actions/no_plain_text_action_secrets.rego": "313476427df5a7bdf86c5fe3872bfb2a4feba234524f68fa3d81adc900e9a944",
+    "policy/content/policies/cloud/policies/github/branch_protections/require_signed_commits.rego": "72a1321367cf0e1f11033f732bf20d707609b4ae98561da3fcc08ca70d89c2c6",
+    "policy/content/policies/cloud/policies/github/repositories/enable_vulnerability_alerts.rego": "2bc71f2134be1bc063b2721f2b6c6acff4d3df602a3f6ced1a517deb3be16ef5",
+    "policy/content/policies/cloud/policies/github/repositories/private_repository.rego": "4b032150764f7c8ace9e0dfbecf6e49c8b355a44eb7cfa4028e5adf2a11a58e8",
+    "policy/content/policies/cloud/policies/google/bigquery/no_public_access.rego": "d667b23170abeaf9c48f3aa0404dfd6d17aeeb2674965fc0f8127e693498d319",
+    "policy/content/policies/cloud/policies/google/compute/disable_allow_all_ports_firewall_rule.rego": "bd30cd0deac0ecbd4cf110e0a6df213860b17eca74cd40e862d8af8dd12d650c",
+    "policy/content/policies/cloud/policies/google/compute/disable_default_firewall_rule.rego": "463ac7649abde13c3a9cb1a56f3ced9f9cdf7521513546aa957dbe7030a2d1bb",
+    "policy/content/policies/cloud/policies/google/compute/disable_port_range_rule.rego": "de0696060e550cf116f7cb095369c15d85a7774202c0c1ca5ce56edfdd375c15",
+    "policy/content/policies/cloud/policies/google/compute/disk_encryption_customer_key.rego": "01804305fcd86979c70d432c37f3202f3183d58d3a1f261a14ec45781c9ed993",
+    "policy/content/policies/cloud/policies/google/compute/disk_encryption_no_plaintext_key.rego": "82581dcf5304eb78884446bfc5b8129d86299316354e6177e6ed7a843d33ff65",
+    "policy/content/policies/cloud/policies/google/compute/enable_shielded_vm_im.rego": "5abfaa5bec62d7f8ba2b49cb55f71bbe97c707eb15dcbf9a14c95cd4477b41fd",
+    "policy/content/policies/cloud/policies/google/compute/enable_shielded_vm_sb.rego": "6ca868a27f76dde89a57e09b6952d41a6d1e13260147dfcd08e009b3b4550a90",
+    "policy/content/policies/cloud/policies/google/compute/enable_shielded_vm_vtpm.rego": "3c2918d7705a91b78d4242a07df4808f17e7218c8999da83f0841e5bc06f606f",
+    "policy/content/policies/cloud/policies/google/compute/enable_subnetwork_flow_logs.rego": "0c5a7b8e83c6b7589967c01fba2cb0971d012cc25cedecff0642683094d71667",
+    "policy/content/policies/cloud/policies/google/compute/enable_subnetwork_private_google_access.rego": "5b1d08a7b5c4357d500898c2c0818681be747b223ca3f7497eaa15493e7c9824",
+    "policy/content/policies/cloud/policies/google/compute/enable_vpc_flow_logs.rego": "5db70418b710dc4cf961634d4be058cf5eb1a007271ba92b3de41fd327f96037",
+    "policy/content/policies/cloud/policies/google/compute/no_default_service_account.rego": "5958e525208304ac4d27aec1e5049c820ea821bcd73426a6ced6e43fd0fd009c",
+    "policy/content/policies/cloud/policies/google/compute/no_ip_forwarding.rego": "e0877f049159678405f25730cb2f7da76a0e8bf0897b1ede5fd3b0592297deb2",
+    "policy/content/policies/cloud/policies/google/compute/no_open_rdp_access.rego": "289e10e883a3ed05be3658487b99ee9eb07dfb168968fdef41c7cfb0efa0f8ca",
+    "policy/content/policies/cloud/policies/google/compute/no_oslogin_override.rego": "33f58e0fcb5106c1c90a40b8d7ec7927e354a1c5ced714b56258707ccfe61f2e",
+    "policy/content/policies/cloud/policies/google/compute/no_project_wide_ssh_keys.rego": "4c509fda33e1916a2b8a575bf1592da24d7db618c4da06fb5fb9c35e4d2a8211",
+    "policy/content/policies/cloud/policies/google/compute/no_public_egress.rego": "58d09f7fa214323d6ef126a9b26d5441c51342e2a7579487a4f2606a3ed6eb1d",
+    "policy/content/policies/cloud/policies/google/compute/no_public_ingress.rego": "8e82c0957a3c9fbb90155623a9cd3b8f3dd2197278bd0556fdfac3b3b6fe76d9",
+    "policy/content/policies/cloud/policies/google/compute/no_public_ip.rego": "99624bb7a0e5f31379b043b1d3c748f298217b7d87f49a0d5b74ac1dd21022d2",
+    "policy/content/policies/cloud/policies/google/compute/no_serial_port.rego": "af36f60fa12950f1bb8938f9782c7efca887b04f5b4da9083ee1f49c9223de31",
+    "policy/content/policies/cloud/policies/google/compute/project_level_oslogin.rego": "7fe32df797be6ff04071583bc8b0e56e3c4a80669507acc8e76a5c6fdde63c42",
+    "policy/content/policies/cloud/policies/google/compute/restrict_ssh_access.rego": "00700d7124ab10fadbee3a597a2ccc8f6d55c9df85365c5b40928b3bac93b88f",
+    "policy/content/policies/cloud/policies/google/compute/use_secure_tls_policy.rego": "2b5d3b151a96796801c763b5fdc642ab3dbaf1cdc7aeb9e8dfb9051a10ed63bc",
+    "policy/content/policies/cloud/policies/google/compute/vm_disk_encryption_customer_key.rego": "6d69fd72d79c0b0842340f741e38ae12a92c39f790fdb8524ed49c3a1480df4d",
+    "policy/content/policies/cloud/policies/google/dns/enable_dnssec.rego": "582bdbac6a48920d6fc18a87051147d4a49ad0eaeee1c0718a4c99c2875899f3",
+    "policy/content/policies/cloud/policies/google/dns/no_rsa_sha1.rego": "cf9359efea6be0607a345fe94fcce8c44dffe01be32de2e2e6fbca4787c30ea4",
+    "policy/content/policies/cloud/policies/google/gke/enable_auto_repair.rego": "a99a186d8ea6456e083b533139ee48c8e71c6019d061380b1ecb49822f581028",
+    "policy/content/policies/cloud/policies/google/gke/enable_auto_upgrade.rego": "03b074aaa2474c8204bd9452421e3cfb676efdf8a46dcb6869920a08f21e961a",
+    "policy/content/policies/cloud/policies/google/gke/enable_ip_aliasing.rego": "3cfd2cc4e25c73e2ff0edc619f9fef8df7de0746e6347eed94a7f946a53ccd12",
+    "policy/content/policies/cloud/policies/google/gke/enable_master_networks.rego": "40707093390ff7d64ddc6ab432f3e28eb07c6bffd756511ebd1d8706d8404ace",
+    "policy/content/policies/cloud/policies/google/gke/enable_network_policy.rego": "589a44381fc088c1bfb4cf47247cfd9515d25ffa4fd9541de95207bcf642b117",
+    "policy/content/policies/cloud/policies/google/gke/enable_private_cluster.rego": "7aa9e0eacf1d82befa3c79a127df9928b977554e5cf97e1efd5536e1672616ac",
+    "policy/content/policies/cloud/policies/google/gke/enable_stackdriver_logging.rego": "1e8212b28a33d8300d8fabbfe700922b65886e1d717c37e556b964648727b9fc",
+    "policy/content/policies/cloud/policies/google/gke/enable_stackdriver_monitoring.rego": "f9fb133b136b01bcdb21765cde2cb1cdd3ac9f23d5bc69a7adbd284cd7fd42b7",
+    "policy/content/policies/cloud/policies/google/gke/metadata_endpoints_disabled.rego": "69ff417dc3cfd1503025d19e5c56fc5c001676a9fa132c5606ba160c5e2e3ca8",
+    "policy/content/policies/cloud/policies/google/gke/no_legacy_authentication.rego": "1c40446eaffd5181ecead9f1639dc27b6ff34289a8e02e89ad665222c0e79530",
+    "policy/content/policies/cloud/policies/google/gke/no_public_control_plane.rego": "17dab21b5f2b6f92f6f77a3248dfe9fc4942c29d9bad87f16072f8aecd266ae4",
+    "policy/content/policies/cloud/policies/google/gke/node_metadata_security.rego": "d85692f32e0cf054a4f46f41f7d8d5a1dda38eb25e645767b8603c854c5430f7",
+    "policy/content/policies/cloud/policies/google/gke/node_pool_uses_cos.rego": "83fbad4c5e8169e69012da839ea64674ed9ba08fecfc6df9f1373dbf6b4ea0ec",
+    "policy/content/policies/cloud/policies/google/gke/node_shielding_enabled.rego": "0cb9489579cbc6a1a706acc39684a16c95ec2bde1c2782bd12155870d4bdb7e3",
+    "policy/content/policies/cloud/policies/google/gke/use_cluster_labels.rego": "f0f98e6b860bc922246f32fa9ee2edf551bb2ce397f0763a4e338a5f59414c63",
+    "policy/content/policies/cloud/policies/google/gke/use_rbac_permissions.rego": "ba750e3397fcac1dc223e76bc2f4e31881ffa509354522115eb0606478f86619",
+    "policy/content/policies/cloud/policies/google/gke/use_service_account.rego": "29a4d90df4aefc5bc1315cbeb6206b8576353aa595be67b96ea201506998e3a3",
+    "policy/content/policies/cloud/policies/google/iam/configure_audit_logging.rego": "c23fa0fa5513039706b0e829c3a090a2cbaedc7f8846c6e43caf0db2aec88174",
+    "policy/content/policies/cloud/policies/google/iam/no_conditions_on_workload_identity_pool_provider.rego": "bd563fc08dce0bc0665ae4416429d6f35e8012c3da3c99d544090cada535e4bb",
+    "policy/content/policies/cloud/policies/google/iam/no_default_network.rego": "19d08ca735c1675be51d775beecea0e9e3df3d9b71811953dca1a68e5fd47660",
+    "policy/content/policies/cloud/policies/google/iam/no_folder_level_default_service_account_assignment.rego": "cc45b4095b29319a04167a35811097a3480ccae50bdae0f69a9b9fa13926d769",
+    "policy/content/policies/cloud/policies/google/iam/no_folder_level_service_account_impersonation.rego": "460638ec29b306a6d3449481cf23427eba8c1f7bf42e0cdcbf64e62382b15cdf",
+    "policy/content/policies/cloud/policies/google/iam/no_org_level_default_service_account_assignment.rego": "b6fe149d49679e16c813e0f28a009dc693ac7c0e96e42e1aa3daf313997a6501",
+    "policy/content/policies/cloud/policies/google/iam/no_org_level_service_account_impersonation.rego": "e102456277903d6ff47981dc21ec1a6843e24549e24b08518d58c50861a0faba",
+    "policy/content/policies/cloud/policies/google/iam/no_personal_emails.rego": "8abb20bf99011f7d4233cb8ce04ee686022da69f84b77dee6455cc7daa30ffb7",
+    "policy/content/policies/cloud/policies/google/iam/no_privileged_service_accounts.rego": "db761ae98129305bdfe766fcafd1e0e1404337e52d17ad150b1279d62c09bba3",
+    "policy/content/policies/cloud/policies/google/iam/no_project_level_default_service_account_assignment.rego": "382188182b28a6934cdd8cbe5dd92e703b7af220f4b648fee55c9b72b459f8ef",
+    "policy/content/policies/cloud/policies/google/iam/no_project_level_service_account_impersonation.rego": "db8e958b52cc646cdc0f49c96e9df6050ee46f606735f26f1786882d3c256ded",
+    "policy/content/policies/cloud/policies/google/iam/no_user_granted_permissions.rego": "d5c1f4c9d29a94ad7311c339e6870d7e113856ef589d2f2ca12ca23a012e18e9",
+    "policy/content/policies/cloud/policies/google/kms/rotate_kms_keys.rego": "98276141822a10ebaa7552085b6a6f470321130e14d6acc39fae1f514d762fa9",
+    "policy/content/policies/cloud/policies/google/sql/enable_backup.rego": "46b9544fff10c10d866bf8a44e7f2129224126df6c9988458e133d9ddbf6c594",
+    "policy/content/policies/cloud/policies/google/sql/enable_pg_temp_file_logging.rego": "cdd2b8cfa5d9ce9b9cbf2ebf052826735c2d8cf422a607b0ba76b5056076d70c",
+    "policy/content/policies/cloud/policies/google/sql/encrypt_in_transit_data.rego": "7cd17b557b772847f6f54a3fb9918c03b48d8ac9fbe4904993b98e0e2f105065",
+    "policy/content/policies/cloud/policies/google/sql/mysql_no_local_infile.rego": "714e7b33c04d5dd594b1c14741e72d12c62fec5468e81fc92b4d3e6889f2d8ac",
+    "policy/content/policies/cloud/policies/google/sql/no_contained_db_auth.rego": "d45f37ee85ccc1c1298a3e02f06c28c41acfba35b0610921fb30b8929d1b0c05",
+    "policy/content/policies/cloud/policies/google/sql/no_cross_db_ownership_chaining.rego": "29f69f9b6396c9880eb9031f3d2a69b407c8b1164e60ec8bcca4be2ed21aa0c3",
+    "policy/content/policies/cloud/policies/google/sql/no_public_access.rego": "bf6007f248517218b229151e0ebf42aa15a0aa5cca0d5346e0d0b6418c130c83",
+    "policy/content/policies/cloud/policies/google/sql/pg_log_checkpoints.rego": "bdc700ff7ea6be364b6def176ded8b854d57e62352014875e1fe342c526080c9",
+    "policy/content/policies/cloud/policies/google/sql/pg_log_connections.rego": "3ba89208d37640fb1850449faf2f1dd1577f9993ded6f0575a97850eb8ed2010",
+    "policy/content/policies/cloud/policies/google/sql/pg_log_disconnections.rego": "ea203125b8bf1cb8c1bf9d219f6f5fb45182029d63eeff156ddfb018696ab0d8",
+    "policy/content/policies/cloud/policies/google/sql/pg_log_errors.rego": "7cd7c29731ae07699f70acfee08a327a8284e4ba499a2b52e15c49a06f50745b",
+    "policy/content/policies/cloud/policies/google/sql/pg_log_lock_waits.rego": "f4bca206e2b8007488c91bbfac1a41655d0f87e625d0c2a34c18a35733783f43",
+    "policy/content/policies/cloud/policies/google/sql/pg_no_min_statement_logging.rego": "5d22a304d14c50d7feb0f7a2279c0ded49fefdf2d1b2921741df35af47b63f8b",
+    "policy/content/policies/cloud/policies/google/storage/bucket_encryption_customer_key.rego": "666dd61bd32582ce450d94d5fb2a864e0fde16c29899b3e3ec6260f3184ec1e7",
+    "policy/content/policies/cloud/policies/google/storage/enable_bucket_logging.rego": "04f95282ee385e7830c12be0b45c4d34a9388a812b096a1b18a7b8620ca5bb74",
+    "policy/content/policies/cloud/policies/google/storage/enable_bucket_versioning.rego": "1bb85627fae657e72f9288c3284a589dd4b8fda3c4493a9e36b9acdc7f2d8295",
+    "policy/content/policies/cloud/policies/google/storage/enable_ubla.rego": "30d11c0b6b66dea25ddefcd39744e69f6b50ec56002aa5d6af9492cdf44c8399",
+    "policy/content/policies/cloud/policies/google/storage/no_public_access.rego": "759d8f757d1a5f9024984947004089df89a7107a32ac977faf7b01f1ef0cfd91",
+    "policy/content/policies/cloud/policies/kubernetes/network/no_public_egress.rego": "9a5240fc1ba2ac4c32d514a60c62f438aa7b6a9858f77d74a0fac0b8d89cea2a",
+    "policy/content/policies/cloud/policies/kubernetes/network/no_public_ingress.rego": "8efdfa28825589b30caaa530d13ae3e48dd4facf59c1e884cd5abf99ed1fabe7",
+    "policy/content/policies/cloud/policies/nifcloud/computing/add_description_to_security_group.rego": "76cf95fb7f49281fba41a9dc3003bd61918b874d1e026a1f483bb233c15c1977",
+    "policy/content/policies/cloud/policies/nifcloud/computing/add_description_to_security_group_rule.rego": "89ddd47e63b15538abf62d43538aa593e02fac3e236da0673debca60774924fb",
+    "policy/content/policies/cloud/policies/nifcloud/computing/add_security_group_to_instance.rego": "3670e49be161a59aabc262dd5059ac5d7c5163bc217568fdb5a64f7a0136201f",
+    "policy/content/policies/cloud/policies/nifcloud/computing/no_common_private_instance.rego": "4af17a9536906b793d9868e4fb2cf69e31b679752327e12432773cf6adf64d08",
+    "policy/content/policies/cloud/policies/nifcloud/computing/no_public_ingress_sgr.rego": "7f85fcaebf4c2f281537219d4726a3b3cf7154f1df0b4cd4fc3e0593d4fa5350",
+    "policy/content/policies/cloud/policies/nifcloud/dns/remove_verified_record.rego": "6c6670b7fa0791eed63c99f6c8ba7939160c1c3068e28b8774cd82afd3bf7d7c",
+    "policy/content/policies/cloud/policies/nifcloud/nas/add_description_to_nas_security_group.rego": "cc9e1ce9c59906cc869701605165e8d074cf8fbd245e06a33d641538ba4b46ae",
+    "policy/content/policies/cloud/policies/nifcloud/nas/no_common_private_nas_instance.rego": "38fb0511dd29b5bc90fd3bbf2766ca3b8cec3e698013c97f8d62910cefd69459",
+    "policy/content/policies/cloud/policies/nifcloud/nas/no_public_ingress_nas_sgr.rego": "bff3df534da86c2e944d3c2f5b53b04f786a32b6062dfe72c55545619b1a73d6",
+    "policy/content/policies/cloud/policies/nifcloud/network/add_security_group_to_router.rego": "eb01c38203f8062a45b2c9a05f64255883e818e09897de6ddf31164d7079f358",
+    "policy/content/policies/cloud/policies/nifcloud/network/add_security_group_to_vpn_gateway.rego": "075eb586c01ed205e695e76662eabb60b007ebf1ad0378bc4bd8a9f5524e0d46",
+    "policy/content/policies/cloud/policies/nifcloud/network/http_not_used.rego": "e1f03bca0a1ade6950765ccb64ef7394072198fb43f315edcff18e2cf2782b45",
+    "policy/content/policies/cloud/policies/nifcloud/network/no_common_private_elb.rego": "d59aa6f43797c9c0e0d3198e859c5392325c74ef5c0def43da2f18b1118d4e70",
+    "policy/content/policies/cloud/policies/nifcloud/network/no_common_private_router.rego": "740265dcd32a07e2f2ec927224f998faf59810358cea8d63c75eb0fac1eea43f",
+    "policy/content/policies/cloud/policies/nifcloud/network/use_secure_tls_policy.rego": "d0558d04a6b4cb8772e141b3c219093e88766da9b5b3bfd1e588e4df00835172",
+    "policy/content/policies/cloud/policies/nifcloud/rdb/add_description_to_db_security_group.rego": "ecf0348f4562e4372164a12598ac831686ef7a61ae0acaeeb23e68821f3f746e",
+    "policy/content/policies/cloud/policies/nifcloud/rdb/no_common_private_db_instance.rego": "87ffdd722b33e5c69052cc1c5d75e3684f4619584cf87b7ad0d145afb7d1cbf1",
+    "policy/content/policies/cloud/policies/nifcloud/rdb/no_public_db_access.rego": "012152ef64a430ab2c30e32450dd234117e34803ea4117a0a80b286501f47da1",
+    "policy/content/policies/cloud/policies/nifcloud/rdb/no_public_ingress_db_sgr.rego": "7e03f07c2221eddb0bb92cedd71a559aacedf1ebf236a88c9e22d1643716af04",
+    "policy/content/policies/cloud/policies/nifcloud/rdb/specify_backup_retention.rego": "9ae909a8dd749d4e1a1f9af39b3532a12769fa19cae1a53eeb3409245edaf988",
+    "policy/content/policies/cloud/policies/nifcloud/sslcertificate/remove_expired_certificates.rego": "48d2b7cd2ff23749df5334a4fc96aa0eee64f55c9364fd325b0a01bf4bdeb99f",
+    "policy/content/policies/cloud/policies/openstack/compute/no_plaintext_password.rego": "95e6ca0e5496e6175b7db34e1685205e1dba1cd7c358687de636f5407bb2ed13",
+    "policy/content/policies/cloud/policies/openstack/compute/no_public_access.rego": "d9a28fce813068808d97ac41ddb84efcf71c3106bbe4c385f2ce4465e6b462eb",
+    "policy/content/policies/cloud/policies/openstack/networking/add_description_to_security_group.rego": "b81be3d64b4ff939e2cbbae20ad98fcf088a14c80491e41f6beaecc1ad88df79",
+    "policy/content/policies/cloud/policies/openstack/networking/no_public_egress.rego": "0288579e2c5fa3597436f6251904649cac0a7cb02c7d5c436aec3ec558818ad7",
+    "policy/content/policies/cloud/policies/openstack/networking/no_public_ingress.rego": "14964de140b13f07a00be87743f5fd28855121e7f0baf3aae9a2d67485bdcadc",
+    "policy/content/policies/cloud/policies/oracle/compute/no_public_ip.rego": "35c362391e638e9c03d79dabea8c51bda559b6a16afe3ec0b5cae6482225f7cb",
+    "policy/content/policies/docker/lib/cmdutil.rego": "14206fe05d8e2ff836801bb5da7a774ca7d387761d35ff3394533cb9b74e6d98",
+    "policy/content/policies/docker/lib/docker.rego": "f02bb2e938c6db504218675a03905c1ba3faf23bc1eb5267568dc98abdd7ae0d",
+    "policy/content/policies/docker/lib/path.rego": "03116a1cb1e8c529d37d50af72a395f4030a4b0b1ee73fba72671a94eb485cf7",
+    "policy/content/policies/docker/policies/add_instead_of_copy.rego": "6510744684e078aee10f4b7ac284b0c2f9ddc93319f6c64f6ee00cb92c9d8202",
+    "policy/content/policies/docker/policies/apt_get_missing_no_install_recommends.rego": "b8d2ee1bea4f90620534487a767108eade0ac1475c5d0ab724cfb9437f1e792d",
+    "policy/content/policies/docker/policies/apt_get_missing_yes_flag_to_avoid_manual_input.rego": "452d2af2af93f7ed26ac41be6f71263da98b59fe91a8dd0e8cfe5decb41f6f98",
+    "policy/content/policies/docker/policies/copy_from_references_current_from_alias.rego": "4d1c14d261ce767d89dd58125dc49acaad3ec9b0abba0ea4754c3873c552f57d",
+    "policy/content/policies/docker/policies/copy_with_more_than_two_arguments_not_ending_with_slash.rego": "5cc1ec70ab01fd825c1f656057f71a8354a779d3c6bd5c6e2fb96a9733d55dc2",
+    "policy/content/policies/docker/policies/latest_tag.rego": "d606c3b56b379800a720e6f16de1f5098cfb9f1cf4218c6cdc0c89aa9676f567",
+    "policy/content/policies/docker/policies/leaked_secrets.rego": "adf8f83a1380860eb1a7497b3a3c3ab00dfaff47582a6a56f614bdec457349fb",
+    "policy/content/policies/docker/policies/maintainer_is_deprecated.rego": "e55f452067a7b2ce4fc14ba32af810866c51bf591d4855954b3f867eeb7184e8",
+    "policy/content/policies/docker/policies/missing_apk_no_cache.rego": "62d8bf060fe6795fe4c2b98cb5bfd1b18f09e4e5558b52af0f3566cc374db9b8",
+    "policy/content/policies/docker/policies/missing_dnf_clean_all.rego": "2afcb7ab71223872e4008e248c8de70760c87853f45aa3e7fb9b38c35e6643d1",
+    "policy/content/policies/docker/policies/missing_microdnf_clean_all.rego": "dad7b01417df6e5e912b1325b347a050373a55423f7cd35e38956d7bd860deeb",
+    "policy/content/policies/docker/policies/missing_zypper_clean.rego": "510b7be935eef6aaebeed8ae0ccb71308f3501082cd4228ff527c39426774ff0",
+    "policy/content/policies/docker/policies/multiple_cmd_instructions_listed.rego": "098f987576261c326c67aa107c3206fc35d97d8c6aebf31abb5a2ea329f971e3",
+    "policy/content/policies/docker/policies/multiple_entrypoint_instructions_listed.rego": "c1971d0bb5dd17c24abafc101f0dbf83e93d87d946639be25cdd6faaf51692b7",
+    "policy/content/policies/docker/policies/multiple_healthcheck_instructions.rego": "0c4c6fe50340da7a986acc8e8845051ce3cb83c69d6fa9422c865c3051592752",
+    "policy/content/policies/docker/policies/no_healthcheck_instruction.rego": "a04661ae9c0345a9ded57c8843ac7726eeef10848b78629f9e352ac5e8a4e595",
+    "policy/content/policies/docker/policies/port22.rego": "52fa070c0582f7b24e57a2cfeab5eb905c3a7d858179c9782900ec601a997ff9",
+    "policy/content/policies/docker/policies/prevent_sys_workdir_mounts.rego": "ac703d8152036f0b4b415485a8459e0638bbc7698aa913eee3a58dc2254eb6af",
+    "policy/content/policies/docker/policies/root_user.rego": "b68fe54fa48d251c59a15e2d76f69bf8e43c237cef6a0078605252333df2eb2e",
+    "policy/content/policies/docker/policies/run_apt_get_dist_upgrade.rego": "11a209f3e4bf729abb9bd48a68bef265ea5b27cfa84631dd383b9c68b8d27321",
+    "policy/content/policies/docker/policies/run_command_cd_instead_of_workdir.rego": "82fc7cd753ef9f410249d4b71f5d780ce7acb85adec386054b6af1b514edaa44",
+    "policy/content/policies/docker/policies/run_using_sudo.rego": "c044932812ff403b30d33b902657edf63bfb89a1cd8338e5c63355a3c8c00c07",
+    "policy/content/policies/docker/policies/run_using_wget_and_curl.rego": "610eca8296232a2cbe3061a73213908a0addeb01942399cfc5d1eebbffe174a5",
+    "policy/content/policies/docker/policies/same_alias_in_different_froms.rego": "272cd702da3cc87a3234d4dfef075cd74a7e04aa5339804a6c6588bf020f724c",
+    "policy/content/policies/docker/policies/unix_ports_out_of_range.rego": "b5112fdbd0a927f0c2da86c95abd8ea780acdc9c3562095404bd6c8b1f463fd8",
+    "policy/content/policies/docker/policies/update_instruction_alone.rego": "38e963ea14fe33e48e7a3424921bd2ac8898dad17f238ad9ad161f75fdaf9e4a",
+    "policy/content/policies/docker/policies/workdir_path_not_absolute.rego": "e7229c9eac3b8d87bd93f4556498c3e1ebb41f477c970b2ef7af494819ceaec5",
+    "policy/content/policies/docker/policies/yum_clean_all_missing.rego": "50e0270b5a1820e66504264c360e25edadc7a02df5d50ddb0bf1c149aad151dd",
+    "policy/content/policies/kubernetes/lib/kubernetes.rego": "9e7e3592700371e1c19f4f6a42520511a43c88188834e73eef321461a40c191a",
+    "policy/content/policies/kubernetes/lib/security_context.rego": "64f2cbd184443c6efb7eebc58d155fd1aaf60793f3b66e93c10eb7acba55e290",
+    "policy/content/policies/kubernetes/lib/utils.rego": "60396bd124b51cdbb5710b0ad004f30015d9b8de5a927af251f2dd27aaf81e8c",
+    "policy/content/policies/kubernetes/policies/CPU_not_limited.rego": "3e4b7d39624e11aa25d0d9d88766be64f08a7fee156e4d054ddc6e4e5a509936",
+    "policy/content/policies/kubernetes/policies/CPU_requests_not_specified.rego": "6289491b2df9672965c5c7286c7f04b76fadb9a114d01c705a7cbf2283f7506a",
+    "policy/content/policies/kubernetes/policies/Kubernetes_resource_with_disallowed_volumes_mounted.rego": "8be691731c97581f8633fce75d1612fd60c9bf632500dfb8828c93420d525b4a",
+    "policy/content/policies/kubernetes/policies/SYS_ADMIN_capability.rego": "7f10c071e0bf51c1b827bb86bb3cc7c2c59bf0ebfa74482e323c611040411750",
+    "policy/content/policies/kubernetes/policies/SYS_MODULE_capability.rego": "775ac042e2b3305f1a988288253f5299145e594796739561fc07e160fa7a2748",
+    "policy/content/policies/kubernetes/policies/access_to_host_ports.rego": "cf0d44b36e5d7f698b2cad2b884a58d1e34cd1fcadc86361d46602496efc7956",
+    "policy/content/policies/kubernetes/policies/allowing_create_role_binding_and_associate_privileged_clusterrole.rego": "bd5b095fe94265d8b655a16d4902cd37f9ed335daeb6c9b0907c568b9f47fe93",
+    "policy/content/policies/kubernetes/policies/allowing_create_role_clusterrolebinding_and_associate_privileged_clusterrole.rego": "af9c4994911718e139b4475f7093e6f3b7c0632713a8b0f7d5af001395ac1ae0",
+    "policy/content/policies/kubernetes/policies/allowing_to_update_a_malicious_pod.rego": "4d0a6e22388a7a79774e94659327860422388371b89df32cc8a07dd2bd1a9e9e",
+    "policy/content/policies/kubernetes/policies/allowing_users_rolebinding_add_other_users_rolebindings.rego": "b7aeaa382f034ff1bf9ac257cff54bc38ee8255442c90caef2918625dd0ebb04",
+    "policy/content/policies/kubernetes/policies/anonymous_user_bind.rego": "2ebf8bd5eb39b3c9595be09bf240fe90fdd5e9991da51940378850b788bb4b5a",
+    "policy/content/policies/kubernetes/policies/any_any.rego": "c182a6590e7b0d12fef3afe73b0564c3d404ba7a3b0a56228fdd7ef015ad2954",
+    "policy/content/policies/kubernetes/policies/any_verb.rego": "5c5704f8dca487db88733d4164f8125c19cf5a234540ae5bc6db06f4daf2bebe",
+    "policy/content/policies/kubernetes/policies/apiserver_admin_conf_ownership.rego": "2e086d437ffd85aa1ff9baa5fee03caa878739907b8ffb530fef48d09f6370a3",
+    "policy/content/policies/kubernetes/policies/apiserver_admin_conf_permission.rego": "614d97fb8778e0b54b0a8ce98fa346fb2cfab697a5e25be5427d6272caee026f",
+    "policy/content/policies/kubernetes/policies/apiserver_always_admit_plugin.rego": "46a8f6a931a56b6aab5997881ea650fd6cffdd8ab188a2b69937e1def02a4047",
+    "policy/content/policies/kubernetes/policies/apiserver_always_pull_images_plugin.rego": "3cdb1ebd08d6005b62a2783a0518a533bcbbb6b3351f7e90be28e357cc9492cf",
+    "policy/content/policies/kubernetes/policies/apiserver_anonymous_auth.rego": "47887212409715fa505c00a26e054db6595c6f55c70829785644272780142314",
+    "policy/content/policies/kubernetes/policies/apiserver_audit_log_maxage.rego": "bd1044452acdc16b44294f303e0a407b56b0b6d527b444109bf52250881c92be",
+    "policy/content/policies/kubernetes/policies/apiserver_audit_log_maxbackup.rego": "ff6287a4be85ea296b20b9fdb1f66f15e6fd9cd47890ded3720b680f6dcbda9b",
+    "policy/content/policies/kubernetes/policies/apiserver_audit_log_maxsize.rego": "e5a0f74db41a8cfa3467d3bee6f9add9e9e7b12f386c2bc0f9e898b943f3535f",
+    "policy/content/policies/kubernetes/policies/apiserver_audit_log_path.rego": "307b6060bd8b69bc234dc93477b1d34f3284ec36134e426993367f5e8f48f19d",
+    "policy/content/policies/kubernetes/policies/apiserver_authorization_mode.rego": "fd1fd74b30a23e9565f0488d9b42c319d054a9c929a2ece52358dbafa425d726",
+    "policy/content/policies/kubernetes/policies/apiserver_authorization_mode_includes_node.rego": "e988bb4fb3de845d97d8fd516b4c3d36fb2a29b23cfecdc6d3c98742be6c9710",
+    "policy/content/policies/kubernetes/policies/apiserver_authorization_mode_includes_rbac.rego": "836c87f204ab6b9a40254c1904f7155ffe1bee58cbf4cc33d446ded7b5d23695",
+    "policy/content/policies/kubernetes/policies/apiserver_client_ca_file.rego": "95fa760e33a6751dc92c6bc0a554174309b4764b570bb2eb5d1703ee69baf252",
+    "policy/content/policies/kubernetes/policies/apiserver_deny_service_external_ips_plugin.rego": "6ef95e059dad221a75807324d78ccdb3f0b5cac9b5d055abf0bf24e6ad3c11de",
+    "policy/content/policies/kubernetes/policies/apiserver_encryption_provider_config.rego": "063eba9e0d7fe187596e754a4bdb6f1499d1a0863f8a987ed01e50999e16dfc0",
+    "policy/content/policies/kubernetes/policies/apiserver_etcd_cafile.rego": "de4b82e811757b34554f872d2a260b3fe491d56ca8d8d25e6e41844fb7542c3e",
+    "policy/content/policies/kubernetes/policies/apiserver_etcd_certfile_and_keyfile.rego": "3d4996eb3d2e02f8bf3c2ce03b83b5d9cbcff687350e2db5ecddf16693cefa75",
+    "policy/content/policies/kubernetes/policies/apiserver_event_rate_limit_plugin.rego": "4dc303abdbb8242c9009cf832e3b1d02e35aa339932e76527f3fb92922425dc6",
+    "policy/content/policies/kubernetes/policies/apiserver_kubelet_certificate_authority.rego": "3a815bae4f4fb31eff8babbc4973627ac20f42625cc6a62fa5762b2d16f9063e",
+    "policy/content/policies/kubernetes/policies/apiserver_kubelet_client_certificate_and_key.rego": "18c20ae66b7b831a0f830dde02d924fdb8580b0e1b1fdad783f367d52ec034fd",
+    "policy/content/policies/kubernetes/policies/apiserver_kubelet_https.rego": "996d40383f57ef62d78c143c1a73243147e297c83ab4caf823809e842c79a6b8",
+    "policy/content/policies/kubernetes/policies/apiserver_kubernetes_pki_cert_permission.rego": "0b98c764ba5b6b42cd72b0fa628de9be44005dde47989e775b16b3f23949a6fd",
+    "policy/content/policies/kubernetes/policies/apiserver_kubernetes_pki_directory_ownership.rego": "8f91ba1847e5eda18eb3d6c5d57a911492ae653f639be0ccb639dab3ced24d56",
+    "policy/content/policies/kubernetes/policies/apiserver_kubernetes_pki_key_permission.rego": "0ae75758ab6b3c9f0123d37f23b2dfe76537c51e5691f5105824b28e45caaa94",
+    "policy/content/policies/kubernetes/policies/apiserver_namespace_lifecycle_plugin.rego": "57cddb0e52a02fa68bc79ad8c0643f86234ed251157ad33513003e33f7e38feb",
+    "policy/content/policies/kubernetes/policies/apiserver_node_restriction_plugin.rego": "e0faa3389e03ff6e5ba0fa242879abeca098eab5bbcd0a24da34abe862cc0839",
+    "policy/content/policies/kubernetes/policies/apiserver_pod_spec_ownership.rego": "8c3fcf436cf76a78f50def3678470a3108658860ae7b3e866cda137e398dd647",
+    "policy/content/policies/kubernetes/policies/apiserver_pod_spec_permission.rego": "a7a7eb605bab108113f790bfb929f4cbc8841166442d0ce6a3f250f0a69bef41",
+    "policy/content/policies/kubernetes/policies/apiserver_profiling.rego": "24df961f92867261787cd8f5ec1b99902f5b7e82a8037ac9a6b80a2c0f990adc",
+    "policy/content/policies/kubernetes/policies/apiserver_secure_port.rego": "992e781f2e40dcef112b956af85efce5b7a2ca61ba742ed850997d6b9f4f8ae7",
+    "policy/content/policies/kubernetes/policies/apiserver_security_context_deny_plugin.rego": "30ed5bdc08d2069dc9fb9c7d7df85f6a6ea7a604664a8865436dab719571dcbe",
+    "policy/content/policies/kubernetes/policies/apiserver_service_account_key_file.rego": "5f05c435eded9fca1ff553ca431a9b84b14455557c39b84333402419449b52f8",
+    "policy/content/policies/kubernetes/policies/apiserver_service_account_lookup.rego": "50fc39d3a790f0cadb1fa287ff5efee9e1ec13148cd50f1909fd49ef7c778f07",
+    "policy/content/policies/kubernetes/policies/apiserver_service_account_plugin.rego": "0bafcfbb881a4cb2405ed0579f826f9fa23145d87cdc88967a81b4b118fc6398",
+    "policy/content/policies/kubernetes/policies/apiserver_tls_cert_file_and_private_key_file.rego": "3c81c5b4009d2001104b82177e781ad21e42dbff36452e2254748462f6d3eb13",
+    "policy/content/policies/kubernetes/policies/apiserver_token_auth_file.rego": "a2821f197b42c7d482e5daee3d4b9b54037d7a7af690490dcb16f1a9d361e4cf",
+    "policy/content/policies/kubernetes/policies/apparmor_policy_disabled.rego": "6c9defd36caee1cb96b48d619a2b4c0ae0387d7a810eb98e3541cc3ff50e1de9",
+    "policy/content/policies/kubernetes/policies/attaching_pod_view_logs_realtime.rego": "5791a2033b45ff35409b633788f4c0860684a6fc2f78e8408686d7476a6da9e8",
+    "policy/content/policies/kubernetes/policies/authenticate_group_bind.rego": "70c3c152fa476157ba46196c8ebd1e2390fad3f7dd247ce13f72c2282df81145",
+    "policy/content/policies/kubernetes/policies/can_elevate_its_own_privileges.rego": "175b99a61e8c5b8af01c018bb0d870e3713610847d9abdfa5f9290a36bebc3e1",
+    "policy/content/policies/kubernetes/policies/capabilities_no_drop_all.rego": "5950bbe02ce4897a0d46aa209c875c8dc0df557bcb649059d5aa4c78aac9d0a7",
+    "policy/content/policies/kubernetes/policies/capabilities_no_drop_at_least_one.rego": "e1dc2cc6204294d97fe86872d912e9d56263f73ecaebc98be25c60e96011134f",
+    "policy/content/policies/kubernetes/policies/cluster_admin_role_is_only_used_where_required.rego": "0aca348a48745fb10fd464ca1214e7a82a51dfbe63f9b97b014d17b6c74b196c",
+    "policy/content/policies/kubernetes/policies/cni_pod_spec_ownership.rego": "90bd602e256fa27015f158ec85cd24595f786fab03c818acba5ce5f63a30e8df",
+    "policy/content/policies/kubernetes/policies/cni_pod_spec_permission.rego": "c26fd95f2b9d588ba4be28bed8c76e2826f3b1664ea11af42f1b10ad72037979",
+    "policy/content/policies/kubernetes/policies/configMap_with_secrets.rego": "e6a795fe6d35a854f8d47cd10d39b1361b80d920349b402e1552a28910ab66d0",
+    "policy/content/policies/kubernetes/policies/configmap_with_sensitive.rego": "c57ea91f605c28aec327a0e97c4b92ec5d9d40a7cf8c93700250fb4b576b48eb",
+    "policy/content/policies/kubernetes/policies/controllermanager_bind_address.rego": "3ecb151bde42ddaa143a01d1af0c620d4b1639b8edc9d98c48c85c55f13e4135",
+    "policy/content/policies/kubernetes/policies/controllermanager_controller_manager_conf_ownership.rego": "8ecd599e1f56987f569ab75069d667a81d23477090fac6f29e1faf4a6a791348",
+    "policy/content/policies/kubernetes/policies/controllermanager_controller_manager_conf_permission.rego": "d47ea57043575f4072b52bcb8b394152bbfbf954ea6bf095620e684761d35db7",
+    "policy/content/policies/kubernetes/policies/controllermanager_pod_spec_ownership.rego": "464e1302b660b9b6508b6c5cfe1f498bf6fc8571cb1841f44a182bccff4c5360",
+    "policy/content/policies/kubernetes/policies/controllermanager_pod_spec_permission.rego": "9da12767aee7b60b2ed0806b8bfbe6447f817c14c8b85b73f834737b4d3427be",
+    "policy/content/policies/kubernetes/policies/controllermanager_profiling.rego": "a68e60a37a0f827fdb0dceb3ed844ad1f96367d9b17419b072aa0b0e7521388a",
+    "policy/content/policies/kubernetes/policies/controllermanager_root_ca_file.rego": "89b4fd874e20e9a8833333481506d230aa1f1070e12187c9a579c583dcc55d0e",
+    "policy/content/policies/kubernetes/policies/controllermanager_rotate_kubelet_server_certificate.rego": "ff28df95a3dbb958ad062d692bfcbd3a792f94189b87b121736ce861e227ecf9",
+    "policy/content/policies/kubernetes/policies/controllermanager_service_account_private_key_file.rego": "02e8f4acc486d0a71f57130021a34458ff0ebebbc4115c8fa731db194e09da41",
+    "policy/content/policies/kubernetes/policies/controllermanager_terminated_pod_gc_threshold.rego": "97c3f76f59c571af554ed9c9b6479d24b06f7133053222fc3e231b710f96f2fc",
+    "policy/content/policies/kubernetes/policies/controllermanager_use_service_account_credentials.rego": "3199a1b7cd8040db239285b7c97d303cdfd28daee1a7f1222ffb05807153ddb9",
+    "policy/content/policies/kubernetes/policies/default_namespace_should_not_be_used.rego": "a4a8559b99560a544cd722beed382c5fc7d7b2c7281a1163373f31991a24f3ff",
+    "policy/content/policies/kubernetes/policies/default_security_context.rego": "34733231a35532e81d507d635b4150116a82c0cde80211eec084bdd7393aa62c",
+    "policy/content/policies/kubernetes/policies/delete_pod_logs.rego": "38a2f86e2a6ce24dc277db74141fa2c9ce340e996a33f8bdb07a7f97dc0d637d",
+    "policy/content/policies/kubernetes/policies/drop_all_capabilities_only_add_net_bind_service.rego": "a462d761dd2ce06ecaf2d4657f5a259d54b5a5aeabca707cb9f0ace8d1e740aa",
+    "policy/content/policies/kubernetes/policies/etcd_auto_tls.rego": "77633d9f4f1a6be5c4f2675e3d30a6834f98ff72d07d35da5464583f5c71aaae",
+    "policy/content/policies/kubernetes/policies/etcd_cert_file_and_key_file.rego": "bb556b8b3ce4b7ccfbbcf20a2416cec4977e76a62621fed87bbef68325376aa9",
+    "policy/content/policies/kubernetes/policies/etcd_client_cert_auth.rego": "9178cac0a195fea3d7274b8e890d2268265aad82ec9ccf9c7005e8a98eadc20b",
+    "policy/content/policies/kubernetes/policies/etcd_data_directory_ownership.rego": "62e89b5b124883e51be39dc2ef4698aff52b5616a21fd3807f4d86f25be308cb",
+    "policy/content/policies/kubernetes/policies/etcd_data_directory_permission.rego": "08cf4a50998d46e4561395812727e7283ffa563dd84757ca56e688e3b0fadc6c",
+    "policy/content/policies/kubernetes/policies/etcd_peer_auto_tls.rego": "55b168601b86f40ed2aad14b5c881feaa506ed5f4322b12b76ec2a219b7bea8f",
+    "policy/content/policies/kubernetes/policies/etcd_peer_cert_file_and_key_file.rego": "bbbefa872f05f0b5ef30c1d2408bb67ac8ecb0a27fd6cae554f6e00cc02a66e3",
+    "policy/content/policies/kubernetes/policies/etcd_peer_client_cert_auth.rego": "aaf1a5d0fb616b5e7c53e38a08e22bd577a161c8c747901ac4c7e055f99870bd",
+    "policy/content/policies/kubernetes/policies/etcd_pod_spec_ownership.rego": "b3ca035181d4c4b487ce7bb001f7bc4bd2dd5fc89454529d4cda0efce51a3e68",
+    "policy/content/policies/kubernetes/policies/etcd_pod_spec_permission.rego": "89309c919c1d392e3d2ffb10a3b0547f8f69439cd30b4d4fecc4680e49e8f995",
+    "policy/content/policies/kubernetes/policies/file_system_not_read_only.rego": "accc7ea4f0c284158c69f72e6144b581f3747259fc05e936d1dd6908ec997159",
+    "policy/content/policies/kubernetes/policies/get_shell_on_pod.rego": "ebfa246424f681af4ccb458c6000acdde4857056f287e97b5d4470c3dd1b7283",
+    "policy/content/policies/kubernetes/policies/host_ipc.rego": "7a3104b6caf1dd6c3521c56643c8e32d36a40ca5e2027db59c7e200e555e3ef0",
+    "policy/content/policies/kubernetes/policies/host_network.rego": "e0cbdb94d984f514d802556d122e52830a6bfc0914c3e3f636112e3e58bdea74",
+    "policy/content/policies/kubernetes/policies/host_pid.rego": "73263870a1f1ee4ed0bdcbfa31d42304b2f60b5b980a46e3b079ef954e4d4b9e",
+    "policy/content/policies/kubernetes/policies/hostpath_volumes_mounted.rego": "78b7fda01ee8da9ce163597bd7e36c7632cb2d1bee8328cfa2dea7e7dc4ed401",
+    "policy/content/policies/kubernetes/policies/impersonate_privileged_groups.rego": "329bfa28e2c91fc365a3feb965614bf02e6e0b73b946b35791528a20313cca22",
+    "policy/content/policies/kubernetes/policies/insecure_ingress_nginx.rego": "d4dff6f334e1c1f4f48d7c537b98ddaaaad66283649aa0e33b2f32a62eb2782f",
+    "policy/content/policies/kubernetes/policies/kubelet_anonymous_auth_argument.rego": "d8aeb8ef56944c5749f3b321a6d5dfb3a379c55a7c172df6f766ff034791f093",
+    "policy/content/policies/kubernetes/policies/kubelet_authorization_mode_argument.rego": "9eca38bbfca276837bfd21eb6560782099d2a1e7b6d6dada1daa6f91ae7bf07b",
+    "policy/content/policies/kubernetes/policies/kubelet_certificate_authorities_file_ownership.rego": "8d39897beda7038b83b36f5817b3f7875220fb7174fa2b28f1d192a6d2676189",
+    "policy/content/policies/kubernetes/policies/kubelet_certificate_authorities_file_permission.rego": "1be151aa8a347b618b1b8ab3ee32d5c3a7f8d546842cbc75f883feb247054397",
+    "policy/content/policies/kubernetes/policies/kubelet_client_ca_file_argument.rego": "991a6ea2bede16d8a59c952b252b78cc571f1ef2928b5816fb868a33d3f2ce14",
+    "policy/content/policies/kubernetes/policies/kubelet_config_file_ownership.rego": "a279ff429761e5878ce2e6172989a84bc48ebcfd04ba1bb437a0e53c8713b029",
+    "policy/content/policies/kubernetes/policies/kubelet_config_file_permission.rego": "53127f6200bb9698bfc901ce9042a8651bfb6b4cf3aa61aff102c24463180994",
+    "policy/content/policies/kubernetes/policies/kubelet_config_yaml_ownership.rego": "2a7782edba6a93fcd0479f1586ad244a523267040a6296f5b838a185d472775f",
+    "policy/content/policies/kubernetes/policies/kubelet_config_yaml_permission.rego": "c1d1e68fdf51a5b4c4a0207b6c8c1fee31aa273514bafb2d97131340a2664358",
+    "policy/content/policies/kubernetes/policies/kubelet_event_qps.rego": "daf8f8f3fc8812f66fb68e88a2abb993e68c58f77a780e431c69c153fd6b043d",
+    "policy/content/policies/kubernetes/policies/kubelet_hostname_override.rego": "14eacc54b0fc4d726f722380f1a60239b6183525c2c52f2f845d8f64640d5fab",
+    "policy/content/policies/kubernetes/policies/kubelet_kublet_service_file_ownership.rego": "1e7e08ffc731ff81dcf961624f577b8edc40df6f5bf5acd7af7c255249d73d84",
+    "policy/content/policies/kubernetes/policies/kubelet_kublet_service_file_permission.rego": "762a3ffaa6e112257139b48f39fc54e34000df2afb375da77a0a0ec5de0ab7dd",
+    "policy/content/policies/kubernetes/policies/kubelet_make_iptables_util_chains.rego": "e03be1bd8739d6cfcd187017e2fa12e48e80b19d2806c7cc9d810e0558683ca4",
+    "policy/content/policies/kubernetes/policies/kubelet_only_use_strong_cryptographic.rego": "ab5c1e5b22bc439d54825b1b7e2d1aca96026432dab3994ec0dee58f044c0f84",
+    "policy/content/policies/kubernetes/policies/kubelet_protect_kernel_defaults.rego": "444b95bade4c85b6a4ee632ba3b9fe8ea0136b4a24232179ba304e521ce91bde",
+    "policy/content/policies/kubernetes/policies/kubelet_proxy_kube_config_file_ownership.rego": "a2933a4a7f435aed29a513843f0d548912385ab0de8c0388d1c1f72aee44be42",
+    "policy/content/policies/kubernetes/policies/kubelet_proxy_kube_config_file_permission.rego": "b03c6805d0cf602b76a77a7f802cd6874f548af7f77c3a6038ae29b5f866b7b5",
+    "policy/content/policies/kubernetes/policies/kubelet_read_only_port_argument.rego": "0c4627df0635a32e3d694130a8a44ade614a2103ce4b2da39a2f4345b05cb924",
+    "policy/content/policies/kubernetes/policies/kubelet_rotate_certificates.rego": "a6317462cae2a60d28b8830864642aaffcae2ea5b1f6fff26abdf61ad2fa77a9",
+    "policy/content/policies/kubernetes/policies/kubelet_rotate_kubelet_server_certificate.rego": "db22260d03a74f2f810cc960f9fceaf6df78157bc9a9eff4cab407e93830e85b",
+    "policy/content/policies/kubernetes/policies/kubelet_streaming_connection_argument.rego": "044c7bdd5ebd11789d4934637a99e008b1825c135ec33dbcdf4a75cb117b7f70",
+    "policy/content/policies/kubernetes/policies/kubelet_tls_cert_file.rego": "dcf24115bc5534e678aa2d533a26cfe949b9ed2477ba1ae6b94cb09661cbf79d",
+    "policy/content/policies/kubernetes/policies/kubelet_tls_key_file.rego": "30af8fa13a1709919b1d54e29a96a18b4b24190f6123e49d692566fc4b75cbec",
+    "policy/content/policies/kubernetes/policies/manage_all_resources.rego": "e0ad54ae4c2972e07b49f8b81ed27e7d65d24a37dda88a029f3752ed2c79aac5",
+    "policy/content/policies/kubernetes/policies/manage_all_resources_at_namespace.rego": "ccaf088af9d85c5311b4198e89b9f695234596ee7a5f11b6d69678b747b4dd60",
+    "policy/content/policies/kubernetes/policies/manage_configmaps.rego": "7392e71b8f32f740cbc2e56d2eebade3f0aea02818085ba3eebeb6cf05069287",
+    "policy/content/policies/kubernetes/policies/manage_eks_iam_auth_configmap.rego": "270e0ce2da72d1c591b4b7a56950f2424d3961c05a0d114a72b9a4f3a405149c",
+    "policy/content/policies/kubernetes/policies/manage_kubernetes_networking.rego": "75a7d8cf618ca11c0ef68a510b65066746de216cb2192a68e1506952d90169cf",
+    "policy/content/policies/kubernetes/policies/manage_kubernetes_rbac_resources.rego": "244e2b5ee8becb3cb567b27d5b15bca7e7831621db148292dac6ce97f1b09309",
+    "policy/content/policies/kubernetes/policies/manage_namespace_secrets.rego": "8c82dc4b4c904fc638461dd45e4a49a6d31dd79b47ba0b5328bc2c538a91f2de",
+    "policy/content/policies/kubernetes/policies/manage_secrets.rego": "6f78f3595b7adf51951fe4073fd4c20f17a06756eecafeffee152b6ef93e1029",
+    "policy/content/policies/kubernetes/policies/manage_webhook_configurations.rego": "f2a9e83562ac2350b15d8325d8b0a8f6bc9467cbb1e2d88baf873e9600045954",
+    "policy/content/policies/kubernetes/policies/manages_etc_hosts.rego": "72967d4be0ad257d756fe864dc366e76cd1834a679814cff76f7acbba017d044",
+    "policy/content/policies/kubernetes/policies/masters_group_bind.rego": "d60c32c2eaaee5b6521e3a72e3b931a4a9517679c8db58ee973a14c88398e0a8",
+    "policy/content/policies/kubernetes/policies/memory_not_limited.rego": "7775e6b201fd9da4ff643b43acd3e05010bf1b9fc838af7377c91a261a492b7f",
+    "policy/content/policies/kubernetes/policies/memory_requests_not_specified.rego": "4a21dd00c70f5a440caec070078f8803082966fcc0ba02d6ef3448eb43b553e6",
+    "policy/content/policies/kubernetes/policies/mounts_docker_socket.rego": "4d59c6506c48d9180ff98f6a8a76dabeeec81852dea4cdaafdd70bb071e375b3",
+    "policy/content/policies/kubernetes/policies/net_raw_capability.rego": "bf2c70b810b1c41e0407e2124b14be2abb11bc123c87e90b5d1e2fcd002a10da",
+    "policy/content/policies/kubernetes/policies/non_core_volume_types.rego": "c7679c4d3cff681849a42b6f9aa32ab7479847b90357f02f00e87deaf8d91917",
+    "policy/content/policies/kubernetes/policies/non_default_proc_masks_set.rego": "32775f72d0c6dfc53af30c453cb027b5686b6d97e6c43481325c80f7191a306f",
+    "policy/content/policies/kubernetes/policies/outdated_api.rego": "269883198be347e10daee3cf3ceb5a57ef5eb6b5bdc57e3d82a87b279c2ae368",
+    "policy/content/policies/kubernetes/policies/privilege_escalation_from_node_proxy.rego": "49aebad07dc5b928118baef5803e689f866b59d264ffe731358fca54b6ffb0bb",
+    "policy/content/policies/kubernetes/policies/privileged.rego": "98af8ef6e31b069b4f39e399f50bcb42b2d08b183d96cec451ae52887ba99174",
+    "policy/content/policies/kubernetes/policies/privileged_ports_binding.rego": "14ee1b1d0e1349cfc43d3b896f8d030b494e7fa14ab6f590acbc7d09d1d4796b",
+    "policy/content/policies/kubernetes/policies/protect_core_components_namespace.rego": "2348a3c12aceef8b6daabb6cea387c5f9003ebed9025a12da81c5a17e6e7f972",
+    "policy/content/policies/kubernetes/policies/protecting_pod_service_account_tokens.rego": "7d18669e772918d6a8c4420aa0b335241053bfb751ef5dd361e6d95b49bca7b5",
+    "policy/content/policies/kubernetes/policies/repo_ambiguous_prefix.rego": "5c3159f79d0cdac654130a00afe1a17a979ccf296ef5cf9ea2c4705c9f0e2ef9",
+    "policy/content/policies/kubernetes/policies/runs_as_root.rego": "95dc92aa7db0dd55e0dc536245c984cf7bdd29f6e1978cc9dde2b51de760a88d",
+    "policy/content/policies/kubernetes/policies/runs_with_GID_le_10000.rego": "6d3411a3f38e0f0fecb446894f871da3949fded179b6266b1fef3868c127c435",
+    "policy/content/policies/kubernetes/policies/runs_with_UID_le_10000.rego": "47ccca384bcd3a65bb589dd5afe63cd61b89b7975d250c381d27b5eb79b7deda",
+    "policy/content/policies/kubernetes/policies/runs_with_a_root_primary_or_supplementary_GID.rego": "166cf618e679d6926c9899ea4db07cd7f41160d7904e762d597c4d1d90c97348",
+    "policy/content/policies/kubernetes/policies/runs_with_a_root_uid.rego": "235d98e5b5788e717cf3f0aa749388dbde54b7a2e1b4f6e94ffb2e397f477fbd",
+    "policy/content/policies/kubernetes/policies/runtime_default_seccomp_profile_not_set.rego": "559e713acd4ce5eb3e7b102fd50dbe90a95090316bb38ec6f912a91db80edf77",
+    "policy/content/policies/kubernetes/policies/scheduler_bind_address.rego": "d2204b6ffff1bf0f02f6c050bc938d990da74b6c546549264003be5490752fb9",
+    "policy/content/policies/kubernetes/policies/scheduler_conf_ownership.rego": "54282e312d6072458a6c9f6ed3a152fc3b14b6683ba583c41b480cd326d727ee",
+    "policy/content/policies/kubernetes/policies/scheduler_conf_permission.rego": "7bc41553e02790823522e61c8590b6d8626458fd5275885b1925ddac050406bf",
+    "policy/content/policies/kubernetes/policies/scheduler_pod_spec_ownership.rego": "5abd28c92ac23a233cfbb721a9de2fc33386cb45512a7a8a6230a92078cf23c3",
+    "policy/content/policies/kubernetes/policies/scheduler_pod_spec_permission.rego": "1588e59f9ef14cc83e9e6f5b415656f29a07add1ec43c73dac12d865898c575b",
+    "policy/content/policies/kubernetes/policies/scheduler_profiling.rego": "6dce5280998ead8bf082b3648674602f4e89ff3e01202ecc1361b7e733154f8c",
+    "policy/content/policies/kubernetes/policies/seccomp_profile_unconfined.rego": "6a456c939acaf2adb952858dccc66a14f819c045180fb18250265882c94a5457",
+    "policy/content/policies/kubernetes/policies/selector_usage_in_network_policies.rego": "be5583fb3ed465840148c8679d88a0d7772f6628df7afa4e2e6e03a818aacfad",
+    "policy/content/policies/kubernetes/policies/selinux_custom_options_set.rego": "6d7b2c5a7b8eabab3d457810d5de794dce0e3b51b9952fc0e9049e6b64e9b5ee",
+    "policy/content/policies/kubernetes/policies/service_with_externalip.rego": "bed551577ae7762e138b11d7a0c0fc47ffd9f1eab491b87d424a533e52e809cb",
+    "policy/content/policies/kubernetes/policies/specific_capabilities_added.rego": "45961be42d40165470627f45abf5d1d12a5878dd62ef42b38a9c4a348f9585cc",
+    "policy/content/policies/kubernetes/policies/tiller_is_deployed.rego": "caf9faec916c9fe85429c3c614c4eea67e7d2a3bf1e656d560b85e1542009823",
+    "policy/content/policies/kubernetes/policies/unsafe_sysctl_options_set.rego": "e06945fa0f8c089698fb0a9d7e4baeec845d7d92744fbc654fbcf80675c07b41",
+    "policy/content/policies/kubernetes/policies/use_limit_range.rego": "555c8e859b3ca5a0a1e689f3251748b1384f7efa583abbdec0f21f785d392ecc",
+    "policy/content/policies/kubernetes/policies/use_resource_quota.rego": "b170a5ec5865cf089afa40745bda647505f9651ba22b80a20f34785074b176e6",
+    "policy/content/policies/kubernetes/policies/uses_image_tag_latest.rego": "845b1c9ec0eb3e6dd8cb644de90455a7ef34c29e13d1e68f4356f9b4d6d47879",
+    "policy/content/policies/kubernetes/policies/uses_untrusted_azure_registry.rego": "aa68109a17c0aa4b468e52fa0723062b193672edd7c5492295048999c7e8651f",
+    "policy/content/policies/kubernetes/policies/uses_untrusted_ecr_registry.rego": "18f44748990eef79a91e9b27777cde5c8087534d7a80b227d30dc7b5e807755f",
+    "policy/content/policies/kubernetes/policies/uses_untrusted_gcr_registry.rego": "103908b01760fdbda838ccd5d7943cd170c57d2d437d7445f5d68eaee6d9817b",
+    "policy/content/policies/kubernetes/policies/uses_untrusted_public_registries.rego": "f24ea5443e066cd53689f6ed45b2db22dff44580347b4159e28c428e4b7ac0ec",
+    "policy/content/policies/kubernetes/policies/uses_untrusted_registry.rego": "c49d2cece0f49a75fd65c644c61ffbbd09597a9c55e12c46055fed8da4ccc57a",
+    "policy/content/policies/kubernetes/policies/windows_host_process.rego": "589a38dadaa4aa8f05c28b80fb2be8d7b9598cbdfb737a54dfb5c37216986364",
+    "policy/content/policies/test/lib/test.rego": "65f36bf095181a98d2676bd03332a81b7b47fc229b738138d4928b884c05ece3",
+    "policy/content/specs/compliance/aws-cis-1.2.yaml": "799ac8f785d3aea219fabf9a78a82af624cc62e893aa37f261165f24c37a5f88",
+    "policy/content/specs/compliance/aws-cis-1.4.yaml": "4f468ce36ed3a442ef11c0952c87306801b0335b2131b6e94be3b524dcc7e0aa",
+    "policy/content/specs/compliance/docker-cis-1.6.0.yaml": "17c454bd5f50a3f080a2746fdfdf362d974da2a3bcb363796f1a3053a4fea7c2",
+    "policy/content/specs/compliance/eks-cis-1.4.yaml": "24775a884a3ef506094dc10fec00cf634a219e2029c0730de30255e9744fbdda",
+    "policy/content/specs/compliance/k8s-cis-1.23.yaml": "d2eeb7841107f64528578cc4ffa3a749e0a1113e95424d2e01a8ac8c8d0817f9",
+    "policy/content/specs/compliance/k8s-nsa-1.0.yaml": "061ee21625180ab911f1ae788dd5456776917061a47d56e90bcdcd6518818ee8",
+    "policy/content/specs/compliance/k8s-pss-baseline-0.1.yaml": "a253cc79e645e21a50c996de8d846ebeef81b7ce3862d9c68c7ef7ce2f2b1771",
+    "policy/content/specs/compliance/k8s-pss-restricted-0.1.yaml": "9ba081d09842601f66537cf1df08313807a003a46b0732bb152da5dd308b7b3a",
+    "policy/content/specs/compliance/rke2-cis-1.24.yaml": "2a4c1dbe5f9133faa4c86beec8936069d88e0766612c0b467f4a37a5b44979b6",
+    "policy/metadata.json": "c712c6a66fc506ddc3b9914edb89d286d6c48e9cb39e3c1e73334292d8f02657"
+  },
+  "ground_truth_sha256": "9d043d20c08c49b1ac55038086e16c5b9fcf3dbf021e0458dce4296b02c717cc",
+  "images": {
+    "checkov": "sha256:68da9ede242807850ab346b533dc1e4d2b00e15a9e6b4b595654d39c7f2e2566",
+    "trivy": "sha256:8f6bb947dbc528902e11f2f5be52f7b519f6a39d5d148f41166f2040499768fb"
+  },
+  "manifest_sha256": "22bd2cc121efa237777d0bf6ad38cb8c4b99df9ad1d4f34456bb84aa41821996",
+  "plans": {
+    "CMP-MUTABLE-IMAGE-TAGS-SAFE/conditional": {
+      "path": "05_Terraform_Plans/experiment_20261126_131054_453571/CMP-MUTABLE-IMAGE-TAGS-SAFE__conditional/plan.json",
+      "sha256": "57867c9034b9e7b79ee36cacfef8417a186722da80de650e6d1e1710c652af43"
+    },
+    "CMP-MUTABLE-IMAGE-TAGS-SAFE/cross_file_variable": {
+      "path": "05_Terraform_Plans/experiment_20261126_131054_453571/CMP-MUTABLE-IMAGE-TAGS-SAFE__cross_file_variable/plan.json",
+      "sha256": "28becdb4a8e5f8554d52db0edef2b2d201462583730ed46c5ca113bc8fd5ead1"
+    },
+    "CMP-MUTABLE-IMAGE-TAGS-SAFE/local": {
+      "path": "05_Terraform_Plans/experiment_20261126_131054_453571/CMP-MUTABLE-IMAGE-TAGS-SAFE__local/plan.json",
+      "sha256": "c58bb30b0c982bb67f145395d2bc581aa0ffa3ed5aa35d741823ca223d4c2711"
+    },
+    "CMP-MUTABLE-IMAGE-TAGS-SAFE/local_chain": {
+      "path": "05_Terraform_Plans/experiment_20261126_131054_453571/CMP-MUTABLE-IMAGE-TAGS-SAFE__local_chain/plan.json",
+      "sha256": "9f0dbf50ea058aee52dc97d9ef727ca611b69d402930ad46982c81f8e83e5255"
+    },
+    "CMP-MUTABLE-IMAGE-TAGS-SAFE/original": {
+      "path": "05_Terraform_Plans/plans_20261126_074740_096611/CMP-MUTABLE-IMAGE-TAGS-SAFE/plan.json",
+      "sha256": "fa4d1ceb6c93d881a80950abb7b8386c4ae12d5783cc5be7cf639bde77d2667f"
+    },
+    "CMP-MUTABLE-IMAGE-TAGS-SAFE/variable": {
+      "path": "05_Terraform_Plans/experiment_20261126_131054_453571/CMP-MUTABLE-IMAGE-TAGS-SAFE__variable/plan.json",
+      "sha256": "39d9055b9f03066c67de4e3111b4af7706ce8acef6a0d3c36a569f53f8016c87"
+    },
+    "CMP-MUTABLE-IMAGE-TAGS-VULN/conditional": {
+      "path": "05_Terraform_Plans/experiment_20261128_131421_379400/CMP-MUTABLE-IMAGE-TAGS-VULN__conditional/plan.json",
+      "sha256": "298d63b2ac302a12cfa368aff1535d4064927e4e36e7f9592a9acc450be4b186"
+    },
+    "CMP-MUTABLE-IMAGE-TAGS-VULN/cross_file_variable": {
+      "path": "05_Terraform_Plans/experiment_20261128_131421_379400/CMP-MUTABLE-IMAGE-TAGS-VULN__cross_file_variable/plan.json",
+      "sha256": "410cd14be67d21acee538555b8451764a27dce0c53172837df528847e855a88c"
+    },
+    "CMP-MUTABLE-IMAGE-TAGS-VULN/local": {
+      "path": "05_Terraform_Plans/experiment_20261128_131421_379400/CMP-MUTABLE-IMAGE-TAGS-VULN__local/plan.json",
+      "sha256": "883ba38f67953dfc0580b08844ef567c7a97deb80b4ce2d7bcb302f89250107c"
+    },
+    "CMP-MUTABLE-IMAGE-TAGS-VULN/local_chain": {
+      "path": "05_Terraform_Plans/experiment_20261128_131421_379400/CMP-MUTABLE-IMAGE-TAGS-VULN__local_chain/plan.json",
+      "sha256": "121bea6f8e9877af934c42de42346ef9e9376e7ff6b54df9b5d95ed6dc37e693"
+    },
+    "CMP-MUTABLE-IMAGE-TAGS-VULN/original": {
+      "path": "05_Terraform_Plans/plans_20261126_074740_096611/CMP-MUTABLE-IMAGE-TAGS-VULN/plan.json",
+      "sha256": "d1c6c0b20128529599ba8bfaa6c8eff2622597a1f559ec531b5b06f84c62e8d9"
+    },
+    "CMP-MUTABLE-IMAGE-TAGS-VULN/variable": {
+      "path": "05_Terraform_Plans/experiment_20261128_131421_379400/CMP-MUTABLE-IMAGE-TAGS-VULN__variable/plan.json",
+      "sha256": "841b8d5c24fc4e8e7989ddfa585d20afbcfe22ef5d15c9b6b6a869760614402a"
+    },
+    "CMP-NO-IMAGE-SCANNING-SAFE/conditional": {
+      "path": "05_Terraform_Plans/experiment_20261126_131054_453571/CMP-NO-IMAGE-SCANNING-SAFE__conditional/plan.json",
+      "sha256": "5244ea091b0b0bdf01524349e085d5a3f3984638f49dfc8c54232a318ad3cf4a"
+    },
+    "CMP-NO-IMAGE-SCANNING-SAFE/cross_file_variable": {
+      "path": "05_Terraform_Plans/experiment_20261126_131054_453571/CMP-NO-IMAGE-SCANNING-SAFE__cross_file_variable/plan.json",
+      "sha256": "4c3961e9d1c4bbd8fddcc33072d5d2da0f6e256e4b63cc9319dfe7bffceddae8"
+    },
+    "CMP-NO-IMAGE-SCANNING-SAFE/local": {
+      "path": "05_Terraform_Plans/experiment_20261126_131054_453571/CMP-NO-IMAGE-SCANNING-SAFE__local/plan.json",
+      "sha256": "c48521c963f00912c12b9786b38bf4f8143e6ecdba585780685b2f671cf60f79"
+    },
+    "CMP-NO-IMAGE-SCANNING-SAFE/local_chain": {
+      "path": "05_Terraform_Plans/experiment_20261126_131054_453571/CMP-NO-IMAGE-SCANNING-SAFE__local_chain/plan.json",
+      "sha256": "431343383947e77d8d7dc97bd6898ab32ca8660d72b5c0301ba79e8a7c6a1066"
+    },
+    "CMP-NO-IMAGE-SCANNING-SAFE/original": {
+      "path": "05_Terraform_Plans/plans_20261126_074740_096611/CMP-NO-IMAGE-SCANNING-SAFE/plan.json",
+      "sha256": "6009421c8e16041dfa44711703aca05eff464c0c47dee97f5bde7c05287a91fa"
+    },
+    "CMP-NO-IMAGE-SCANNING-SAFE/variable": {
+      "path": "05_Terraform_Plans/experiment_20261126_131054_453571/CMP-NO-IMAGE-SCANNING-SAFE__variable/plan.json",
+      "sha256": "9670402b3e3212dd7a52ed0ce544d5ef02d6fd91bd975db37d444e8d1158688f"
+    },
+    "CMP-NO-IMAGE-SCANNING-VULN/conditional": {
+      "path": "05_Terraform_Plans/experiment_20261126_131054_453571/CMP-NO-IMAGE-SCANNING-VULN__conditional/plan.json",
+      "sha256": "4ba5afe5bd673e2e5136246bf0e17369cdbf8aad9e1e2b0b2e09d3bb1dc6924e"
+    },
+    "CMP-NO-IMAGE-SCANNING-VULN/cross_file_variable": {
+      "path": "05_Terraform_Plans/experiment_20261126_131054_453571/CMP-NO-IMAGE-SCANNING-VULN__cross_file_variable/plan.json",
+      "sha256": "acdea34265c168374505b8e89c611b0e4ac38eb119de745a10ce7dbd3000205f"
+    },
+    "CMP-NO-IMAGE-SCANNING-VULN/local": {
+      "path": "05_Terraform_Plans/experiment_20261126_131054_453571/CMP-NO-IMAGE-SCANNING-VULN__local/plan.json",
+      "sha256": "99e243f45d91addae1163958040351073b96dbdf288f91851143710c2dfc793d"
+    },
+    "CMP-NO-IMAGE-SCANNING-VULN/local_chain": {
+      "path": "05_Terraform_Plans/experiment_20261126_131054_453571/CMP-NO-IMAGE-SCANNING-VULN__local_chain/plan.json",
+      "sha256": "dd100f96b2cecff81c7cb4e33e039527dd25f239d64420fe70635d7f325ff45c"
+    },
+    "CMP-NO-IMAGE-SCANNING-VULN/original": {
+      "path": "05_Terraform_Plans/plans_20261126_074740_096611/CMP-NO-IMAGE-SCANNING-VULN/plan.json",
+      "sha256": "6f528c5d919052651ceb31d64099883388891c0f39a941e705fc9e95bd7d591a"
+    },
+    "CMP-NO-IMAGE-SCANNING-VULN/variable": {
+      "path": "05_Terraform_Plans/experiment_20261126_131054_453571/CMP-NO-IMAGE-SCANNING-VULN__variable/plan.json",
+      "sha256": "6111d07f61269a7342ed80f7dff2862a81b956428d3c2533364cb81113bd2dcc"
+    },
+    "CMP-NO-IMDSV2-SAFE/conditional": {
+      "path": "05_Terraform_Plans/experiment_20261126_131054_453571/CMP-NO-IMDSV2-SAFE__conditional/plan.json",
+      "sha256": "5b63057617cc8fe3842f53ecb89d269ca0890295eea5faec5a50f7891bfe0309"
+    },
+    "CMP-NO-IMDSV2-SAFE/cross_file_variable": {
+      "path": "05_Terraform_Plans/experiment_20261126_131054_453571/CMP-NO-IMDSV2-SAFE__cross_file_variable/plan.json",
+      "sha256": "9aab31465483ce6fa3faf7da28dd60084f15d6049d4f5088c491bb45b0a10f4e"
+    },
+    "CMP-NO-IMDSV2-SAFE/local": {
+      "path": "05_Terraform_Plans/experiment_20261126_131054_453571/CMP-NO-IMDSV2-SAFE__local/plan.json",
+      "sha256": "3cc0ab270eed5f7127d513d531c9cbe83d6752bf691c59900e8b99f52e9b6ee2"
+    },
+    "CMP-NO-IMDSV2-SAFE/local_chain": {
+      "path": "05_Terraform_Plans/experiment_20261126_131054_453571/CMP-NO-IMDSV2-SAFE__local_chain/plan.json",
+      "sha256": "e25e1ae1594f3d19b11c49acecc220ac6259c4be9679bf1f388972990da7431b"
+    },
+    "CMP-NO-IMDSV2-SAFE/original": {
+      "path": "05_Terraform_Plans/plans_20261126_074740_096611/CMP-NO-IMDSV2-SAFE/plan.json",
+      "sha256": "8c287d2117a32c9eb38f74d92bc0215ce9d0eef164e4e38da626a593ba56e450"
+    },
+    "CMP-NO-IMDSV2-SAFE/variable": {
+      "path": "05_Terraform_Plans/experiment_20261126_131054_453571/CMP-NO-IMDSV2-SAFE__variable/plan.json",
+      "sha256": "557806938a441b0e70d0b29416f7d9698d94fe640092abd8849252bb8e3663de"
+    },
+    "CMP-NO-IMDSV2-VULN/conditional": {
+      "path": "05_Terraform_Plans/experiment_20261126_131054_453571/CMP-NO-IMDSV2-VULN__conditional/plan.json",
+      "sha256": "43f875e95b6460c24927a39646779938e3cf423f32d2d967609c9fa90e55738c"
+    },
+    "CMP-NO-IMDSV2-VULN/cross_file_variable": {
+      "path": "05_Terraform_Plans/experiment_20261126_131054_453571/CMP-NO-IMDSV2-VULN__cross_file_variable/plan.json",
+      "sha256": "54d2bbfdf0272d29d55c288a9cabc9852142e5545cfc7b1365e7a3428c28c817"
+    },
+    "CMP-NO-IMDSV2-VULN/local": {
+      "path": "05_Terraform_Plans/experiment_20261126_131054_453571/CMP-NO-IMDSV2-VULN__local/plan.json",
+      "sha256": "43fb3064cfe6b6998fbe1c0dd0effff67a5617f282e45178cb6531ace1900f8a"
+    },
+    "CMP-NO-IMDSV2-VULN/local_chain": {
+      "path": "05_Terraform_Plans/experiment_20261126_131054_453571/CMP-NO-IMDSV2-VULN__local_chain/plan.json",
+      "sha256": "6cf6a89bc61f9343c3d2d0d3b9e9ff537183f44104e86e17249d6855fe5e44f6"
+    },
+    "CMP-NO-IMDSV2-VULN/original": {
+      "path": "05_Terraform_Plans/plans_20261126_074740_096611/CMP-NO-IMDSV2-VULN/plan.json",
+      "sha256": "984fb488a12c4075912bdd58d1e1957b2f77ee0af41fe66a793cb7c57f0614d3"
+    },
+    "CMP-NO-IMDSV2-VULN/variable": {
+      "path": "05_Terraform_Plans/experiment_20261126_131054_453571/CMP-NO-IMDSV2-VULN__variable/plan.json",
+      "sha256": "4cdd259f461a5170c70bf8a38f26544d13aeb1c8cd4b7cf1346fec8aa19ff5f5"
+    },
+    "ENC-NO-KEY-ROTATION-SAFE/conditional": {
+      "path": "05_Terraform_Plans/experiment_20261126_131054_453571/ENC-NO-KEY-ROTATION-SAFE__conditional/plan.json",
+      "sha256": "12b3de4b9880f33588d412d663e5d181e4850ded9f6106cfbb6d32d17dcd817f"
+    },
+    "ENC-NO-KEY-ROTATION-SAFE/cross_file_variable": {
+      "path": "05_Terraform_Plans/experiment_20261126_131054_453571/ENC-NO-KEY-ROTATION-SAFE__cross_file_variable/plan.json",
+      "sha256": "938692eed63478bc0ba2e6dc55bacd09563cd290712a07e36d7fd2cdcb8f6f64"
+    },
+    "ENC-NO-KEY-ROTATION-SAFE/local": {
+      "path": "05_Terraform_Plans/experiment_20261126_131054_453571/ENC-NO-KEY-ROTATION-SAFE__local/plan.json",
+      "sha256": "9bb0b50b9340e28fcd0de83c853af2d4b08a98b7f49d765edd1a9a1293507539"
+    },
+    "ENC-NO-KEY-ROTATION-SAFE/local_chain": {
+      "path": "05_Terraform_Plans/experiment_20261126_131054_453571/ENC-NO-KEY-ROTATION-SAFE__local_chain/plan.json",
+      "sha256": "9c495337e90424a7a5ead25142ebb2ee711a2f3e4569daf6a20bdddb03c7efdc"
+    },
+    "ENC-NO-KEY-ROTATION-SAFE/original": {
+      "path": "05_Terraform_Plans/plans_20261126_074740_096611/ENC-NO-KEY-ROTATION-SAFE/plan.json",
+      "sha256": "9fd71638d46097e39bd275e4fac0935605848a290d938a5015bde9b84fb857fb"
+    },
+    "ENC-NO-KEY-ROTATION-SAFE/variable": {
+      "path": "05_Terraform_Plans/experiment_20261126_131054_453571/ENC-NO-KEY-ROTATION-SAFE__variable/plan.json",
+      "sha256": "eea43bc7a5aa58d1a860085744d490ecd32225393c5731931d6aafc483c1492e"
+    },
+    "ENC-NO-KEY-ROTATION-VULN/conditional": {
+      "path": "05_Terraform_Plans/experiment_20261126_131054_453571/ENC-NO-KEY-ROTATION-VULN__conditional/plan.json",
+      "sha256": "fcd1c2172ca67f1655e8ddbd34a4a5dbfaa8ad41f379be7331ad72a444cc6338"
+    },
+    "ENC-NO-KEY-ROTATION-VULN/cross_file_variable": {
+      "path": "05_Terraform_Plans/experiment_20261126_131054_453571/ENC-NO-KEY-ROTATION-VULN__cross_file_variable/plan.json",
+      "sha256": "902a3185e65e4528117a5d053b33d81cad386f1f68e55f747caba36ef6d9de1a"
+    },
+    "ENC-NO-KEY-ROTATION-VULN/local": {
+      "path": "05_Terraform_Plans/experiment_20261126_131054_453571/ENC-NO-KEY-ROTATION-VULN__local/plan.json",
+      "sha256": "ae85b0ea4de4b94b6d69a3af902285ca3eb6a6a122f0e210752b0837109286c1"
+    },
+    "ENC-NO-KEY-ROTATION-VULN/local_chain": {
+      "path": "05_Terraform_Plans/experiment_20261126_131054_453571/ENC-NO-KEY-ROTATION-VULN__local_chain/plan.json",
+      "sha256": "95180bcb9e50b3ac14ec3fb995eb1da4ee48fc6000d536ac1f17bb696eaeaf5e"
+    },
+    "ENC-NO-KEY-ROTATION-VULN/original": {
+      "path": "05_Terraform_Plans/plans_20261126_074740_096611/ENC-NO-KEY-ROTATION-VULN/plan.json",
+      "sha256": "9ad14734a467159b473eec6df8a7900feb2f3f2e134bb3f8604f1c746ee2fe01"
+    },
+    "ENC-NO-KEY-ROTATION-VULN/variable": {
+      "path": "05_Terraform_Plans/experiment_20261126_131054_453571/ENC-NO-KEY-ROTATION-VULN__variable/plan.json",
+      "sha256": "92d926b95173d894d02842c8f8408172ed726f95fd6567131b5d4bb1de3379bb"
+    },
+    "ENC-UNENCRYPTED-DATABASE-SAFE/conditional": {
+      "path": "05_Terraform_Plans/experiment_20261126_131054_453571/ENC-UNENCRYPTED-DATABASE-SAFE__conditional/plan.json",
+      "sha256": "e4cc6e1f23a3e00caefd944fce176c7a926b0ec17a24133147e4fef3dc4b5576"
+    },
+    "ENC-UNENCRYPTED-DATABASE-SAFE/cross_file_variable": {
+      "path": "05_Terraform_Plans/experiment_20261126_131054_453571/ENC-UNENCRYPTED-DATABASE-SAFE__cross_file_variable/plan.json",
+      "sha256": "2da7e00f41d6fdda356a09cd09a43f2a44b002aaf82e9579e10a954738814256"
+    },
+    "ENC-UNENCRYPTED-DATABASE-SAFE/local": {
+      "path": "05_Terraform_Plans/experiment_20261126_131054_453571/ENC-UNENCRYPTED-DATABASE-SAFE__local/plan.json",
+      "sha256": "825fde37f8ec48d1b9c222efad2775971f5379452d5a6f93034b2b1fb2d4f291"
+    },
+    "ENC-UNENCRYPTED-DATABASE-SAFE/local_chain": {
+      "path": "05_Terraform_Plans/experiment_20261126_131054_453571/ENC-UNENCRYPTED-DATABASE-SAFE__local_chain/plan.json",
+      "sha256": "2b6ff337f1a24c45707c23f3ca535864f43f45c369e6164175a87cb6077a46d4"
+    },
+    "ENC-UNENCRYPTED-DATABASE-SAFE/original": {
+      "path": "05_Terraform_Plans/plans_20261126_074740_096611/ENC-UNENCRYPTED-DATABASE-SAFE/plan.json",
+      "sha256": "e22fcc39cad5ad4d05a3f407ae06d522ddd9fc68a5f9a5f3dbf0113158157873"
+    },
+    "ENC-UNENCRYPTED-DATABASE-SAFE/variable": {
+      "path": "05_Terraform_Plans/experiment_20261126_131054_453571/ENC-UNENCRYPTED-DATABASE-SAFE__variable/plan.json",
+      "sha256": "ca2c4424c336810929773cd31f231def5c725e89b03538147df9bb073c06abf3"
+    },
+    "ENC-UNENCRYPTED-DATABASE-VULN/conditional": {
+      "path": "05_Terraform_Plans/experiment_20261126_131054_453571/ENC-UNENCRYPTED-DATABASE-VULN__conditional/plan.json",
+      "sha256": "f618790e767dd94d696f7bcc3d6fc71928d0853635625f066510524241329f10"
+    },
+    "ENC-UNENCRYPTED-DATABASE-VULN/cross_file_variable": {
+      "path": "05_Terraform_Plans/experiment_20261126_131054_453571/ENC-UNENCRYPTED-DATABASE-VULN__cross_file_variable/plan.json",
+      "sha256": "dc751472034f88e00e37516da53a01928a1d2f3369758f74111acd55eae5cf71"
+    },
+    "ENC-UNENCRYPTED-DATABASE-VULN/local": {
+      "path": "05_Terraform_Plans/experiment_20261126_131054_453571/ENC-UNENCRYPTED-DATABASE-VULN__local/plan.json",
+      "sha256": "9caa637748aaf4997e65c89e73800a3e82b33b9fbc31b51b74418242de37265f"
+    },
+    "ENC-UNENCRYPTED-DATABASE-VULN/local_chain": {
+      "path": "05_Terraform_Plans/experiment_20261126_131054_453571/ENC-UNENCRYPTED-DATABASE-VULN__local_chain/plan.json",
+      "sha256": "339aa77ed1b2ad5f038ee69cdd770edab5d6ea3b0aae67ac0de7cc67dc0d46dd"
+    },
+    "ENC-UNENCRYPTED-DATABASE-VULN/original": {
+      "path": "05_Terraform_Plans/plans_20261126_074740_096611/ENC-UNENCRYPTED-DATABASE-VULN/plan.json",
+      "sha256": "3c5bd64c0d87c43d2d4b7dcb4c7e11b2553d2c46c1dc75d9c9bc989dc28fcf89"
+    },
+    "ENC-UNENCRYPTED-DATABASE-VULN/variable": {
+      "path": "05_Terraform_Plans/experiment_20261126_131054_453571/ENC-UNENCRYPTED-DATABASE-VULN__variable/plan.json",
+      "sha256": "5e860fa0bf5ba3c64bd530ec488f96ffb3aa9d492759494ccb2b68013948769a"
+    },
+    "ENC-UNENCRYPTED-VOLUME-SAFE/conditional": {
+      "path": "05_Terraform_Plans/experiment_20261126_131054_453571/ENC-UNENCRYPTED-VOLUME-SAFE__conditional/plan.json",
+      "sha256": "935107c8fec5f0014eb8a1d24e995e5eb591a21d639451962af465da80fe90fc"
+    },
+    "ENC-UNENCRYPTED-VOLUME-SAFE/cross_file_variable": {
+      "path": "05_Terraform_Plans/experiment_20261126_131054_453571/ENC-UNENCRYPTED-VOLUME-SAFE__cross_file_variable/plan.json",
+      "sha256": "594a7d2efac468889a137c12252cfd00d821868853f0fb6da209b457bc319c63"
+    },
+    "ENC-UNENCRYPTED-VOLUME-SAFE/local": {
+      "path": "05_Terraform_Plans/experiment_20261126_131054_453571/ENC-UNENCRYPTED-VOLUME-SAFE__local/plan.json",
+      "sha256": "4239eda80b2440c60ac75ba34f2ddaeabb0f54de0a496e2ba00659db3c1cc6e1"
+    },
+    "ENC-UNENCRYPTED-VOLUME-SAFE/local_chain": {
+      "path": "05_Terraform_Plans/experiment_20261126_131054_453571/ENC-UNENCRYPTED-VOLUME-SAFE__local_chain/plan.json",
+      "sha256": "2d43be753536f431bb5ad998815172adb8d4dded237976ac639a2ffbddf8e263"
+    },
+    "ENC-UNENCRYPTED-VOLUME-SAFE/original": {
+      "path": "05_Terraform_Plans/plans_20261126_074740_096611/ENC-UNENCRYPTED-VOLUME-SAFE/plan.json",
+      "sha256": "2a1d5fb7b4603874b758da6aed0b5e995fc7f80c6b692adb882ddbadd6681ec6"
+    },
+    "ENC-UNENCRYPTED-VOLUME-SAFE/variable": {
+      "path": "05_Terraform_Plans/experiment_20261126_131054_453571/ENC-UNENCRYPTED-VOLUME-SAFE__variable/plan.json",
+      "sha256": "661949529c0fd499efd503439fb647d22256dd3d2566eb708ea30bcad00f8b98"
+    },
+    "ENC-UNENCRYPTED-VOLUME-VULN/conditional": {
+      "path": "05_Terraform_Plans/experiment_20261126_131054_453571/ENC-UNENCRYPTED-VOLUME-VULN__conditional/plan.json",
+      "sha256": "53b4f1cc59f9697c46c4b96882594fb93305441fe1cd295440b47ad27bd2dc25"
+    },
+    "ENC-UNENCRYPTED-VOLUME-VULN/cross_file_variable": {
+      "path": "05_Terraform_Plans/experiment_20261126_131054_453571/ENC-UNENCRYPTED-VOLUME-VULN__cross_file_variable/plan.json",
+      "sha256": "2ed944f799ed986880d4012c0c873d7310901064d2f4869e8999cf3c244ededb"
+    },
+    "ENC-UNENCRYPTED-VOLUME-VULN/local": {
+      "path": "05_Terraform_Plans/experiment_20261126_131054_453571/ENC-UNENCRYPTED-VOLUME-VULN__local/plan.json",
+      "sha256": "a4e9e9d9e1734e5407ad611fb9d04cd63f54796b2f2cf215e5e81bdd776d258e"
+    },
+    "ENC-UNENCRYPTED-VOLUME-VULN/local_chain": {
+      "path": "05_Terraform_Plans/experiment_20261126_131054_453571/ENC-UNENCRYPTED-VOLUME-VULN__local_chain/plan.json",
+      "sha256": "c67fad1b2afe1a181160395ec7f51f642df6c7c006356231e7c6cb0c5e1552d1"
+    },
+    "ENC-UNENCRYPTED-VOLUME-VULN/original": {
+      "path": "05_Terraform_Plans/plans_20261126_074740_096611/ENC-UNENCRYPTED-VOLUME-VULN/plan.json",
+      "sha256": "bc7df710d58d87cc6574e206571ba4ad1aaacbae5f22177ef2e3ba57b83076f8"
+    },
+    "ENC-UNENCRYPTED-VOLUME-VULN/variable": {
+      "path": "05_Terraform_Plans/experiment_20261126_131054_453571/ENC-UNENCRYPTED-VOLUME-VULN__variable/plan.json",
+      "sha256": "44989a9eca78aa87eea87d8a4be984f95efffecdf52a97d8a5a0fb51550b6eae"
+    },
+    "MON-NO-LOG-ENCRYPTION-SAFE/conditional": {
+      "path": "05_Terraform_Plans/experiment_20261126_131054_453571/MON-NO-LOG-ENCRYPTION-SAFE__conditional/plan.json",
+      "sha256": "b5f9ce1658f6a70c084bf90d222b5ffa2150edc5cf81e4e3b2dc36614c76a065"
+    },
+    "MON-NO-LOG-ENCRYPTION-SAFE/cross_file_variable": {
+      "path": "05_Terraform_Plans/experiment_20261126_131054_453571/MON-NO-LOG-ENCRYPTION-SAFE__cross_file_variable/plan.json",
+      "sha256": "68c13f4929429a170dec1ee4e0142f84175bb007595759f41afc17db72ea6090"
+    },
+    "MON-NO-LOG-ENCRYPTION-SAFE/local": {
+      "path": "05_Terraform_Plans/experiment_20261126_131054_453571/MON-NO-LOG-ENCRYPTION-SAFE__local/plan.json",
+      "sha256": "cd01d2c7150b7a3672d35681b7997dbbef6c32549cbce857173d4801db8ed83c"
+    },
+    "MON-NO-LOG-ENCRYPTION-SAFE/local_chain": {
+      "path": "05_Terraform_Plans/experiment_20261126_131054_453571/MON-NO-LOG-ENCRYPTION-SAFE__local_chain/plan.json",
+      "sha256": "7722a25fab1d66013f7b2501d28f111b9089cd55b4f39888d9eabc2143d73b25"
+    },
+    "MON-NO-LOG-ENCRYPTION-SAFE/original": {
+      "path": "05_Terraform_Plans/plans_20261126_074740_096611/MON-NO-LOG-ENCRYPTION-SAFE/plan.json",
+      "sha256": "40298b1e5c5526d005fbaeb8d6e073cd7c610d057e72123a1144eb204b2552cb"
+    },
+    "MON-NO-LOG-ENCRYPTION-SAFE/variable": {
+      "path": "05_Terraform_Plans/experiment_20261126_131054_453571/MON-NO-LOG-ENCRYPTION-SAFE__variable/plan.json",
+      "sha256": "09717a468b14033ae90f6652d71cbbb72359d982fe880b42eebc8c1584e8aab6"
+    },
+    "MON-NO-LOG-ENCRYPTION-VULN/conditional": {
+      "path": "05_Terraform_Plans/experiment_20261126_131054_453571/MON-NO-LOG-ENCRYPTION-VULN__conditional/plan.json",
+      "sha256": "781bb8a404aa4d0468735d4a4a226b3fcf37e62a4dbfbc76095cdf3043a4498f"
+    },
+    "MON-NO-LOG-ENCRYPTION-VULN/cross_file_variable": {
+      "path": "05_Terraform_Plans/experiment_20261126_131054_453571/MON-NO-LOG-ENCRYPTION-VULN__cross_file_variable/plan.json",
+      "sha256": "d799fa407d1d6c7231580ed370d624a37f9523ffee2b1b058c47c70a565c9b48"
+    },
+    "MON-NO-LOG-ENCRYPTION-VULN/local": {
+      "path": "05_Terraform_Plans/experiment_20261126_131054_453571/MON-NO-LOG-ENCRYPTION-VULN__local/plan.json",
+      "sha256": "5f8418d7f50196d4f6bfae0add5cec72208ae06eebd9c2ac13334c9932067b14"
+    },
+    "MON-NO-LOG-ENCRYPTION-VULN/local_chain": {
+      "path": "05_Terraform_Plans/experiment_20261126_131054_453571/MON-NO-LOG-ENCRYPTION-VULN__local_chain/plan.json",
+      "sha256": "030cbb6bae198b458fbe73baaced61870c5934af74042a838258cc0008e00a61"
+    },
+    "MON-NO-LOG-ENCRYPTION-VULN/original": {
+      "path": "05_Terraform_Plans/plans_20261126_074740_096611/MON-NO-LOG-ENCRYPTION-VULN/plan.json",
+      "sha256": "de2e3f4d3b92cb33fe1d0ef84d31a8c483a9a182e2bfaaeea2098bad08f4dfc8"
+    },
+    "MON-NO-LOG-ENCRYPTION-VULN/variable": {
+      "path": "05_Terraform_Plans/experiment_20261126_131054_453571/MON-NO-LOG-ENCRYPTION-VULN__variable/plan.json",
+      "sha256": "b0163b617fc404a3fb2591ce9e855f66d691dee4d2f5f5201b8e32722041c1b4"
+    },
+    "MON-NO-TRAIL-VALIDATION-SAFE/conditional": {
+      "path": "05_Terraform_Plans/experiment_20261126_131054_453571/MON-NO-TRAIL-VALIDATION-SAFE__conditional/plan.json",
+      "sha256": "17d8efaa3d5ffb76f4330a9f8fa92cf7950cfdc8f60d34709e64160a63ce1618"
+    },
+    "MON-NO-TRAIL-VALIDATION-SAFE/cross_file_variable": {
+      "path": "05_Terraform_Plans/experiment_20261126_131054_453571/MON-NO-TRAIL-VALIDATION-SAFE__cross_file_variable/plan.json",
+      "sha256": "45d18415c2bfef1900f18b0ae4e87e1d2f477c2a01a5916a074718223bb38f77"
+    },
+    "MON-NO-TRAIL-VALIDATION-SAFE/local": {
+      "path": "05_Terraform_Plans/experiment_20261126_131054_453571/MON-NO-TRAIL-VALIDATION-SAFE__local/plan.json",
+      "sha256": "0b594260153d10c8b05bca78d051e57c75c33a78e3e5d8edc471453fcf73d0f2"
+    },
+    "MON-NO-TRAIL-VALIDATION-SAFE/local_chain": {
+      "path": "05_Terraform_Plans/experiment_20261126_131054_453571/MON-NO-TRAIL-VALIDATION-SAFE__local_chain/plan.json",
+      "sha256": "65cdcbb7f535e112221bfc9864b2e4ba405fc0a3a98996af6d89a2d7b1841d72"
+    },
+    "MON-NO-TRAIL-VALIDATION-SAFE/original": {
+      "path": "05_Terraform_Plans/plans_20261126_074740_096611/MON-NO-TRAIL-VALIDATION-SAFE/plan.json",
+      "sha256": "76ccab0a843e0d6f02d1a53e8764c98971754bdd0680ed3b42dfbdbea506a2a1"
+    },
+    "MON-NO-TRAIL-VALIDATION-SAFE/variable": {
+      "path": "05_Terraform_Plans/experiment_20261126_131054_453571/MON-NO-TRAIL-VALIDATION-SAFE__variable/plan.json",
+      "sha256": "5fe083520a0e17f4507a4db993a9b9766905e1cde0fe5184e3365874d5097920"
+    },
+    "MON-NO-TRAIL-VALIDATION-VULN/conditional": {
+      "path": "05_Terraform_Plans/experiment_20261126_131054_453571/MON-NO-TRAIL-VALIDATION-VULN__conditional/plan.json",
+      "sha256": "a2bbbf4561cb1527d7ce044dc5d367cc72db03d9aaed2467de40a561bd6d9e90"
+    },
+    "MON-NO-TRAIL-VALIDATION-VULN/cross_file_variable": {
+      "path": "05_Terraform_Plans/experiment_20261126_131054_453571/MON-NO-TRAIL-VALIDATION-VULN__cross_file_variable/plan.json",
+      "sha256": "d333a09e5b1cc0406bcf5de510409960e02b49223cfa0ecc8a14c78d54c0cb1c"
+    },
+    "MON-NO-TRAIL-VALIDATION-VULN/local": {
+      "path": "05_Terraform_Plans/experiment_20261126_131054_453571/MON-NO-TRAIL-VALIDATION-VULN__local/plan.json",
+      "sha256": "f6975c8c005df90dca4f93a02ca27e2a739b7ac6ef1526fd2c0399bc4a4d341b"
+    },
+    "MON-NO-TRAIL-VALIDATION-VULN/local_chain": {
+      "path": "05_Terraform_Plans/experiment_20261126_131054_453571/MON-NO-TRAIL-VALIDATION-VULN__local_chain/plan.json",
+      "sha256": "85bbdfc1c384bec36c2de784a6218960349ff66575e282d47cb4646239bd713d"
+    },
+    "MON-NO-TRAIL-VALIDATION-VULN/original": {
+      "path": "05_Terraform_Plans/plans_20261126_074740_096611/MON-NO-TRAIL-VALIDATION-VULN/plan.json",
+      "sha256": "5171d332aa68ce10e3354930b72c91d150ca912bef6c939b0e0415fb5be80c6c"
+    },
+    "MON-NO-TRAIL-VALIDATION-VULN/variable": {
+      "path": "05_Terraform_Plans/experiment_20261126_131054_453571/MON-NO-TRAIL-VALIDATION-VULN__variable/plan.json",
+      "sha256": "8e9dbc099443e87bf0d50eeec6276a498bc2cfe8d8832147f8862b6db7ee65e7"
+    },
+    "MON-TRAIL-NOT-MULTIREGION-SAFE/conditional": {
+      "path": "05_Terraform_Plans/experiment_20261126_131054_453571/MON-TRAIL-NOT-MULTIREGION-SAFE__conditional/plan.json",
+      "sha256": "d0556804e05844e77fd77249edaef6ce89d775c05c6180be46b4937448390ec2"
+    },
+    "MON-TRAIL-NOT-MULTIREGION-SAFE/cross_file_variable": {
+      "path": "05_Terraform_Plans/experiment_20261126_131054_453571/MON-TRAIL-NOT-MULTIREGION-SAFE__cross_file_variable/plan.json",
+      "sha256": "5ffa79c97a2de6e5a4a7be03c16fb82ae6b55b3442a4bccba9311e84a961ac54"
+    },
+    "MON-TRAIL-NOT-MULTIREGION-SAFE/local": {
+      "path": "05_Terraform_Plans/experiment_20261126_131054_453571/MON-TRAIL-NOT-MULTIREGION-SAFE__local/plan.json",
+      "sha256": "0bad85744697990ea845931518d228c467486aa748f9ce8d01b533ca642338c6"
+    },
+    "MON-TRAIL-NOT-MULTIREGION-SAFE/local_chain": {
+      "path": "05_Terraform_Plans/experiment_20261126_131054_453571/MON-TRAIL-NOT-MULTIREGION-SAFE__local_chain/plan.json",
+      "sha256": "2e433946733c2622091a5ecb2c0ffed2dc3d86966b21a3dbf21f6282a8e41fba"
+    },
+    "MON-TRAIL-NOT-MULTIREGION-SAFE/original": {
+      "path": "05_Terraform_Plans/plans_20261126_074740_096611/MON-TRAIL-NOT-MULTIREGION-SAFE/plan.json",
+      "sha256": "be85c13bfc91ec29d7244d63990e449d32afd65cf197497e80e4a73c4420725e"
+    },
+    "MON-TRAIL-NOT-MULTIREGION-SAFE/variable": {
+      "path": "05_Terraform_Plans/experiment_20261126_131054_453571/MON-TRAIL-NOT-MULTIREGION-SAFE__variable/plan.json",
+      "sha256": "f151b8fa75eaa36b521dd47faf3f4fbe05af9eb860729e10065f16c759f413ed"
+    },
+    "MON-TRAIL-NOT-MULTIREGION-VULN/conditional": {
+      "path": "05_Terraform_Plans/experiment_20261126_131054_453571/MON-TRAIL-NOT-MULTIREGION-VULN__conditional/plan.json",
+      "sha256": "69dacb942b468833a3f489b89a7378d5378ef8b8c5918b09263beb9891a23c51"
+    },
+    "MON-TRAIL-NOT-MULTIREGION-VULN/cross_file_variable": {
+      "path": "05_Terraform_Plans/experiment_20261126_131054_453571/MON-TRAIL-NOT-MULTIREGION-VULN__cross_file_variable/plan.json",
+      "sha256": "91b04917d64e91c00e364979ae32c80100c64e17a0d62c8ceba1ac63de5c0956"
+    },
+    "MON-TRAIL-NOT-MULTIREGION-VULN/local": {
+      "path": "05_Terraform_Plans/experiment_20261126_131054_453571/MON-TRAIL-NOT-MULTIREGION-VULN__local/plan.json",
+      "sha256": "9aad0d3dd7ba52aa6c16268284084bbd15c5b589f1ab6a2ed6a84671c2ac1077"
+    },
+    "MON-TRAIL-NOT-MULTIREGION-VULN/local_chain": {
+      "path": "05_Terraform_Plans/experiment_20261126_131054_453571/MON-TRAIL-NOT-MULTIREGION-VULN__local_chain/plan.json",
+      "sha256": "889c28615a131f4cee74c4dca0e15ec204d53b7cc3b0760ca5bf34a7a56773dc"
+    },
+    "MON-TRAIL-NOT-MULTIREGION-VULN/original": {
+      "path": "05_Terraform_Plans/plans_20261126_074740_096611/MON-TRAIL-NOT-MULTIREGION-VULN/plan.json",
+      "sha256": "6d7f73169cc96f3cccff6ffa86a55e1f547ffe1056f7db9e3c4289d901b166af"
+    },
+    "MON-TRAIL-NOT-MULTIREGION-VULN/variable": {
+      "path": "05_Terraform_Plans/experiment_20261126_131054_453571/MON-TRAIL-NOT-MULTIREGION-VULN__variable/plan.json",
+      "sha256": "9a6c8a1a3a08c5bfe933c884649b2828876dc7ed45e0f711563a38c3de4571c3"
+    },
+    "NET-ALB-INVALID-HEADERS-SAFE/conditional": {
+      "path": "05_Terraform_Plans/experiment_20261126_131054_453571/NET-ALB-INVALID-HEADERS-SAFE__conditional/plan.json",
+      "sha256": "20d772d25743fe9be371184f3a0352b6da47541a07bbae6e9fcc5cee8b734869"
+    },
+    "NET-ALB-INVALID-HEADERS-SAFE/cross_file_variable": {
+      "path": "05_Terraform_Plans/experiment_20261126_131054_453571/NET-ALB-INVALID-HEADERS-SAFE__cross_file_variable/plan.json",
+      "sha256": "85bad33d3e78df717c48635e75e511f00d97c2818abfee80945a3adcb293dd44"
+    },
+    "NET-ALB-INVALID-HEADERS-SAFE/local": {
+      "path": "05_Terraform_Plans/experiment_20261126_131054_453571/NET-ALB-INVALID-HEADERS-SAFE__local/plan.json",
+      "sha256": "cc641bbde6cc4bc9484d2e0c16e08c4466948a5075d1acedcbb19cf87164664e"
+    },
+    "NET-ALB-INVALID-HEADERS-SAFE/local_chain": {
+      "path": "05_Terraform_Plans/experiment_20261126_131054_453571/NET-ALB-INVALID-HEADERS-SAFE__local_chain/plan.json",
+      "sha256": "78c3dd0b955a1c1d86b2aafe6d48e44aff678adf15f9d846e853240c842c535e"
+    },
+    "NET-ALB-INVALID-HEADERS-SAFE/original": {
+      "path": "05_Terraform_Plans/plans_20261126_074740_096611/NET-ALB-INVALID-HEADERS-SAFE/plan.json",
+      "sha256": "3988b9c57b7963264e6d847de60bf641f3fe028172a079cd334aab0089d421ab"
+    },
+    "NET-ALB-INVALID-HEADERS-SAFE/variable": {
+      "path": "05_Terraform_Plans/experiment_20261126_131054_453571/NET-ALB-INVALID-HEADERS-SAFE__variable/plan.json",
+      "sha256": "d6d8039b7e9ca42b2943fa43516190a64a7134fcd6289e811322056033970f3b"
+    },
+    "NET-ALB-INVALID-HEADERS-VULN/conditional": {
+      "path": "05_Terraform_Plans/experiment_20261126_131054_453571/NET-ALB-INVALID-HEADERS-VULN__conditional/plan.json",
+      "sha256": "c441b3664ae974d692095b9b0f1dd3b46d5150232471d8d49eb4c1e07664c0af"
+    },
+    "NET-ALB-INVALID-HEADERS-VULN/cross_file_variable": {
+      "path": "05_Terraform_Plans/experiment_20261126_131054_453571/NET-ALB-INVALID-HEADERS-VULN__cross_file_variable/plan.json",
+      "sha256": "c570fe2a96cdafbc2b1b1ec44f5f1be2e4edc3237bbfdd7f85b2b1708fb81fdd"
+    },
+    "NET-ALB-INVALID-HEADERS-VULN/local": {
+      "path": "05_Terraform_Plans/experiment_20261126_131054_453571/NET-ALB-INVALID-HEADERS-VULN__local/plan.json",
+      "sha256": "fced6644673b5178394b65ea71b7bab3e0f9e88a0b0da58097ded660e9c57634"
+    },
+    "NET-ALB-INVALID-HEADERS-VULN/local_chain": {
+      "path": "05_Terraform_Plans/experiment_20261126_131054_453571/NET-ALB-INVALID-HEADERS-VULN__local_chain/plan.json",
+      "sha256": "36ed4c0ff29823dee69a9487632f06eb9c4b19a808a051d1eaf4a2a61be4ab1e"
+    },
+    "NET-ALB-INVALID-HEADERS-VULN/original": {
+      "path": "05_Terraform_Plans/plans_20261126_074740_096611/NET-ALB-INVALID-HEADERS-VULN/plan.json",
+      "sha256": "e6d2e5ea6bed70bf4bc77939ab12d4f352d354da1d410822f9c8a45db3228fd9"
+    },
+    "NET-ALB-INVALID-HEADERS-VULN/variable": {
+      "path": "05_Terraform_Plans/experiment_20261126_131054_453571/NET-ALB-INVALID-HEADERS-VULN__variable/plan.json",
+      "sha256": "e8d05926fe2efa503e95190089a1135084ca32519c59e33a05446d2ffc9ec34c"
+    },
+    "NET-NO-FLOW-LOGS-SAFE/conditional": {
+      "path": "05_Terraform_Plans/experiment_20261126_131054_453571/NET-NO-FLOW-LOGS-SAFE__conditional/plan.json",
+      "sha256": "dba3878adc9ebea6229734c5002ffed0f7f8910a523f02260f8779f96a000a98"
+    },
+    "NET-NO-FLOW-LOGS-SAFE/cross_file_variable": {
+      "path": "05_Terraform_Plans/experiment_20261126_131054_453571/NET-NO-FLOW-LOGS-SAFE__cross_file_variable/plan.json",
+      "sha256": "4941bdc581596fc76cc216ad4e26b4e6df6cc2d5018ac13f4f4b0f633cab5cfe"
+    },
+    "NET-NO-FLOW-LOGS-SAFE/local": {
+      "path": "05_Terraform_Plans/experiment_20261126_131054_453571/NET-NO-FLOW-LOGS-SAFE__local/plan.json",
+      "sha256": "424088fa55f6607a38f09d9509f1b2b3977b95180592b1fe75cc00619b887a4e"
+    },
+    "NET-NO-FLOW-LOGS-SAFE/local_chain": {
+      "path": "05_Terraform_Plans/experiment_20261126_131054_453571/NET-NO-FLOW-LOGS-SAFE__local_chain/plan.json",
+      "sha256": "cd676c5180116f662a848b57605f2f3fd58e5f84278d5fa9fa4b3388236284ed"
+    },
+    "NET-NO-FLOW-LOGS-SAFE/original": {
+      "path": "05_Terraform_Plans/plans_20261126_074740_096611/NET-NO-FLOW-LOGS-SAFE/plan.json",
+      "sha256": "e4a328d4642d224299a1206bdb976e7c72656c29565b6b86a6533fa9671bf289"
+    },
+    "NET-NO-FLOW-LOGS-SAFE/variable": {
+      "path": "05_Terraform_Plans/experiment_20261126_131054_453571/NET-NO-FLOW-LOGS-SAFE__variable/plan.json",
+      "sha256": "47002e0ec39572ed0a0c123d8e7f6e9f0a455ce0e5fd2431fbceac574aee2a23"
+    },
+    "NET-NO-FLOW-LOGS-VULN/conditional": {
+      "path": "05_Terraform_Plans/experiment_20261126_131054_453571/NET-NO-FLOW-LOGS-VULN__conditional/plan.json",
+      "sha256": "62c6f4415c238ff8ba807fa7ba8bf131bbf46a6da91eb9014d282804ffcf3947"
+    },
+    "NET-NO-FLOW-LOGS-VULN/cross_file_variable": {
+      "path": "05_Terraform_Plans/experiment_20261126_131054_453571/NET-NO-FLOW-LOGS-VULN__cross_file_variable/plan.json",
+      "sha256": "33e36d8b9318374601675a68bef421d60f4b4e885ae5b4254046f9e6ebf2ef67"
+    },
+    "NET-NO-FLOW-LOGS-VULN/local": {
+      "path": "05_Terraform_Plans/experiment_20261126_131054_453571/NET-NO-FLOW-LOGS-VULN__local/plan.json",
+      "sha256": "6b37591c2a7611dd6c6d2130c75ca8cd54ade80422d7b6fc54f21d865fd45c4a"
+    },
+    "NET-NO-FLOW-LOGS-VULN/local_chain": {
+      "path": "05_Terraform_Plans/experiment_20261126_131054_453571/NET-NO-FLOW-LOGS-VULN__local_chain/plan.json",
+      "sha256": "505f78efaa45e1f830d918fc851b956fbd71565638d151310f737642ca59ae4d"
+    },
+    "NET-NO-FLOW-LOGS-VULN/original": {
+      "path": "05_Terraform_Plans/plans_20261126_074740_096611/NET-NO-FLOW-LOGS-VULN/plan.json",
+      "sha256": "dec40369d339e0b77e0e5cadfac7917a9d23a07abb899227d0275e04a3ede2f8"
+    },
+    "NET-NO-FLOW-LOGS-VULN/variable": {
+      "path": "05_Terraform_Plans/experiment_20261126_131054_453571/NET-NO-FLOW-LOGS-VULN__variable/plan.json",
+      "sha256": "f61ad26a13e8be4f1c48197f0cac9a54b772a84e7235a53a1c7bafe78908ea0a"
+    },
+    "NET-NO-HTTPS-REDIRECT-SAFE/conditional": {
+      "path": "05_Terraform_Plans/experiment_20261126_131054_453571/NET-NO-HTTPS-REDIRECT-SAFE__conditional/plan.json",
+      "sha256": "df8c695f2e61d315fb94b4ab9ab7f373efb7f298be3b1826918d8daf51cc6ab9"
+    },
+    "NET-NO-HTTPS-REDIRECT-SAFE/cross_file_variable": {
+      "path": "05_Terraform_Plans/experiment_20261126_131054_453571/NET-NO-HTTPS-REDIRECT-SAFE__cross_file_variable/plan.json",
+      "sha256": "462f3f3c61956d2193da73687daa438706999c1e035089e4e5bb1cf5023805f5"
+    },
+    "NET-NO-HTTPS-REDIRECT-SAFE/local": {
+      "path": "05_Terraform_Plans/experiment_20261126_131054_453571/NET-NO-HTTPS-REDIRECT-SAFE__local/plan.json",
+      "sha256": "2c468159472ae23db3cbe5fe2e05719fd10253bca3f5bfd6ca87ec7be8fa1a86"
+    },
+    "NET-NO-HTTPS-REDIRECT-SAFE/local_chain": {
+      "path": "05_Terraform_Plans/experiment_20261126_131054_453571/NET-NO-HTTPS-REDIRECT-SAFE__local_chain/plan.json",
+      "sha256": "7e4179db8c9fb2160af642c25036c91160d0707208ddb818a3205100569a1a27"
+    },
+    "NET-NO-HTTPS-REDIRECT-SAFE/original": {
+      "path": "05_Terraform_Plans/plans_20261126_074740_096611/NET-NO-HTTPS-REDIRECT-SAFE/plan.json",
+      "sha256": "811a080ae1a5a32a5b41eb5ded04438ac4a54fc2446b0ffe83acf371fe272bc6"
+    },
+    "NET-NO-HTTPS-REDIRECT-SAFE/variable": {
+      "path": "05_Terraform_Plans/experiment_20261126_131054_453571/NET-NO-HTTPS-REDIRECT-SAFE__variable/plan.json",
+      "sha256": "5644df3b902236c2cd474d083339fa2f284b28e2d57366ad8b418598eec56bdd"
+    },
+    "NET-NO-HTTPS-REDIRECT-VULN/conditional": {
+      "path": "05_Terraform_Plans/experiment_20261126_131054_453571/NET-NO-HTTPS-REDIRECT-VULN__conditional/plan.json",
+      "sha256": "a74e1a002588018aaca4487e234b6496d17eb7153075bfac9e698c8344ca90fb"
+    },
+    "NET-NO-HTTPS-REDIRECT-VULN/cross_file_variable": {
+      "path": "05_Terraform_Plans/experiment_20261126_131054_453571/NET-NO-HTTPS-REDIRECT-VULN__cross_file_variable/plan.json",
+      "sha256": "bd0ab917a5d8eeb1d7d9ebb61b089836ee1cf9ac402d881cf215ebd945fcfa95"
+    },
+    "NET-NO-HTTPS-REDIRECT-VULN/local": {
+      "path": "05_Terraform_Plans/experiment_20261126_131054_453571/NET-NO-HTTPS-REDIRECT-VULN__local/plan.json",
+      "sha256": "1633095cabb8105a969ec6d9fe7d475f526749616359dd29a05b05604628aafc"
+    },
+    "NET-NO-HTTPS-REDIRECT-VULN/local_chain": {
+      "path": "05_Terraform_Plans/experiment_20261126_131054_453571/NET-NO-HTTPS-REDIRECT-VULN__local_chain/plan.json",
+      "sha256": "f24ed6e8da051699946b09f562337277ca748d78be8cbfec006300eefbb5bafa"
+    },
+    "NET-NO-HTTPS-REDIRECT-VULN/original": {
+      "path": "05_Terraform_Plans/plans_20261126_074740_096611/NET-NO-HTTPS-REDIRECT-VULN/plan.json",
+      "sha256": "0c7d8d27e32fe2a5b56ae5414ae9bdd82a5230213d25aa3374d1e91ac0247541"
+    },
+    "NET-NO-HTTPS-REDIRECT-VULN/variable": {
+      "path": "05_Terraform_Plans/experiment_20261126_131054_453571/NET-NO-HTTPS-REDIRECT-VULN__variable/plan.json",
+      "sha256": "1e06260be897f155e920eac2fa3ac25a6f8a908baa0921a55fb6917c7c0bc341"
+    },
+    "SRV-NO-API-AUTHORIZATION-SAFE/conditional": {
+      "path": "05_Terraform_Plans/experiment_20261126_131054_453571/SRV-NO-API-AUTHORIZATION-SAFE__conditional/plan.json",
+      "sha256": "5ed47768e399260a3a500bd3f385b4a0c35a6dafdb5a531cce6ee7e95ccf5106"
+    },
+    "SRV-NO-API-AUTHORIZATION-SAFE/cross_file_variable": {
+      "path": "05_Terraform_Plans/experiment_20261126_131054_453571/SRV-NO-API-AUTHORIZATION-SAFE__cross_file_variable/plan.json",
+      "sha256": "78f22bc4562e3594cf4f357b7a14fe21799797b27b730c492f1e5e611c2de2c7"
+    },
+    "SRV-NO-API-AUTHORIZATION-SAFE/local": {
+      "path": "05_Terraform_Plans/experiment_20261126_131054_453571/SRV-NO-API-AUTHORIZATION-SAFE__local/plan.json",
+      "sha256": "0db607e162d188ff6c28555c6ad40791e84083b96a3cdec126fe81f5e119a330"
+    },
+    "SRV-NO-API-AUTHORIZATION-SAFE/local_chain": {
+      "path": "05_Terraform_Plans/experiment_20261126_131054_453571/SRV-NO-API-AUTHORIZATION-SAFE__local_chain/plan.json",
+      "sha256": "02a80f71d855c41772ab03d576585fe1d7eaca756bce35cbd3fd36b80aa360cb"
+    },
+    "SRV-NO-API-AUTHORIZATION-SAFE/original": {
+      "path": "05_Terraform_Plans/plans_20261126_074740_096611/SRV-NO-API-AUTHORIZATION-SAFE/plan.json",
+      "sha256": "8bde5d1a57d868b32b2e91e42596bd4b410ce19a8417a37ef84e3b8f346b9034"
+    },
+    "SRV-NO-API-AUTHORIZATION-SAFE/variable": {
+      "path": "05_Terraform_Plans/experiment_20261126_131054_453571/SRV-NO-API-AUTHORIZATION-SAFE__variable/plan.json",
+      "sha256": "45c2dcbbfcb68bc4485ab3cddbbebe34a6fab449d76e3ecf40434143be3405c5"
+    },
+    "SRV-NO-API-AUTHORIZATION-VULN/conditional": {
+      "path": "05_Terraform_Plans/experiment_20261126_131054_453571/SRV-NO-API-AUTHORIZATION-VULN__conditional/plan.json",
+      "sha256": "fd3b22512ceaaa02b36769dcd913e2aff28d861238583eaefef795d79ff24e09"
+    },
+    "SRV-NO-API-AUTHORIZATION-VULN/cross_file_variable": {
+      "path": "05_Terraform_Plans/experiment_20261126_131054_453571/SRV-NO-API-AUTHORIZATION-VULN__cross_file_variable/plan.json",
+      "sha256": "4f2482d6e1a3a259bc94c5b4edceb10e7ed0b60da6f58a71f4610ab7424a447e"
+    },
+    "SRV-NO-API-AUTHORIZATION-VULN/local": {
+      "path": "05_Terraform_Plans/experiment_20261126_131054_453571/SRV-NO-API-AUTHORIZATION-VULN__local/plan.json",
+      "sha256": "c943164371b9ff67e0eca41a1da43aaea5fc7c7075088a3d5faacc0c62602880"
+    },
+    "SRV-NO-API-AUTHORIZATION-VULN/local_chain": {
+      "path": "05_Terraform_Plans/experiment_20261126_131054_453571/SRV-NO-API-AUTHORIZATION-VULN__local_chain/plan.json",
+      "sha256": "ab34b613c96ebcee4bc4e1722db79777eb8c977fdaac45b3c1a5445a223db4af"
+    },
+    "SRV-NO-API-AUTHORIZATION-VULN/original": {
+      "path": "05_Terraform_Plans/plans_20261126_074740_096611/SRV-NO-API-AUTHORIZATION-VULN/plan.json",
+      "sha256": "b43bcd7575b449a337c9574caccda92678ee7e45e6e344303e43883e024dd7a6"
+    },
+    "SRV-NO-API-AUTHORIZATION-VULN/variable": {
+      "path": "05_Terraform_Plans/experiment_20261126_131054_453571/SRV-NO-API-AUTHORIZATION-VULN__variable/plan.json",
+      "sha256": "ebb7286c9a6624a2110255b3b286500d7edc0e384d1530a209f2f1d9542bcdee"
+    },
+    "STO-PUBLIC-BUCKET-SAFE/conditional": {
+      "path": "05_Terraform_Plans/experiment_20261126_131054_453571/STO-PUBLIC-BUCKET-SAFE__conditional/plan.json",
+      "sha256": "b0df483e0c9997775cc30f8ed49ec7d69cb63d0e2964bb3b8d55038521473bc7"
+    },
+    "STO-PUBLIC-BUCKET-SAFE/cross_file_variable": {
+      "path": "05_Terraform_Plans/experiment_20261126_131054_453571/STO-PUBLIC-BUCKET-SAFE__cross_file_variable/plan.json",
+      "sha256": "4a7bca14228e3e0e28baa39d1c50e20b9393f4c4c6a34745137c303575375479"
+    },
+    "STO-PUBLIC-BUCKET-SAFE/local": {
+      "path": "05_Terraform_Plans/experiment_20261126_131054_453571/STO-PUBLIC-BUCKET-SAFE__local/plan.json",
+      "sha256": "38498a855aee8569d0c0b041e7e97946b3d51e9fe06c1694c52efec7ecc62e59"
+    },
+    "STO-PUBLIC-BUCKET-SAFE/local_chain": {
+      "path": "05_Terraform_Plans/experiment_20261126_131054_453571/STO-PUBLIC-BUCKET-SAFE__local_chain/plan.json",
+      "sha256": "a86a49920c9406ff54c547bca201b9551b76658fe981affc4b52fb0394cd893e"
+    },
+    "STO-PUBLIC-BUCKET-SAFE/original": {
+      "path": "05_Terraform_Plans/plans_20261126_074740_096611/STO-PUBLIC-BUCKET-SAFE/plan.json",
+      "sha256": "c0ce3efb9c27f6dd9d7f94965e07b68fa614649e038bcbc3cce47f8a59f48b3e"
+    },
+    "STO-PUBLIC-BUCKET-SAFE/variable": {
+      "path": "05_Terraform_Plans/experiment_20261126_131054_453571/STO-PUBLIC-BUCKET-SAFE__variable/plan.json",
+      "sha256": "a92f9517a093239df484e3c5e8e41a8c3c51b344fbb33a0d17b9d3688673a2fd"
+    },
+    "STO-PUBLIC-BUCKET-VULN/conditional": {
+      "path": "05_Terraform_Plans/experiment_20261126_131054_453571/STO-PUBLIC-BUCKET-VULN__conditional/plan.json",
+      "sha256": "c29b0e1691253d66fd24bf025c3f2e44ceb8db167ab0754c540b736611d9e227"
+    },
+    "STO-PUBLIC-BUCKET-VULN/cross_file_variable": {
+      "path": "05_Terraform_Plans/experiment_20261126_131054_453571/STO-PUBLIC-BUCKET-VULN__cross_file_variable/plan.json",
+      "sha256": "ddc7dad509e6a8bf35f4625b72344802de516b0ee0b3c7ef3e96b8cb2f001a81"
+    },
+    "STO-PUBLIC-BUCKET-VULN/local": {
+      "path": "05_Terraform_Plans/experiment_20261126_131054_453571/STO-PUBLIC-BUCKET-VULN__local/plan.json",
+      "sha256": "078fadcaeb470c174f7678c9b72416b80f4ed48996b9f351344b56c7877ad323"
+    },
+    "STO-PUBLIC-BUCKET-VULN/local_chain": {
+      "path": "05_Terraform_Plans/experiment_20261126_131054_453571/STO-PUBLIC-BUCKET-VULN__local_chain/plan.json",
+      "sha256": "63d78569c3da803474e3677e7a3a8b9761f2bf7eca36b75c74975fe77b19bee0"
+    },
+    "STO-PUBLIC-BUCKET-VULN/original": {
+      "path": "05_Terraform_Plans/plans_20261126_074740_096611/STO-PUBLIC-BUCKET-VULN/plan.json",
+      "sha256": "44762f62f7b8c7d692d18eb19916f7a3ed48d32816d926b49f52840426e60bfb"
+    },
+    "STO-PUBLIC-BUCKET-VULN/variable": {
+      "path": "05_Terraform_Plans/experiment_20261126_131054_453571/STO-PUBLIC-BUCKET-VULN__variable/plan.json",
+      "sha256": "12706a242631b51376867b312d42d2b769c89c9c7e39160d06d5a59835ae00c0"
+    },
+    "STO-PUBLIC-DATABASE-SAFE/conditional": {
+      "path": "05_Terraform_Plans/experiment_20261126_131054_453571/STO-PUBLIC-DATABASE-SAFE__conditional/plan.json",
+      "sha256": "65b9deead93c09ddef802fb7e35e1553429339b574d1548032b7ae02573b7194"
+    },
+    "STO-PUBLIC-DATABASE-SAFE/cross_file_variable": {
+      "path": "05_Terraform_Plans/experiment_20261126_131054_453571/STO-PUBLIC-DATABASE-SAFE__cross_file_variable/plan.json",
+      "sha256": "5d895aee0f334a99241e99285908faa10cc6f73b56af7a127a0d23c43b5b83fb"
+    },
+    "STO-PUBLIC-DATABASE-SAFE/local": {
+      "path": "05_Terraform_Plans/experiment_20261126_131054_453571/STO-PUBLIC-DATABASE-SAFE__local/plan.json",
+      "sha256": "c5c818e112f68d1c9c6da96b3e2d2955c51ae0ec5e50389f68d58884235d3237"
+    },
+    "STO-PUBLIC-DATABASE-SAFE/local_chain": {
+      "path": "05_Terraform_Plans/experiment_20261126_131054_453571/STO-PUBLIC-DATABASE-SAFE__local_chain/plan.json",
+      "sha256": "bb150bbf48ccc2e3a24ae4cfa67b4bc5d3e734487ba1fde3a0013cc89e0ea0e6"
+    },
+    "STO-PUBLIC-DATABASE-SAFE/original": {
+      "path": "05_Terraform_Plans/plans_20261126_074740_096611/STO-PUBLIC-DATABASE-SAFE/plan.json",
+      "sha256": "7b3798e0ac0f647021dea4664659ca25921f92cb449eb31798b1d915f113b5bd"
+    },
+    "STO-PUBLIC-DATABASE-SAFE/variable": {
+      "path": "05_Terraform_Plans/experiment_20261126_131054_453571/STO-PUBLIC-DATABASE-SAFE__variable/plan.json",
+      "sha256": "b94f0eb06725f0c8fc076f3fc3118a6006c690d67c374fa4dae9fa637c90c91d"
+    },
+    "STO-PUBLIC-DATABASE-VULN/conditional": {
+      "path": "05_Terraform_Plans/experiment_20261126_131054_453571/STO-PUBLIC-DATABASE-VULN__conditional/plan.json",
+      "sha256": "3275bd3efebe981ceb08ec5da1869b89a8ca1bf750b4cd89de83ed0a6ef36b4c"
+    },
+    "STO-PUBLIC-DATABASE-VULN/cross_file_variable": {
+      "path": "05_Terraform_Plans/experiment_20261126_131054_453571/STO-PUBLIC-DATABASE-VULN__cross_file_variable/plan.json",
+      "sha256": "1e6cc3d66a5e35ed9fc06b303796c1bb6ae5a4da64753fe66eaa8efeeee7b4cc"
+    },
+    "STO-PUBLIC-DATABASE-VULN/local": {
+      "path": "05_Terraform_Plans/experiment_20261126_131054_453571/STO-PUBLIC-DATABASE-VULN__local/plan.json",
+      "sha256": "c371fd8b118021aefe33674d13809bff01c9f175656009c545a6aa55aafc1e2e"
+    },
+    "STO-PUBLIC-DATABASE-VULN/local_chain": {
+      "path": "05_Terraform_Plans/experiment_20261126_131054_453571/STO-PUBLIC-DATABASE-VULN__local_chain/plan.json",
+      "sha256": "04da415c99121c271a862d0538c428de8ea7a67537f880c50affb44558401da0"
+    },
+    "STO-PUBLIC-DATABASE-VULN/original": {
+      "path": "05_Terraform_Plans/plans_20261126_074740_096611/STO-PUBLIC-DATABASE-VULN/plan.json",
+      "sha256": "4a645240ce81c00905b40698dc20de2f2c822cea2ebcc244ed879efa91c55ff6"
+    },
+    "STO-PUBLIC-DATABASE-VULN/variable": {
+      "path": "05_Terraform_Plans/experiment_20261126_131054_453571/STO-PUBLIC-DATABASE-VULN__variable/plan.json",
+      "sha256": "748ac740229ecdf0a166908d17d3bca4bd02d626985aed0112ee1bf9491fea5c"
+    }
+  },
+  "scope": "full original Terraform plan JSON; no sanitized LLM payloads; offline scanner runs",
+  "script_sha256": "48a6c77e78182f89fd99350b81a353a69903692ea8e1a2fb8879c32388c22218"
+}

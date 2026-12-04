@@ -1,0 +1,69 @@
+{
+  "job_id": "claude_cfg_1abb9040f748bf075fef_hcl_r3",
+  "attempt": 1,
+  "provider": "claude",
+  "input_id": "cfg_1abb9040f748bf075fef",
+  "representation": "hcl",
+  "repetition": 3,
+  "requested_model": "claude-haiku-5-5",
+  "prompt_sha256": "bf1c36c765334162e896fb1fa1f5f7a7aa61afcb88084de566296825762122e3",
+  "accounted_usd": 0.00031130000000000003,
+  "status": "COMPLETED",
+  "utc": "2026-12-02T17:03:30.892025+00:00",
+  "raw_response": {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011ChdG5mJ5Si4jr4QR7BbP8",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "thinking",
+        "thinking": "",
+        "signature": "CAQS4QkKEAgUGAI4AUIIdGhpbmtpbmcSDG2rhJoiM4zj0xsIwRoMo39wH1Flg0l28TmZIjDShWnOBxTjlDB9ArE//61KP7sS0JN482GGxJyeUb5XriLcBL2+c2EiCKYZHNCEuTcq/gjt+HlwNFDCya6SUU1r1Am7Qo0q5DI7jL0Oq09pWinyDTDmrhIrUxYBkJWL6zQzIRE5nlIDS1KACuP+zvHk8TDVjzYnBl5aFWXnnA+4mu4MzDUyt0ftQkkzUdrWL3zvJpIhkzmkS6tpnbqKz9H111szguDxFXH4qlqUlryMIu6Nw/Tgtlu9crMTIEuK6kE/pynfYirQfedGFEPU45UVay4+awMz+vgwmcfMl1Jy5qZ1n4vMLc6Gr0E6V2Vpu3qkpVRJ3kaF7QUHIhmo+lOrwovmgNNQTvFUw4PeSLny6fNttnixEtFVAYwEbNns5fpEiI0ZX506ZL0+0jryV1S7PlXDnEavpjTWCec4nS3Xyc1zS38SxBsLtZ5KT4mihvnmmsXx3RDg5TJmksHIQXNhPF6FCMoeU4jPsnKvtvzVgcxRbsK26vsi+ErZKM45XdpkDhWvvHqgpHhesJE7V9xm73Aeg0fx3WXtuQcfp394ra7Fz9xbfJX8j8Dt5MuWBIOxkKB3c+km9stC9P+HZpREX+8FmsJfkzdP8rSRg3sKUAsVRMtoDzvHU0Xb3286IXMI1NX/aYAncsrLca3YvtmeAA9hQvv5i3vgs+G3tqRjrE2JH0KCtux2/FQZK8riupqgpEoEWdgVpqGN3ok5kLuM89aoWzxDPPxMI7l6Q5LsuANbYF+PkNIQDnrBq/4b/cXihFB2+SxV4hsGgCBuPtgZLKqNZ03t23rw7ZBRD3Es59QlDKj2qHlad1Emjg/YleThhfI0pRQJ3f1eOQmHfzSzFJcM+WsNalK41o6mjvtwnYU+22+QBFFEA4ZXYJyWbPf+15zNy84mSiN19+eX33hD7vi0rf5sLNfs77tKZDGmRXJZiUP83OGg/aNLCJDh4lQMBGvc4Lj9L88WwvwFgDmPcwKFWAtDVG47mzMjeD6/SUkOpkMPioVv9ppVHePVUo+zTALJlm61ZbsPNoRqDpUqUAh1dI9a7ZG4ZjCljy16IZEL78aLI1WFwMkxEqrt2D8Ay7b2a8NniXXYrcaXKJYyoRqQFuitN1DKIAWIvHRE/6oe+tyJh5Tm4StEMBLrS5Jnh0Plg8ouLiay6KiuWSS1ikxfrknj/9lABbopxI7BT2s6FbxritjfTBJMtG3aTgRIGr51SALMqU0n4u2Bhc/bbcF+L55lL6MbdI51l1aIcPjvm7HM+Rukunx67jpcPZ6eKbDwwJa240nuRMr79xM26xWchZHCymKYU0bCoGV8qpgPY//jtUDBaZ1pxQLIUdS7ZwWPCgKe85qgi8E4n6eb5X9Kv92/lpr0UCWLuHXZQsWzn5VdqGaZbCLVQrBIhPm0Ifsuz4qDHo0LVLFeCZ/6SEiYpC28Xu0VcI5ifpH86v5uYOWpIhBgdlRHA0/QUBHqxA006UV2xUoHJFx9zJ1VqksMUKSfsdSheiEKZ+xS0XFD1u3193OBwRWh/9GAQv+tHwcmMJw6Nn0w8S06GnPooQfdN/ugfkVkMPAwf9ZXB8FlYdO8QWLMlSL+UkUXOtFDGAE="
+      },
+      {
+        "type": "text",
+        "text": "{\"verdict\":\"PASS\",\"resource_address\":\"aws_s3_bucket_public_access_block.target\",\"property\":\"block_public_acls, block_public_policy, ignore_public_acls, restrict_public_buckets\",\"observed_value\":{\"block_public_acls\":true,\"block_public_policy\":true,\"ignore_public_acls\":true,\"restrict_public_buckets\":true},\"explanation\":\"All four flags reference variables research_mr_0 to research_mr_3, which have default value true and no override values are supplied in the provided data. The bucket reference aws_s3_bucket.target.id establishes the association. All four flags resolve to true.\"}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 913,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 440,
+      "output_tokens_details": {
+        "thinking_tokens": 232
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  },
+  "latency_seconds": 2.386329800123349,
+  "input_tokens": 913,
+  "output_tokens": 440,
+  "returned_model": "claude-haiku-5-5",
+  "estimated_usd": 0.00031130000000000003,
+  "response_text": "{\"verdict\":\"PASS\",\"resource_address\":\"aws_s3_bucket_public_access_block.target\",\"property\":\"block_public_acls, block_public_policy, ignore_public_acls, restrict_public_buckets\",\"observed_value\":{\"block_public_acls\":true,\"block_public_policy\":true,\"ignore_public_acls\":true,\"restrict_public_buckets\":true},\"explanation\":\"All four flags reference variables research_mr_0 to research_mr_3, which have default value true and no override values are supplied in the provided data. The bucket reference aws_s3_bucket.target.id establishes the association. All four flags resolve to true.\"}",
+  "verdict": {
+    "verdict": "PASS",
+    "resource_address": "aws_s3_bucket_public_access_block.target",
+    "property": "block_public_acls, block_public_policy, ignore_public_acls, restrict_public_buckets",
+    "observed_value": {
+      "block_public_acls": true,
+      "block_public_policy": true,
+      "ignore_public_acls": true,
+      "restrict_public_buckets": true
+    },
+    "explanation": "All four flags reference variables research_mr_0 to research_mr_3, which have default value true and no override values are supplied in the provided data. The bucket reference aws_s3_bucket.target.id establishes the association. All four flags resolve to true."
+  }
+}

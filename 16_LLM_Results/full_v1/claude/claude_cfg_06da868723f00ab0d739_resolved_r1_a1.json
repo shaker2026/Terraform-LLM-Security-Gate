@@ -1,0 +1,64 @@
+{
+  "job_id": "claude_cfg_06da868723f00ab0d739_resolved_r1",
+  "attempt": 1,
+  "provider": "claude",
+  "input_id": "cfg_06da868723f00ab0d739",
+  "representation": "resolved",
+  "repetition": 1,
+  "requested_model": "claude-haiku-5-5",
+  "prompt_sha256": "0bfdf7be7e7a0066de889e28c3a7e4d3b8329ce55824d207538305b8b20cf622",
+  "accounted_usd": 0.00029239999999999995,
+  "status": "COMPLETED",
+  "utc": "2026-12-02T16:35:21.928443+00:00",
+  "raw_response": {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011ChdDwGG8LejVGq2qisosB",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "thinking",
+        "thinking": "",
+        "signature": "CAQSgggKEAgUGAI4AUIIdGhpbmtpbmcSDHj3H0PncnvXGix9zxoMhzwqpUlnMVioGypNIjAV5bjtVgEYKEoSGfxX7JwLG6STuKnOBSWtwdItGEbvv1sUtEKnx72UMGGYeX8XpGcqnwfdfseaD9ZSjcpeqv8pNm1hdnIbRxeqi2zu6jJouQTrApUkvciYgyoSFRaxUbr0RRO+WVaQ10WaxiR9x9i2tdJzgEWcsyC7RbjI+cO6Qo6rFr5R8g9BM56ym4ymiiYW8Cy/If5Bg+OmefQyb5czNqRUuSZcuh6AV8uWfG0XP21gAmRpbhtsF+3Mm5cnapa7aJ36y5Bc4piO8aCfKmklu0kyQmKCwTNPmcd3kZsaSn5mbpjW38awEud3t1IaNqm9JbYAtjIq6rLzj9Kn8cYQfOwa+pezBN0cvsVmAAn8h+UvXYg/ZG3hUt0gFaGgesjOCHqbAxoLV0AVCog+5HHiMGRY+PKcH+pPam0Zs49bx11Thkp6MnV27OWNmWk1URiw6brddM+V2nk7jaC5gH4qo9zNJu6l+vZyBwPm15BAflgNpJtL+KmsC2FYxn3IHDl7Flvjvi0V9BIrvmou2WUUhwfLaIE4b+9v0sDaC7vUBCaU8H+WCBIoiM4fO5mMkgmvqtW5VBYyEBZN8Y77EeXAqTFhHz/zlGwLywr3DYIEwg7WLf0LDXKR26K2JD8fVA2cv18rdAouU3dJw2Z8SVUD/VYBRXytTo+4jTqKLA7S+sSB0oMVsl3ADsXWfSQI/P36GyoCv4syL1kljgZBWOMxEjm0JQNhf/ydNxaWvd8uI1nwbE9Xa+IxvfFGZKbB7Vd0JojXqp1FXWNhJuI8Rx8WARWzX1HuE1RJlomM4FufIz35bctnXNQmgsbXPTOlPMKJdTHCtWhSByM+ru1FWhKX1iUMSeIUyHHK2e2lURWyucQfEsm2JG2yIKGoBJ26f2wOvvOySA7C7BafFw5ty9arbjDtpWh5F+jVlN9k5OvW6k3nUs+Sa79lws808mlJpDF2ZrJyATiALa2UpK1e0n2TPMvwQVNBj8v2PeMBCGMJSUMcngVqEBnnWmAg8Z+Hu3CWBxHeZI5rT4dRxw9BVMVGoblHwPWskK/91FaDacbsOXoKc63jsWsv19TPOFU+1W1C1gLxGmjZi+mbAUQPfcUu5byNz/K+DEVZZAr7Fqci9nj8lNlEd4PdOSt6Ew7uXgehf/kl+3J21f8JrfFHUyyY52gyuWb1O+oBPJMO8P0JvWWCCw0/+AXNlIXSFbyzfGEmJjhF7snYAUMrfG3gLh7l+mU2bvNhtRHJuHC8YWgbpzLItWBGbCo4hq8uFoH/rSaiyDtLdqVntCZS76jDuRUN93MYAQ=="
+      },
+      {
+        "type": "text",
+        "text": "{\"verdict\":\"PASS\",\"resource_address\":\"aws_api_gateway_method.target\",\"property\":\"authorization\",\"observed_value\":\"AWS_IAM\",\"explanation\":\"The method's authorization is the literal value AWS_IAM, not NONE, and it is not marked as unknown in after_unknown, so the policy is satisfied. Other method settings are outside this policy and were not evaluated.\"}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 1444,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 296,
+      "output_tokens_details": {
+        "thinking_tokens": 167
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  },
+  "latency_seconds": 1.5578308999538422,
+  "input_tokens": 1444,
+  "output_tokens": 296,
+  "returned_model": "claude-haiku-5-5",
+  "estimated_usd": 0.00029239999999999995,
+  "response_text": "{\"verdict\":\"PASS\",\"resource_address\":\"aws_api_gateway_method.target\",\"property\":\"authorization\",\"observed_value\":\"AWS_IAM\",\"explanation\":\"The method's authorization is the literal value AWS_IAM, not NONE, and it is not marked as unknown in after_unknown, so the policy is satisfied. Other method settings are outside this policy and were not evaluated.\"}",
+  "verdict": {
+    "verdict": "PASS",
+    "resource_address": "aws_api_gateway_method.target",
+    "property": "authorization",
+    "observed_value": "AWS_IAM",
+    "explanation": "The method's authorization is the literal value AWS_IAM, not NONE, and it is not marked as unknown in after_unknown, so the policy is satisfied. Other method settings are outside this policy and were not evaluated."
+  }
+}

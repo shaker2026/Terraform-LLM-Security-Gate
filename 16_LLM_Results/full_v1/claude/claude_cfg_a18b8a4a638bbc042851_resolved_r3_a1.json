@@ -1,0 +1,59 @@
+{
+  "job_id": "claude_cfg_a18b8a4a638bbc042851_resolved_r3",
+  "attempt": 1,
+  "provider": "claude",
+  "input_id": "cfg_a18b8a4a638bbc042851",
+  "representation": "resolved",
+  "repetition": 3,
+  "requested_model": "claude-haiku-5-5",
+  "prompt_sha256": "bf76b05c482fc99dd7a6b787137f6723c65c6fac6ac996554b1c6eb26504af11",
+  "accounted_usd": 0.0002504,
+  "status": "COMPLETED",
+  "utc": "2026-12-02T17:14:29.180691+00:00",
+  "raw_response": {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011ChdGvJxfuPpGPXWoPAtdc",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"verdict\": \"FAIL\", \"resource_address\": \"aws_db_instance.target\", \"property\": \"publicly_accessible\", \"observed_value\": true, \"explanation\": \"The literal value publicly_accessible is true in values, and no unknown mask applies to this property (it is not listed in after_unknown), so the RDS instance is configured to be publicly accessible, violating the policy requiring publicly_accessible to be false.\"}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 1819,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 137,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  },
+  "latency_seconds": 1.3001139999832958,
+  "input_tokens": 1819,
+  "output_tokens": 137,
+  "returned_model": "claude-haiku-5-5",
+  "estimated_usd": 0.0002504,
+  "response_text": "{\"verdict\": \"FAIL\", \"resource_address\": \"aws_db_instance.target\", \"property\": \"publicly_accessible\", \"observed_value\": true, \"explanation\": \"The literal value publicly_accessible is true in values, and no unknown mask applies to this property (it is not listed in after_unknown), so the RDS instance is configured to be publicly accessible, violating the policy requiring publicly_accessible to be false.\"}",
+  "verdict": {
+    "verdict": "FAIL",
+    "resource_address": "aws_db_instance.target",
+    "property": "publicly_accessible",
+    "observed_value": true,
+    "explanation": "The literal value publicly_accessible is true in values, and no unknown mask applies to this property (it is not listed in after_unknown), so the RDS instance is configured to be publicly accessible, violating the policy requiring publicly_accessible to be false."
+  }
+}

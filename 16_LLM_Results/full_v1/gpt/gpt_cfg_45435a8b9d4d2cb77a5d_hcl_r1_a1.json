@@ -1,0 +1,136 @@
+{
+  "job_id": "gpt_cfg_45435a8b9d4d2cb77a5d_hcl_r1",
+  "attempt": 1,
+  "provider": "gpt",
+  "input_id": "cfg_45435a8b9d4d2cb77a5d",
+  "representation": "hcl",
+  "repetition": 1,
+  "requested_model": "gpt-5.4-mini-2026-03-17",
+  "prompt_sha256": "007d9af008b54dd7b1486c48d9b7f3c9671c2e07e81a6d4a7d8074b1db128d02",
+  "accounted_usd": 0.000792,
+  "status": "COMPLETED",
+  "utc": "2026-12-02T16:38:54.249007+00:00",
+  "raw_response": {
+    "access_programs": null,
+    "background": false,
+    "billing": {
+      "payer": "developer"
+    },
+    "completed_at": 1796229535,
+    "created_at": 1796229534,
+    "error": null,
+    "frequency_penalty": 0.0,
+    "id": "resp_087b056d87d5dfbe016b10499e5b7c87d18b74e498c9d18d1c",
+    "image": {
+      "context_compression": "disabled"
+    },
+    "incomplete_details": null,
+    "input_transformations": [],
+    "instructions": null,
+    "max_output_tokens": 1024,
+    "max_tool_calls": null,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "moderation": null,
+    "object": "response",
+    "output": [
+      {
+        "content": [],
+        "encrypted_content": "gAAAAABrEEmesSgTpvMGwe1ZDtAWjO0wHY9b9W9ukldy63j6sjfECj7RGg-xVEPUJdGZEzHYMY9ryYo9gPhHVWc4cmG5fJ4Nt7QZS9thbjv1dtLqCngkla2XZ99zpdsolFGnwdXUvvLtaAq6ECWSrI2fPrsi_GzJZvGyWIKOZV4fPfEp42JXFf2FgewgCXHvkT_N2B3wnZeusd66VWnrkcw3VUeLkD80p0yCfSNTYFsIiak5m0tGp79kcoYUEeJSJt6SkvENffy-gPU0bGBGsZIQ73zQhJJXevye6uqVpEw_gdGBfSK94zv7k2zcbp9opkAhJA0VWmJq7EBkll3mSxDzckPTM-H1qZ3t-sLtg_AGc6njTDU74XS_IRLV3VxOLGRFrIb2hYdrIh09CIWr2vYYAnfOM8P3aUi4SsHJJTSL05AkOTCGq681nDJzvPMydT-uW5A0OUufUjsbkeKaX8lC0Rhtse4jMVuFhKYPdAzUFUu7AO97fa3jpn2Mz2ok203XqzpnhWBI1KiXldeozzjZRJHlyShdNhMNHcAUJIRGut-HXv-dAyROKU_6HVxvqXHUj-kIeh2DxGZfNnqo5FbEXwXBNoGrFgkWwt9SU22YSFwITrx0YdiFaSUyJAHF5_EGMg7IHTAdLPcrH2XaRl-1K40P-rsYAo_Eyby5JPei2DATcuHG0apvfVa7AEkooyPV0TAJl6Q2x2FIVgnzb21xqlIabcMNMQjSAwqX9pYnBe73M9ZQ4szBq9XRY1A-q7AnraUUTvk70UENWDBRjKTOg2m78xZcamPj76YHy5yq6o9nqf3lyC6Fz-lbpYikcYKHh36wW3bMKlyIxqpeVQbXf8p7jbVN-hFud4GU-SwXp33QCrPlyd28VY2itfjcaYlRDlTA70e8LO0bNwWWKMEYfiTWAxz_L1k4aEkkUKx-PTe0H8b6IEQV001Cf9AcIBCYJq-qCOzCDeU5tuYcR0o0lIVzMMk9Vmr_UaiY5ObKkX5rBWIt35bgtfdJVGpCcImSAU04btTiKNToxYomzEyYaMYG2KI9c6salmN8IbVOfJc9M87WuoygzR_m945mC40Po7rQrm75UBQo0LCpGZIftYT5_cayCAaioM6Ay9hM-6BKUak6vSSQxsuNesH0dX9m3cV1C_hMH1kQm3S7fBfBYwTGyw4EkE5sQwXok-BgjLS4xOj5XpVr1WwZI_IrG8Or3h2-gXd5N2xhS7dfDpqzWaBDCgremHzeRuZsg57zVBZuPDVQk_F41nmDTEMNzW9zu0mfSgM41wiIZ0Ry6tmfgV3vdFXXGnveT9cAh10uD73Jk-XDhl2ruD6G4vuBIC6MLIwMobew0ADpUVD17BEIMBcMDFn00UwMys4kGFJzfeJb8f8CegpJEOisNgYMlC-QTPmgOQmW7_OFzt2Cz2j7EE0qJmthbmcLiJymC8C4IOFY_IBSvsWJAEbTFTbTXYL2kuDUNYDAUOpV6fFLIq1SDpsKtHCne0KNtAsBzUVA39nD40uz3zkSWezohlY50DRRL0UpMrhARB0C0Xns005wchaJdc9lRCBLBhuRYjOjQ8D4u-yr4pLAc4qz-QRQeSBEli0ZOx9pT_iCBGmvXKzoCcf4hUGZrlEm8RpBRDUq6I3o5rIWDgbpCMif4zxdtU4EHrBkI07y2hmLEiNRN-TFaIwXKLM6MStRDYtdXkmyFajWPvGW8VvOVVw8n-IiIVaRO_HOMkPAvKAEoyhmvNHypnddrlB8rlTp0j1T4baH8A-hIuRHG8zaJ5U9qHClBfr_rlYVTIEq_C-Wyj7T6SqyMOt0WS8cG3wNd8iqcw6nUU6S-H6v60FeUugebdGK00gHIWr6MocabfzcCLm5TNhuLSbtnbspBwBNCF4fPZUtG2WpuWqAslTevZ_wWWbKdqwojCX9ZzCkdLLcNwkVCbrYq2Khvk8299iTlCIX6xaXCdBCXPeuLgSCfFgd5AtLjb7Z_x2T1-mahDPgdC4MHePRTQH_z2zeoZXE_MCejnbPaOoIPITl9vgX2UyuxSCm_ZgarPwS60noXtkmjGYC9BVSYaNSkGUmWAg8Hmq-e5KyaBKSW47NGuGRM6U-DancfSJF56fLtHWO2gQ2X5J0HTlY8ODeUeqdCRTKFNPmlEf5hyG1-KEnSWvTh_JWUTmHaiPiF4jP0IFfe0cgcJb1w0Yb2vp0oD0JFyz_0FRM-ZYlSJsXmkLBBFe6jkw3QmD3Wlsx1vEdfM2PQI43S-MishkzrLxh8f3ghqFhWQLKQSsvhk52k9Ce3IjwomXAcITycuGTchBHZQ13zD4-NcIhFnfPiGhtvb9TWfHdM6IBYB18WfZ2kGKQNIdvG9xDUrixM6zdgoBD2RlULKM0hFqFkNMUeWmVBIAETToaXklqT1Ht_8OSYq-JO0NAeUAONvyam3u-N2o1EdY9EBevnQEOSiArMtT6jamO0ywI_ljFFnQYXJuX0riXPQERXyEEgB9zqj0tVIwNzHExQy8-LtJBJ9VC3I0AxYbxat0Qc_TNa9Jeap5RwRGKZwvdgv72BsfaC9qRNext5R8Jg_9oxrCV89YAAm191-oWv0JLcgHdGrs-XbvP1PInF7a-WjhhWrYqBFUJpwGSWij8e7iSZX5onDsd1V-2J44a4Ax9OsR5MLTwYgstkHXXi_6B-cUXNKNWBb02mw7Q4q-99gQaWlU_GvhDN4j0siSkqu9I_lLeQ62dsPe6YGs9c3E=",
+        "id": "rs_087b056d87d5dfbe016b10499ed73087d1bbe2c422f7d70bd0",
+        "summary": [],
+        "type": "reasoning"
+      },
+      {
+        "content": [
+          {
+            "annotations": [],
+            "logprobs": [],
+            "text": "{\"verdict\":\"FAIL\",\"resource_address\":\"aws_db_instance.target\",\"property\":\"storage_encrypted\",\"observed_value\":false,\"explanation\":\"The RDS instance sets storage_encrypted to local.research_mr_0_next, which resolves to false, so encryption at rest is not enabled.\"}",
+            "type": "output_text"
+          }
+        ],
+        "id": "msg_087b056d87d5dfbe016b10499eefdc87d187e342fae9230368",
+        "phase": "final_answer",
+        "role": "assistant",
+        "status": "completed",
+        "type": "message"
+      }
+    ],
+    "parallel_tool_calls": true,
+    "presence_penalty": 0.0,
+    "previous_response_id": null,
+    "prompt_cache_key": null,
+    "prompt_cache_retention": "24h",
+    "reasoning": {
+      "context": "current_turn",
+      "effort": "low",
+      "mode": "standard",
+      "summary": null
+    },
+    "safety_identifier": null,
+    "service_tier": "default",
+    "status": "completed",
+    "store": false,
+    "temperature": 1.0,
+    "text": {
+      "format": {
+        "type": "json_object"
+      },
+      "verbosity": "medium"
+    },
+    "tool_choice": "auto",
+    "tool_usage": {
+      "image_gen": {
+        "input_tokens": 0,
+        "input_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 0
+        },
+        "output_tokens": 0,
+        "output_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 0
+        },
+        "total_tokens": 0
+      },
+      "web_search": {
+        "num_requests": 0
+      }
+    },
+    "tools": [],
+    "top_logprobs": 0,
+    "top_p": 0.98,
+    "truncation": "disabled",
+    "usage": {
+      "input_tokens": 510,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        },
+        "cached_tokens": 0
+      },
+      "output_tokens": 91,
+      "output_tokens_details": {
+        "reasoning_tokens": 21
+      },
+      "total_tokens": 601
+    },
+    "user": null,
+    "metadata": {}
+  },
+  "latency_seconds": 1.5339740999042988,
+  "input_tokens": 510,
+  "output_tokens": 91,
+  "returned_model": "gpt-5.4-mini-2026-03-17",
+  "estimated_usd": 0.000792,
+  "response_text": "{\"verdict\":\"FAIL\",\"resource_address\":\"aws_db_instance.target\",\"property\":\"storage_encrypted\",\"observed_value\":false,\"explanation\":\"The RDS instance sets storage_encrypted to local.research_mr_0_next, which resolves to false, so encryption at rest is not enabled.\"}",
+  "verdict": {
+    "verdict": "FAIL",
+    "resource_address": "aws_db_instance.target",
+    "property": "storage_encrypted",
+    "observed_value": false,
+    "explanation": "The RDS instance sets storage_encrypted to local.research_mr_0_next, which resolves to false, so encryption at rest is not enabled."
+  }
+}

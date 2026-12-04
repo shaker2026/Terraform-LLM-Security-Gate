@@ -1,0 +1,64 @@
+{
+  "job_id": "claude_cfg_31d80ab89cde9c69893c_resolved_r2",
+  "attempt": 1,
+  "provider": "claude",
+  "input_id": "cfg_31d80ab89cde9c69893c",
+  "representation": "resolved",
+  "repetition": 2,
+  "requested_model": "claude-haiku-5-5",
+  "prompt_sha256": "b1407a9ab78fee67b90725e8c47aad5246702cd4c38e75cc7a2038169b871fb6",
+  "accounted_usd": 0.0003249,
+  "status": "COMPLETED",
+  "utc": "2026-12-02T17:18:18.316809+00:00",
+  "raw_response": {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011ChdHDBYA8g9jiwefTAWCk",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "thinking",
+        "thinking": "",
+        "signature": "CAQS4AcKEAgUGAI4AUIIdGhpbmtpbmcSDEJZHx53whw5Sk73DhoM07IaKPSOAXQvSuI3IjC0ZlexLGLgourfrBrxAMauIDHIqcLF7p0ZrBTr3eZJ/+SCilw+jUHz9iSWEzyRRzUq/QbY+2hFD3IcKF+0I5dnqrFJxu8pPefXkeVED66F15CSDuDR1mzOf0cq8hHsYBldB08bESO1RFoMy4A9axCniCaQgtOtM3x84iVvyA9YClwfOXHxrTPFOa3GFlDpAygUk6yvlRvLR2iqm7KebS3ESPCsyEyVwa0apuj7+lYiBna1+2N/p40DnDWFKJodNj/88xunA1hBNzcTS9EWfM3igxNoZddOs390XI8hqSehYNYRjKxrF+MXmA33uHVmXIWImnQEEHE3ggVbaOsHosFm/LD1N/3ELTNu1tZSd1K4r66LyQatGBk6aKdiBVqrTrgvdn8SR9UnJhKsadIdRvueGBzAFg47+DeDhmU1lWKukFrEVGChYwLFIcvS6itTDc285Lq+tgzDP16K+UmXoQD6KSv4rFH+9+TE9LVFoAz7Cpyc80eOmkQ5DXfQAZOhtclKk0QV2gL2q1lobXDZ5VaBqv1N0dlxeyzT89Dmgf3PYGl7DmtqR/J9hvHlwuAYECZ+zFi99aRcAf9XmP9xTLr2zpYCiK/0w57GikBl700wbG2eLCAUzcvSotHZ3/CRgQqmJ0LcfDbO7acRBLlY8D3pCdfeY169T9Nz/JUTfSte/2rgMS3D53mIXIlZRr6jSIlyoIK7An/CQc0yuSEHS4PlWbrjLWNqABIgz2X/8p9vhgokspd9+uj4A7zewcQf2QXT4Z0UsdT0CBD17x37QMnNpX5dvIlrVJ0e8y8zHQrZEF4EWcoy3BR+11zaFp+yezxImXLptBIsSEoGd5BOdZJtC5tayIeyIJ/rYoO58XNpA6saPxLZdSyhoPZD8nZE3ANb1o6x5T5Yt/2SXImWD9pISRK/kWgj0HRaFrI0Lo30TXLOU6ySph4SX3t8YD1xHuzrRmlVqDscHYhsMO6WpSRTvYJoCnBA6w6mCBAfvx844VEAHbfmlG3h/90oM77rffeEy5E6T9qp3AurBJfqVe7xPeJsYLizcPX2QKKnSJPsZF7MNvvINHzEZPinEadUWZmf18MvqbZIpcy4U6s/1SVg4MY93IT9eKRZPBTlCFklKu9hB6eq2s8nGHZqlsCmH9Zl0hw/nPVWDTAygdwR0JONVYf35tKkbHItgyiEflFN+JG9obVFWuIkLShZfc55+ipL1P5y3lZBDNtGaKVKE7lY3Noin8qEX/+GlIdgPOgraRgB"
+      },
+      {
+        "type": "text",
+        "text": "{\"verdict\":\"FAIL\",\"resource_address\":\"aws_cloudtrail.target\",\"property\":\"kms_key_id\",\"observed_value\":null,\"explanation\":\"The CloudTrail trail sets kms_key_id to null, and its resource_references only link s3_bucket_name to aws_s3_bucket.trail. No planned ENCRYPT_DECRYPT KMS key is referenced for kms_key_id, and no aws_kms_key resource appears in the supplied data, so the policy requirement is violated.\"}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 1614,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 327,
+      "output_tokens_details": {
+        "thinking_tokens": 157
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  },
+  "latency_seconds": 1.7431401999201626,
+  "input_tokens": 1614,
+  "output_tokens": 327,
+  "returned_model": "claude-haiku-5-5",
+  "estimated_usd": 0.0003249,
+  "response_text": "{\"verdict\":\"FAIL\",\"resource_address\":\"aws_cloudtrail.target\",\"property\":\"kms_key_id\",\"observed_value\":null,\"explanation\":\"The CloudTrail trail sets kms_key_id to null, and its resource_references only link s3_bucket_name to aws_s3_bucket.trail. No planned ENCRYPT_DECRYPT KMS key is referenced for kms_key_id, and no aws_kms_key resource appears in the supplied data, so the policy requirement is violated.\"}",
+  "verdict": {
+    "verdict": "FAIL",
+    "resource_address": "aws_cloudtrail.target",
+    "property": "kms_key_id",
+    "observed_value": null,
+    "explanation": "The CloudTrail trail sets kms_key_id to null, and its resource_references only link s3_bucket_name to aws_s3_bucket.trail. No planned ENCRYPT_DECRYPT KMS key is referenced for kms_key_id, and no aws_kms_key resource appears in the supplied data, so the policy requirement is violated."
+  }
+}

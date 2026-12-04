@@ -1,0 +1,69 @@
+{
+  "job_id": "claude_cfg_079254f5f1a5506dd5fa_hcl_r3",
+  "attempt": 1,
+  "provider": "claude",
+  "input_id": "cfg_079254f5f1a5506dd5fa",
+  "representation": "hcl",
+  "repetition": 3,
+  "requested_model": "claude-haiku-5-5",
+  "prompt_sha256": "f2d16ef34659ae2ea4b922e8594174a9e14e8c9e01b1237e9c5b94e68532c012",
+  "accounted_usd": 0.0002695,
+  "status": "COMPLETED",
+  "utc": "2026-12-02T17:44:34.034096+00:00",
+  "raw_response": {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011ChdKDLUu8KpHNhXaR6UW8",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "thinking",
+        "thinking": "",
+        "signature": "CAQSkggKEAgUGAI4AUIIdGhpbmtpbmcSDI1dH2xbTBSASDMBPBoM2/3C63apEwZMONMAIjBh9IigBDtk8j67q702KgbdtOlyNddk1kPjdSQleNloICpySp851dBDEpE9nUuGrlEqrweBJY1zYewHZpIilJeThDkNayjVtxog0wJru2iPcK9erGeQEyRkMvsKTdviIB/3p1EPk8FRMbjjkLsRrsMpftU0ogdoLMGCysKzv61OoYQi1jOcKTVEyuATvHlAWK1i0hCWC4tS3MacLaeFmD6xkswxTUQrq3w3EfvlD67IRfMWyK9Z5DZFcf+x0JCVBa8cUHV7Q37g85xjuyajSZ/7lJ6Hb0XQbgfkkVg3EDoVDETMTWFCXkTnR5LHd5AZ/kLTeTV/wpqw3ZPKBkc1A1xDDWSoOBg1oDokKRyQF8PzSuivju0Ly5OLYV0M0757xtwCXSNi5GzNA2llQKn8f+mS4NboxNBHBCJdiRQn8V9mEHzszTYE6/7bO0On35yPZhRJ9C5hDAmUaqeRPDAkVCwThZ5xQB2nwrUh3tZiIj010gPwXKLRrKZTE3s+yEz+pI+3cE9LjfV+JzuJxH0gW826lcvoLSY71YrZy152looZlm5JJwXDDA8Wj+5Lpsekw7ybRjO8NAIXl8SMao8j6Enyg6iGj25YxL2iBCX8XhONLtNjMFomv9fmj39Ko3h1i7T/4aC+UrG44oXf9IffFcXLWVf+R9WLPGZJKIL2wXH+MTn2r1wjM24xYsrvhMjPiiWLcfV4SrE2ueYBUcvAZIm46LBl3MVVtVpsxn6Cys6PTeDaLkbvxl0b+KcBmD1E2VlhB3C3dz3/QgZx8eQyQ3ljhGx+Y413IzILHJY+SrOizrigK9rZajqeVk7qNKQkNX9OJsPUdWm2lqyFTQbYnhjqdlAd+Ggw2lZmw54SIv7XD1kj3Tc7ylQmdx+Tuv/B7/6AdJ7b6oKO+urWcHi5oVpV/4afa01PY8gOVeW9ltBTvS0PL5qz738CGGrVBKD4EPcfhr0fFog3/u8dfjuCApzRg8SuUCgeTCeID3Qcih17TnvI3wV/ybq+4VktTBsxXehKVlQLAhvzgU33L7d4+ojskpQiX+Nb9gA3/edC8+QSR+fIbMWL3FXU6OLobZUHgfNVcqhKDwGNfrDcR+3o/SmwiyqmdZiP7dSSUzuC8Po4NibiOD01k/57BIJF6tcIMlRErtZydU3czB1z2SgaHT1l8fwg4arpdOiQQcXlOL/PQlZYTJf/Zf6c1BQbFylSwA7CQbns0zuhPzQbUQVeM7aohBsSC+L9xP2An6YH7OZR5fc4aB1NKdvvVwXde/ZD79842O7b0ZdLM0+q8gjRownXbU7hoZl22Bj0iD1bEg3Xz1dwGAE="
+      },
+      {
+        "type": "text",
+        "text": "{\"verdict\":\"PASS\",\"resource_address\":\"aws_s3_bucket_public_access_block.target\",\"property\":\"block_public_acls, block_public_policy, ignore_public_acls, restrict_public_buckets\",\"observed_value\":{\"block_public_acls\":true,\"block_public_policy\":true,\"ignore_public_acls\":true,\"restrict_public_buckets\":true},\"explanation\":\"All four S3 public access block flags resolve through local.research_mr_N_next to local.research_mr_N, which is literally true, so all four flags are true in the supplied configuration.\"}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 965,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 346,
+      "output_tokens_details": {
+        "thinking_tokens": 159
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  },
+  "latency_seconds": 1.7589483000338078,
+  "input_tokens": 965,
+  "output_tokens": 346,
+  "returned_model": "claude-haiku-5-5",
+  "estimated_usd": 0.0002695,
+  "response_text": "{\"verdict\":\"PASS\",\"resource_address\":\"aws_s3_bucket_public_access_block.target\",\"property\":\"block_public_acls, block_public_policy, ignore_public_acls, restrict_public_buckets\",\"observed_value\":{\"block_public_acls\":true,\"block_public_policy\":true,\"ignore_public_acls\":true,\"restrict_public_buckets\":true},\"explanation\":\"All four S3 public access block flags resolve through local.research_mr_N_next to local.research_mr_N, which is literally true, so all four flags are true in the supplied configuration.\"}",
+  "verdict": {
+    "verdict": "PASS",
+    "resource_address": "aws_s3_bucket_public_access_block.target",
+    "property": "block_public_acls, block_public_policy, ignore_public_acls, restrict_public_buckets",
+    "observed_value": {
+      "block_public_acls": true,
+      "block_public_policy": true,
+      "ignore_public_acls": true,
+      "restrict_public_buckets": true
+    },
+    "explanation": "All four S3 public access block flags resolve through local.research_mr_N_next to local.research_mr_N, which is literally true, so all four flags are true in the supplied configuration."
+  }
+}

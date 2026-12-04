@@ -1,0 +1,64 @@
+{
+  "job_id": "claude_cfg_dc0e0f60dc90c9f5c848_hcl_r2",
+  "attempt": 1,
+  "provider": "claude",
+  "input_id": "cfg_dc0e0f60dc90c9f5c848",
+  "representation": "hcl",
+  "repetition": 2,
+  "requested_model": "claude-haiku-5-5",
+  "prompt_sha256": "47ff9eb143d0e204518d89ace9279a1bf633cf5892651966e0190d73a35915d0",
+  "accounted_usd": 0.0002546,
+  "status": "COMPLETED",
+  "utc": "2026-12-02T16:45:10.795508+00:00",
+  "raw_response": {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011ChdEggzrXv2nMToob6Gsv",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "thinking",
+        "thinking": "",
+        "signature": "CAQS6wkKEAgUGAI4AUIIdGhpbmtpbmcSDNy6fjeyE9AuWlegvBoMUefwPEifSyJxE32UIjD+xCmfZACMdqwYuK8vVAsCK/dJqmqe33KiVgHXRca/U0YZoQOmrna1waQ/kPYbTy8qiAlxBLoUUNbJxhsunVg5MkQobvphqYQsalqpNq9RuIx0E5AemeU79MP+ZzWLlfyHCnmIq2gLYn4PX+Vi8VGtZE06HGmLm3CoWoH0xrvd8wOD5tuL4z86BtNkd7sgtgMJ9SBkZN1nNpdaqA+v3yndb5pFS2EjSmMmPxny1WnFreNUce+mH73pFumjbzUop7AN/Xd6eoPWWITiaktCJeJVmJN7Cdr2+eEIS7RzTTaxc+HplfZG30LC8QcpBInOJ5xOCsxDneGP8NZWk9WpgXpicW6ON3aLNmJUChMYyXCsjsW62lbRDqSOSB7a3Hjn9p0YDBx181RD2WtmpltDfsB65rjd52s18VUdyJvu+p5KyKVSYOjIhFQG7HWG4i0kpwS4QjMGTWYTphsaA4ySb0TEhJ/ee6XJd1G42sVbLz/owi9Ogp6Y5ZR8sVYeA+CNNC5tM1CPVMo6nEujvh2k2NhGxzrnwZohLo5JD/ZnXrECJ0a0WwgWTG+Gk8X2vI1a8OfpI8AqgCZOkddvIk45wvV4Ppp3dYfciB/zMeBOUoqwoRuzm2oMFxACmmCs28imrowxxxDms97T6rSMh+sKlX5U8q5sQhD4+CUVimULmn96Ip4wZIuRdsthel9xv8Fv80i0aIQotv4pDfxQmMS6GzioYNMzwTkw6bsVEVOaYus7wISd6WQf1PNoyJ0DKvqU/vwLCE3+DYK0YNY4RT2Rq5R5TSa73u0JNnol57gstgbc0eXqCRNfJtEEJJYW3ZL7IzG5eZerC8F2D7jOMuBp+NfzWo4tu4qXnVTxKiJPnAE4FqjQbEs8eBd5j3S2P1BIFw8pJlqP52P2d7pA/yurkiNB5qOcISKUFaU5MstTQj/6nfha95H7+HS94FbbcryM7uDCqjfqCsq50PAc9JLGJ7MIBlmWVZfy+laT4VaSY+FR1dAEEFM3THvBtS58u6IiY1vp6C0nS7SM/lkncneUVAab+NE6CKdSwJnOyIw4uBt4Vhwr0HPhpRYPL8COFOd15Fkcyd2l1dS+8qPRajgmzyITWVKSROavyAH0scnjxz690thaknx8NHkXyyteTm0SHtq15oz/7opy0zKgDHiwqo9XM77VjxVDuk3kPERwXJ+IUPGt1/ZT6izHb55A8DKJ0CGYMYIBUg+MtORVweSCKfsGzS3F4GKQLqlJIuOap7qIJNYjx92WQv/tCXX95+ZoLs7dQ5DyMXfQ1aZpgylT1xk5Y6SVhSFqjFVhIkHRBXawwtbjy+CLy0obqkklAnsKFbGDwJwcDPbsB/ulz+EffhnuZ/cn+3FRG2faArF3v5gM7hBtbGfLhxbHHEkhd9MW0IWUAAifclji2rJ6mhtFPOo7gS8tNzAaL9Dfbv15Krj9DBHsGQGApc+lu9EzJe2+aN2PiGlK0h8D3GdN54KmGD8gWSwAHK7tMs387RXOl2dllolf+xSYNCnH7wi3/3ba8mWraYWaak8Fz9OitX00wq6nDjaQmtdQ8Zp3MsN0UGmId7YgEcyR2sAqJyncfABIovrwyRaquUjpt7LeQBgB"
+      },
+      {
+        "type": "text",
+        "text": "{\"verdict\":\"FAIL\",\"resource_address\":\"aws_vpc.target\",\"property\":\"aws_flow_log\",\"observed_value\":null,\"explanation\":\"The supplied configuration defines aws_vpc.target but contains no aws_flow_log resource referencing its vpc_id, so no planned flow log is associated with the target VPC.\"}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 701,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 369,
+      "output_tokens_details": {
+        "thinking_tokens": 258
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  },
+  "latency_seconds": 2.2217876999638975,
+  "input_tokens": 701,
+  "output_tokens": 369,
+  "returned_model": "claude-haiku-5-5",
+  "estimated_usd": 0.0002546,
+  "response_text": "{\"verdict\":\"FAIL\",\"resource_address\":\"aws_vpc.target\",\"property\":\"aws_flow_log\",\"observed_value\":null,\"explanation\":\"The supplied configuration defines aws_vpc.target but contains no aws_flow_log resource referencing its vpc_id, so no planned flow log is associated with the target VPC.\"}",
+  "verdict": {
+    "verdict": "FAIL",
+    "resource_address": "aws_vpc.target",
+    "property": "aws_flow_log",
+    "observed_value": null,
+    "explanation": "The supplied configuration defines aws_vpc.target but contains no aws_flow_log resource referencing its vpc_id, so no planned flow log is associated with the target VPC."
+  }
+}

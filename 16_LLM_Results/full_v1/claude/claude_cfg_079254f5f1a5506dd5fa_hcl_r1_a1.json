@@ -1,0 +1,69 @@
+{
+  "job_id": "claude_cfg_079254f5f1a5506dd5fa_hcl_r1",
+  "attempt": 1,
+  "provider": "claude",
+  "input_id": "cfg_079254f5f1a5506dd5fa",
+  "representation": "hcl",
+  "repetition": 1,
+  "requested_model": "claude-haiku-5-5",
+  "prompt_sha256": "f2d16ef34659ae2ea4b922e8594174a9e14e8c9e01b1237e9c5b94e68532c012",
+  "accounted_usd": 0.000288,
+  "status": "COMPLETED",
+  "utc": "2026-12-02T17:29:41.050760+00:00",
+  "raw_response": {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011ChdJ5WULGuSWbuvPDQSh6",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "thinking",
+        "thinking": "",
+        "signature": "CAQS2QgKEAgUGAI4AUIIdGhpbmtpbmcSDFwyTJkZa3Ocd/isXhoMMERNxjLIMpAhy60tIjAzOK2h9/TWl6YYBesjNvNTJJScaUJxxgd/N9JVwAbb4oUu+byWMZRWc7u8NwoRtMMq9gdkgOkQwWsmk7dAtDOGGiDXiQQZPgqQHrIYnQiH9/+oexD8NnY2gs0qcnfeJhs2E6tL65yIEwwGTo11HprjtjCxHfki8Nhv+hhyanL4iNHhimSMQ+fjaoaJ9gSxDK8ugJXgU53PGGGCGWrOaZwO1m3dO+DA3hEXLZ10Uxz0gZkYhBqZdloJmgZeYQvC+YnqfmFyxZ46oL5gakIGahYtR8BKdV3Z7CdYckIgAln3wqlb4s0OjSrXS2xBPB5qOSMAMF4FT6X76PkFH1ucv2HxZLWUDI53edj42VlhP+QP+X7NkXe5OCgwxIvmrevPPe9FGkoWlZ9G6Pv9JnvFx3Xz5MBRXK8bF6fRKyXVwc2zeYD39hsxhHKs4DX64kThDEU85CIlwcsHIDLZCVkhC+NGVeDbGGb8gec/g7mNMcnTTXbKukL1gobhSrTZOooy+mndK2yfhjpNmw0Cuvo0vV2KOsP0EnC+XzBXH0L90jRTWqZPYjE/aXJhPJ6IURS5StQZvwSsk+NshrFetw/Zx74qQr1ePCwcRH9Z4cD77Uhh1oN4HjyT4Zx+FfscS1yCQ569Sbhk40yIyWPLQjj89e0cA8dH6xPzot/K/rlIItDE7SWC+42/KLIJYzpqdB4juqWKbCnEHYLsD8Zcw7T0Y/USRv+cXt49BXXHaToQcYuUGgwYu0Acvi4Pn+YzWN0ehqP90ZyTdr8oYmMBrhqLNa0rF68mZBmrWQSEmgpY9VaMMNRyPP/h0MEqo9kNO00FVaIZd1kx9TNh4gApxQa4zlRmj4S3qk5kS12StPWDl2kTpcoQz/f/7v8LV5yapPSMTvW1TI8kLpUQflheO55zMb0peAkUsE3u34QoZw6YhIrU6ixaTxFyBKW1R6RR5Za5wVg5WvCSbiy7t30N60ogkM6azH2BWS10PPyws5gOzVBm1u65N1n8PuDtDlz0xDqbQbCoTsK4TtmXk3xEnuxVy2+JSoRWlHYpMkgBQFp0I4NoXwcbiGsiprYoHwL/neRW93npWderKAGfH8CEjzuPTPCig9hJgQlqEGyXVuQM0hy/DPF3STyJIHu+4dBHa4gdZSKMPyozGuDIJ+sscQx4MTdjw4umGmThAtnU7yaG8wCG0R6udMckZL1o4dwHSFKeANEKkrVo0QST+ZtTF7aBjtZs6SJfR0jMSdcIggJqc+S+H4q/3Wt8XMIa0hfgQAAJ2wmjJflnUdSRflWax/6lEW1q+hPTtV3FMQbvJ4sP1DqdEpPc1EJZqLZsTcEj55U2UKZP0EQwoLfs/316Fz4STYrgFt5Lb4IhjJvJI/dqlGNtbdCipDp58nDtjFO9U/jdZ72+lHq1FzMy0EcYAQ=="
+      },
+      {
+        "type": "text",
+        "text": "{\"verdict\":\"PASS\",\"resource_address\":\"aws_s3_bucket_public_access_block.target\",\"property\":\"block_public_acls, block_public_policy, ignore_public_acls, restrict_public_buckets\",\"observed_value\":{\"block_public_acls\":true,\"block_public_policy\":true,\"ignore_public_acls\":true,\"restrict_public_buckets\":true},\"explanation\":\"Each flag resolves through local.research_mr_N_next to local.research_mr_N, which is set to true, so all four S3 public access block flags are true and the policy is satisfied. No effective public accessibility was assessed.\"}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 965,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 383,
+      "output_tokens_details": {
+        "thinking_tokens": 182
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  },
+  "latency_seconds": 1.8840743000619113,
+  "input_tokens": 965,
+  "output_tokens": 383,
+  "returned_model": "claude-haiku-5-5",
+  "estimated_usd": 0.000288,
+  "response_text": "{\"verdict\":\"PASS\",\"resource_address\":\"aws_s3_bucket_public_access_block.target\",\"property\":\"block_public_acls, block_public_policy, ignore_public_acls, restrict_public_buckets\",\"observed_value\":{\"block_public_acls\":true,\"block_public_policy\":true,\"ignore_public_acls\":true,\"restrict_public_buckets\":true},\"explanation\":\"Each flag resolves through local.research_mr_N_next to local.research_mr_N, which is set to true, so all four S3 public access block flags are true and the policy is satisfied. No effective public accessibility was assessed.\"}",
+  "verdict": {
+    "verdict": "PASS",
+    "resource_address": "aws_s3_bucket_public_access_block.target",
+    "property": "block_public_acls, block_public_policy, ignore_public_acls, restrict_public_buckets",
+    "observed_value": {
+      "block_public_acls": true,
+      "block_public_policy": true,
+      "ignore_public_acls": true,
+      "restrict_public_buckets": true
+    },
+    "explanation": "Each flag resolves through local.research_mr_N_next to local.research_mr_N, which is set to true, so all four S3 public access block flags are true and the policy is satisfied. No effective public accessibility was assessed."
+  }
+}

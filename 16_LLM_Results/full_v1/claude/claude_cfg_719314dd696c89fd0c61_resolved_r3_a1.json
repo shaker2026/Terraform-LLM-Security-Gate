@@ -1,0 +1,64 @@
+{
+  "job_id": "claude_cfg_719314dd696c89fd0c61_resolved_r3",
+  "attempt": 1,
+  "provider": "claude",
+  "input_id": "cfg_719314dd696c89fd0c61",
+  "representation": "resolved",
+  "repetition": 3,
+  "requested_model": "claude-haiku-5-5",
+  "prompt_sha256": "10641619e8b391320bb0afddf2530fdf8206d57a5a376f922281a0bcf16149c9",
+  "accounted_usd": 0.0002291,
+  "status": "COMPLETED",
+  "utc": "2026-12-02T17:16:27.444246+00:00",
+  "raw_response": {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011ChdH51YfeekoDdtH5ZFhi",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "thinking",
+        "thinking": "",
+        "signature": "CAQS1QYKEAgUGAI4AUIIdGhpbmtpbmcSDJHwl9f8mHoUSiqgahoMLPdIcHhdzNzf+0swIjAv/S6zwdHUDpUIchFW40WG21AEkohFhlpJzvRkD+k4jfzW/C/oEgqEy5hv0gQj3igq8gUAlGtvPfJzHrmV5CEk4H/dh9cVieHgam/lifn3Z5xcgaX57OqEk3tEZNSGKj4ejEJUL7jV5+qd+xSYlKsczuCQMQQEefxOEa8n0vKFSwjTVr+NFm3OgFpPMH8OyaN3Aaoo/zzxPPQU9bTrV2Q6s7MJH6pOKbtTTbL1rzXCTpF/V2AsXouv2YTz8UFTeXWlo2LIztqWEGUZf+X3ObPgLd3F8aG1Gv3VOcjjCB/g6K0Zrr3+rAp60/ub1gsZSaCWSqEK+YIN+Grgal3M0ti5/LU8MsAfEbwWfsln6QBqtTIOAD33xkStJJuc0O7Ece1h2voUvdsdbvC+omovrbiZJZ7D6NwR5ktwEpTvV9I8Ubfla7jGc6VAo8tn27zEy5M264DBPTODC0o86jNLmGETmH81gABaEYFMa3hMIhrePd3UxwAtUgRE51p4NdiEij23MQXPHM2TE4WB2GJYU2Fgn22avbrCysuhKyVKBniBWtd+PH0/6LfEOHGzPhotggF/NVwRydSoMx6iloziSuS8AZnJ8pRBDyWwQxGpZMqBk44gi/JHReJTH6BOHM5P0JxHfz7bRrZz9x3CtdLQLC2u69578rn3rvPSfa3USgGj3SO6/wvWHd6CAnD1x1rAgDzB0BGHUfu8dEToI4C1mT06/DXB9nsO5C/9TFHIC/QRwSbvByluF14rcwyw1R6QG9SkXOSYOdKRRdyoOalGoTEaoc3cHLWvOGpootr6XYXhI7rpUTbMLGPYh4SghesJdAMhaYcT1XcN0MIvmMy67CasORoeFNFhr14ol6LQ015KPrp162qbcoBpiZm1W/vYsUwGcDzL62VRj5ICFqk1sU5yQv/aOfS3a0RMsFDycjnIgE6AIJUfM7VwQqhRVIo/VMrbw5oB916o6up6eUzviDJFWPe2rS/PRcC1aLKc0GfNQHgs9uG3Ymag9wKc7Rzi3J3fO2jaNpWegI7EIUOSE2rghSDIMxDE2S90OTrfRTSmFk4bT2C4GAE="
+      },
+      {
+        "type": "text",
+        "text": "{\"verdict\":\"PASS\",\"resource_address\":\"aws_ebs_volume.target\",\"property\":\"encrypted\",\"observed_value\":true,\"explanation\":\"The aws_ebs_volume.target resource sets encrypted to the literal value true, and encrypted is not listed in after_unknown, so the value is not masked. The volume's kms_key_id references aws_kms_key.target, which is supporting context only and does not affect the encrypted check.\"}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 1056,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 247,
+      "output_tokens_details": {
+        "thinking_tokens": 103
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  },
+  "latency_seconds": 1.5344153998885304,
+  "input_tokens": 1056,
+  "output_tokens": 247,
+  "returned_model": "claude-haiku-5-5",
+  "estimated_usd": 0.0002291,
+  "response_text": "{\"verdict\":\"PASS\",\"resource_address\":\"aws_ebs_volume.target\",\"property\":\"encrypted\",\"observed_value\":true,\"explanation\":\"The aws_ebs_volume.target resource sets encrypted to the literal value true, and encrypted is not listed in after_unknown, so the value is not masked. The volume's kms_key_id references aws_kms_key.target, which is supporting context only and does not affect the encrypted check.\"}",
+  "verdict": {
+    "verdict": "PASS",
+    "resource_address": "aws_ebs_volume.target",
+    "property": "encrypted",
+    "observed_value": true,
+    "explanation": "The aws_ebs_volume.target resource sets encrypted to the literal value true, and encrypted is not listed in after_unknown, so the value is not masked. The volume's kms_key_id references aws_kms_key.target, which is supporting context only and does not affect the encrypted check."
+  }
+}

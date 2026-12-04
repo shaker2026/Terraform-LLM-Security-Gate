@@ -1,0 +1,64 @@
+{
+  "job_id": "claude_cfg_95dda0297f6eb8713b3d_hcl_r2",
+  "attempt": 1,
+  "provider": "claude",
+  "input_id": "cfg_95dda0297f6eb8713b3d",
+  "representation": "hcl",
+  "repetition": 2,
+  "requested_model": "claude-haiku-5-5",
+  "prompt_sha256": "db19c46339412f0142360b79aa3ec4069eeb43baa56bfa718836112f5026c883",
+  "accounted_usd": 0.00019130000000000001,
+  "status": "COMPLETED",
+  "utc": "2026-12-02T17:53:50.487448+00:00",
+  "raw_response": {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011ChdKvMmBqXR6HdDLSBy1c",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "thinking",
+        "thinking": "",
+        "signature": "CAQSgAcKEAgUGAI4AUIIdGhpbmtpbmcSDI7gA8hbg/Z0Sd2HFBoMWGXXsbf1YANh06BMIjDAr3tQxfKd4v6VlgJhb5/GQC3m+q2xD/ksUnErCqT0zAmto1gDPalj9ASByp9hHM0qnQaU8d8hrxJxT9BDH47RCtE6D4k9lUoGendMUQZbGpJYzXlR52grDOdD6TQuoFxX9iYIBtzKBOHBa10fSK/t1FHMt2jWcwLHVPVdbYgxVUhEPvtLkV8L6Zh7BsgF5BBymUS/3Ib6JHg1/liEaZiuR6mbKCu9ot9LsIEYHX552ov5NlCmJrhUQ3m+by7c+aiRP9hXqkulf+Tum6bMfpCu4wfibeEFAFkZdvP0D4G5kGRMOld4z4EDTE7Hgxqn02OcqE7Z4HgrHa8n2+HOI1ktXCyyitv/LZpHtW/gMTFUJkkVs2quf1yZCZjM5ZjkrWhIekXn+Tgf/17F5bWFdCD4QRceX9ki4ycwAoKyNK7xG0OMGBJVnKWZoWKF5+cBSqt61OA3RagC9Q2VNe2mmpmEsZ1wO0+yRCB0GjqB9hQKrXXIF1cWKR3yvuQCqQRsBxLqaGCrMUT4K9GffyxPg1lIBn5OtoEe1AGWK8dvmo5ICKHqJAj52k84qBUm/MUK7R4nsunYyAKpZpnk2VI4nO1vYra0i7zO7WJNwo8nc1zvAARVzTQxvrxPxkCk9/CUWCXMp5HSUOG1q+SCI21dd7Ft+IavmAp24+eRS4aqSTNd4E7OlHD9hw6CA0ab4ykRSvpaNppBt8hLBOF3GV7TI/HlgZbF9gznBNzbjmtuLcz6XTu4TqnOAI+C475i9X5VCq3613AJ5VAc/Gh1zIhXJpLj/crcu7LH5Vy0wdFN9eTYi9uVf7VOEMkPBnsoMVB9/Uu/SkuhMS/7hjAQsAsiBeSQ0jCWSsKM8mtTvoKnTZ0dG0+Pw3ovDAIbtuKAPutWbUeTBOB3+j3i/5EIbi5A2B4PCs5+MAicM7PjD0HDkcAQSV5+NQmazrfXKuEP48Pfj9TkFrlBMADlIExvCxhUfvto59NWtsUGbbRihpuun3wlSZA1HP5NjrZOhmWa40Wn0K5FcaO5pYCRmU1xw07dLy46+H+XfbPhmLUxMi7YfCjKBVc+hJWljYS/wfTuZiXNy8HIcSob8B+6n42x3CB1gNm/b+ZWwEBg8H2qRsIiaQlOwRgB"
+      },
+      {
+        "type": "text",
+        "text": "{\"verdict\":\"FAIL\",\"resource_address\":\"aws_instance.target\",\"property\":\"metadata_options.http_tokens\",\"observed_value\":\"optional\",\"explanation\":\"The policy requires http_tokens to be \\\"required\\\". The aws_instance.target metadata_options.http_tokens references local.research_mr_0, which resolves to \\\"optional\\\" in the same file, so the policy is violated.\"}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 718,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 239,
+      "output_tokens_details": {
+        "thinking_tokens": 111
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  },
+  "latency_seconds": 1.329104600008577,
+  "input_tokens": 718,
+  "output_tokens": 239,
+  "returned_model": "claude-haiku-5-5",
+  "estimated_usd": 0.00019130000000000001,
+  "response_text": "{\"verdict\":\"FAIL\",\"resource_address\":\"aws_instance.target\",\"property\":\"metadata_options.http_tokens\",\"observed_value\":\"optional\",\"explanation\":\"The policy requires http_tokens to be \\\"required\\\". The aws_instance.target metadata_options.http_tokens references local.research_mr_0, which resolves to \\\"optional\\\" in the same file, so the policy is violated.\"}",
+  "verdict": {
+    "verdict": "FAIL",
+    "resource_address": "aws_instance.target",
+    "property": "metadata_options.http_tokens",
+    "observed_value": "optional",
+    "explanation": "The policy requires http_tokens to be \"required\". The aws_instance.target metadata_options.http_tokens references local.research_mr_0, which resolves to \"optional\" in the same file, so the policy is violated."
+  }
+}

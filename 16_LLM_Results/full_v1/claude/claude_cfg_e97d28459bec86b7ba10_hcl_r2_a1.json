@@ -1,0 +1,64 @@
+{
+  "job_id": "claude_cfg_e97d28459bec86b7ba10_hcl_r2",
+  "attempt": 1,
+  "provider": "claude",
+  "input_id": "cfg_e97d28459bec86b7ba10",
+  "representation": "hcl",
+  "repetition": 2,
+  "requested_model": "claude-haiku-5-5",
+  "prompt_sha256": "336a7724b75da4554ef4de96916bfd9ea3b5d30a1e8b44f30202d8c848bb2734",
+  "accounted_usd": 0.0002613,
+  "status": "COMPLETED",
+  "utc": "2026-12-02T17:58:52.336783+00:00",
+  "raw_response": {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011ChdLJbxafLeTcnztKgw6D",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "thinking",
+        "thinking": "",
+        "signature": "CAQSwgoKEAgUGAI4AUIIdGhpbmtpbmcSDHBQdQr50HwSLB4maRoMH2oyTgip2K35L7VpIjDen9pHVFhiBYHppUB07rNyLKs7E5eqigWHsDmPydIsbEPiseFyYBuveM9MxHzoOQwq3wmIlomu10S9fqw+XwUMaDTNGiQ+7l8RNW5DJ1ywR1vZx2TBDIfgb+6nkaoN3LK0/ARvY86c0xtw+vs8d53yGR70bQy/MwKLD9bzgmedaMIBtGxcJ5ee4H+RLiM01t/IGLHaAm2UGivgBUdPfQ3RT4B4wQ1QBEhpiZG9NW3Wr45sx/BelTxExZh14G0A9KC9nQH8qPLQZ8sPKMNzG5cjRAbQe3pOg3r5QqLW4YtKJ+SrR1s/raaL6Yi8gnkrdNNs+oxtX2QG8jqnpsY/cjqKCcvlyh2kcXZzD/az+NcU9MJumlQdNN6/nGFBFjzKyukTpau/1XAyhzZx+xXWkwBesQfmaLIfVTH+F2p8o1xlH0xyGk0oHCZMSQY44izIEhSufl6s+LXB4PkltGLtEbtrB3xNhOtHoaBGB5gmewknTgYvnF0bu4mxgYR1l9YCPUANgxddhhqWwJ1+Vz6N+U4BpFV01fA2Ql1yfrOasYKNd6LpDwHoECsYoIkFXoRHGTZTkOaH7nATjXlEMXLa0k/zlyH5Qj1c4Z87GmMar4EkX0I+5UBdtrONh2PxbZpvCa8aKvCOGneGs0heZb0Qpp7KGpQSws52TkpDa/PSQR56EEzHELf4IlmZFKu8Ziwe41gZtey0XOS3VxlEl2Sh3+ZDXk7yaDvh9UaJkBjuCBD5F753b53ITXz1PxNa5LJdOdIVV4va9+x0/R12Vba1uPX/7M+r1jEy+hZKGXocvfCpj+8qJL2DmNzqd4hL2dmJXrYeSB1AbKMlgZ2NPuQyA4alzawFoqNtpK7/O2WUxUbFv7EV4a7gxu4fh8NTpKgwy3n8/Je8LknqETfpUMsvdfqAqsfW71omCT3wAJzG/DrJ0gfNEYozc8DrcYFOmHtMtsIanSH5EI1eansJvNsafTpotmUkvX7FR9FJ5WFM2lI0vFsL5G+yQrOcovkWUiz22Tx5p0whcjz9XwHsnAdxwCY04/h9Qn+bHFopRrYE2j1gLxSakalm+6913rsVBb9dg9bUVeq4ysq4IQyW78XBDjJ6qaEle19Sd96fkHBRqRTQxqvSklKm24BpqOLwjE4iW6jNmTN5TuHYTtJyzxXvL/hK+RyZf1WS47CpZQ6IxF3YWvMo7yfXYEcNJ6cw5DgtFXALiah4TZMzjhWup1QUb2Eb9gFuhfr7ubd3lLPZz9/91QtPyiLgNVHYWSEbFkxj+NUg0jDEFxYb3MED+cw8NyE/ipc6Aj3Wes8LPDM4MdmcE8PPPz1N7KibStaSqICvUm9m1jiDoZphdH07+mIDgqfVzt+7Q4UKKLTU1tL5YrQnTEU0gjb8MR0awpHTZOF5pwzGmGiZpgDxB1cqNKI4LX+/j6CuI5o2oBVdm8YU/nHzV5m+WyHrjXu6oKj1gxJ9gSBRlsht0b9ZryN6kprly2AVExwkrlr2r/BoEJB+eaJPEqoCh5ZQIxnNZtg9PhCCP/DlvKICldkuWkmJlxld2MHvsZ5a6MMS6kVxSLl3t5BOsmNK0Xr6hkvgYTx3VjQDQJJnhxNEMtIFM00Ys9wO0bpIfxbCzZsaw1Ynxoch092bRjOoUh9bHNYxO74p3FTaqKwqbV5W+PqXZUaVnLHO2LDhKELqzX/oy7QszcETOBz6cw3+uR+RliZJooAYJ2sSeMLO7xgB"
+      },
+      {
+        "type": "text",
+        "text": "{\"verdict\":\"FAIL\",\"resource_address\":\"aws_vpc.target\",\"property\":\"aws_flow_log\",\"observed_value\":[],\"explanation\":\"The supplied configuration defines aws_vpc.target but contains no aws_flow_log resource and no planned flow log ID referencing the VPC, so no flow log is associated with the target VPC.\"}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 708,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 381,
+      "output_tokens_details": {
+        "thinking_tokens": 265
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  },
+  "latency_seconds": 2.029524900019169,
+  "input_tokens": 708,
+  "output_tokens": 381,
+  "returned_model": "claude-haiku-5-5",
+  "estimated_usd": 0.0002613,
+  "response_text": "{\"verdict\":\"FAIL\",\"resource_address\":\"aws_vpc.target\",\"property\":\"aws_flow_log\",\"observed_value\":[],\"explanation\":\"The supplied configuration defines aws_vpc.target but contains no aws_flow_log resource and no planned flow log ID referencing the VPC, so no flow log is associated with the target VPC.\"}",
+  "verdict": {
+    "verdict": "FAIL",
+    "resource_address": "aws_vpc.target",
+    "property": "aws_flow_log",
+    "observed_value": [],
+    "explanation": "The supplied configuration defines aws_vpc.target but contains no aws_flow_log resource and no planned flow log ID referencing the VPC, so no flow log is associated with the target VPC."
+  }
+}

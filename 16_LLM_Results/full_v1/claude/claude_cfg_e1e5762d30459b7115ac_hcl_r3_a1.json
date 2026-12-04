@@ -1,0 +1,64 @@
+{
+  "job_id": "claude_cfg_e1e5762d30459b7115ac_hcl_r3",
+  "attempt": 1,
+  "provider": "claude",
+  "input_id": "cfg_e1e5762d30459b7115ac",
+  "representation": "hcl",
+  "repetition": 3,
+  "requested_model": "claude-haiku-5-5",
+  "prompt_sha256": "b49cd230e8a25df822b83f1ab81fafb1bdc97002ead092bb2133597f5f1c44bf",
+  "accounted_usd": 0.0003082,
+  "status": "COMPLETED",
+  "utc": "2026-12-02T17:40:59.709175+00:00",
+  "raw_response": {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011ChdJwY7hpMYWovcJKosgt",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "thinking",
+        "thinking": "",
+        "signature": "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"
+      },
+      {
+        "type": "text",
+        "text": "{\"verdict\":\"FAIL\",\"resource_address\":\"aws_db_instance.target\",\"property\":\"storage_encrypted\",\"observed_value\":false,\"explanation\":\"storage_encrypted is set to var.research_mr_0, which has a default of false in file_02.tf. No tfvars or other override is supplied, so the resolved value is false and the policy requiring storage_encrypted = true is violated.\"}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 822,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 452,
+      "output_tokens_details": {
+        "thinking_tokens": 323
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  },
+  "latency_seconds": 2.664694899925962,
+  "input_tokens": 822,
+  "output_tokens": 452,
+  "returned_model": "claude-haiku-5-5",
+  "estimated_usd": 0.0003082,
+  "response_text": "{\"verdict\":\"FAIL\",\"resource_address\":\"aws_db_instance.target\",\"property\":\"storage_encrypted\",\"observed_value\":false,\"explanation\":\"storage_encrypted is set to var.research_mr_0, which has a default of false in file_02.tf. No tfvars or other override is supplied, so the resolved value is false and the policy requiring storage_encrypted = true is violated.\"}",
+  "verdict": {
+    "verdict": "FAIL",
+    "resource_address": "aws_db_instance.target",
+    "property": "storage_encrypted",
+    "observed_value": false,
+    "explanation": "storage_encrypted is set to var.research_mr_0, which has a default of false in file_02.tf. No tfvars or other override is supplied, so the resolved value is false and the policy requiring storage_encrypted = true is violated."
+  }
+}

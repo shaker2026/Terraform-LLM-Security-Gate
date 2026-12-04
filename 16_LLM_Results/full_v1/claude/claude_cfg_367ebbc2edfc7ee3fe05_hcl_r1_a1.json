@@ -1,0 +1,64 @@
+{
+  "job_id": "claude_cfg_367ebbc2edfc7ee3fe05_hcl_r1",
+  "attempt": 1,
+  "provider": "claude",
+  "input_id": "cfg_367ebbc2edfc7ee3fe05",
+  "representation": "hcl",
+  "repetition": 1,
+  "requested_model": "claude-haiku-5-5",
+  "prompt_sha256": "a196df0e6346a550b788fa6decf0b7acbba1f94fbd1740a6038ca405fa77cb02",
+  "accounted_usd": 0.0002821,
+  "status": "COMPLETED",
+  "utc": "2026-12-02T16:52:32.151506+00:00",
+  "raw_response": {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011ChdFFCxp7dCu4CgMQYoNk",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "thinking",
+        "thinking": "",
+        "signature": "CAQSiwsKEAgUGAI4AUIIdGhpbmtpbmcSDDVB79prQTsfIdVLXBoMKiYjFGH6ECOg3yb4IjCiOnQzYTgdFiVncUlPtGrpaFSdYKRzBjY6LEgNPbEPG1bgJa8RkTVy2RU2Kzgj3qUqqApWhFB8xqiTCSfDjr0vMWwk/1purAyMyB0nEhjLK+Frb8aYNmsmGkIQNHifYaqndikFvE+PCu1Fye54ZVrfrc4xZDb1n7t69wSCeBqLKFTSpIMI0cQfIKqRhkjJ5yVg2cRaBtJb6iUTkQ4ejalOC04Q0r8bEtTC5Lwnh6neoA/M+xp6VgYIYB896BVqCthgz3MG6MuFmMx1mN3JqnOopv3zOmf2OWVeJiFYj3W+Ddcbv1hwsiKz/SODOCqp0l0biwRYWnMDPyKi5yOzdmI2XOmHEs6J9UtPNJB3tQbzCn9y6flrsDxrQHNKohuP2/x0KAf0f+3qfCXrKH7cScLmaJD0u4kiobyh5K68fazNLj8YnkVV+hhjlMrSdPJEt9IFW0p5TZvyZSTtQnd1wyQXlEE6iAvX/e54/O0R8mrNGoDwGGzXG3JPDUMjW/NmOZF6lFqmT16YH4BVo4GNXsFjYf6VRwPumWRZXHVSW1r4+hcT7uGOY2YTadVVJV369opKZBp6yWPRTmhhEKB7Nv9ubXINgUXXxzW+lebiQq7ClIIS/R3kKvLpyN3ANq6+74Biuq8sWBrcJOKoE0wsBddN6QlAw7QCtl4FGE8r5c7engjxaiaAbIabU0gV8VfbcKf700kNUX5/m104yuOZdT3UDjtCpwhXzGnLuvoxe+c2pfKHPR7tXw1eWGj9Xjiv8xDa2ACEZZmtjx7H/o57iM31osoqtRvu/eWd2YskZmr9XsOyxI7qbWqw5ptTusSrOTtJ/Ilpepqi8iSJRAfjAnJ7YRouvx6nltiLt8JTJrjIaGGAaypKQqHLhUPp+cLSDT9evzWnDm7W8JCUI9mO22e6E7PwpQ/2HpjA6vgrMXyvXrl4INZi539iAPoH4O30NTFPyoYBw7+IL6YeUlDER61MDNN9V+PHxkucuPfne7WtjxOtPpqWpnSP3tKKts064IqfA/Z1nx+SLNzdCDqdjVRrfsI3htLmQTRCEVUwIVe1YzJObbuCyrZKKwaEnHe6+cevpwToHx4y7XsIR6DjgXXt1wTCzjBIUg4QvJ5ede1SfN1Dvzo0ykyCOMTn1vkaIzF5CW33FamqTqgA1Lfdq8Etm/pc7uV5R30XK+zBpuLHSx5KUkWEYvTiG5aZnpTL18cablFk8TaX5It8qFxn0pLP/Z5hQh+hVqn/I3j9g98ePQ3feCMt+n13yZbaVkP680QuTH9/JjSJB/SDmv6XS4p11DpuzGXzK0we6CJKzraYlZlWOyZPTKHllxg9FzdYWJe07SBhDkvGJ7RWlCbVjLDkQJRSKAxTvx6m3Z9AGkUYRgmU7tLQDUeDB4dVCh+lR1GsTyQx1bfnEGtvykHHXNyb1bq9IrAjywezX8NI+xW865IVPwpT9BfhvcFBtTxMedRAIXkkVmymUAaCIIlp+5OQlQ0y0Qj4l+9s6lwaBaIX0Zmg9MDBIjs1heWf/V+Cuwm5euXA+3RE3AhqVZCjQKhdsfNTX5qS8Rf3pZcBWOqEDbACSdHFsKTxrABK+c0KDOlwvck3fHyRYDMdVhxmrlF90EleMV2zQ2cKEwimYhk9PdTxkA1UMJlixyvzf2fnYYmUbALu99n5aJ+ISX9LvoIsGa+lrYoyH5OolPDPmCy3BCu4a1wdWRacpbiIrbSB0NmZe57Luc58Wb9bqti0wCzaxDr4fmnxZ71JpOFuh72txMKBQqcuA613xkBowYYa60pZ4zwbFMb3wybt3/B8tmIsJMfp92cZHQ7ojU8YAQ=="
+      },
+      {
+        "type": "text",
+        "text": "{\"verdict\":\"FAIL\",\"resource_address\":\"aws_db_instance.target\",\"property\":\"storage_encrypted\",\"observed_value\":false,\"explanation\":\"storage_encrypted is set to var.research_mr_0, which has a default of false and no other value is supplied in the provided data. The effective value is false, so the policy requiring storage_encrypted to be true is violated.\"}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 811,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 402,
+      "output_tokens_details": {
+        "thinking_tokens": 280
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  },
+  "latency_seconds": 2.313662299886346,
+  "input_tokens": 811,
+  "output_tokens": 402,
+  "returned_model": "claude-haiku-5-5",
+  "estimated_usd": 0.0002821,
+  "response_text": "{\"verdict\":\"FAIL\",\"resource_address\":\"aws_db_instance.target\",\"property\":\"storage_encrypted\",\"observed_value\":false,\"explanation\":\"storage_encrypted is set to var.research_mr_0, which has a default of false and no other value is supplied in the provided data. The effective value is false, so the policy requiring storage_encrypted to be true is violated.\"}",
+  "verdict": {
+    "verdict": "FAIL",
+    "resource_address": "aws_db_instance.target",
+    "property": "storage_encrypted",
+    "observed_value": false,
+    "explanation": "storage_encrypted is set to var.research_mr_0, which has a default of false and no other value is supplied in the provided data. The effective value is false, so the policy requiring storage_encrypted to be true is violated."
+  }
+}

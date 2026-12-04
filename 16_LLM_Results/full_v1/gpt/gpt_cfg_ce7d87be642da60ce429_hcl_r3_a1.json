@@ -1,0 +1,136 @@
+{
+  "job_id": "gpt_cfg_ce7d87be642da60ce429_hcl_r3",
+  "attempt": 1,
+  "provider": "gpt",
+  "input_id": "cfg_ce7d87be642da60ce429",
+  "representation": "hcl",
+  "repetition": 3,
+  "requested_model": "gpt-5.4-mini-2026-03-17",
+  "prompt_sha256": "11fec9440a5068cb440b7e846c6447f1ca080b75bb8a0e8809fdd2e9924e9e8e",
+  "accounted_usd": 0.00077925,
+  "status": "COMPLETED",
+  "utc": "2026-12-02T16:50:43.682020+00:00",
+  "raw_response": {
+    "access_programs": null,
+    "background": false,
+    "billing": {
+      "payer": "developer"
+    },
+    "completed_at": 1796230245,
+    "created_at": 1796230244,
+    "error": null,
+    "frequency_penalty": 0.0,
+    "id": "resp_0d313b190e9a3b81016b104c6417fc87d1b1de558b9f12c4b7",
+    "image": {
+      "context_compression": "disabled"
+    },
+    "incomplete_details": null,
+    "input_transformations": [],
+    "instructions": null,
+    "max_output_tokens": 1024,
+    "max_tool_calls": null,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "moderation": null,
+    "object": "response",
+    "output": [
+      {
+        "content": [],
+        "encrypted_content": "gAAAAABrEExkibQX-VYrpzkBeENR5zUVOK4Qu_TjgdfAn0IPoNSg-frnn1JqcbpVsEcQ8K3YWCCdWOpcvov3mW7abQgIEwSFOqUT6h2AxWHcADCYFGix-m936AJDirXL24-Lh25sxwujS_6oVNkX_CEaF8sbtQMZnaotbdse_nGvC8WSrjpgvYQRgGqKvlnxkTYAxFz2WJykC51ZqkXSypxUntBEaSY26xL2KUcoQIjUf4bdw9XN_j2ZBE06RsbOiJ2Ci81nP4f3xc914sB-c9DF8Bxl1VHdFUbAQXqQWoBFP-_YpZVQG490QuzJgSs1oLgyil58wiQ2sQr6DQPGorWs98vRJyG-815EGOXyB9VHvvpcs7O0SrGE46hwXYu3cQ3gPhkssbJkzfPfLfT9JAuRgMbzT1qq5LuhMGtekm15IRCtCsTdcLBtxqKQTYReUvzC5P9cb5XWjfkDKBni7FnE0bDENl7XnYhx5d--rFvIT0tJ4MBtr7Mipbs-nQtr8peaS9w9YiJYLMS8mgeJGpZ_SL0YPPN3TC5Sn8cLM571985q618k9Qnpni5L1zshpvvPokWi7KHolk0b2TdypvxwEp3t6JvWQY9ym4u2mED3-0sG9LIMDRb063M1Gw_SrSfkhegv71JILLVFjL0tgWFahypCI9-Lnt_qTPsltgKc_msfEq9jua9eO09uGonDG_4MEsG8IKDhqQPl1qFOa4xVCIWgRLB2Biq_MjDd85grWmIn4fKkTIcJmglyGdjFVNxcGNT9y0A4-5uvqoq62GA1EB-VRORyucpObReiprVjEqxAoY8IPnwFjYvShQ9bKDu7b0dPT3Te5SbPbog0vheC19_e53lfGm8_jjUnJItuqSu5lPfus2G4jdigOAy2h4Rw7D7CI270fyTqthnfAE8_S0pRsEj0bv-XoGhF_wUhGurSFpqc4Ocfoq6QmOdcpVFVn12kC6pQTPKNclBKmrMedkxWTaVlMMrCnc-MeF_8gN62kC1Zj1bjNn8tNfIaf5o7E2un2w0T433OpwdxDT5rtiUOwtnE_vh45bvwdX3i9LiMCYWBbwM_-grTqLpZD1PzOvM2ijFH4JEOCKJsmuyGiUFOZe7Jv6_ghW1stt_ycgjO7LipaOWDxmbuGY60LdyqTWFeQSsmpqhnvwqvEWh06Uz0qBt-TBKTworzHwl76_fEX0bhrSOlgSJd5E48pZ7qauC8FPN4uB5plfojv7m6oT6M4QEQfuY-E50G7YXtmtb3jq8y-onNmedcMcr93gLxdM_-vmguI0mnirSQnwvPrOwqh0-AE5VCb-Np8Lv7yyqMwkyeN-mOr_GapfmJXCwtxX7blIDYO_WxOss-WsYjwTVxy2lDu3RWmaQLruTEfpYz08glcgV7MbVcld8FcuXQS9iJDt69T3bE8RUsJaZKqsbU3pxW5aq-mlSzt9tst2uH4PaLYIYyxzFutrZo_d45zJKvtZ_DBheYunC-IsURPZzIBFm5f31yk4onzS8AZUg6W74Pdag-QoI7dPyZ3LsDiuePHJDwrD0qr-c7nKn7urF4HVObWFjHTrYXdjj-XRYuMzm9PM12GkKrcB4Lj1BoHYmTUs1mYgPVN9Qy7nzRhr0TiT4tPGa3KjyD6PtPd3Csi62hPS96cWwJEPxe6vfY7J4QwsnWuPJDIUdeTUpi0csKtsAmwBcRtCbINrDjgvDzM9fVY94f26NeyshtU9X9cq98Op5vLIYraWJ4fwoJ7ASyK8MH0Nm_SUZ1fxrHGeq0NcjYOGVmkwtjRVP6xoBP9KWh_2U_3PDi14yyy6k9CsG7eKLiXgf1cDEP3GasHzMJG6-o_yw_WXNYBnP8LcKsZ5-GkqiEPKsjkSxZESdIjxHIKezpv8IPCogLoZ0TvtOTjJEnxo98BOHX2_oRdwXWWJsND91GSrRdDRcHzbtb-btxRPJWv-4Q_0FUUMrDh1zDm2ZuKep2CAeGF9khb6qVBtlRY_LGGC1q9YlBBWs6cYWSUULbDbqi9E85_8TDSeTfBe0Be09n_RjaGhE7Dz9FscOA9RJYcaMtQFyf8YISSFuRohvKCfwTtb_aCYeYvO2_s7Ns36PqSeQOefNIrMn9Kc0arY4NSyqiO-ejANr6pUiZIpkxrUoBsHzi_mG480NzIn3QgAyfrnGRT5fb9O2MW_wc2GXFVJpXkd0GneO2wHG6Bu3Mmh2P4mbEDUi6DciRfRZ70simM5VJoLYzhCtqs7SgEgCGUwQWhsEXP5KydTwHENdNGKW1QT-I6gkAqkwCcmKQhXwnYarcrl0EUVz4LwDGY2ftLqJB0P5wtZXAFTtOllPaW2GFU14ukiSBaqL6C48SGwnxZ5RthXU0BjeSZ0zz1Hg7WLhRvNV1HWy8GT7GtZn56xjCTGDoqzDO5a_7GC71oWXJ9ZDcAA4Ff6cqsPdLDzTEjw7tHWN1sM3Yij0suX_vCTUzXT_8lvahfJGH4RKOrnWruTKCvBwzSyifhGPi9-faz6ATENPY4WlmsP3hUvfruFgVM5fv53AbLE8HU-mKbUetLI1QFOgXv0VL-Nj2nJrDpQ4HGQlMjb0-2GnvV2AO-XJicVUyoonhuW4pb1u4ItfpvAOsmHhrDPfvRCebSZi-cCkJax9q0-FlzmBFjBeP-qhNWohHVD7YlAs5ZxyXzZdEiMuaHOxiEAamt9s-sdjK7CoN7ldXo7929BEIW0M8593HZoEqdqAEfKN6RRdv9ulngaDXpI4yZ-XUfZZLw4CgGbUFfrD6upE74coL0J_n4O0rCJ1vZI6CM9Wo0zfd9HkcqGz_fJIg-KYGm7WGj3Pn0n3xN2HqRLoBzg_dYoqReg==",
+        "id": "rs_0d313b190e9a3b81016b104c64844c87d1b3d5bc16bfe58706",
+        "summary": [],
+        "type": "reasoning"
+      },
+      {
+        "content": [
+          {
+            "annotations": [],
+            "logprobs": [],
+            "text": "{\"verdict\":\"FAIL\",\"resource_address\":\"aws_cloudtrail.target\",\"property\":\"kms_key_id\",\"observed_value\":null,\"explanation\":\"The CloudTrail resource does not set kms_key_id and there is no direct reference to a planned ENCRYPT_DECRYPT KMS key.\"}",
+            "type": "output_text"
+          }
+        ],
+        "id": "msg_0d313b190e9a3b81016b104c649d3487d1925908d6e479ed70",
+        "phase": "final_answer",
+        "role": "assistant",
+        "status": "completed",
+        "type": "message"
+      }
+    ],
+    "parallel_tool_calls": true,
+    "presence_penalty": 0.0,
+    "previous_response_id": null,
+    "prompt_cache_key": null,
+    "prompt_cache_retention": "24h",
+    "reasoning": {
+      "context": "current_turn",
+      "effort": "low",
+      "mode": "standard",
+      "summary": null
+    },
+    "safety_identifier": null,
+    "service_tier": "default",
+    "status": "completed",
+    "store": false,
+    "temperature": 1.0,
+    "text": {
+      "format": {
+        "type": "json_object"
+      },
+      "verbosity": "medium"
+    },
+    "tool_choice": "auto",
+    "tool_usage": {
+      "image_gen": {
+        "input_tokens": 0,
+        "input_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 0
+        },
+        "output_tokens": 0,
+        "output_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 0
+        },
+        "total_tokens": 0
+      },
+      "web_search": {
+        "num_requests": 0
+      }
+    },
+    "tools": [],
+    "top_logprobs": 0,
+    "top_p": 0.98,
+    "truncation": "disabled",
+    "usage": {
+      "input_tokens": 469,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        },
+        "cached_tokens": 0
+      },
+      "output_tokens": 95,
+      "output_tokens_details": {
+        "reasoning_tokens": 29
+      },
+      "total_tokens": 564
+    },
+    "user": null,
+    "metadata": {}
+  },
+  "latency_seconds": 1.5759248998947442,
+  "input_tokens": 469,
+  "output_tokens": 95,
+  "returned_model": "gpt-5.4-mini-2026-03-17",
+  "estimated_usd": 0.00077925,
+  "response_text": "{\"verdict\":\"FAIL\",\"resource_address\":\"aws_cloudtrail.target\",\"property\":\"kms_key_id\",\"observed_value\":null,\"explanation\":\"The CloudTrail resource does not set kms_key_id and there is no direct reference to a planned ENCRYPT_DECRYPT KMS key.\"}",
+  "verdict": {
+    "verdict": "FAIL",
+    "resource_address": "aws_cloudtrail.target",
+    "property": "kms_key_id",
+    "observed_value": null,
+    "explanation": "The CloudTrail resource does not set kms_key_id and there is no direct reference to a planned ENCRYPT_DECRYPT KMS key."
+  }
+}

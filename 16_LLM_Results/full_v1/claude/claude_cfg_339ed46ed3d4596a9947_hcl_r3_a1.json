@@ -1,0 +1,64 @@
+{
+  "job_id": "claude_cfg_339ed46ed3d4596a9947_hcl_r3",
+  "attempt": 1,
+  "provider": "claude",
+  "input_id": "cfg_339ed46ed3d4596a9947",
+  "representation": "hcl",
+  "repetition": 3,
+  "requested_model": "claude-haiku-5-5",
+  "prompt_sha256": "b63bf1ddc1e7e45dfe231e027f00f90de66cb1aad8444654887f546df3e79e26",
+  "accounted_usd": 0.00022060000000000002,
+  "status": "COMPLETED",
+  "utc": "2026-12-02T16:29:14.359184+00:00",
+  "raw_response": {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011ChdDUAnUQXvkGFLqvYRdK",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "thinking",
+        "thinking": "",
+        "signature": "CAQSiggKEAgUGAI4AUIIdGhpbmtpbmcSDMA70FH/wvUvigEEqhoMwOMLKRnDGwB66ix1IjBYhAtJoUdwGAQ8i4bKZhX0NSf4kFRphtXsQA1ZGQza52wbNFz/Qr5IY+sQDoNaT6EqpwdiYhFWh34HUutWjaT7pjZvn7ECzCImky48h6oS/+I3E/i5qZNpzqt9UF5wsIirZ0M7Ypnnlo38Y8z6/nuBhjU0mnjozsDDwkM69b2bPWdjbj3ABVpnWdUWit4qbqxGQeTLHLyTc60IhhYDVj9YNNQW+hTpmXKeqYpRSf5IOmeJWtJJAk8G2w30sbRuej72AqEmuzI594C2m2+pUBrWGPgLO4P9aypKqcIve4TiOEvaFyvmzJWeNPQ4bbetbokorpFBCFS+OfvhvLrP1u5sCF5YGVR94jWsS0PRyHpKbQl8vG65ZEo1C4THuiI7RKkx2ASzjeUUKSeT/uRYYRATE4Za8lbkt+IfiahDXBBZlAlIicGYnnRTlOeohzEMDSi+XMDilxPl0PNRmjstl4pXIA3TZSEA5lq/tvwQnEDnpNtoYOuGu2cGCG99FzdCJoN3n/nURBR9l6DgniEHMFKB/mseVrsK7Sw6pVj2aHaeXvoFrK0gv7/RHHwtTeHWPJVPMx1oRRoVXg/DoCJb/YzfTPkasGbRTzvUrRzgC4jH9WQfLfSGp7JGEs77EV1iTjp0Xxl30U8s8LA7m7k9caAtnimEG+vYvZuZ7DjepYTfAR2zEN+YpoNQUQY6GVckKVLFqW/IpUZFS4o6zMkX3shOZxczTBH/L9x8PbgV3bStEsI+UCJ/uM1Rt2QniPByZ/ZnFb3yVl+5j3Z8dCGZQH6LW3ImDv4htMf8TlEs1poqgvYpuLf6qOOOPoksTTnLUaHBnFSMZ3CMkrl/JhD0jwzWsSFAZ5eZDAP4M4Me5wjq9B/tb8jVvUkEMlEBnOa/CR2JrzWDfCTFwPRGwidjYEawsH802gjaGEnaB65dIO5r1J4PqnP16SnWq9kxkFwrcd36g6Ao39++/bumVEpR7WjRjIoO7uYq6sYMYKhn8njv7rMtRfjYP92WH609hhddLZrfi/rxDofcFAxpQ0lNXiZHvqndh5gcpccqUJUkeeKQMvM+t8YJpet7NAIYi3gNxlQj2KrAdJaoRm0+J/B17ZVn6UL+eVHleyEfK+uQqM0Siiu3bR0nCf/8DUiqIOEPDHD6X73915Z5laQsWmst1UqPlZJWxqpDT/eZF4rxWu3Bvm2nreKAvhdOboQna/R/WWYkMa3aotHRtYxG1j7tofAMw/00JiztrEodEw2pzJ7NxUMJSV9/E/1iyfM4r9znaO+fcO94GRu7hYynJZJDrsFVimR2znZz0PFRjhgB"
+      },
+      {
+        "type": "text",
+        "text": "{\"verdict\":\"PASS\",\"resource_address\":\"aws_db_instance.target\",\"property\":\"storage_encrypted\",\"observed_value\":true,\"explanation\":\"storage_encrypted is set to the expression 'true ? true : false', which resolves to true from the literal condition. The aws_db_instance.target resource therefore sets storage_encrypted to true, satisfying the policy.\"}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 806,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 280,
+      "output_tokens_details": {
+        "thinking_tokens": 156
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  },
+  "latency_seconds": 1.5256924000568688,
+  "input_tokens": 806,
+  "output_tokens": 280,
+  "returned_model": "claude-haiku-5-5",
+  "estimated_usd": 0.00022060000000000002,
+  "response_text": "{\"verdict\":\"PASS\",\"resource_address\":\"aws_db_instance.target\",\"property\":\"storage_encrypted\",\"observed_value\":true,\"explanation\":\"storage_encrypted is set to the expression 'true ? true : false', which resolves to true from the literal condition. The aws_db_instance.target resource therefore sets storage_encrypted to true, satisfying the policy.\"}",
+  "verdict": {
+    "verdict": "PASS",
+    "resource_address": "aws_db_instance.target",
+    "property": "storage_encrypted",
+    "observed_value": true,
+    "explanation": "storage_encrypted is set to the expression 'true ? true : false', which resolves to true from the literal condition. The aws_db_instance.target resource therefore sets storage_encrypted to true, satisfying the policy."
+  }
+}

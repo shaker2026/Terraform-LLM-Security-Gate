@@ -1,0 +1,64 @@
+{
+  "job_id": "claude_cfg_1e6223568058e39937d8_hcl_r2",
+  "attempt": 1,
+  "provider": "claude",
+  "input_id": "cfg_1e6223568058e39937d8",
+  "representation": "hcl",
+  "repetition": 2,
+  "requested_model": "claude-haiku-5-5",
+  "prompt_sha256": "3f0762876a5e56c15237c04fcacf4447646215e98e99dc40427347635dbf804c",
+  "accounted_usd": 0.0003012,
+  "status": "COMPLETED",
+  "utc": "2026-12-02T16:55:36.339522+00:00",
+  "raw_response": {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011ChdFUnXGTJy7sV4hGpG85",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "thinking",
+        "thinking": "",
+        "signature": "CAQSqwsKEAgUGAI4AUIIdGhpbmtpbmcSDGC7szpwjlU5Ya3MxBoMP+KWM8cvpH4/VC7RIjCW+4czRXtG2Y0D0mhLtpZzlMRitb+PgXap8LcYf0nebD03mUF+n1Uqz2nSHHBWxH4qyAp++semZ8MtPemzzSOwINwXk8Z1UKWVhIEY7ruahIjEyGcGl0se0UHJhnme30QVq64Fhj0kbTTukmmXynjLhqIu3nhd7dPBBtsUu8g0jf+85EL01+w7YfPIB74Q2GtRhJoF08ScasxKPrQ5Pz3qx/a25UApndhw7n/x++7Xfr9UvCjPAUaNZunW/2hN1NlvQaAzmr/KXs3kzCs2TOMf7+/e5RXuZPoNL4FHQvNvtauW6HjOrU2EJOg1QE1uKqIcu+W284t0sqzM8Xs8CRo3F1Ual10U/QAjKul+4KlKD03Poln11lwQw7nte0hsb9HBHGznofQf5whuqc8O6bVrSNTc6GBdJBbTjK2jqLqilJ4m8WakmqWXdnG9KJElIT83y8Row2U8WJ+oSGNI/eas9G9TvYba8qsevbl80gMBnbJoE6VUw/YS6Ipd/02zdPV4/Gy7+kU253sQj14s9rmcu+r18vBqnf4PnXjXILzhuR1iUF702WGMK5xs+YTo4hPzqzlz+b5tJYlbkvlummFJRcmOwL6CyuxEPUOjYPGgV80MHE6tPKXEQkwIXc3FcoNJ1nXd4iMeMjClQ/oeOeDsWKOWRKK8BNmXEcTgN8T7S9FiX5Wxsl5RY7nP0DvMt49mQFRf574Nm7HznK6+s/XBpGR/bj9UopQx+TfLJvn57eerpat/NvkIkXHAsVlUjwlXiE2P7dZqiFOyS8w0OgQMHYgDqpQsmMHiUcRweXP7AAtoanPwZZBWOz7nm4EiPMmENy3jFMSyT+Cw5qUkJTB8NbDG4atQGYK9PbZPCM/V+NSZNqj6D/J57kFMDLH9XhArWRnWSQtq6S683TNeghj/GchHmzkrUXBRj9kuGrwObooHzGncAVXgbjrLiKn5f2SF4ygpzg9ivljtri4kXq1tp3ajLKvewUcVehNvX1sdL32iKlExFFIec8Gtx67/NWZ6AoSzy+NYiJ6qRyq+7OwoPQyEilD7wZOupW89kgU1IcgqQF56aZwlAWiVgnMO2J6/7vNZRpMB+GbxxeEJ4ImxLBJqehUz5SEuGNzWghmJJo26TgHSe6JOZ3mZnAPzf/uSZrufKq7kz9lDSTJ+xRNgvfu38Vme0PCs5fxLAs+hLxRmoR37CTVDGwkWKklob7s/eMjLTS1ls0KvNzSHwxYf+R0cBoomR5Q6B7B2vv0pxOGUlEL+a6ouZfou7uDtvloX8Bd/XaNxQCfsAlVHoIt5PoKqeBRIZgGhcTxoWi2ZaItseVCR4rN7F9/k/cHhZ3xiNfukgtWcTnKzuN1ZDrVuR/jm3dv/EpQ7rn1rDXX7y0TBO33HSXzh+G02Sesb9V0vnctaGmsNlSrZQyZATecZkoUpkWZqsZlUqq8m2kpgvonjJMcDrz1sK5wPoCovsaWz3QF63H6pFy9Se763yhlrPVllwdUz5QcensE0w/o1LItqhn8DURFM+XkGo6chSn9A0Y/5BJIPPwScC0lUzuIrmhNNal33LmU3obyn5HWt0GbUp0ahlfePYY2spEfQdUgLabLEX2P3aMO/jJ4EcekmjJUAY+ngqyntfLcFNeZ6UFXvsxfTaJwNqUrJ+EG/qPCYyOI8H3SfNrrszsaeL+FX3nskZJoZFbp8iYGMJnsxCZupA7ME9DIRZM35Z0H7R2LzZZqrR62INtTmxoFRua0UMVvNMPDNMBkty0dcFySGguTDD/o8X57jkjbvwirOhUKLpRNESaiiphHmpAwka8nkcHChOQQT5TER8Yd4BIEykzLsTlkAhelZuKBtTwjFql1ta+q+4vYt4cqPoxgB"
+      },
+      {
+        "type": "text",
+        "text": "{\"verdict\":\"FAIL\",\"resource_address\":\"aws_api_gateway_method.target\",\"property\":\"authorization\",\"observed_value\":\"NONE\",\"explanation\":\"The method's authorization is set to var.research_mr_0, whose only supplied value is the default \\\"NONE\\\" with no override in the supplied data. The policy requires AWS_IAM rather than NONE, so the policy is violated.\"}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 862,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 430,
+      "output_tokens_details": {
+        "thinking_tokens": 302
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  },
+  "latency_seconds": 2.368411500006914,
+  "input_tokens": 862,
+  "output_tokens": 430,
+  "returned_model": "claude-haiku-5-5",
+  "estimated_usd": 0.0003012,
+  "response_text": "{\"verdict\":\"FAIL\",\"resource_address\":\"aws_api_gateway_method.target\",\"property\":\"authorization\",\"observed_value\":\"NONE\",\"explanation\":\"The method's authorization is set to var.research_mr_0, whose only supplied value is the default \\\"NONE\\\" with no override in the supplied data. The policy requires AWS_IAM rather than NONE, so the policy is violated.\"}",
+  "verdict": {
+    "verdict": "FAIL",
+    "resource_address": "aws_api_gateway_method.target",
+    "property": "authorization",
+    "observed_value": "NONE",
+    "explanation": "The method's authorization is set to var.research_mr_0, whose only supplied value is the default \"NONE\" with no override in the supplied data. The policy requires AWS_IAM rather than NONE, so the policy is violated."
+  }
+}

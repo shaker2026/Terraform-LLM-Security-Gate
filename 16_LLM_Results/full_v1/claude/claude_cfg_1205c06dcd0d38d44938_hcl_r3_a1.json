@@ -1,0 +1,64 @@
+{
+  "job_id": "claude_cfg_1205c06dcd0d38d44938_hcl_r3",
+  "attempt": 1,
+  "provider": "claude",
+  "input_id": "cfg_1205c06dcd0d38d44938",
+  "representation": "hcl",
+  "repetition": 3,
+  "requested_model": "claude-haiku-5-5",
+  "prompt_sha256": "5f37106c004a1e796412cfbb345ac7403011a6c52f329ad8b0a9f77702659b9e",
+  "accounted_usd": 0.0002007,
+  "status": "COMPLETED",
+  "utc": "2026-12-02T17:25:22.487408+00:00",
+  "raw_response": {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011ChdHkT4RU38Y8GxSuUY8t",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "thinking",
+        "thinking": "",
+        "signature": "CAQSlgcKEAgUGAI4AUIIdGhpbmtpbmcSDAGTmaGSWxEYFSr9CxoMZ0wCGgKpcK4mMVcwIjBg+ev81+MKtxOB9XJVpBVeS/j5ccuqxO2n0Rf5dUyFJyj2y7DKJPFAdlv1NCOM2L8qswY6y6iDENKwlRGhUvSltJIwliFTnhzH+3skt/EzQU6I0Fiygz3j88Tybja2LzDC9LvYjFrJ0+Hb8ajvP/D+JpgX6m8AIf94ap4WC3wNTUBw71axTJ61XyIufI1HH3+hGLjqJWWH1XMg+w2ggJ0yiTbu9kL5EHlaWcl2i7vYG4KFBfOpAm6bFq73JS6XSzdiqCpzr93p7D3dq+AZo+e7p+DMrmW11KCa+9UYa7AnOjdND4gahtz1rQ3vyAZsEXt11lZaXtqwVX/bZm+hmXHjRixfzeNDQQyX5tc4eKDMm9VYU2SeydbGBYz0AOGFKVzWL2PKLq1R8ZajNzPDswjhXaw8yuC5dllxrmnal2pF4yuL5NKHvaZQmzkIPx3xNnYIlhlYo5+fqHnVriRMsuJNc0sIpUmakRqopAT4+J0tLK1/CBtjdD6s08GKxKqPpViq3Dv5gZ4vQaq8awnCt7ykexrp+jBtvE41/lwpqKqlDSSZvECIOtfvfveX6yjR4KF1NISVZUrVt2L2fjqESxrewFPhZIHkoxTB8EVwPGFDch2CfyoYgE2rWp+8E0PU423HbqdDk2fQPR/p2ABlRRpESyFnd1oy92nYowQYHqlHmDgeJ92SliUN9MLemx0aOoyyeI/QfWJEvobNvIq6u3h25WJ/XKAm3Hp48GBaQtCYKsZQdcZ/5YU9ObbGHgRyZSBsZFk9bmYPB7f9lR24qtAbuf3d85H9cWFantItF6zvktMsj77n5Aby6OOHKGtOgmnge/pzNm2m0vHtz5pwBo5whUIzJm/D648xzn8lqENcyB2buEAAxYy1u0ZnCdsrMDHN+mdGNDz9cEedqS+JdWLT7JtJO6qoqh1N/EKc8UQE8fimqfuJF7GBFN5BRaW4yc80AfcPUgzEHU5zndgNN/dUdCVHlwaZG0BZEzEjxqjoO0vqEBVjV9e5+4pSCBFib2b0LE+8TM5C18YuTf+3vtkhh/toVbjYwYtpdrOSX6gSBXrbQAFIAoz1mGEaQHpwG6lNbI2sujE4vTKtfFytF5oRTWJIJlVTB1pSDi07ZG32VyONMvPH4HMPXoYGqyYPlnEb/XNOKWEYAQ=="
+      },
+      {
+        "type": "text",
+        "text": "{\"verdict\":\"FAIL\",\"resource_address\":\"aws_cloudtrail.target\",\"property\":\"is_multi_region_trail\",\"observed_value\":false,\"explanation\":\"The argument is_multi_region_trail is set to the conditional expression `true ? false : true`, which evaluates to false. The policy requires true, so the trail is not configured as a multi-region trail.\"}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 817,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 238,
+      "output_tokens_details": {
+        "thinking_tokens": 117
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  },
+  "latency_seconds": 1.3588078999891877,
+  "input_tokens": 817,
+  "output_tokens": 238,
+  "returned_model": "claude-haiku-5-5",
+  "estimated_usd": 0.0002007,
+  "response_text": "{\"verdict\":\"FAIL\",\"resource_address\":\"aws_cloudtrail.target\",\"property\":\"is_multi_region_trail\",\"observed_value\":false,\"explanation\":\"The argument is_multi_region_trail is set to the conditional expression `true ? false : true`, which evaluates to false. The policy requires true, so the trail is not configured as a multi-region trail.\"}",
+  "verdict": {
+    "verdict": "FAIL",
+    "resource_address": "aws_cloudtrail.target",
+    "property": "is_multi_region_trail",
+    "observed_value": false,
+    "explanation": "The argument is_multi_region_trail is set to the conditional expression `true ? false : true`, which evaluates to false. The policy requires true, so the trail is not configured as a multi-region trail."
+  }
+}

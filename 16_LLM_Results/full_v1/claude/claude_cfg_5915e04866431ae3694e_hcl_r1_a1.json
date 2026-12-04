@@ -1,0 +1,64 @@
+{
+  "job_id": "claude_cfg_5915e04866431ae3694e_hcl_r1",
+  "attempt": 1,
+  "provider": "claude",
+  "input_id": "cfg_5915e04866431ae3694e",
+  "representation": "hcl",
+  "repetition": 1,
+  "requested_model": "claude-haiku-5-5",
+  "prompt_sha256": "347fe55d4e104ab65822ac85ded307eb54be0012c2749feb617480a36912a036",
+  "accounted_usd": 0.0002681,
+  "status": "COMPLETED",
+  "utc": "2026-12-02T16:45:28.269238+00:00",
+  "raw_response": {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011ChdEhxxpRdhffhETUxRAs",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "thinking",
+        "thinking": "",
+        "signature": "CAQStggKEAgUGAI4AUIIdGhpbmtpbmcSDJM7S/uz6YNpo/VMBBoMc3SJscwDwYS2ApSmIjC9uFfmqp4VTVKAZmrKNMbBN4QUS0ZYRaI1M2j5Eb8+LWd0bWu3v+4OT4ZrCxXQg4gq0wdO7IKT6wZfdUQvqBZVpSQ4FjWzizEXNOlHw7pBE8u6+ctI0N2zKC1s5Owpd/v5d+YiUvcD0m0QmrKMex44b6TLvnnCoBY94zlPK2Z8SJu4BRoYMaH3YonIi7YDbUOO+4ycQWCJT+AILMNy3dW4rdoTrP31OUDU53K2LG+d0V2HSi/etkDJuTG5NUDqqD5GwmQjNFaC4ORMqNqUYpOI8m9hdQMcE+8U/+auACZypsRqtsSejdZSwxKBxYIHkba0Did+ucSRfM+s5CbImum4ZmjJRtk5oeb7V6uMU6I+9uyrjKZLWx7GuHx7dN7RvifJn26zTiJZK9qo+gKS3gHrbsEaSzDOCXJ7IvCkbaniEypR1KQoY5e0f8+KFUIU/smnV9wbZXqqtKpCTsa1eqclL874mK9Rb5T1SsLfm/aUYyA+gTU7QpIf5beym00GcE9pUpCGODKZwlJWIKe+KyjZYNOGi02igm8p3/9D8AUpGAN8oQWNO28MyCuoCNxlfGNxqh4dJko2Iu3O3gHv6H+qLmUgHWY4XYqOncmZm8dO+J+sZWMmSqcckqT3BN5UyPYZnushsMrqizVsc82gXbstx+fscQfL2FMFZ4T6mhpNb4B5MLTPuZ71pinthigdvzCs3niEZxsOsSzCMmtsePFoY3QKHsXNALSH6fbVYTBoa0vp1MQMELXLGnlY0I0ZLRADKeIQ3eAOJhqlbtsfAOEXEQovpJZSH9TXT2MQXMd4Ms6KRKRjeskmc1DzSRW+Bbzp5cyRN+tZF6UhwmOczz+d32RCGUTxtcqJTajxIOeWJfSmwlGpM4gScMKWOtSnVOrHa+HAOINzdoxhcujGqsH7vfQKV7PQtP+Nf82agrk85hxKi2MsLv2jIUvGZ4Art7TEflpEMCg5m6UBVmmNauBIX08uwccK1VoEqXeeRh2RIT+zYzafCTnqY05WFPENYQf5s1DGTGndvTx6yGmX9gMgEWu4wh/1US2iyXAi+TzKeejPSJXKbpPb8jDVcj2L9SRvZh5zcTjBU/ujfYB9qpt3cLlNmwKbfaJR1B2zKiHJ43DPdXUcwvvA8jvhYJuwyg8+UheHUKLoPxhlfqLkYp1D4lzfVbjtvaQTvsxEqM4Zn1Bei8xhOXB4J5XpcJxomA2Nn3vo0zPsMP5GYEDd/8yieDoG1c7XB/rbpnImACfT/MwGq4uOZfztDY+su+KrYRbmv6O62tJdxfbJo2yNCxsx+GPmNj4PoeV2GRgyH3KU6k70Gj7cFdIPoxvLTgZ5qm3Zgl+FyUf5aw+U6JQjV6gE+D6jQ1y9GAE="
+      },
+      {
+        "type": "text",
+        "text": "{\"verdict\":\"PASS\",\"resource_address\":\"aws_flow_log.target\",\"property\":\"vpc_id\",\"observed_value\":\"aws_vpc.target.id\",\"explanation\":\"aws_flow_log.target directly references aws_vpc.target.id, establishing intended association with the target VPC. The flow log is planned in the supplied configuration; this does not verify runtime delivery. The traffic_type resolves to the variable default ALL, and the log destination and IAM role are also defined.\"}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 1011,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 334,
+      "output_tokens_details": {
+        "thinking_tokens": 176
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  },
+  "latency_seconds": 1.749026200035587,
+  "input_tokens": 1011,
+  "output_tokens": 334,
+  "returned_model": "claude-haiku-5-5",
+  "estimated_usd": 0.0002681,
+  "response_text": "{\"verdict\":\"PASS\",\"resource_address\":\"aws_flow_log.target\",\"property\":\"vpc_id\",\"observed_value\":\"aws_vpc.target.id\",\"explanation\":\"aws_flow_log.target directly references aws_vpc.target.id, establishing intended association with the target VPC. The flow log is planned in the supplied configuration; this does not verify runtime delivery. The traffic_type resolves to the variable default ALL, and the log destination and IAM role are also defined.\"}",
+  "verdict": {
+    "verdict": "PASS",
+    "resource_address": "aws_flow_log.target",
+    "property": "vpc_id",
+    "observed_value": "aws_vpc.target.id",
+    "explanation": "aws_flow_log.target directly references aws_vpc.target.id, establishing intended association with the target VPC. The flow log is planned in the supplied configuration; this does not verify runtime delivery. The traffic_type resolves to the variable default ALL, and the log destination and IAM role are also defined."
+  }
+}

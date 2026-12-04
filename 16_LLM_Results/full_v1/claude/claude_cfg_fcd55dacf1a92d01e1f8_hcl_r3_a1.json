@@ -1,0 +1,64 @@
+{
+  "job_id": "claude_cfg_fcd55dacf1a92d01e1f8_hcl_r3",
+  "attempt": 1,
+  "provider": "claude",
+  "input_id": "cfg_fcd55dacf1a92d01e1f8",
+  "representation": "hcl",
+  "repetition": 3,
+  "requested_model": "claude-haiku-5-5",
+  "prompt_sha256": "e6c9b206fffd0c1bfffa4d33b0a2330330aa98bbd3978c7974958f341aa82862",
+  "accounted_usd": 0.000217,
+  "status": "COMPLETED",
+  "utc": "2026-12-02T16:28:15.380153+00:00",
+  "raw_response": {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011ChdDPpbQvBzrDizUkcxVP",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "thinking",
+        "thinking": "",
+        "signature": "CAQSwQgKEAgUGAI4AUIIdGhpbmtpbmcSDOACGLXrqidi+XinwhoMRAzo2eWRMEMwVl98IjBGBk7+AiqA9au9QrEZU04+mW+FT3aygfmKFLjEwwHzvP+66r/ycRy2w9vM1vTZl9Iq3gcv2b8GHrjkIeB7PdGy/NLKTKmutoClmlIHWqe4BN9YK1ZwHG34YYuNcHybUh+3yAZfZrlIzBZYHfZP32BuQF6hhE59bjLrqrAX4VcR/31Nqqo0kDEauCqmOkIxQG6QKmK15HXlRQf1YOkM8IQBeFEmcxGUbo5FbP1aXm6etNuTE0VSvzRgumT7O0SAQYrwZ/fMJx73JNvuXIr8akYEadckHfbR/cqW2wk3I+vy2daPWQPTvKCSDDO11a5+HU8ZWpjp/N8sggckWeAr9YUbGJimBIX+M+wJpVzYlN2f2bhPbyRERl8woX1h5GhZGy/YZ0wGvn1/IZeAxOUTk4gCTuiJgO2rhHneGl2MQNdmC4dfGXXXUXMPlUu9L9kwt+wdFJFD72bVVx5+uM824XX/ZwZL4Fn5YbczjV6E0cUDofXyB/wR/0oQcZCyLxwFQZ+8k6rGcfAbRHkMGTrwGoXzDEt0mGrhHGknaf0N/RFy2ShXxXFsDHw9ewbt0vdGYNkWT9gsRMRVhBAZr9rlMjTkTVUiaza2H6oRfC6OsKvBhonvOz9GrLd4vf9d8Fnq0juY/C4ZNlViT6qcJByuBAKQ+vQ5+3WMopsCk3sM8osu8TjvQTN1oAjHIT5N2p0gSYWgIPPaJM7pY2l5JqwADHfj1+9sXkoagnkL3f0LZEiyCgYEpwjhKhGMnmeMf0c2GreLiNqeeFi4nY6zWirdhwNvp23Fvpzil93iZ5qCxgSZ2M/ttEc2rQRa4KR9n1L6hgccR+a4C7yaqO3Exor6h4OONvt2Ge6fWicMha7BjcCwueOxjwVOElfKDjTnuRdIhzCIILhE/cLACDdS9QaNW2gyoJ/bJnV2H1vWIPkLYSYdXBZwoJv92Xvub/MYXVuO5gVdkVnfXafDz58EAAvDTK+PSwIFioXOrHBXXfQWJ/XjaOSeRzie0oabjr4xrbrTGQi4JDqzU53Z2HAh847GmOD3xjwc64ZUtHtGUohBJwxjd45sQZmpwqTBl4rvaFmOxl79UIbLGfnPkEVYzCVLLgkOrqKoybS/rlwL/VFhW/Vxf341tf+aRoeJE9tkqks4g9/0yo57povX5R5TPAIffR+Vv1yHh25S29P9q9kN+wPxQ1xkkgIZDyGzZHjkE0OuKEaFpfZ5EFEeP0Ol1VS9MVnvCfgQpLTI2K8eZVGb4AUoHHc+D85PD+QSVkcwQp4kpZl4YgTeoH7IrFNDvKFJjSFe4QS2ZpEpA6sMfAtlBh6goGjf3SC7azSIKAGBU9NTsd6vdzEknq1ew8P+Oac9GbwIfsFj+CJLZvGC6Lz23S0H/XgYAQ=="
+      },
+      {
+        "type": "text",
+        "text": "{\"verdict\":\"PASS\",\"resource_address\":\"aws_db_instance.target\",\"property\":\"publicly_accessible\",\"observed_value\":false,\"explanation\":\"publicly_accessible references local.research_mr_0, which is defined in the same module as false, so the resolved value is false. No conflicting definition or unknown mask was found in the supplied files.\"}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 745,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 285,
+      "output_tokens_details": {
+        "thinking_tokens": 172
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  },
+  "latency_seconds": 1.5766782998107374,
+  "input_tokens": 745,
+  "output_tokens": 285,
+  "returned_model": "claude-haiku-5-5",
+  "estimated_usd": 0.000217,
+  "response_text": "{\"verdict\":\"PASS\",\"resource_address\":\"aws_db_instance.target\",\"property\":\"publicly_accessible\",\"observed_value\":false,\"explanation\":\"publicly_accessible references local.research_mr_0, which is defined in the same module as false, so the resolved value is false. No conflicting definition or unknown mask was found in the supplied files.\"}",
+  "verdict": {
+    "verdict": "PASS",
+    "resource_address": "aws_db_instance.target",
+    "property": "publicly_accessible",
+    "observed_value": false,
+    "explanation": "publicly_accessible references local.research_mr_0, which is defined in the same module as false, so the resolved value is false. No conflicting definition or unknown mask was found in the supplied files."
+  }
+}

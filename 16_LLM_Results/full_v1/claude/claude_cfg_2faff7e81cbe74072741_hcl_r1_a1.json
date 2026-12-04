@@ -1,0 +1,64 @@
+{
+  "job_id": "claude_cfg_2faff7e81cbe74072741_hcl_r1",
+  "attempt": 1,
+  "provider": "claude",
+  "input_id": "cfg_2faff7e81cbe74072741",
+  "representation": "hcl",
+  "repetition": 1,
+  "requested_model": "claude-haiku-5-5",
+  "prompt_sha256": "af774597c14537f733add2b075996e754fa5e2eb4e183d73f4160d97c67911d1",
+  "accounted_usd": 0.00022160000000000002,
+  "status": "COMPLETED",
+  "utc": "2026-12-02T16:41:07.291551+00:00",
+  "raw_response": {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011ChdENiyRjEJLiBbuR6kQT",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "thinking",
+        "thinking": "",
+        "signature": "CAQSsAcKEAgUGAI4AUIIdGhpbmtpbmcSDKDMe+IQC4PE7/tXMhoMmkhkiZ4Mzy5bEf7+IjD1H2yKleRH6Sbaum47dfdoahB7rOq5m7B/u6rPFX4rki0MRxaJ2WTM1kQbobm54XQqzQZob3d0G9JefYWwGSK9gX68iYd89jMYQlN29zdg5LYOI5iBJ1jgN2TNPGcuVDXKYk7838jY+otCSl7w1hc0UfeIwLajGhAvWG0EQkE2n9NNnl2tmIZBFTuNxt5LgkdNekKkzN2CK3m35qxAOsy/tdZqm0schu0zlfIriDxiU5lErJz6jHsuNJ8W9YHWPJg6acY14SJvmh6e/FYgMtzWP4FLuPuCyiVm8TNeL2sEhst2vWr++yKeeQJQUb64RhhAs6+AzkP3LGkNO/Tq7x47rL5wbpatNEMLZ5lnqzqaEFWIwhcAsoY0NLqsfJ+qs1am6XWU/8ve1M2GzzePqmfYYHk/RMiSuBfUadw0MZmGvrPJVpI4ByKz7W/xHR/fPEoilzMXr5xM51DqsImbf/1eXIZBV5I7A+9UPtKD9lJ60x3oCKf0vIPTlYhfN6g2DEymIjvnkr/wK1JMYXl0FVF9h9TBc9Gr79N/Dv8FcMd55lJ8/e1ZF7QnkMqwMTWgM+2h7uT2/Riqvrpzm9qsvHadEsxfyUCB9iCOrxZK0Fhu2RcEPCUgBnhrz0iTltPoCugRtA30HCBxfjBnk2zbRSGB2z54b+3PI/e6TZCNuxWLS2wOLcoJYI1IWPrWA3IszzvfgxK0V1hjJIwUy3FiqZnZoPwsJl0aKolP6U4wMNpZ94Q6NRZAekDYN5Ond0AEok4P1p9uYPmbelz9Et4qBeos5YibsqLeDHAG2ahslaMzWu3tffGeI0IztUdRSmzRIqef+PeSn0STQxNDG/Ke4VzpKyUU/j/DOBHGNUHmFI2QKSKupqmAlGh1iXHBQblLi+lyvpw7O2ESOs+FnDMGZ21G/uw28QRIKkQRJDpkL5hdRTiRE4OW4ASzRW7c1N2QiokkT9U7qUq5PymvTFpREdFWEafCM4gclaXZgKA9HBe7LuFQHvQ1NK8HtafXmoEzUmWwp9txPxA4CQaWVXfwXujT6hRKO7CcAvoEnGVndDWR8v65CWTmBm7sH7xwFEDjUrh3yKMXb2xdrrDDu7fF01MM0uBwJhhnPSsg7I5MRU0vrW7ya3kcR7IpFLDUfW28qA+JD9GTBxNAg+jUUrh+DPLSINusbMQn7+rG3XD1Q21fCRgB"
+      },
+      {
+        "type": "text",
+        "text": "{\"verdict\":\"PASS\",\"resource_address\":\"aws_db_instance.target\",\"property\":\"storage_encrypted\",\"observed_value\":true,\"explanation\":\"storage_encrypted references local.research_mr_0_next, which resolves to local.research_mr_0 = true, so the resolved value is true and the policy is satisfied. The resource also sets kms_key_id to aws_kms_key.target.arn, but this is not evaluated against the policy.\"}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 846,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 274,
+      "output_tokens_details": {
+        "thinking_tokens": 127
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  },
+  "latency_seconds": 1.4754365999251604,
+  "input_tokens": 846,
+  "output_tokens": 274,
+  "returned_model": "claude-haiku-5-5",
+  "estimated_usd": 0.00022160000000000002,
+  "response_text": "{\"verdict\":\"PASS\",\"resource_address\":\"aws_db_instance.target\",\"property\":\"storage_encrypted\",\"observed_value\":true,\"explanation\":\"storage_encrypted references local.research_mr_0_next, which resolves to local.research_mr_0 = true, so the resolved value is true and the policy is satisfied. The resource also sets kms_key_id to aws_kms_key.target.arn, but this is not evaluated against the policy.\"}",
+  "verdict": {
+    "verdict": "PASS",
+    "resource_address": "aws_db_instance.target",
+    "property": "storage_encrypted",
+    "observed_value": true,
+    "explanation": "storage_encrypted references local.research_mr_0_next, which resolves to local.research_mr_0 = true, so the resolved value is true and the policy is satisfied. The resource also sets kms_key_id to aws_kms_key.target.arn, but this is not evaluated against the policy."
+  }
+}

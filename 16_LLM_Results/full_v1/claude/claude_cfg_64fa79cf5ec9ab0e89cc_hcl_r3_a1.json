@@ -1,0 +1,64 @@
+{
+  "job_id": "claude_cfg_64fa79cf5ec9ab0e89cc_hcl_r3",
+  "attempt": 1,
+  "provider": "claude",
+  "input_id": "cfg_64fa79cf5ec9ab0e89cc",
+  "representation": "hcl",
+  "repetition": 3,
+  "requested_model": "claude-haiku-5-5",
+  "prompt_sha256": "23ae7253c4d0d391dea67a930375a650fecf8a515f4af787044ff80462e7ed75",
+  "accounted_usd": 0.0001901,
+  "status": "COMPLETED",
+  "utc": "2026-12-02T18:07:07.779911+00:00",
+  "raw_response": {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011ChdLw8HxpqYv7JmVNtKwf",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "thinking",
+        "thinking": "",
+        "signature": "CAQS7gYKEAgUGAI4AUIIdGhpbmtpbmcSDADfMmwTrqkhUvsOhRoMq7JpQxTmjKvZPL1CIjBB5Hx+s+2YG8pqeRavSrQ1gV2kyoWYSLN5ToheY9yxcASJF585ZoRrFIPq9qhOgTAqiwYboIMhmUK/O18Xe+xqVXxrne9G7LyTA/9R7lfcF0hRc5InwfXIIcn8ArJvPf7gltf/4csELuJFjum3G9Rju7jS0eLDLcjm+Bhi8H3NZX6yhIVmY50zVB1kO8CLtL8ZUxU6/fV36gECuG57FAsvke94qfSjV9hCdJAqQPzrkelMTfxoJgT/XyGmxIqvbAQD5sOBkoqepIJJpVbYzlOxsef1hYYJ9MK2H4uZjqy+z95o0gyd3JeA3Pvwmp2/nbBqrlxC2XbOoqb9qHjNAtX3c9DJLhn34bSnU3rAtBJkdl6I1USiKuknnbZKE3neY7dQCkxYy66XJ9wc7UOvrmhjwa3nwG76Da8Q3HtrrmmUjHa/wWa4QAG9xW0s7kZsdKVSEGdrIh0sF2URod0gtDou4LoqytBVtq3/nrV54Viu37vpvaIsAKk1BDPmCrVXrxY8zbUORD5qlx2xMiMzSVgd22fna2QwSgm81H/ddOXqPNYQ830PRmsuBpk9KYFR4x6E/uwav+OaNLE3K2uDG7LuF8FvnWT4MBLTcLBCAIqE3iSafNgEKWiSJF5kgzyPr9Jiz3jsA2YjMzOydrkq4QgyuqCSEQBRB2m5DdnlH9/JCeSrXPjg4DRWwGrvAQn6rkLrIzYGtNf5UmPL7e+z9ii/WqhVV5QS0T4648KnshN/8xUClp/y5+QBJTvBCn+JqdC3O9bQ61bJzuTQuU//Jsqh4aDDpzFUagQsWM2T8khyc2uUKM3ETVOcNis6YjJGwn6+TVKzPpe/stxB3h8y7NRFR7ULR8Xc86+V2q3NtGA8NxyZ0okrizk0OeL1hYgwH2CbFPahV6Rpa7YwM3PxNAG+IeUv3wUWZ6NLtVc5eFygLRPxlVhX4f1GQA1VCXqNNR/+uWij055+HBaw6B2WzGhQja6RRvK4IUdi2OE9CVSRvIf1gT1uQLQEQr0yJqpYk7+23Wzv3Zo06ae3cg8SlVmZaOKkWFARtcqHNvirk36K3FUREHgzQXAghRN2rh3esHj+gv3ek+LsUU5rUStHOBgB"
+      },
+      {
+        "type": "text",
+        "text": "{\"verdict\":\"FAIL\",\"resource_address\":\"aws_ecr_repository.target\",\"property\":\"image_scanning_configuration.scan_on_push\",\"observed_value\":false,\"explanation\":\"The policy requires scan_on_push to be true. The value resolves through local.research_mr_0_next to local.research_mr_0, which is set to false, so the repository's scan-on-push setting is disabled.\"}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 721,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 236,
+      "output_tokens_details": {
+        "thinking_tokens": 105
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  },
+  "latency_seconds": 1.202636000001803,
+  "input_tokens": 721,
+  "output_tokens": 236,
+  "returned_model": "claude-haiku-5-5",
+  "estimated_usd": 0.0001901,
+  "response_text": "{\"verdict\":\"FAIL\",\"resource_address\":\"aws_ecr_repository.target\",\"property\":\"image_scanning_configuration.scan_on_push\",\"observed_value\":false,\"explanation\":\"The policy requires scan_on_push to be true. The value resolves through local.research_mr_0_next to local.research_mr_0, which is set to false, so the repository's scan-on-push setting is disabled.\"}",
+  "verdict": {
+    "verdict": "FAIL",
+    "resource_address": "aws_ecr_repository.target",
+    "property": "image_scanning_configuration.scan_on_push",
+    "observed_value": false,
+    "explanation": "The policy requires scan_on_push to be true. The value resolves through local.research_mr_0_next to local.research_mr_0, which is set to false, so the repository's scan-on-push setting is disabled."
+  }
+}

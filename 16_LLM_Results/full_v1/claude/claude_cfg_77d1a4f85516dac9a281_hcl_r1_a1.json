@@ -1,0 +1,64 @@
+{
+  "job_id": "claude_cfg_77d1a4f85516dac9a281_hcl_r1",
+  "attempt": 1,
+  "provider": "claude",
+  "input_id": "cfg_77d1a4f85516dac9a281",
+  "representation": "hcl",
+  "repetition": 1,
+  "requested_model": "claude-haiku-5-5",
+  "prompt_sha256": "cd1ca43eb4071f3b8ddca4d297331f5bb9948a99dadf22719656acfdcf356f25",
+  "accounted_usd": 0.00024510000000000005,
+  "status": "COMPLETED",
+  "utc": "2026-12-02T17:20:31.628462+00:00",
+  "raw_response": {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011ChdHP2SVmEwaWitPJufjy",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "thinking",
+        "thinking": "",
+        "signature": "CAQSwgoKEAgUGAI4AUIIdGhpbmtpbmcSDD3Vf3vh1K3zQbcYqxoMMC70UJ9vhYTCD4oYIjA57MLN3oaQ2EJVX2/sabCuDuDS2RTU136aytwOQJVKWsNETwceQvB1SdK2vn2KKtcq3wmpb1uDgSe21O/Tn/8/0C2a8zUaQFAsQ0RPiFmd97rxIIytV5KZFCRD9Unmjjk7juL9yJSRrjQnjgeXQXxWHycLgy6TipaIXpDOe44MPZ0Oion/n7KirXAzUE5m8H6Tgsd7c2Qd7EaBCCDVfu47Z91zG7YoQYD762OkKV0oBW+2NKav8GEXx4yem6F9wGxyZaSdjSz7FF8Pzdms6e80OsahoifWKOF0qkVh149Cb/O9PaDvPO5vYajTWEdb2Jet7ODMC4VCR+fkfdeWd3G5W5EIdBcgQDyIDXQ5x7oE5sS9/HaD5ew07BaMZH7F0c0iklJzitPzqqWTztzCezZQkHpbD648takeII6MnB5mD/CzhoF4VAH4nKt25Q/AL4hVIzOrSffFc73/y0jcV7NUapowvWYbxTNOeVlxSNhQQXvuCqw8Jo3v+62nvbYBeWzcW0sNIdrxUd0T1zsWJ/NOoUJm9N3fNHRnvFmdYKE030Kb9u/NnWEsQS1UM0ti0LvcKDlFhwcr/JsC4pWe5G2et4lUwkJl8x7cdaxyUovswnGZRpg3zizwqnxVhkG1ttwVuSNpjBwydr+DCjPDCAQM9rkMB2MsRJaI8Oj4RQkubbiq8wD6Cvq+CNP/IAwZJttQS95yIm/n/g1ySFfMCJdt4CQHpDkbkGN8DFlv/3A5DwfXHE9lfVKIFyfAtt2KONSOyGPGxwhrWDbJhSTMlwV2BtbJWN17BzeD/9gzXQdCyOXpewUirF5Qr2BQrWiEGRUBpD9wICTKgRabknXj9lVgwobJ1eM+M90QvqP6Mom70iUccOHXHdiC4tiNQuHSl7gUXwMB76Ac1dpFCJhfLQtR5/XSwY9xkwuQsVLFQHOQsj2USfVphAbW1X5FkZzEyLFs/6tIOKtmNi1+GQGc7LTxNF8WqWtlbXbxmvIOO70VP4i4Qei851VGRX83aGTWdTQFwJN478BNsBzxCWOAcXAGOOK49aHuWcSiXmeAlUlFQHLrLwIV99dkXORpRbnZMTJCAsKJ7irH5FR6arIkRE6fbFAv82CaF2oPsAxDaULSO5/6ey56c13+zvLG4i7jBzfNB+I9jzx/0OgR4/NCSLSeNU1gjhoPgGjtjV1Pm3HNDou8ZuYKpzBVwjMarJzgjPpewbJjPr3bF+PkRASmBzH2fqoZN9XFbfyB4LaDXyRqIekItAqLjcNxGOqypnKoS3rE1kmKhHvXw1cwANRyLvmrYOXt/IE7p0KYW2T3ZLIRRi6KAjLjOhNhxMMJa2EKf5LNCcDwLn86J/z+k4GbvdINxQZYmlO6CHc5UC2FNDKpSngSjuA+CwgeHYKWooKKf0WQX46Ts6nmsaepa09cpzXc1/hAWRbKHfnk16wCULetJ+W4ahDNiCfzgwkOHBHVAbf0pdM0JIsdqWMnGIeSU/AQHebBeBPHQySyL4O0NJiRT3PZEiP1+zr18Mn+B43CF8mQsYWItv37mItVFd7fA0LmheQR1lAFcVZXGanWMoLIFiAIQisloN6YQ1VZTl9uWuLKu2lyuC1+tBo9MFGAXycoCkDuzMDDYd4Ny9F2TgQuoEEQq94cofaCyXzAvOdfl1kiA8MyaY90DUr94QE1YaEeaBYA/9yBJ2cas3tTnXrAQeXz1D/gRzQLT13qO0PMdZqhhBgB"
+      },
+      {
+        "type": "text",
+        "text": "{\"verdict\":\"FAIL\",\"resource_address\":\"aws_kms_key.target\",\"property\":\"enable_key_rotation\",\"observed_value\":false,\"explanation\":\"enable_key_rotation references var.research_mr_0, which has no override in the supplied data, so it resolves to its default of false. The policy requires true.\"}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 671,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 356,
+      "output_tokens_details": {
+        "thinking_tokens": 253
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  },
+  "latency_seconds": 2.363595000002533,
+  "input_tokens": 671,
+  "output_tokens": 356,
+  "returned_model": "claude-haiku-5-5",
+  "estimated_usd": 0.00024510000000000005,
+  "response_text": "{\"verdict\":\"FAIL\",\"resource_address\":\"aws_kms_key.target\",\"property\":\"enable_key_rotation\",\"observed_value\":false,\"explanation\":\"enable_key_rotation references var.research_mr_0, which has no override in the supplied data, so it resolves to its default of false. The policy requires true.\"}",
+  "verdict": {
+    "verdict": "FAIL",
+    "resource_address": "aws_kms_key.target",
+    "property": "enable_key_rotation",
+    "observed_value": false,
+    "explanation": "enable_key_rotation references var.research_mr_0, which has no override in the supplied data, so it resolves to its default of false. The policy requires true."
+  }
+}

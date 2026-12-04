@@ -1,0 +1,64 @@
+{
+  "job_id": "claude_cfg_351fe3bbd9cb74acf9f8_resolved_r3",
+  "attempt": 1,
+  "provider": "claude",
+  "input_id": "cfg_351fe3bbd9cb74acf9f8",
+  "representation": "resolved",
+  "repetition": 3,
+  "requested_model": "claude-haiku-5-5",
+  "prompt_sha256": "24ce94aaf95b31a030a663ba5bb69d9f11ee4ff1722fb1b4648333ac4507fb09",
+  "accounted_usd": 0.0001834,
+  "status": "COMPLETED",
+  "utc": "2026-12-02T17:25:35.018555+00:00",
+  "raw_response": {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011ChdHmNhGYBBAwKPosunZp",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "thinking",
+        "thinking": "",
+        "signature": "CAQS8gYKEAgUGAI4AUIIdGhpbmtpbmcSDLmlOZZ8UpEDpwBmhRoMM1Cxr+3lZ7MePgTNIjDaBCp6uNViPefNatRm9dtpqglwdRNSCQ0jB89+7IjEQWqMc/PQeh5U9rVxoprffc4qjwYWfDapyuZvQvCWmkqKIhvFwBEJ30hUuY1C5dNCLqS3zluoudLy7nCLUUaZftRulEJZxhvSiywWcIi4RxzPC1wY2o0cxtyPU8Zq3a3nCPz9C/bqodzyf7inJ9jAOjQ004V0+3QtxYLFKc5WrsqkfCFD1rhOrhEfkTCWND7+CE8C93PTfb5QwsWiJ7MeYvsVIxtHgRczQlWyPVXrEXtssOhdRK3ifn7reWJGY6KRJ1tT7zzQv1nsdF6xk140ogs5RLOD2PbO5UIBBoRsijdssCpWRX3kkp1kIp3DPufASQmFrpS864aEiR0wE9m0LDTW0b2btg2vSukDXSR3yFtDo2P0j/zmq9UTCfprYNyvYsGj/mXfeYFHRCBTutmWZVHgPPbp1bfu+oEWi656SqnPH+nkG7kFzxO8gihnoCyxSM/jadjEtVVVoy5rCEmzE3lYwZ/4fwQrWnR+YntOTs9tovsgVJ6s4B5Stv0FUyNnnHOS99w0S5QklwIpbAqBzdsrZuWeH4l0FaI7dnKkaRIacR2CmmRpoInkmL0vHwgjwiq5ayP5JAqifp0pl/RoKKruD6qUPjDqkaDTjxtkNb+MbLMiUxjN0xmqSEETI+0lKbPyo2Z5L6HK564xCEOnzQ+m4BBr1Utk0wj984njPgEcIvjjzSIFz4KAU4MYrHxmyV9j70H58kgTm1nYSBzDP8ShdEUaHfUQwoscAoM62J9p3FBj4bViWU5mL1Vu9qWyodWwr7LdREyHD6KkHC59FUmHzkEBwFiH2IPcy7bjZf+mYOepzEdN4fGfXRnsah/YTEEdQeKgv7X5Bsg0nb5oSbAsuzU7mDPTBhx8bDs7UFmDJE/rqN9z2JLQ2NIPYpUepL+vfpql78jjgcEquGdAZ2fppBpFFb45U8MZHRdV0R8RGz6RKXIVVSlIX2e1lvmmlggpYyQXtiQUBYrd/yAymT8TveApi27uavM/ye4Qj2Rr5FZCvNff1waOGBRJU/ms6aVzV1VvT9ika2d8yGRnTwO6gC0AkV5uJ3H+cd2E+A9qV4EYAQ=="
+      },
+      {
+        "type": "text",
+        "text": "{\"verdict\":\"PASS\",\"resource_address\":\"aws_kms_key.target\",\"property\":\"enable_key_rotation\",\"observed_value\":true,\"explanation\":\"The aws_kms_key.target resource sets enable_key_rotation to true, and this value is not marked as unknown in after_unknown, so the policy requirement is satisfied based on the supplied plan data.\"}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 699,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 227,
+      "output_tokens_details": {
+        "thinking_tokens": 107
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  },
+  "latency_seconds": 1.455858699977398,
+  "input_tokens": 699,
+  "output_tokens": 227,
+  "returned_model": "claude-haiku-5-5",
+  "estimated_usd": 0.0001834,
+  "response_text": "{\"verdict\":\"PASS\",\"resource_address\":\"aws_kms_key.target\",\"property\":\"enable_key_rotation\",\"observed_value\":true,\"explanation\":\"The aws_kms_key.target resource sets enable_key_rotation to true, and this value is not marked as unknown in after_unknown, so the policy requirement is satisfied based on the supplied plan data.\"}",
+  "verdict": {
+    "verdict": "PASS",
+    "resource_address": "aws_kms_key.target",
+    "property": "enable_key_rotation",
+    "observed_value": true,
+    "explanation": "The aws_kms_key.target resource sets enable_key_rotation to true, and this value is not marked as unknown in after_unknown, so the policy requirement is satisfied based on the supplied plan data."
+  }
+}

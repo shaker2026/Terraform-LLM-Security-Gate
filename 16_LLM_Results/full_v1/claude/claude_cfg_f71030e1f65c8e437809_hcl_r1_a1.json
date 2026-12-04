@@ -1,0 +1,64 @@
+{
+  "job_id": "claude_cfg_f71030e1f65c8e437809_hcl_r1",
+  "attempt": 1,
+  "provider": "claude",
+  "input_id": "cfg_f71030e1f65c8e437809",
+  "representation": "hcl",
+  "repetition": 1,
+  "requested_model": "claude-haiku-5-5",
+  "prompt_sha256": "a3ba3be24679020d22f87c9af0e9f6650aad94ea7c995a4017da9e74e45f2ed2",
+  "accounted_usd": 0.0001947,
+  "status": "COMPLETED",
+  "utc": "2026-12-02T16:30:13.344984+00:00",
+  "raw_response": {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011ChdDYX1ztVE4dih8h13ra",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "thinking",
+        "thinking": "",
+        "signature": "CAQSwAYKEAgUGAI4AUIIdGhpbmtpbmcSDJu+Q2BgLiXmVqVZUxoMfsDy0TqAUT6AcQhyIjCtQTfk5A5BCEJD+F4NkeMH3AMM5ofD6Cxi7/3ZSYF0+OwwWEjBn+gDsd110LZTiQAq3QW0n79vNua9p8yTkNfxH7QMgjx2hdKBotTQayLcVnxpdH9zy4n56bBi8Q1fiYJDy4L70CG/Y/h1z9PaMkkuo1istLfB8ehg9khovewzNybW+LTGTHMkqhml5MPnZsKx08X/SPAKV7O5RTeb1dCpz4MAojKThh90g7hec/njMviuhCFCR65UXFHUh38HfVvgXl0rrPXCmtMF8yOA3B9lw4FPEShMHsZ4odQJyCfa82NlQfO36k054bGgWdO8FqWkvucWl/+LRMe22cfpYaAG36bKYe27yQWKK/LJTne2Cedu2uz2uDaPEv183X6Wa3rVW7sLHnHGRKn7pbzbZC27gTVsTzad2J/7/ULr6inQLThVcxKfDc5+nm8hYrw7q9UUKyUKL/zq6PtgyTFUtswoLOcVrm5mlekqFU/z5cYXt8QwBK5Xl9mxDq36CH8M9X1alsals699QhsYtZ7hZ6Lij4O0SokeJaMPc1bzAlZ7s5T+OVvy52CzahRr3hGCprczotI8ULVJ8fA6RrUdfw1RUpCOv0JEpqPJz4D3k0pLak0rwGNA6M0VXgIF3+P1fNSVifguCb5TsPQy8cbXBpnOSHt05vw9g5eu7VlQrhnZuH3kO52lVQVbmUTKaIpn7n5BTuiegrvMbvPGGPKyVLwWdTeH6Lx1LIQL3NPkQ9AmPkbK19uRpZSFR1VreIoVd6BbJSZe0Ynzfk7oP0NppTVoOTGxxsuxJNRlXrdn/lVLHVVdy0oZlnVXnn9ssGxu7frkynqFA5/K15KrNZAoUx2U1bFRaDPuYiPb/vgm7I72RYTGjlXS6RvQQkYyJPZXd5nubb2vrMaGTl+BXBYZX93ee8RhGrD70AYUUMSn2T9DVvE8rGPzXW/JWm9bwYAlJkIT7NNO07pUZTZtYKF86RDiDYhQQ58zr6/gHoZF37chZOebvuRIYhdPiMn2Ku0rSkhJ9AWcVb1nVczP03JWqdETGAE="
+      },
+      {
+        "type": "text",
+        "text": "{\"verdict\": \"FAIL\", \"resource_address\": \"aws_ecr_repository.target\", \"property\": \"image_tag_mutability\", \"observed_value\": \"MUTABLE\", \"explanation\": \"The resource sets image_tag_mutability to local.research_mr_0_next, which resolves through local.research_mr_0 to the literal \\\"MUTABLE\\\". The policy requires IMMUTABLE, so the policy is violated.\"}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 727,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 244,
+      "output_tokens_details": {
+        "thinking_tokens": 102
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  },
+  "latency_seconds": 1.230863899923861,
+  "input_tokens": 727,
+  "output_tokens": 244,
+  "returned_model": "claude-haiku-5-5",
+  "estimated_usd": 0.0001947,
+  "response_text": "{\"verdict\": \"FAIL\", \"resource_address\": \"aws_ecr_repository.target\", \"property\": \"image_tag_mutability\", \"observed_value\": \"MUTABLE\", \"explanation\": \"The resource sets image_tag_mutability to local.research_mr_0_next, which resolves through local.research_mr_0 to the literal \\\"MUTABLE\\\". The policy requires IMMUTABLE, so the policy is violated.\"}",
+  "verdict": {
+    "verdict": "FAIL",
+    "resource_address": "aws_ecr_repository.target",
+    "property": "image_tag_mutability",
+    "observed_value": "MUTABLE",
+    "explanation": "The resource sets image_tag_mutability to local.research_mr_0_next, which resolves through local.research_mr_0 to the literal \"MUTABLE\". The policy requires IMMUTABLE, so the policy is violated."
+  }
+}

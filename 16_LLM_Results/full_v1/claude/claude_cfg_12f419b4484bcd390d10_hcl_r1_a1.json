@@ -1,0 +1,64 @@
+{
+  "job_id": "claude_cfg_12f419b4484bcd390d10_hcl_r1",
+  "attempt": 1,
+  "provider": "claude",
+  "input_id": "cfg_12f419b4484bcd390d10",
+  "representation": "hcl",
+  "repetition": 1,
+  "requested_model": "claude-haiku-5-5",
+  "prompt_sha256": "397fb579b548b69364a98b0ea6bfe1918048537f56cd0fd832f9102b6bd04a97",
+  "accounted_usd": 0.0002005,
+  "status": "COMPLETED",
+  "utc": "2026-12-02T17:50:43.299225+00:00",
+  "raw_response": {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011ChdKgZ8R5Yfv3fwXtDzU6",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "thinking",
+        "thinking": "",
+        "signature": "CAQSoQcKEAgUGAI4AUIIdGhpbmtpbmcSDA2MDjzxsBxMVXlCcBoMz5iqBOzpoTipODiSIjASmyn2hhoD4PHDez1uhWMTiRkQEN4gHdbZLjaaT4V/5SkLps58k60R0Y76mWdz4gIqvgYoBZdhUL0bJlBlS1LQd3vrX0w52kRN6ePtTB7CAhKmxSqpt/v8J6pXv4cZqKNOaDwl3rMWlkNs1QrNB1SaG8WV4ZYBRA1Sq1b1VvOg4RE2F04Ew9xMY1NlKp3rIquzaFQHNKvfP569k2rR5+FcIL0fj0Y0+siaE5KWLVCbQX2gFX5oF4vpNIvPYNXRtjzKa4QoCeUKPDqIul6IvYmpkAD4cgql5yY1C3Z3GDxI5xTHJiFIKbqewDkssSlcW9FN/40h3W6xKGXDj3f5H5eTIO4kUwElDSQJGp51vImS2M8vKaJ1hypTns8nmzMygy7bIuQ3C5opAPSrwmL6ko11Fa+N37X9UYb1FGLWk5wZR7lWEX9vDvKqv5FeR3TeG4s7KDOM74JVotaljO99GTxhFAMbuH39VkwVd/FLh34hetPMD4PlO58dXlDW/9sqVLyyi1l9IqDochzpKnjzlqxXfLXesekSj5oezVuIG7+RLVZjQlkY2qdKm3WV3ezsOonN1LkpQz7AdAPWZOzX87qz7FCL4/OrfcodmNOImx/a2fWaj/YacgLsJoPfu91YL4OJWjtAx0jfHwseAX+9C+QYJWb8EDDRN/rY3ZsD7DtLSlQiHWGStrnE77HR8bJ6rOITXgL5q5aOp8iMVYWkUlFkP4Zec1bkfAZKa0dzA43sviAYscYDOhWw3XkcTsHdHqDjgppzNlgm2Z/pogkev38Blw2D4N96AgHn6TlgEReXn1fWN8kyPSbTaW+hIFhXMxFJbygHC/9TV7ZZrmZjZ2NuTdrSFZpAck1C7z2pJ/53ZGn6nKFNDFJQZcfAo6OR3pEHO/Crx81nJ82JbKhGLd3Ck93+IqLC5ilC+YWrgSVA1XThgEYLFP19YkW0SzVyG32k/JSinUj2TWBnLWs57+HkH7UAIrZULNjRS7VSHYPM/RwgZscBhncyWPH+AB9s8LZpkDtcfisKlunJIrGIL+FIvP0KJ6x4UoU6QJXLZbslotRhuVupUqINMb5pqBOCpG7S95tQtsuJ2pTOto8XSxBDksgmwbHzXOzfA6KpbVoMp9BQP0W+YzeRawsPSIBjHlwf5u0hzn5ClBsh0vfoLg86NhgB"
+      },
+      {
+        "type": "text",
+        "text": "{\"verdict\":\"PASS\",\"resource_address\":\"aws_db_instance.target\",\"property\":\"storage_encrypted\",\"observed_value\":true,\"explanation\":\"storage_encrypted references local.research_mr_0, which is defined as true in file_01.tf, so the aws_db_instance sets storage_encrypted to true.\"}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 825,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 236,
+      "output_tokens_details": {
+        "thinking_tokens": 130
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  },
+  "latency_seconds": 1.2865405001211911,
+  "input_tokens": 825,
+  "output_tokens": 236,
+  "returned_model": "claude-haiku-5-5",
+  "estimated_usd": 0.0002005,
+  "response_text": "{\"verdict\":\"PASS\",\"resource_address\":\"aws_db_instance.target\",\"property\":\"storage_encrypted\",\"observed_value\":true,\"explanation\":\"storage_encrypted references local.research_mr_0, which is defined as true in file_01.tf, so the aws_db_instance sets storage_encrypted to true.\"}",
+  "verdict": {
+    "verdict": "PASS",
+    "resource_address": "aws_db_instance.target",
+    "property": "storage_encrypted",
+    "observed_value": true,
+    "explanation": "storage_encrypted references local.research_mr_0, which is defined as true in file_01.tf, so the aws_db_instance sets storage_encrypted to true."
+  }
+}

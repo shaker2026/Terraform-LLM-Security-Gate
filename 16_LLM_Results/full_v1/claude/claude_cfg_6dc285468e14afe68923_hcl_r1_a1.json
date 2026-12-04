@@ -1,0 +1,64 @@
+{
+  "job_id": "claude_cfg_6dc285468e14afe68923_hcl_r1",
+  "attempt": 1,
+  "provider": "claude",
+  "input_id": "cfg_6dc285468e14afe68923",
+  "representation": "hcl",
+  "repetition": 1,
+  "requested_model": "claude-haiku-5-5",
+  "prompt_sha256": "830da77df0e01a1649f3a4dbe14d55b570a108a6fe1bf1a03c7cbc1f5dd2c89a",
+  "accounted_usd": 0.0001909,
+  "status": "COMPLETED",
+  "utc": "2026-12-02T17:00:19.078484+00:00",
+  "raw_response": {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011ChdFqdHEfp2BTmJMnFZwF",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "thinking",
+        "thinking": "",
+        "signature": "CAQS6gYKEAgUGAI4AUIIdGhpbmtpbmcSDES570078s46sOrtqxoM9sGB9EcOxh8GZmfEIjC3UuY54s/Hb50fITbv55ChCOAe+PukECjq1otQDpAiGZwfrnf45ol2NrXRx6xJIaYqhwbHnifBW5xhVofYTJSKdRT0S8gT2Ectk7lj27dh0zkRGOrz/d5X+oHq42ZCP0nmXVRO4vda2rWVOWWZfgcrsYeX4t7mzkkLwukFERWfOeegos9MhsCM3SBmFfoOgmry2S2bOvkHLcQ8AygD/gtodmdmgzakX8CHmCTRcALOszpqQBXj4T8sbKTOixd+wTdfKqYH5x1WHy/G1p/QOvp4Jwb+2U/Tb008zxeZQjgRUj3WI4kzNTD+oFxOVn4nwPQXpncn0H6ye8ezLxe+3ujtazUHDt7MzofpsEvK0Js2Pv2uufGuaUzL/DxPvdLNALE1PdF3Rs/C2+/aYl2RQRlXLBN4YLfBEpWtfXyt1Y3wIBZ/1UQBHuHvD5MeebCIiYIbXpJ6OZ3+8MWrHiN99QVvqQEOco15MKrkg2ta7aRO6IiH2TqZa8kqBes0yyvmKr0TggzCIVnL9JyS+1OholZ3fWCNu+hkdFogxfJ2zOZw1KVLqYqjkeNcWrK9ZgqRNs/NfzYW18PRizjHMbQdWHsfpU8eee12FE3ZiTRMOOQMVD1dTbHkVseYHu5eBVVwFliZ92yBJ2Ztv56uFUjxkdl4C0WWU9NAZJLX9t0ODoq5f2aqCkGBH/m/dvpsOyfrTJ5EXb4UDnSOFRfbHsVaSUJZz7MUAwn62gOew6kKGg5HG3EiwRMaQ+QrpAomWGiuGl+yHvGk9RYAEx7vWGYJTMRd8e/1kAo0XZBMxmb9bu8vfU5UgBbLTmbkEhwFcktENmxGYbUGE3RVxlDkr4A2lzL0tzVR+LEey9hh13neueL4l7ARBBC2SEw9Rcni+IZEhD2O6a3pNDe29Wi2jEaezfmAhrA+J8sX6rupzPBAQTz7yfC/hMEP41DPC/d4qQddRieT9NmXwQXhbtl9P91GqCvNp5d/SoSq3YM9u0QgFQv+1H1rav9llvqvxyOvD7zk4OQi19AaEvrtlPNn8GUNrXMCJHjvtE62YsCgcYiZW+lHBd3FYDIHy4Fs3yvl4v+1uLW2PZiGLxK03c87GAE="
+      },
+      {
+        "type": "text",
+        "text": "{\"verdict\":\"PASS\",\"resource_address\":\"aws_ecr_repository.target\",\"property\":\"image_tag_mutability\",\"observed_value\":\"IMMUTABLE\",\"explanation\":\"The aws_ecr_repository.target resource sets image_tag_mutability to the literal value IMMUTABLE in file_01.tf, satisfying the policy. No override or mask was found in the supplied data.\"}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 684,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 245,
+      "output_tokens_details": {
+        "thinking_tokens": 114
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  },
+  "latency_seconds": 1.3903961998876184,
+  "input_tokens": 684,
+  "output_tokens": 245,
+  "returned_model": "claude-haiku-5-5",
+  "estimated_usd": 0.0001909,
+  "response_text": "{\"verdict\":\"PASS\",\"resource_address\":\"aws_ecr_repository.target\",\"property\":\"image_tag_mutability\",\"observed_value\":\"IMMUTABLE\",\"explanation\":\"The aws_ecr_repository.target resource sets image_tag_mutability to the literal value IMMUTABLE in file_01.tf, satisfying the policy. No override or mask was found in the supplied data.\"}",
+  "verdict": {
+    "verdict": "PASS",
+    "resource_address": "aws_ecr_repository.target",
+    "property": "image_tag_mutability",
+    "observed_value": "IMMUTABLE",
+    "explanation": "The aws_ecr_repository.target resource sets image_tag_mutability to the literal value IMMUTABLE in file_01.tf, satisfying the policy. No override or mask was found in the supplied data."
+  }
+}

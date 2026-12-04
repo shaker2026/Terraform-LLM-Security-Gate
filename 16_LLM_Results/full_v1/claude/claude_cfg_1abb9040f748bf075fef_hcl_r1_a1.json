@@ -1,0 +1,69 @@
+{
+  "job_id": "claude_cfg_1abb9040f748bf075fef_hcl_r1",
+  "attempt": 1,
+  "provider": "claude",
+  "input_id": "cfg_1abb9040f748bf075fef",
+  "representation": "hcl",
+  "repetition": 1,
+  "requested_model": "claude-haiku-5-5",
+  "prompt_sha256": "bf1c36c765334162e896fb1fa1f5f7a7aa61afcb88084de566296825762122e3",
+  "accounted_usd": 0.0003663,
+  "status": "COMPLETED",
+  "utc": "2026-12-02T16:39:01.611102+00:00",
+  "raw_response": {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011ChdEDTahjUJjMxuhPaLLz",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "thinking",
+        "thinking": "",
+        "signature": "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"
+      },
+      {
+        "type": "text",
+        "text": "{\"verdict\":\"PASS\",\"resource_address\":\"aws_s3_bucket_public_access_block.target\",\"property\":\"block_public_acls, block_public_policy, ignore_public_acls, restrict_public_buckets\",\"observed_value\":{\"block_public_acls\":true,\"block_public_policy\":true,\"ignore_public_acls\":true,\"restrict_public_buckets\":true},\"explanation\":\"All four flags reference variables (research_mr_0 to research_mr_3) whose supplied defaults are true, and no overriding values were provided in the supplied data. The resource is directly referenced to aws_s3_bucket.target, so all four flags resolve to true.\"}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 913,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 550,
+      "output_tokens_details": {
+        "thinking_tokens": 335
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  },
+  "latency_seconds": 2.9188409000635147,
+  "input_tokens": 913,
+  "output_tokens": 550,
+  "returned_model": "claude-haiku-5-5",
+  "estimated_usd": 0.0003663,
+  "response_text": "{\"verdict\":\"PASS\",\"resource_address\":\"aws_s3_bucket_public_access_block.target\",\"property\":\"block_public_acls, block_public_policy, ignore_public_acls, restrict_public_buckets\",\"observed_value\":{\"block_public_acls\":true,\"block_public_policy\":true,\"ignore_public_acls\":true,\"restrict_public_buckets\":true},\"explanation\":\"All four flags reference variables (research_mr_0 to research_mr_3) whose supplied defaults are true, and no overriding values were provided in the supplied data. The resource is directly referenced to aws_s3_bucket.target, so all four flags resolve to true.\"}",
+  "verdict": {
+    "verdict": "PASS",
+    "resource_address": "aws_s3_bucket_public_access_block.target",
+    "property": "block_public_acls, block_public_policy, ignore_public_acls, restrict_public_buckets",
+    "observed_value": {
+      "block_public_acls": true,
+      "block_public_policy": true,
+      "ignore_public_acls": true,
+      "restrict_public_buckets": true
+    },
+    "explanation": "All four flags reference variables (research_mr_0 to research_mr_3) whose supplied defaults are true, and no overriding values were provided in the supplied data. The resource is directly referenced to aws_s3_bucket.target, so all four flags resolve to true."
+  }
+}

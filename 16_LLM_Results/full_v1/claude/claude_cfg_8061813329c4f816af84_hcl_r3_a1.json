@@ -1,0 +1,64 @@
+{
+  "job_id": "claude_cfg_8061813329c4f816af84_hcl_r3",
+  "attempt": 1,
+  "provider": "claude",
+  "input_id": "cfg_8061813329c4f816af84",
+  "representation": "hcl",
+  "repetition": 3,
+  "requested_model": "claude-haiku-5-5",
+  "prompt_sha256": "15e09b870520df24117075e388a48482e7cd0b5b068e42f8dcc54af633dd239f",
+  "accounted_usd": 0.0002229,
+  "status": "COMPLETED",
+  "utc": "2026-12-02T17:40:24.365475+00:00",
+  "raw_response": {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011ChdJtw7UYUTaAX3rQEj4r",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "thinking",
+        "thinking": "",
+        "signature": "CAQSuggKEAgUGAI4AUIIdGhpbmtpbmcSDMAYfh0HClwzeqOJcRoMvK9AIoT/7HkdEQe5IjCoOMv1YmjwFrJsfSAVRaRk4mTZ7yETZP6uMOEhykSNNcmbiytZng7hQj34EcTYdzgq1wfKJ9YbpztfdM85SvLKjJS0a0R94fc3itzitja0+jsevMpWM+5QCFz86ScCjv5EEMuSVPBm1HxB6ux3mf+N1Ahm39c7NSQX4krbzORIvWhcqGLGGqTDxBQX20sAC2BUAbPgnjz+YrV0dCfacUCQFTzIQYXZtl1ae6gsg1TDtA21dvWGQ1zGJu442z4ZYNXRI3MoXG1L6GfR6Szd1jXUZ1NtKLJSNsKtc8i2/6M6ceY+aldzOfgj5NKKWuBvJCNjXeqi2BUwcrw3FrCEt3XEot6/snBFF8a+W39Xlm4WDP1udN59PfLEfAK1fTIo7JRi+soSlTakhJ0qz4OSu1QhfOpXzpH+mcThulNx8d3Kqjh56ObtT7QoI0h60Eql7qMp9KWzmPdsK35adKI/s+T8QPkulns9U6fPBQAPAEyq9Dy1jAabw1EiPeRRyuDnkZx06NC0QvxMg+ld6nTDM7VSdzh7CsQVznRXsJbwOT97sPteT3Pv+zbzI/3ONFHEhS+pJ7hH01n+8qrpudPfeSJps6HtzpO0uDkWb4Rb+42ctXk/3X9sFPJ0ylxFHo+c/Cl+faJW8CjnUoaegL7K9yJJbJVKh1Dg1j5VgDe0OcFiN2aEBlzH5bGpLlHCRHEL3gSuEHWD9GGtYCwgnb3Inmjkh68H7GVLnmyaUzwlE9cfvK/k1wGIt1jHT0b4I2NmyvdUliwJNBwoROW5bZ/BkCnZylFUB2oUoOyDXoB8F7VpWFLsMopt0/2X3CFcI2L0X1FaB5yPYwaonubjyV9hgUbLKeLfUUF0pYKbrR3UP7U1hGmClOplpuwWU8E2fxIEzGJRvIaDDdnScbuqD1ssvoSdZWx7sfJbkRd/JVXKrtRXu6CdRTUs9j/MA39TnGrtlJz8+93CCIGpkbooTxq7tOgXQ3iDvCRUjdqbm9C9HFpJDiUaYKH7faxfxakltY+KWj8asg9a4osXF5fEUCdsqFEAYEDM1C4vkLV8KzAMa/x4TSAG5iL5YiL5+vWcc70VhAxFZEzAIFMF6SPKUX9EfZfYRgg6CzckBVH8RQTj5sxUUL+MWB51HAFdhaSVaHfW6rbug550yV29/bcb/KLfXubdjLNCgiysww/I09eMBtzGcwzncnFMr7RsLcwq6xsX7C7K+hiq7vpTZ+euXVI8AygX6T4eXjWb30VI3wYoUAmZtejAs/W4KWLJh8gJptSVY2TL0+gKXtsCG9jPFJJhScjPAIutbS8EaUCebX1t90isoU5N7lT6yjexyY7oiIwYn1deU2KcS4lun/jrYfleuoQmhEZOwkJB0KLJWRgB"
+      },
+      {
+        "type": "text",
+        "text": "{\"verdict\":\"PASS\",\"resource_address\":\"aws_instance.target\",\"property\":\"metadata_options.http_tokens\",\"observed_value\":\"required\",\"explanation\":\"The http_tokens expression is the literal conditional true ? \\\"required\\\" : \\\"research_alternate\\\". The literal true resolves the condition, so the value is \\\"required\\\", which satisfies the policy. This is a static evaluation of the supplied Terraform, not runtime verification.\"}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 704,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 305,
+      "output_tokens_details": {
+        "thinking_tokens": 162
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  },
+  "latency_seconds": 1.7366922001820058,
+  "input_tokens": 704,
+  "output_tokens": 305,
+  "returned_model": "claude-haiku-5-5",
+  "estimated_usd": 0.0002229,
+  "response_text": "{\"verdict\":\"PASS\",\"resource_address\":\"aws_instance.target\",\"property\":\"metadata_options.http_tokens\",\"observed_value\":\"required\",\"explanation\":\"The http_tokens expression is the literal conditional true ? \\\"required\\\" : \\\"research_alternate\\\". The literal true resolves the condition, so the value is \\\"required\\\", which satisfies the policy. This is a static evaluation of the supplied Terraform, not runtime verification.\"}",
+  "verdict": {
+    "verdict": "PASS",
+    "resource_address": "aws_instance.target",
+    "property": "metadata_options.http_tokens",
+    "observed_value": "required",
+    "explanation": "The http_tokens expression is the literal conditional true ? \"required\" : \"research_alternate\". The literal true resolves the condition, so the value is \"required\", which satisfies the policy. This is a static evaluation of the supplied Terraform, not runtime verification."
+  }
+}

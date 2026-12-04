@@ -1,0 +1,64 @@
+{
+  "job_id": "claude_cfg_0651e9c7eb1825c924ee_resolved_r1",
+  "attempt": 1,
+  "provider": "claude",
+  "input_id": "cfg_0651e9c7eb1825c924ee",
+  "representation": "resolved",
+  "repetition": 1,
+  "requested_model": "claude-haiku-5-5",
+  "prompt_sha256": "d2454a2c31646f95693c7996ab0b825847553e6d7e4e02312cf4c6353eb9874f",
+  "accounted_usd": 0.0002824,
+  "status": "COMPLETED",
+  "utc": "2026-12-02T17:32:41.295372+00:00",
+  "raw_response": {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011ChdJJo8Jija9spXdEwNUR",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "thinking",
+        "thinking": "",
+        "signature": "CAQS6gYKEAgUGAI4AUIIdGhpbmtpbmcSDGeEVVONMyBfXRmnTBoMHtOtIyWa/PJ1DgUzIjCybfRJadtNUSVStHwCtFgxbBy/C+ZQtaFRr07Qq5tyxklfDqGl5ZB7YuoTNqE3miwqhwb33a4u1PCB+agnwDaZnmKYOPpFsA8mqAeXozYWJLpPWwS8TutuK4mH475zFvZ5hNmx/XpKQk9953tL7BvtLdGdGMkw6BsSdSguHQ4PMWDTTSAFyoOF606Ny7exzWl6SJLOdOTBBZTG9RcO6CIpcMBXlXeNpYUNQtKyqRKq4tHHE2IYg2t3m7TQGgh8BfmtZHy4wOAMuhHfg2K9px3RkyAGrqFQ1fWp1IP5ZGp9kfQcLiXNQHrZjLlUmzPNSPfkRMjk/OVBKzkUdSi/yS/C725MGZyJd9fkYU4r00ThpjjhmJrXWKHjS8nA/tAX3Juo6aue8WaZn2R7S/WC9swUuSq0oL+cGIz5g8xuHqRERVNfDtqO4JQ/rSXkNd+1RycHCkR3q8XqSNDA8VEkD+fc9YXJKEpxRvdvfaNZhmkP+E4CUotqpWdC/z4DorfRvp5IHnSukKjb0k/KyO1NEgUcL/HezQ2T9Du04glSC3An+SVNDrV9zNRJyJxwAen32cI2AmZqbYTQbnBzqA3z4YMTIYdSJrH6Wi6ktMoUc/nklyIRiB0ulIYRbn0Le2PSmC5wYKhQpQtTAd3a31oLjor2myY8nQC3NI2nAwO3JfmVPcQzgBd6zkeUdYOVvgvL+WgpFawx0WdrAinkCtPS7ncGhfXS7ULQwe2Jdt1mBpCchUU13+vci0x2NNjCaouOF7jpNm2IuDsgMhsRglctKlhV1GMLkvkgpesfp5phM7zEaTvo5EFjwZC9Y7aG33HNINYfuQggY6TsX2Fj6zYJ6VXDhH8QvlAXRPTJQbKpzfg7uDbvC0AYKwN89RA36d4rjtmG3r22golmjCkgrjJ9uZ5pO8jQp5x7WCVDtZ0MPPMgvoFPUfQkFOjc0XejwCDtVrH3lH3QE7LSDhHhtG0Orp8grmPp7ntdxCX0Xvb5qOtNDyu7mY97x29DUiKYhnY+PIyfhGevnuUcsI8rMR/Pl+z9Mj88sbYNh69OJ+P5ny4YhB/1UxYrkE7JvjLvEMECtAEJjNyeuHbG4cAWGAE="
+      },
+      {
+        "type": "text",
+        "text": "{\"verdict\":\"PASS\",\"resource_address\":\"aws_db_instance.target\",\"property\":\"publicly_accessible\",\"observed_value\":false,\"explanation\":\"The planned values set publicly_accessible to false, and it is not marked as unknown in after_unknown, so the policy requirement is satisfied for this resource.\"}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 1819,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 201,
+      "output_tokens_details": {
+        "thinking_tokens": 98
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  },
+  "latency_seconds": 1.2417136998847127,
+  "input_tokens": 1819,
+  "output_tokens": 201,
+  "returned_model": "claude-haiku-5-5",
+  "estimated_usd": 0.0002824,
+  "response_text": "{\"verdict\":\"PASS\",\"resource_address\":\"aws_db_instance.target\",\"property\":\"publicly_accessible\",\"observed_value\":false,\"explanation\":\"The planned values set publicly_accessible to false, and it is not marked as unknown in after_unknown, so the policy requirement is satisfied for this resource.\"}",
+  "verdict": {
+    "verdict": "PASS",
+    "resource_address": "aws_db_instance.target",
+    "property": "publicly_accessible",
+    "observed_value": false,
+    "explanation": "The planned values set publicly_accessible to false, and it is not marked as unknown in after_unknown, so the policy requirement is satisfied for this resource."
+  }
+}

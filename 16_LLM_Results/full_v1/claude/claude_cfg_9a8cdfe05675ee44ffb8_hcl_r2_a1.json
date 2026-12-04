@@ -1,0 +1,64 @@
+{
+  "job_id": "claude_cfg_9a8cdfe05675ee44ffb8_hcl_r2",
+  "attempt": 1,
+  "provider": "claude",
+  "input_id": "cfg_9a8cdfe05675ee44ffb8",
+  "representation": "hcl",
+  "repetition": 2,
+  "requested_model": "claude-haiku-5-5",
+  "prompt_sha256": "112b49a50bcee94457e0ec47ff4469b61c01216b3bcb8a8746fe854fbcf08298",
+  "accounted_usd": 0.0002683,
+  "status": "COMPLETED",
+  "utc": "2026-12-02T17:18:21.499696+00:00",
+  "raw_response": {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011ChdHDR5VP64PQt77YwpBN",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "thinking",
+        "thinking": "",
+        "signature": "CAQSmgsKEAgUGAI4AUIIdGhpbmtpbmcSDJd3gvXvmQWr3GP3TBoMWoBgP8amTtfsv0boIjCca+WuMEq3z0OUZOH2l1lv74XcRjSY9qGW4WCOAYxDJddb6wawWHIbhAVgKjnOQ1wqtwpSdKqnfxBI6HfD+IPUGfaZYHSkkA3BvTL6IIWgB20U+7Hc7gUBHl2pr+XjLtT9DG0I83/qRYZ/XvfDuIjf78uVw4pmBQNo260n3SrNowi6lQ7z4hldulr4WN8QtihUnN5aYC7i4gug7npnH4PdOmndVBHTXlyYMJfnD4/CNCkIRQ+84K3C1ITeaRDID9PLKvEyVud+54KtdWQzx1krTm40S236yvPL0FLxLD3BKMheUK0ZQZUTMK7hCUHMvM2QRtpmpJ/AztXSuL7BpJuklQaPzk6nR/jKV6dwnrW10qQCahlLqpIWLN6QFkIk10tOo4MmGjen6X5K6y7Xz1pkE1zhHMpvIKBAX70C5eguhKOaJmn/NqJr8biMJ0O6CTCLm2/WD0QihDwlQbGuJ2qJvq+H9tTjP9aJuW7HCcujNG0pD3d2XzWySqGdj4M5MiMvkr1xKdOdJUbLPAF+lLMFlqsYX5UUwL09giRRL0gSF7jD2Vr65g70ahmpAqBDIiCcsK4o57HBOS6ErzyJOQRFVXcPxiGzu4Ub1J+iBxWtMNn+0WUiD1ivmYrSqxaQWeqwElghGhBzzGd9pu56zWP9/o0ELQ48w4APCBC7NSYEo2JH6F9dXyqzFj8gKNTbQBBNqQ/IAvxfgwghsodHfRSpGfPEK+jSAqPLqG52SSy+ETURhRdPlXvqx9iZ0OhTneGgWAne/joobbesW5YTZdf1Fi7vbTokAqCOem7A52o9UEv1Gj5EMu51ThlUaaz+WkdTkKcWmgx9wUAh836uChfsbYtNmAbvfrr6y+C1pQxznP9TAL2PC6k9nwvLzuHxKYTFZyb6UXUkxugJXahrjdfiySpXlgGMuHDK+lwaFobtRmVBLkTPTQUHo99puVkWMoIMkyQz9RKqOKZdar04QHjExrCMkStSgXAMpQjwzi2m3dNG0TxhMHhae4uv4P6MICXe4RuTjp0Z2iz+kk8+WHIZvOnWVJvi28pzlXBln9z/5Ka8bxnHvV+hqFUAavvQU+cLWU2PrSSHIoBYeleq+v7kWFjpaYrjRaAiPtYDx3LQbHynW0BNrZ/E4JJC14/euPtWrs67nWzn0bSw+soJAe2JF/NK33G45pUDBefkSqZMnFkxrBYhHOgJVuJs0A+PPkFVBkGQmMvBqFW1v82BS3ulfPYnFJQDs/0Jp25e/nR/rHfBW7VvIY8gi5df+Ydvir6VDLz0vBW0NBpdxOnBeMqWQATd5eAP7L/xOD2gVdzoLyY/QKz74nFoEUBHR0Qa8Nf869OnAp8SR8nnNIp8hY/2wl4DiZ7DyFtlCIJorIFDt/BelIULpFC+HTQfOLflyTjsv8/qpYdzRuNC/4B2Ij3mSar3ozecITaHVpR3IFBhI7/G6QHmjx2pjgGCUkRtocHOA4n4v2lddHoLDAMugu0CEQIJOa1staCL0Zyx353eoQKhboSrdfNUpof7zW+F/elgathZax4dPmKui6xJtTTc6wgG3zXjic05iHrglNw8M3+GuNlqT8kz/EFYKyGHhiNh3uHU2PnVwWDPQpcqbgYa3XOU3E+dv3w6h28nO3amVFg8JwUKqIy8Bf8+H/6ZrDTLnCMuajwxCMGqZGdidxLJ04043eYBUpLi2pCSw46NbkwCwAf9GgRYB0ZZBb2Tpc2099jZJpj96SeVVKB+hBNR90L6YTt7DixEw5ivjib1Lh9fan8GFp2OFhYNNgHRfgHZTVToQ7GlN+YI542BzG589+ZE9QH3/GyhV2igii4XYLH+ort9uhg5TLEYAQ=="
+      },
+      {
+        "type": "text",
+        "text": "{\"verdict\":\"FAIL\",\"resource_address\":\"aws_ecr_repository.target\",\"property\":\"image_scanning_configuration.scan_on_push\",\"observed_value\":false,\"explanation\":\"scan_on_push is set to var.research_mr_0, which has a default of false and no other supplied value overrides it, so the resolved value is false and the policy requiring true is violated.\"}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 708,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 395,
+      "output_tokens_details": {
+        "thinking_tokens": 273
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  },
+  "latency_seconds": 2.2630025998223573,
+  "input_tokens": 708,
+  "output_tokens": 395,
+  "returned_model": "claude-haiku-5-5",
+  "estimated_usd": 0.0002683,
+  "response_text": "{\"verdict\":\"FAIL\",\"resource_address\":\"aws_ecr_repository.target\",\"property\":\"image_scanning_configuration.scan_on_push\",\"observed_value\":false,\"explanation\":\"scan_on_push is set to var.research_mr_0, which has a default of false and no other supplied value overrides it, so the resolved value is false and the policy requiring true is violated.\"}",
+  "verdict": {
+    "verdict": "FAIL",
+    "resource_address": "aws_ecr_repository.target",
+    "property": "image_scanning_configuration.scan_on_push",
+    "observed_value": false,
+    "explanation": "scan_on_push is set to var.research_mr_0, which has a default of false and no other supplied value overrides it, so the resolved value is false and the policy requiring true is violated."
+  }
+}

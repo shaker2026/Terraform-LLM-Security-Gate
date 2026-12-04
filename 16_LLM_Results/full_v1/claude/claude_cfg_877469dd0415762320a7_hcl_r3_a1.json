@@ -1,0 +1,64 @@
+{
+  "job_id": "claude_cfg_877469dd0415762320a7_hcl_r3",
+  "attempt": 1,
+  "provider": "claude",
+  "input_id": "cfg_877469dd0415762320a7",
+  "representation": "hcl",
+  "repetition": 3,
+  "requested_model": "claude-haiku-5-5",
+  "prompt_sha256": "2ba1864aacf7f8b9a7e315f94508a32d72ee906d8542e870e668b6e8b857dc99",
+  "accounted_usd": 0.00017610000000000002,
+  "status": "COMPLETED",
+  "utc": "2026-12-02T18:06:35.521192+00:00",
+  "raw_response": {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011ChdLtkEMbiyxAHYbeCqiG",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "thinking",
+        "thinking": "",
+        "signature": "CAQS6wYKEAgUGAI4AUIIdGhpbmtpbmcSDLrQfbtnjGl1Qa22whoMbM/+BYEkhyj42mKgIjDEONb6F5l4gIUA/wYn2uBgTU3gzf6MrFuE868XHHq2COjjJwzjS0EuWmXqpOn7fYcqiAac53l+Sog5De4uFvVbOjETLtz4sdQmc99VNE/jFRTRqSxr2atDfLGy7/n1IRPQwSmLrGKAcGAQq1zBraP/svjYXpF0QbPJ9QxhY60hSfpNYr1UHJgRf2OmlNWnCAkKDVDXDtODGpYLcU07FpCmQaYbaeFPtbT59k4qcE2zFe9n3k9SkESF3pxYkj6FD9NUEglZTqiUqQlFGzpAQnMFt9FhwrAwh9uRYTTec24+KU7HO0vaUDOb0pWjC+S/my5iASFtCv4tgYu4FJjDCIKy8FH62aLnjoPApZ/yfcUhcmKaY1yv7gxT4j7Bd5TcJdPouQOwfznnwC3T3oZfEuC79UjAV5XyAJdVIeSVWAQwO8qqw6rPCkCDEOruvELt9IupV8W9UJGo/fxzh4Z3BUVYe4EKGkVedOOP8PLiBSzuWxZsZbUF/IESEzx9ZdTu1eid1sScHcvk+7OwyHccJOrtZMzSlPWOS48+pzQcoNmZjd0rweXqCeQO7sz2oXB1orlODtx6CgOewSOX3QXoiHq1NTBASLURp6EZ8bl2OOpdnz6aD0wNVQYqnRIBWXx8O/PLzT5On2GvWtCjS58Q7BjO5LGvVkULLKn0R6bAVDjqmsCICd/UYNzKKZU7zT5LqiVmH+9MGMM465098DtQqATogr6DvSbPSoKysyK04M+VrhdElLvZqk/Vj2rcwNwgWNcstcxFyuCX+92fKxZToWCW2zk5/+sDKwZPbPbSD4AbdeE+KP2lzAmhvllDS979m3qKbC0jLhfkmc2w5cA2GD8FoDrOYr2s7mMYDfp98PP2n7v+0n/7dBZy2lKLv12n05k2HnpUhehX20A5XAFGL5JmNjFzPJ6FLi+++pAevKqrjI0PPZycQAziRgvJ4xpdFFbYXXL5nA9ibti3BDawQLMDhBJQuNjyEkq+855L1Ib3rd3Np9iXUe3oIQGAfjbIHPmR0W8QrVrtnDdQomvAnBetYqJQhQBGfwmo1iv54M+fHXtzewWCsoFtispb9Fs6hrqLS+1GXsiuytSmoRgB"
+      },
+      {
+        "type": "text",
+        "text": "{\"verdict\": \"FAIL\", \"resource_address\": \"aws_db_instance.target\", \"property\": \"publicly_accessible\", \"observed_value\": true, \"explanation\": \"The expression `true ? true : false` always evaluates to true, so publicly_accessible is set to true, which violates the requirement that RDS instances be non-public.\"}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 726,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 207,
+      "output_tokens_details": {
+        "thinking_tokens": 99
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  },
+  "latency_seconds": 1.2120302999392152,
+  "input_tokens": 726,
+  "output_tokens": 207,
+  "returned_model": "claude-haiku-5-5",
+  "estimated_usd": 0.00017610000000000002,
+  "response_text": "{\"verdict\": \"FAIL\", \"resource_address\": \"aws_db_instance.target\", \"property\": \"publicly_accessible\", \"observed_value\": true, \"explanation\": \"The expression `true ? true : false` always evaluates to true, so publicly_accessible is set to true, which violates the requirement that RDS instances be non-public.\"}",
+  "verdict": {
+    "verdict": "FAIL",
+    "resource_address": "aws_db_instance.target",
+    "property": "publicly_accessible",
+    "observed_value": true,
+    "explanation": "The expression `true ? true : false` always evaluates to true, so publicly_accessible is set to true, which violates the requirement that RDS instances be non-public."
+  }
+}

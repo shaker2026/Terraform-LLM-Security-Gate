@@ -1,0 +1,64 @@
+{
+  "job_id": "claude_cfg_a18b8a4a638bbc042851_hcl_r1",
+  "attempt": 1,
+  "provider": "claude",
+  "input_id": "cfg_a18b8a4a638bbc042851",
+  "representation": "hcl",
+  "repetition": 1,
+  "requested_model": "claude-haiku-5-5",
+  "prompt_sha256": "417a4be695686b971c9afe9f29df0f9589053627f88ed39a4721ce3578d351dc",
+  "accounted_usd": 0.0002334,
+  "status": "COMPLETED",
+  "utc": "2026-12-02T17:52:45.046674+00:00",
+  "raw_response": {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011ChdKqXZuAuYEMMjVx5bFo",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "thinking",
+        "thinking": "",
+        "signature": "CAQS3ggKEAgUGAI4AUIIdGhpbmtpbmcSDMgobzs8Z/mG6uIb1xoMF8GPlELlskvLV5mKIjBvcHLnvvP2exz38k41AgE9gEzthYh/RV6FEJaL+9t8Abf0rp+F3pCQso41ekKxn+Qq+wfMwTncrfCHqdFcR2sAnizU38AevbhRrQYiKfmNzlKo4umlnQeZPX4CTq1qlC0zl+mXxKGnGZJvgZMpceCBjRisq88In/hYefLUWZkxW8c+HyADSxe+GkIWSJpBYJIBpON8sbXi/u+yh+jEa1+HMaXKvf9gv4t3+bnLga0YUlitPm5fq+SDN/p2lF9UwlItTE8y5Ef8io28aE1Jdg3yML8yokpUILFxvk/UYzPiRO7lKxh/sySZEVIUMRXKEo9GNzkuUFtT1+gqkKUtgoEHM0rYVVBZP5nX8Mbgv6yNTETcc/J9bw3fPoelDn6rmbRFqvOqj7pTsb8wYqPpE0PhECQPe2w4fpbCuPUadktfK0z5Uy9Pfd6a6mwFAhgLzwbLVStKpfI/ccdg/e0xdK3wQWM89XM4Udj5NjLc5h1HDfG1QU3ahbtv5xcOQH1E/9aC0C85vJX+ki+qA9cvzRfKIhdYfHxPZUMMdMUkOx9rCEaPBSfF/SReRBgHfpnsD52Baaa6qZ4dRwV60fQ6rg7h6ZGIdu975kgt5VPF95UDA0f0P+BCrjVYeczO1XYIoHA8vqgdbHkzSJ9IXMS9nIQ/PMSUQLfM9WrpQx/mddRyFf4Q/srcGpd8O4Cr5cL8zKzYWQY0MZWd2uR7zJV7dQPTm7oYSroUgEF9RechzMqCni9B7hED9gYS9WNodQ6cZevY6N0DOEw+GZQw4yXWq6AVLcqya9l+sOc92EcfRTeCO2wBqNv99riQI8pdtD8FBth0z4vXFcKtdHr2HgXycTOtIhE5lZcjjlF/zgdVZi3LP4HJIZCqnXcTiDat/wiSUemf22lfme0JDJGKvIpwvoifzExSmtUOD3LxHIYcO2QBLYrCOYuwT26uPZqTmTkKc99SBUA5d5fA4J9l4AmPn8yWxP5ZCfpGpI7fWW3qYheMXNnyMrf3OI3g873ei5jbM8/sLhJ0ret12tFurKbUjSDJm5bBm0Rqo98bgM+xz+l4gQpzY6xm8Pk4GL+S3ykH8KZAJVMbcONu+sr1fzixxzxMGKLFQ9pXLlBldU1Gw6XKLChweL2/PGWzJkN7LobwlCVaw03hVmROxZsPHgKo4uKV/xFBoFpGsdfo4cFYF1VaMpgezaljDVxbV/jXoZnyitKwIeWa2hZ1fgxadxYY+U+ngzF6q4aCG/7RtjYIpD68v9eX5hPLDN6megskAq41r08vWyHoizTvq1wNQLq8Mdoe4ytjcNYbcHhLmE7DgBnajgLj+zHdldR4/pWJ3qv60aVYQjuMYHuUaPvdV5yunO1PE7cE/xQo1V+CB7whXsVCegV68d/jQSIHofcLQt/TDewA42X9sQi865JpsYAMzhgB"
+      },
+      {
+        "type": "text",
+        "text": "{\"verdict\":\"FAIL\",\"resource_address\":\"aws_db_instance.target\",\"property\":\"publicly_accessible\",\"observed_value\":true,\"explanation\":\"publicly_accessible is set to var.research_mr_0, which resolves to its default value of true in file_02.tf. No other value source was supplied, so the RDS instance is configured as publicly accessible, violating the policy requiring false.\"}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 764,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 314,
+      "output_tokens_details": {
+        "thinking_tokens": 185
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  },
+  "latency_seconds": 1.6858045000117272,
+  "input_tokens": 764,
+  "output_tokens": 314,
+  "returned_model": "claude-haiku-5-5",
+  "estimated_usd": 0.0002334,
+  "response_text": "{\"verdict\":\"FAIL\",\"resource_address\":\"aws_db_instance.target\",\"property\":\"publicly_accessible\",\"observed_value\":true,\"explanation\":\"publicly_accessible is set to var.research_mr_0, which resolves to its default value of true in file_02.tf. No other value source was supplied, so the RDS instance is configured as publicly accessible, violating the policy requiring false.\"}",
+  "verdict": {
+    "verdict": "FAIL",
+    "resource_address": "aws_db_instance.target",
+    "property": "publicly_accessible",
+    "observed_value": true,
+    "explanation": "publicly_accessible is set to var.research_mr_0, which resolves to its default value of true in file_02.tf. No other value source was supplied, so the RDS instance is configured as publicly accessible, violating the policy requiring false."
+  }
+}

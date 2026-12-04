@@ -1,0 +1,64 @@
+{
+  "job_id": "claude_cfg_082a3e1112733a2eab51_resolved_r3",
+  "attempt": 1,
+  "provider": "claude",
+  "input_id": "cfg_082a3e1112733a2eab51",
+  "representation": "resolved",
+  "repetition": 3,
+  "requested_model": "claude-haiku-5-5",
+  "prompt_sha256": "89e22d133599d8c62a4df28bd33ed95982dfdc1212080f15c23aa2d52ceb29ca",
+  "accounted_usd": 0.0003591,
+  "status": "COMPLETED",
+  "utc": "2026-12-02T17:52:50.424456+00:00",
+  "raw_response": {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011ChdKqvrNrKphFnfQFVg7W",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "thinking",
+        "thinking": "",
+        "signature": "CAQS6QcKEAgUGAI4AUIIdGhpbmtpbmcSDLNZZlpBAdkE0/LktBoMfUHjAJ6+mC8ZyKL5IjC3BfwVRV2HB30B0xS7dYNichC+NI+CyHnw/K28FE/lkAk7jr4mCuBhHZ0Ebgsi38oqhgeJfkk3O0IMSSEV7KoGVLkRkG3uM80Cgn2Jr6Y+F2LAd5efMXURgSAxCNOeW4hrFruZiJn/qrUve5WaypZ0YD7nhgjEmi2eDMeI460fQKEQL2cWV8b/rMkhq0AYLf95wGaWvAgg8/ixhdaGA6JxK0FN3cbCjLIlQWK4Vvr2n5yUs7w0r6IfIgcQxci3pglglyWzyQ23mMJ7pEsIo/iiF0apsDWRDGsqhacvPPjUGkRz78jnIkNU/eNqPTjNVe8a4rc9MRhlZSwpLm7SrU2QkCaUJw3hdpKT6MSk9a/QDfuW57iiJfKYi3NCsQuWKg11suH2z+wKGYr//gg4N11Kfo6r3j59nUSpH/Fx/em+wP2Uff0iZ9PPBpZEtBj40Wf6OkWyzAZ36S2+zYSWIDyKTVN6v1KOKcvgiljNtsW2bzQunQjflWJysnB84CGF6yRVOxE7HgX2T+Bexmdi8FEIlPnt+ARwnBdlhjViUXY/kdv5/CAjYq51zuTYwErU+Gq+TTXSyf4Lqap0CppUkaWQ2Exg62Betb+X61DIdscR9ZxENLPty7sqliet3KLj/E7eglbNE7e9RhbSAMvCldecLiJymnOv3m1v6+l4PG9mR2JxqrZMA9Qc2N+hS8Fh2oxk7lPIxYrvw0RwI5Jf40RtoqEz6xpxQ9hD/0gsD11J9VcwtQOqokS7tUCoXqse+lzrmLD2G8MMAxKsvOuO4b5uOdptyaM2PBmAuRIe/9gS9kYuZSU+4bNRc+9UHcmair0HGX3PyeXQdqtwVwzjBjT1BMIuqf4wYw5qZ3NGrRJKoCZ7QM3sIvZCNNvXCJkRjLuVZSQai7bWlUwdET2P2U1LFt/1F4Si/KYXfi/4FGCXjzVce3AjCIC7zYZ9hAatWpWZdYzQWpfxJ/q5YCffeIn5wyl8mmcfCmW1lfI724/XZN82YTUocNr0DWAHl4J2GMfDcSsFYxTtvmrJc11GR0TBd8yelVe60LVFOvNWSB/sUGZa1cDzeHh5TBrYW0qNXCIq6vQdDxpqI4S1nNzthHEVb/QxrqzoHG9+0E/rxb3FQ5Vb2JzB2eNdBSwx9Unt5/BubJKbn8I5hb4xO/vkQOvW79lplMLNqr+9EkSv7h2S2dLqUkRKtX2v9icIgIf3nni5eYvNBKbkOK0Y2Sy1tW0UdPX7bnFzGmBK5EyHs/afQ+lgW+nx20AuHRgB"
+      },
+      {
+        "type": "text",
+        "text": "{\"verdict\":\"FAIL\",\"resource_address\":\"aws_db_instance.target\",\"property\":\"storage_encrypted\",\"observed_value\":false,\"explanation\":\"The aws_db_instance.target values set storage_encrypted to false, which violates the requirement that RDS storage be encrypted. The kms_key_id is unknown and there is no resource reference to aws_kms_key.target, so the KMS key does not affect this verdict.\"}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 2176,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 283,
+      "output_tokens_details": {
+        "thinking_tokens": 142
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  },
+  "latency_seconds": 1.569249999942258,
+  "input_tokens": 2176,
+  "output_tokens": 283,
+  "returned_model": "claude-haiku-5-5",
+  "estimated_usd": 0.0003591,
+  "response_text": "{\"verdict\":\"FAIL\",\"resource_address\":\"aws_db_instance.target\",\"property\":\"storage_encrypted\",\"observed_value\":false,\"explanation\":\"The aws_db_instance.target values set storage_encrypted to false, which violates the requirement that RDS storage be encrypted. The kms_key_id is unknown and there is no resource reference to aws_kms_key.target, so the KMS key does not affect this verdict.\"}",
+  "verdict": {
+    "verdict": "FAIL",
+    "resource_address": "aws_db_instance.target",
+    "property": "storage_encrypted",
+    "observed_value": false,
+    "explanation": "The aws_db_instance.target values set storage_encrypted to false, which violates the requirement that RDS storage be encrypted. The kms_key_id is unknown and there is no resource reference to aws_kms_key.target, so the KMS key does not affect this verdict."
+  }
+}

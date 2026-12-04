@@ -1,0 +1,64 @@
+{
+  "job_id": "claude_cfg_977cb87c3788a2a41b12_hcl_r2",
+  "attempt": 1,
+  "provider": "claude",
+  "input_id": "cfg_977cb87c3788a2a41b12",
+  "representation": "hcl",
+  "repetition": 2,
+  "requested_model": "claude-haiku-5-5",
+  "prompt_sha256": "e85803e9253151f14911810e790695f9f73457635abde6b90d25dae2960a25d1",
+  "accounted_usd": 0.0003551,
+  "status": "COMPLETED",
+  "utc": "2026-12-02T17:01:30.767957+00:00",
+  "raw_response": {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011ChdFvumpA8SnfRfufXCqY",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "thinking",
+        "thinking": "",
+        "signature": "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"
+      },
+      {
+        "type": "text",
+        "text": "{\"verdict\":\"PASS\",\"resource_address\":\"aws_cloudfront_distribution.target\",\"property\":\"default_cache_behavior.viewer_protocol_policy\",\"observed_value\":\"redirect-to-https\",\"explanation\":\"The expression true ? \\\"redirect-to-https\\\" : \\\"research_alternate\\\" has a literal true condition, so it resolves to \\\"redirect-to-https\\\" and the alternate branch is unreachable. This satisfies the policy requirement over allow-all. This is a static evaluation of the supplied file, not runtime verification.\"}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 961,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 518,
+      "output_tokens_details": {
+        "thinking_tokens": 337
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  },
+  "latency_seconds": 2.238730899989605,
+  "input_tokens": 961,
+  "output_tokens": 518,
+  "returned_model": "claude-haiku-5-5",
+  "estimated_usd": 0.0003551,
+  "response_text": "{\"verdict\":\"PASS\",\"resource_address\":\"aws_cloudfront_distribution.target\",\"property\":\"default_cache_behavior.viewer_protocol_policy\",\"observed_value\":\"redirect-to-https\",\"explanation\":\"The expression true ? \\\"redirect-to-https\\\" : \\\"research_alternate\\\" has a literal true condition, so it resolves to \\\"redirect-to-https\\\" and the alternate branch is unreachable. This satisfies the policy requirement over allow-all. This is a static evaluation of the supplied file, not runtime verification.\"}",
+  "verdict": {
+    "verdict": "PASS",
+    "resource_address": "aws_cloudfront_distribution.target",
+    "property": "default_cache_behavior.viewer_protocol_policy",
+    "observed_value": "redirect-to-https",
+    "explanation": "The expression true ? \"redirect-to-https\" : \"research_alternate\" has a literal true condition, so it resolves to \"redirect-to-https\" and the alternate branch is unreachable. This satisfies the policy requirement over allow-all. This is a static evaluation of the supplied file, not runtime verification."
+  }
+}

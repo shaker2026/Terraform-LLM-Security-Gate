@@ -1,0 +1,59 @@
+{
+  "job_id": "claude_cfg_5f631436dd2896814992_hcl_r3",
+  "attempt": 1,
+  "provider": "claude",
+  "input_id": "cfg_5f631436dd2896814992",
+  "representation": "hcl",
+  "repetition": 3,
+  "requested_model": "claude-haiku-5-5",
+  "prompt_sha256": "e3ff29681876211e147554b0f75466e3bfbb8da26b4c63c901f1ce15939ac3ae",
+  "accounted_usd": 0.0001304,
+  "status": "COMPLETED",
+  "utc": "2026-12-02T16:53:39.013036+00:00",
+  "raw_response": {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011ChdFL95nFJLqXfbHLqVZV",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"verdict\": \"FAIL\", \"resource_address\": \"aws_instance.target\", \"property\": \"metadata_options.http_tokens\", \"observed_value\": \"optional\", \"explanation\": \"The aws_instance.target resource sets metadata_options.http_tokens to \\\"optional\\\" in file_01.tf, which violates the requirement that IMDS tokens be \\\"required\\\".\"}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 694,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 122,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  },
+  "latency_seconds": 0.9119402000214905,
+  "input_tokens": 694,
+  "output_tokens": 122,
+  "returned_model": "claude-haiku-5-5",
+  "estimated_usd": 0.0001304,
+  "response_text": "{\"verdict\": \"FAIL\", \"resource_address\": \"aws_instance.target\", \"property\": \"metadata_options.http_tokens\", \"observed_value\": \"optional\", \"explanation\": \"The aws_instance.target resource sets metadata_options.http_tokens to \\\"optional\\\" in file_01.tf, which violates the requirement that IMDS tokens be \\\"required\\\".\"}",
+  "verdict": {
+    "verdict": "FAIL",
+    "resource_address": "aws_instance.target",
+    "property": "metadata_options.http_tokens",
+    "observed_value": "optional",
+    "explanation": "The aws_instance.target resource sets metadata_options.http_tokens to \"optional\" in file_01.tf, which violates the requirement that IMDS tokens be \"required\"."
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "job_id": "claude_cfg_2235faafd36086f22bb0_resolved_r2",
+  "attempt": 1,
+  "provider": "claude",
+  "input_id": "cfg_2235faafd36086f22bb0",
+  "representation": "resolved",
+  "repetition": 2,
+  "requested_model": "claude-haiku-5-5",
+  "prompt_sha256": "48873c8abe035d91e5905cf230037d6bc0460d5dba7e55369ef72c5706a98c5c",
+  "accounted_usd": 0.0004645,
+  "status": "COMPLETED",
+  "utc": "2026-12-02T17:32:48.628530+00:00",
+  "raw_response": {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011ChdJKLVCsagWp2p3tw2VW",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "thinking",
+        "thinking": "",
+        "signature": "CAQShQgKEAgUGAI4AUIIdGhpbmtpbmcSDLJsrttPC5gMzwGryhoMr2dimnD4h0l9hTPlIjCrSKaxql9ImSQTjF3BJ0pXaBSj890aG5XDCMI85dV7HBvI4oyJj8AhO0wZJYE7GvIqogc2VZ0mRodDul6ClQMhPrPIOGCc94wtC++5OZI96wVQiz1wHLSQoJmtfWiS/GaHWXh4wbw3XDCWW7CjmNXP3JZh8Ec/fkJv7MerrtuBviV2nmn0fTK5jVNcNmAXXasQW7A0bmc2yhElj2bwTX6k6Wc1BMhnK/MoBhi+zYjPVp0oWRBWtVIzuzsDwIFgxiusZ8bfl6fiJ/Jp5n/dDDJ1GeIoKlIxxHaM3x1EYTx8195UGEbo2JlCnVSXuIWfn2qup+/qfFXFtoYOaAlX7hlR1MZI0xcelWBOl1I1ZO3w9ZuK8g1NnJOeqrQOFHoEka7oOmeHxU/LPyGSDZ4kZWbyBM4coUmUzmp1cDOK65gRITi7TjKwGnxoMZeIomclajWSF0+2FI9DlGW12s/57dYoM9QPbT6hBdcNDHSpI7FUh5qmKHF8YUUdlPNcfL2xoSPoR3AzJwbJJl9oWvj/2V6OplT61COAUeYZTV/8fUQFAMk0Z3M35k5TXo0C5/ZERjIDBP7axZ0CciW17MXo13TkVOPR5LHeiRstIIiNM/w0gsUayHiw14jNFJUYx/rH3Qr3/uK5/Yjja2YYmYr8Fu6KYzcYfQ40jJLjIW7dg3Jt7cDHRBpLz+n9CiPoYIMkHxM7NqrztFHBxZJsOFbd+K3CNWUdopOEOIqHeHkzJE/ZsPc4t6Ltb6Qle6uMroPdrEDNXJvEDO8r0tLQmi1C8xSSNsHDhGRomNOIryQjr77oY9Fq1QVHOcKQjS8V1MiN/jFSgt2Fech8u2Mdz9iRRd4Gwd67nudE0IDpxeacAGYs7XDfn+DzG3xjddIOqgsgObzokT3/3cl6a4Rn74iYWlnJ47ymHX7p1IbZUTIwR5/sqt+n8m2bFrECdbqnRcC08iJHyAyZJFBLt1z98I8MSYD5GpZSvMrDzK9bwE3GancNoKYQT9AvWTpjel0Fj+t/i6vUfsWpKUKqda6az2l/t+93gs4j9l2CPEfkrnarX811ibmWPnmMGExx7n23vw0aEQub76M6CSE1f6YbmozAgpMBl++KrJwMRq4/60hpeLCWsSfxtmm9BP0I4n5N+efoTFI8eXLJiyXRq1dZy/yVyTNdaX85Yn3qdtCz37ztdpgE1Xvw3OIb3KAzmnUPDL2AIdoYd2jETpHcH2TkuU26jrt9V5T0jZqEaAl7dx/4MS9MTM5BNqfhE1dtvMjhug7rf8Wr5yceOhMZjTPkmoB/b9H1J2/buCkYAQ=="
+      },
+      {
+        "type": "text",
+        "text": "{\"verdict\":\"PASS\",\"resource_address\":\"aws_cloudfront_distribution.target\",\"property\":\"default_cache_behavior.viewer_protocol_policy\",\"observed_value\":\"redirect-to-https\",\"explanation\":\"values.default_cache_behavior[0].viewer_protocol_policy is literally 'redirect-to-https', which satisfies the policy requirement. The property is not marked unknown or sensitive in after_unknown, after_sensitive, or planned_sensitive, so no mask overrides the literal value.\"}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 2910,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 347,
+      "output_tokens_details": {
+        "thinking_tokens": 173
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  },
+  "latency_seconds": 1.7132683999370784,
+  "input_tokens": 2910,
+  "output_tokens": 347,
+  "returned_model": "claude-haiku-5-5",
+  "estimated_usd": 0.0004645,
+  "response_text": "{\"verdict\":\"PASS\",\"resource_address\":\"aws_cloudfront_distribution.target\",\"property\":\"default_cache_behavior.viewer_protocol_policy\",\"observed_value\":\"redirect-to-https\",\"explanation\":\"values.default_cache_behavior[0].viewer_protocol_policy is literally 'redirect-to-https', which satisfies the policy requirement. The property is not marked unknown or sensitive in after_unknown, after_sensitive, or planned_sensitive, so no mask overrides the literal value.\"}",
+  "verdict": {
+    "verdict": "PASS",
+    "resource_address": "aws_cloudfront_distribution.target",
+    "property": "default_cache_behavior.viewer_protocol_policy",
+    "observed_value": "redirect-to-https",
+    "explanation": "values.default_cache_behavior[0].viewer_protocol_policy is literally 'redirect-to-https', which satisfies the policy requirement. The property is not marked unknown or sensitive in after_unknown, after_sensitive, or planned_sensitive, so no mask overrides the literal value."
+  }
+}

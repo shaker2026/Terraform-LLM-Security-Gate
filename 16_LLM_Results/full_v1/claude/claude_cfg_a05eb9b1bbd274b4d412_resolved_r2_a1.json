@@ -1,0 +1,64 @@
+{
+  "job_id": "claude_cfg_a05eb9b1bbd274b4d412_resolved_r2",
+  "attempt": 1,
+  "provider": "claude",
+  "input_id": "cfg_a05eb9b1bbd274b4d412",
+  "representation": "resolved",
+  "repetition": 2,
+  "requested_model": "claude-haiku-5-5",
+  "prompt_sha256": "f154fac00d04df5ae81215b472b357c611d622c5ad6848e4e34bd505203a656b",
+  "accounted_usd": 0.00038620000000000006,
+  "status": "COMPLETED",
+  "utc": "2026-12-02T18:09:40.816467+00:00",
+  "raw_response": {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011ChdM8QkEYLNcPbDp5BLxV",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "thinking",
+        "thinking": "",
+        "signature": "CAQS6AkKEAgUGAI4AUIIdGhpbmtpbmcSDKgOkYM4YKQ02EqOsRoMPd4Jmf2KLIhECgisIjD1tLwc7eLh871RGI36ljCFMaz8yKWeRa6FEGXpIzfOVEnErwmo+Ji8LqqkpYru+7sqhQnMRyXGCMhDMG62eEW5+U1xzrSxNad3q+/1zH5hoEtPg+buHjHljhwzOoumQABlwQK/pQaBVBjGW5tD3L7pPdxQruAw4YgR7LWAtoGumN/dML/crHESuxajWNXmbwJ6HS3Dae7b8xzgtUSp4PPuRK5qTiLW/xS9Qw2uu0fk3tCghXUotL8fQ3dauUNr5ZM1+sXn7PEQpbRer4gvjDBE03uJnRKtgaNe1KQtwkBYtAK1CUzN2NyfohFjf36GWM5TR8vAaCiAg58SHNHZ+p4agTFfXtby0ymn37/nrqYbRf8dX5rFuk+xRLOTY0+vHdw+Nl2B8PTdCZOVq4oFqKDpmb0CVnTKSiH9M/61xVHTVZKr2nf/n+xBymeR87VXY8v1Fod33Fuh2ehhiFhUBMqst7okpoe/0Wcsmb8WUSvGbye/4VM2ZUcjKvrEB03cbR+VKg+EPBxjpUr0fMX6q5RFJK5h7dCLv4uOhS7DIul0s5psdF9lKpNhUVtz2E/5IQ0ClVQAKewYwjcTbUKseTl+1yAXcrfkhziPHkDR20W2RDEa78WewCctwuRJfu/gs5TxkRkT8sBJz0ry2LbM+083SRDyT/5kAptSNk93kOZTw7m4O35BxOFktk4ZIG9qgOSQVgv+WtMy8XuKevwW7S4xQt3ybAYKt/ZpFWX63He25mVEYCjsbOWq8SiRW08Hl0x+xR7GS0++7zY9QdaEHLiG/Su+2PlB2ZQKYvx+fNLbzbMtg9x92HA2JF1RIwJw5bjF+AP+1ZsNEjm/lzCy4jmjs8MLOgljbDJOM/lm912XS9kXmWkVr1dYVeiI7OEacoD5JKJi/efSnjN9hcgSvosF6LZVaAuBbSAOp0o+w3zap80g/pAAfeEswO5MvBTmMkH4jA+3QG5VupcJ8UEMx6mzORHjZ07xQp6zlvDQyrNC9NId58zN3xA8Onvm+VYtkLLrHlrqkm8iPLHz8l7u6sShES9W9h57P1KuUVVqchz3Jzos1GFSSBFFaFNOYoUIzrHB/9yIfeOlO987MWxBDyDqJ0EJvUJivIKRWlRHd3FGrIUp5bx6rveVtREzXrvWbOAVCHjSDrE9R7y3z7vd0Yv77NWhzwPLr/5kZaYqYKbkyp4wg5uaTGLw1IjkxScEYfDKyYcPEpoKNCH5PpWsltjBKrUbW4b2uIagvx2xfywRZQYZqhK3o9x1X77dTa/Y+MX+UjflYQ7nA281aaGAMVRpG+zWHDnZaV0uwA5o39hvGOqJXjyiO9Xfr36EtnQ6fgy+CqBKYpHcm6IXi0VwMrxDwWwObOLEbcwHrjPOp083JqFUXAWFu7sfFFE1pE+JFaXNI+ITaZSiEK+H502nmel8JO3LWGEH0pD1P9wWmJQqz7j7sWORyKDXb1J+rSdrGPjxQoItClbEjFzOxTA+WLMT5fY9nLAdXhicpSMdZWuQ5e4NQJKQYAzNThz+wF0qZ4vPDBD40M+g9fFEV60oa5TqlFtWmvY+XSP5VOg8BkiH5hGUwEmrK77jusrXH6+krB5lLpNaLYnJEBgB"
+      },
+      {
+        "type": "text",
+        "text": "{\"verdict\":\"PASS\",\"resource_address\":\"aws_instance.target\",\"property\":\"metadata_options.http_tokens\",\"observed_value\":\"required\",\"explanation\":\"values.metadata_options[0].http_tokens is \\\"required\\\". The after_unknown metadata_options entry marks only http_put_response_hop_limit and instance_metadata_tags as unknown, not http_tokens, so the literal value is not masked. The planned and after sensitive masks do not cover http_tokens.\"}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 1927,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 387,
+      "output_tokens_details": {
+        "thinking_tokens": 230
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  },
+  "latency_seconds": 2.1090931999497116,
+  "input_tokens": 1927,
+  "output_tokens": 387,
+  "returned_model": "claude-haiku-5-5",
+  "estimated_usd": 0.00038620000000000006,
+  "response_text": "{\"verdict\":\"PASS\",\"resource_address\":\"aws_instance.target\",\"property\":\"metadata_options.http_tokens\",\"observed_value\":\"required\",\"explanation\":\"values.metadata_options[0].http_tokens is \\\"required\\\". The after_unknown metadata_options entry marks only http_put_response_hop_limit and instance_metadata_tags as unknown, not http_tokens, so the literal value is not masked. The planned and after sensitive masks do not cover http_tokens.\"}",
+  "verdict": {
+    "verdict": "PASS",
+    "resource_address": "aws_instance.target",
+    "property": "metadata_options.http_tokens",
+    "observed_value": "required",
+    "explanation": "values.metadata_options[0].http_tokens is \"required\". The after_unknown metadata_options entry marks only http_put_response_hop_limit and instance_metadata_tags as unknown, not http_tokens, so the literal value is not masked. The planned and after sensitive masks do not cover http_tokens."
+  }
+}

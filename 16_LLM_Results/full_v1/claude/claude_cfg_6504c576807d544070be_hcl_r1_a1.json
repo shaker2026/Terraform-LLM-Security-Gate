@@ -1,0 +1,64 @@
+{
+  "job_id": "claude_cfg_6504c576807d544070be_hcl_r1",
+  "attempt": 1,
+  "provider": "claude",
+  "input_id": "cfg_6504c576807d544070be",
+  "representation": "hcl",
+  "repetition": 1,
+  "requested_model": "claude-haiku-5-5",
+  "prompt_sha256": "e6ed5058aeb2cb3d3e95be3dcff7bf0f0260363ce906b00d1eb23aeb33fc93f8",
+  "accounted_usd": 0.00021960000000000003,
+  "status": "COMPLETED",
+  "utc": "2026-12-02T18:07:00.759316+00:00",
+  "raw_response": {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011ChdLvcDi4J24JCiaQGk3d",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "thinking",
+        "thinking": "",
+        "signature": "CAQSxAcKEAgUGAI4AUIIdGhpbmtpbmcSDHPBGgCowkOBZPuTYBoML62hTmfVOP+7mf/FIjA0YIIzLhz2aF3ch74ieo0PqZBnM/vkC4RDAuyDq/DN1nkZK2x137JVlh87CZOnt+oq4Qa/LfHNJ/JnqUsZt8XTYTIBQSHNOmvi7z7apwgxev3ftHEX1/iEFqKeJxuwnE1TLwPSkeMXGX5rvya/vXHTR7tWtog/84KOBwTCppmycXwEWXm4LwSSKn+CgSMk+8vBVg9J30pd6xIdzrcpW6K9Cag3rdYv1ZuTirs7eYLo0zmK3W/9JWKoCj55Udxq7xh+OS5rYAPl4L31cOa8Cj3jWKmBNUXIv1l+7X/pyyPtSZWKfJxKUTwupm3UKTBeWuPjgfLLmyQ8OgCiKm0fWP/vmM0SaI+wTlvwbfiJXeVXc76cxAMziXAKJQYZayAf7XWzlueLZk0flnWinRy+F/9cgfph6TmQVrGgYCjX2JJVA8NdFNK6M5LGJInTvxHiS5+c0MM9hfxQ0oEF4vexPEJlhFnOZ2+IALa50uoIEVfzuYozLIk0n3cwrA559rj9DRZ2q7cdhJOZEyrO6SUqoM97eeaGN5ri6sk6DfCS5/DWfYz2mMmdha4MjnFDAmsc6zZd6l6WMbUw03y8+y01BcXWzYlwLzkaCCCn+F1hmCHp0Ynq5M5/Vo9lDrlbDnMGI7xa+8sjPxrokqpAlB3SeoJCu25lW46+gCwFy12gyyLW7jC03a8ikO+P+GG/S+cg4h9lXuUb+5JVfQ6SAwtaMz3MJY8qDe4QOl0gHRfJJ+lhLWXF/cOghAVygRBcjir3uxIyzYDfC27jllbXz+Kc/EwBCCvePQJiTcKfQ48WHB3GEK1aJHlmMC3oFtNZjeeDv8rLHc+G1rEGa62mbA2JNvpbbXy5GLWRbHdjkV6MeFRNYp/QBLcnqS2L04+OpcLue2nJgfd12F30tGdAVMUw3uDU1OVZfUnpgxijXuyWjjQoFMmX0Hie+ILMOb5+/RJeOrx91bL/MkW6KMuMeXYDVsDgMAI7lHgWjNqtD0gBgLwJyknqerbi7x22f/DBZOoiYzeLi/jgtDU4ak363skCEMss7o8+vXjGt2JzSteNU5yMkv2lraROdU2RSCNxcb65dIZW2bfgcgP0f+TvUk7jzRvxY+4Rtxww59iJqL+pMhfubsyWxIa/5o2GrrlyhPliqw/t/X4ShPCkyBYhbtTN9PJ2WhWwqkeyllOrWaZj75DuwX+ZfMGqevT2DoprLM+7UqJwfNe9GAE="
+      },
+      {
+        "type": "text",
+        "text": "{\"verdict\": \"FAIL\", \"resource_address\": \"aws_cloudtrail.target\", \"property\": \"kms_key_id\", \"observed_value\": null, \"explanation\": \"The aws_cloudtrail.target resource does not set kms_key_id, and no aws_kms_key resource or other KMS key reference is present in the supplied files. A null value without a key reference violates the policy.\"}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 816,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 276,
+      "output_tokens_details": {
+        "thinking_tokens": 151
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  },
+  "latency_seconds": 1.5373479998670518,
+  "input_tokens": 816,
+  "output_tokens": 276,
+  "returned_model": "claude-haiku-5-5",
+  "estimated_usd": 0.00021960000000000003,
+  "response_text": "{\"verdict\": \"FAIL\", \"resource_address\": \"aws_cloudtrail.target\", \"property\": \"kms_key_id\", \"observed_value\": null, \"explanation\": \"The aws_cloudtrail.target resource does not set kms_key_id, and no aws_kms_key resource or other KMS key reference is present in the supplied files. A null value without a key reference violates the policy.\"}",
+  "verdict": {
+    "verdict": "FAIL",
+    "resource_address": "aws_cloudtrail.target",
+    "property": "kms_key_id",
+    "observed_value": null,
+    "explanation": "The aws_cloudtrail.target resource does not set kms_key_id, and no aws_kms_key resource or other KMS key reference is present in the supplied files. A null value without a key reference violates the policy."
+  }
+}

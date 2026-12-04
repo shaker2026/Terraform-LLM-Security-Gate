@@ -1,0 +1,64 @@
+{
+  "job_id": "claude_cfg_2faff7e81cbe74072741_resolved_r1",
+  "attempt": 1,
+  "provider": "claude",
+  "input_id": "cfg_2faff7e81cbe74072741",
+  "representation": "resolved",
+  "repetition": 1,
+  "requested_model": "claude-haiku-5-5",
+  "prompt_sha256": "95d28d1f043162e5951644008e165b0a7ccb62dab23ef48098af2624c9ae6280",
+  "accounted_usd": 0.0003429,
+  "status": "COMPLETED",
+  "utc": "2026-12-02T16:41:28.144061+00:00",
+  "raw_response": {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011ChdEQG1VSoia5G9cZ9W3C",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "thinking",
+        "thinking": "",
+        "signature": "CAQSvwYKEAgUGAI4AUIIdGhpbmtpbmcSDJUg5QNU9o90tSK6oRoMGgQ2a5ycKKTLS51ZIjDbus8BjGt0VH9jhrNG7fuCj2IyQkZnD/VM4HgQeOIGcBTgWv1x8GXKjAfzbSDYaUUq3AV83B86FtTEWvOE8GpGNEpyykqoiw6iem2uzea234zhc82ZfcDGu8eVPbk2ME4dEQyzyQaSGwjxhXBFa12UcpTVicdpesZyP8775eH16vsokbnINynwzAghpmt6NIf9G/Y9rqT57oXh2brkq66zoxxod2MeqxC0D84ZkKoVS07W0cZot7OZBqP9EotIXHH4cw53itD54y1kmFhqj4oxZ0JzEjkl5IJs5XTYxj7oruP4jEZlEh24I7jBM+k/4iI2ZD4gyuvUOexbUJd8s/BbqyVXniziNPsJSVQfWRtXdydEPYacde/nQyimecDbjsBTJz8eTEMen6+UgS2OgcJTT3sXEdvghWxD6PgzsFsY/O7nS0bKd11soWOphn6iw7bemBpZWpG2kZgEY1wPvgJndkOO40nmZhDTmPaQHvGDf8wzqj0qmjfcaf/nS1j8vPXmYxJKilrqQef5tQwLHMXcZT4tSB0nNL3xSX7KCvP7/U9Eqaeu6tUc0ILcGLD1xdmtE4ffwdHzib89pYAi00LP9iHaOffJnZZZRwt8vwl6Br+qXPyffBxwJWApd/HQNLFXlW9kC3JdPzdj7anL1r3Dz2cv+T2+UJAhxAra59n079pz8c+cvmBFmQJ/KQHKpRU2+MjkNj+xyMt8o5T33IE/hau28L5gdjNjOP3DNUwzM58flJG96KfdP9P3fj/U4PqFwxMG+gLF+BGW1qbX8i5fIvfC9qvYQ5bwSZDFn4SUyVWy+L4/rWYD61RJ8QVmqauUEQ6mAn8VX73FIsCiULfvUXYQA7FXiGXfEZfBSWeLV+SUT+nkdK9nDmguL95IjHfn0Gj1u0W7Ilh/9HWqUYPLtws+y9Wz1FaH2OLa4096csWsCGqki050iiBYlEDaHHN4OqPrPTNyw+pepFV56xQ36uwKXNXJgt/U2av2yCAGF0xw5pPF1ZbJP7TygYiuQ7WbLlmV9LjF6AjJVC+yR4MYAQ=="
+      },
+      {
+        "type": "text",
+        "text": "{\"verdict\":\"PASS\",\"resource_address\":\"aws_db_instance.target\",\"property\":\"storage_encrypted\",\"observed_value\":true,\"explanation\":\"The planned values for aws_db_instance.target set storage_encrypted to true, and this attribute is not marked unknown. The instance also references aws_kms_key.target via kms_key_id, which is consistent with encryption configuration, but the policy check is satisfied by storage_encrypted being true.\"}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 2244,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 237,
+      "output_tokens_details": {
+        "thinking_tokens": 89
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  },
+  "latency_seconds": 1.4175382000394166,
+  "input_tokens": 2244,
+  "output_tokens": 237,
+  "returned_model": "claude-haiku-5-5",
+  "estimated_usd": 0.0003429,
+  "response_text": "{\"verdict\":\"PASS\",\"resource_address\":\"aws_db_instance.target\",\"property\":\"storage_encrypted\",\"observed_value\":true,\"explanation\":\"The planned values for aws_db_instance.target set storage_encrypted to true, and this attribute is not marked unknown. The instance also references aws_kms_key.target via kms_key_id, which is consistent with encryption configuration, but the policy check is satisfied by storage_encrypted being true.\"}",
+  "verdict": {
+    "verdict": "PASS",
+    "resource_address": "aws_db_instance.target",
+    "property": "storage_encrypted",
+    "observed_value": true,
+    "explanation": "The planned values for aws_db_instance.target set storage_encrypted to true, and this attribute is not marked unknown. The instance also references aws_kms_key.target via kms_key_id, which is consistent with encryption configuration, but the policy check is satisfied by storage_encrypted being true."
+  }
+}

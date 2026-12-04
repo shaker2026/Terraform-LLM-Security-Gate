@@ -1,0 +1,64 @@
+{
+  "job_id": "claude_cfg_bea7bba1dbe96d0cab22_hcl_r1",
+  "attempt": 1,
+  "provider": "claude",
+  "input_id": "cfg_bea7bba1dbe96d0cab22",
+  "representation": "hcl",
+  "repetition": 1,
+  "requested_model": "claude-haiku-5-5",
+  "prompt_sha256": "d7d4f890a1e84f0c11c29a335ad32736083538316cdd39a747080e2c3d1c3380",
+  "accounted_usd": 0.000238,
+  "status": "COMPLETED",
+  "utc": "2026-12-02T16:45:07.513350+00:00",
+  "raw_response": {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011ChdEgRzDacguF7fF2v2Je",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "thinking",
+        "thinking": "",
+        "signature": "CAQS+QcKEAgUGAI4AUIIdGhpbmtpbmcSDMwkNDNT5hMCtL2QahoMl4TiUz8L6utiXY2rIjDKI4/7X07aZJHGTIMg8iq0YmxLKzrhmH84ZX7Aiv4UpGjNUVgoPTcxJKYkUJKMKQIqlgeX+zPO8ll76lfP6Hwv7IhxOjhoUrPnWESmURwgxqvjbOLOCvqrYgw4SO4UcIlNZxw21lcs//ZCHSDDyV7wCQE97Mpz6PJxUezykkv7sMs3s1UlsNlfv0j48V4/0tGscY5ycpfglfBE5O6M/KbblD200IbcoUsGEXPRO94HJlsZqAESD2lFECKkd7hNkUfL+RxOxTPyrce35FfmxlpGphb4kbLZ5WN8YA22cwmhK0sYVXTCd3H81inGgPaTGCtus7sA9nzXKaIxHq0IKpZou8TrtuA5Nk+YG2OuvDc0PR284NF2lVyWlvCPkWLvLTBsjj8bTWqI70Gjumq1UMhmn49z+lHC3PM8PeKuSlhJb+5v0lkaEeq0R9XfoPa++FMnTqyJZLdhSBKrlQ+ed63uRsw+CdG1Ah9pWhgxhuHB6ZB3hEnQCQTCR2q8zON65xBF5npOAZawMTHtvA9vmPU7KXkVR84qbtQeJmmIai7CwIs8UeGVmKBRQojCXyDLG/b4IKtbWcWRlkFu/juNah8s2gIRSHXeXRhwwQPc5xceQb0466eqQzm4TPN7os2IXXmreOKe0ME8t7olyE1mIZvDu1g+HQIgEmFnx7odprrsVje2IhwglNYAEQmwr44eX1sBLqye10tXAiJXBPAD8mvKNN2xGbosX+4zU0njHcDkWctzklQKlrzOh1HgwM8G2SlauYprynE9I5W+hlZhIhhrnl4ioN+r9tIRfJk1LQSFmrBq09HjwXxvns6PMBsTGvDltMQ4L8cPI7lYvmXdnN3846wXNxiNxryhqLpdhcF/sMV7A0VRFZBjovxShG9LFNWwDy0qy067OIiuEWf0fJG6C8aYcN7JyOaZFXSZhJQi1F5quTAddoJyi9hfqEUhoHRtZCtFQ07XYbFoLEx3ATAV+BCiBpg5+/IqrL0tH7rk3mB49lZppH9gisylMd2mAnHNix5vJzuFXoK8qJbesK0wgGIcvFUcCDPDen8+Tov4kaOhDAS9XqDer6SY+wdhWxamd4ti+whrhjaGS9RSaQZyA1gTpdhq4igChDTyI3qTg92EE9RV3p4hMQS8ceq+cU8YzKXwJtAHVw0cRGI3LtfYFo5DIgq6oGt7nQUL6aMS4sfTE0XW/HARb8BSYjmu8paq23bXjt2Frwdy55GFvxFeY4n4b3/lecAP9IhszA5I4lT2N4sCXmNXuTiEqfcXKH/V6oQWdW4O2K4YAQ=="
+      },
+      {
+        "type": "text",
+        "text": "{\"verdict\":\"PASS\",\"resource_address\":\"aws_api_gateway_method.target\",\"property\":\"authorization\",\"observed_value\":\"AWS_IAM\",\"explanation\":\"The GET method on the items resource sets authorization to the literal value AWS_IAM, which satisfies the requirement to use AWS_IAM rather than NONE. Its rest_api_id and resource_id directly reference the target REST API and resource, so the association is established from the supplied configuration.\"}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 835,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 309,
+      "output_tokens_details": {
+        "thinking_tokens": 158
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  },
+  "latency_seconds": 1.681046900106594,
+  "input_tokens": 835,
+  "output_tokens": 309,
+  "returned_model": "claude-haiku-5-5",
+  "estimated_usd": 0.000238,
+  "response_text": "{\"verdict\":\"PASS\",\"resource_address\":\"aws_api_gateway_method.target\",\"property\":\"authorization\",\"observed_value\":\"AWS_IAM\",\"explanation\":\"The GET method on the items resource sets authorization to the literal value AWS_IAM, which satisfies the requirement to use AWS_IAM rather than NONE. Its rest_api_id and resource_id directly reference the target REST API and resource, so the association is established from the supplied configuration.\"}",
+  "verdict": {
+    "verdict": "PASS",
+    "resource_address": "aws_api_gateway_method.target",
+    "property": "authorization",
+    "observed_value": "AWS_IAM",
+    "explanation": "The GET method on the items resource sets authorization to the literal value AWS_IAM, which satisfies the requirement to use AWS_IAM rather than NONE. Its rest_api_id and resource_id directly reference the target REST API and resource, so the association is established from the supplied configuration."
+  }
+}

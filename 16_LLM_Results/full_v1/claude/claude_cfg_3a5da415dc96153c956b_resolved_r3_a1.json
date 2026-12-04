@@ -1,0 +1,64 @@
+{
+  "job_id": "claude_cfg_3a5da415dc96153c956b_resolved_r3",
+  "attempt": 1,
+  "provider": "claude",
+  "input_id": "cfg_3a5da415dc96153c956b",
+  "representation": "resolved",
+  "repetition": 3,
+  "requested_model": "claude-haiku-5-5",
+  "prompt_sha256": "3fff60d185fe7e7dafde10d96f47f960ae8848461390318bc17934225f1d50a7",
+  "accounted_usd": 0.0002246,
+  "status": "COMPLETED",
+  "utc": "2026-12-02T17:46:54.005813+00:00",
+  "raw_response": {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011ChdKPekH6o5Ys5zwbcCe6",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "thinking",
+        "thinking": "",
+        "signature": "CAQSkwgKEAgUGAI4AUIIdGhpbmtpbmcSDBFCmScONLp1u6V4sxoM3954X6rBSeslplhVIjDA/7jEruInymfbKpWBjlCZaKH1kDwZHkwbpSMfPQwbM8XPDv1e0pye1gfGeB4vUHEqsAcjPSDW0gXrnj8k1D5kCG7/2Mb9uFpKbrQm8QovUDngN0ti8Qj5EmfJcda2xMXaqOBJ/wCjbVTcYhYQcqAMdsnwD2ghxIUNaWnolMmcQUOlxzzCZ7JU2F6Sxs3nWAuyLzz4GHRcnuGcZ9xM6JLFrmH7b+PG2/TMuQQo6AmfoZBCRECW6AYlgoavkGA07bpa9j+JEPslkbvUxwTYcZ0W4q6IOCB2XIM/t+ZRVgDq1DH0Ma4Mdu+O5ZBWdKQqbrMfrNiEcOICLKjsJXIbsWphVXZ5PuvjBMWT66JVCYoLoIKYYx0rAobAnklwQajQrwGZTICc/uSAkVShn878GUoUjVXA67KGbD+NSzV+CWmcZZ+2cENGdcOgZpm5eEooj6cfo6dtfSTcwWWma/PQMs4IPqYUKXOikYiWCIKppriaR3HM1braJBXpiUITEgGFEmcXPl2tGnKg9DR9wI6xd5+xhTmjWLQV2vd87nmaJF7siFCxC9EVJFxmQRywRergOr42G4jcUhPS33B+z6WiO6EAwfLIsHpI3fH+5nksMxnZ43nlcEUTZVHe5RzQdSqM6lj4Zl/MANKQmh5X22jAGHOhOBz7wDofKk3awxpGmf3ZwabfIMwLGfoSBgadrtAJh8LYhUm888IFSJ/ksL++YpcVc9Z6GJx4dBvRdN29hCzUMgDtd70PpeDcHc12UkpHiDhfs5nJvNbl0Re3CetHoOApRnqFBQO/NKldg8ON32/GaZOz65r39/qK8A0hxjF7fvVF39Id0fTiozsqC6q9xWPlEEveMVs/YXDBKR9JNn8FAKQNFNWT8+E7CchRFGdAGq7tJ0q3bntd/QPuyBor2NdFN1KKsZszOBdHBLY7MNgSyKDlSVEBYUi7T6J+tRqfDVccX/FwanxxcquNdi2IPWujjFxdDqsTTjm5NrLHo5mfW+J8kEHxIld7+954mO2KULkMVP/rUr+jQUTDIYY0DZTKFnIdSUcgAEuvo/6IlQE4euPJ05PXll841RGsBLM7Yo2wEY8KUzq0z3HTl5pUdrZB9kqAdLZ8Hf+9lExD/nruaKAJaPgj+IopDL9pmopQQbnuiXY5ok/YKHlCIDFqgWWTq3vTS3v4EvJYvjggfXxDzaZqcQpG6B6ZTpIf9PhYwp7q4WpDn1o5P70il3Op2gS+hF4pUkbIGN4LMyQsWcGE+EnkeG+1jJYo5MyR/DKKco/d3orwG7jsZ2C8W2Emk6QcEmvlfn3vEhuS+IgmAJxsp+dSLBgB"
+      },
+      {
+        "type": "text",
+        "text": "{\"verdict\":\"PASS\",\"resource_address\":\"aws_ecr_repository.target\",\"property\":\"image_scanning_configuration.scan_on_push\",\"observed_value\":true,\"explanation\":\"The planned values set image_scanning_configuration[0].scan_on_push to true. after_unknown and after_sensitive do not mark scan_on_push as unknown or sensitive, so the value is concretely known and satisfies the policy.\"}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 736,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 302,
+      "output_tokens_details": {
+        "thinking_tokens": 162
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  },
+  "latency_seconds": 1.5498479998204857,
+  "input_tokens": 736,
+  "output_tokens": 302,
+  "returned_model": "claude-haiku-5-5",
+  "estimated_usd": 0.0002246,
+  "response_text": "{\"verdict\":\"PASS\",\"resource_address\":\"aws_ecr_repository.target\",\"property\":\"image_scanning_configuration.scan_on_push\",\"observed_value\":true,\"explanation\":\"The planned values set image_scanning_configuration[0].scan_on_push to true. after_unknown and after_sensitive do not mark scan_on_push as unknown or sensitive, so the value is concretely known and satisfies the policy.\"}",
+  "verdict": {
+    "verdict": "PASS",
+    "resource_address": "aws_ecr_repository.target",
+    "property": "image_scanning_configuration.scan_on_push",
+    "observed_value": true,
+    "explanation": "The planned values set image_scanning_configuration[0].scan_on_push to true. after_unknown and after_sensitive do not mark scan_on_push as unknown or sensitive, so the value is concretely known and satisfies the policy."
+  }
+}

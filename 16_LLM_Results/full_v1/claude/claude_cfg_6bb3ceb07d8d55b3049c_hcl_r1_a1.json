@@ -1,0 +1,64 @@
+{
+  "job_id": "claude_cfg_6bb3ceb07d8d55b3049c_hcl_r1",
+  "attempt": 1,
+  "provider": "claude",
+  "input_id": "cfg_6bb3ceb07d8d55b3049c",
+  "representation": "hcl",
+  "repetition": 1,
+  "requested_model": "claude-haiku-5-5",
+  "prompt_sha256": "fb84869fd0ebaa674d9c833c681548d04418c4c8532c9f82f6b1837be2d2cfa9",
+  "accounted_usd": 0.0002118,
+  "status": "COMPLETED",
+  "utc": "2026-12-02T17:04:43.565186+00:00",
+  "raw_response": {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011ChdGB8n389aUn32yUwvNb",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "thinking",
+        "thinking": "",
+        "signature": "CAQS2wcKEAgUGAI4AUIIdGhpbmtpbmcSDCT/6QmQpWWOzOxBzRoMrRZbF/epu94/ZoJlIjBR25tLmaGRVvCnSA+VkSfd8fi1ewWtyHtZ6N4UnX+0/XhYPgBHao2p9XqNnfPDz0oq+AYgyGtgECia/jPDCMCFQi74ZdvwCoxzYUaUBktdQKP/CMaM68v+fy8NhmMLTbjXI97ibqMVzeTCXJnvGou4sXfPO4S22CoP9PqmHXfCn95DLUGMWJEoIKqF3CRstJW7CKSryAzZpsSUdQOAt1bchFGHfgNvUVszj6cdtcG3+JW2ual7UQO1YczpFyRZWyLhHfEQpOoJi3dXrs/ycmGt0BeGDW+0ZoDRM49mM3G3YIZx4sFv3SDe6ze9RQ2hk5+tcIAxRmiAp0o3HLnqiflMX97H3EyCRNWcdGml9nHhSwuXFSu0bA3YkxoZGlFcSW01pb1uUuzpg4PdTOF++VmkpZUMSVKy7+wcQ5Lg58Ijri2PNm/qjaP0SCy4u7PfGH6sC7tDKyfj1p31mfOpTs7K1QAVGzz/7guVi1SuL0rSdiCGsa3zN63omYFmbcYYnpTy8O6HXLK/jycVyW/hc5ogy44CtEPII/kVRVgPMZNUTCDTNX+cpEqOPYl5+uQNRelBf/VLL8BNsIMALLY2qn3aFvGy4GWQcW7sg2QmAfN9Kcc/Kxhk7UHE3Qpk/lKmYfpm2RPJZ/rX9rovEceyA5f7Q8Z0KI4O5l60G0sS87boOdi129lMIsMUo/EdN49S7eGFPLzPPyzyV8B+mw4CfQ8FnENWvy2ZoBhsZOwqJq14U9TLpu2c2Do+MtQhBAwp4P2YRBhjDsKrS96YaiggB7/p1eg7pJA37s8kDViBjRGGyen/AikYSIKt6GRCQaawF1+d0vXbf91sbClWf3f7uWBLCV3L1VkLXXyecvF9H310NGhmDj62chXwghde+YuVYQPiIX7gNvWIMP4lVmuYFVyJNGtGS5CoD6vBYtUcndQv4DKA3yn8bFsG32czk5eGFsXMlcoGSg94aB7XFO/ellIJaKJQJwCvlF9MfRiw/XF7PzdpZ1axV2/8gww/8W0BGiaZFeIelCczLuFSYBR4UV3K3u9Pt0QWSeOn1GD/dqWI08XFVxZGiCIdz7TKx5vDwi9Ma/K+cgGQD+q9N0Lx2T1W+3t69o9EaNs8gJn+jMwOr0chm+ZgNUYPqEQsAM2aLnyTcmqlw4yRhZwUqKn4wULHRI+AaFYfGYMnm3xE9W01PCWip11Yxy0q63BN0vmOu/6qdKj/n8MSzNAKhnmZ65cYhr1bjol4Wyd0ResYAQ=="
+      },
+      {
+        "type": "text",
+        "text": "{\"verdict\":\"PASS\",\"resource_address\":\"aws_instance.target\",\"property\":\"metadata_options.http_tokens\",\"observed_value\":\"required\",\"explanation\":\"metadata_options.http_tokens references local.research_mr_0_next, which resolves through local.research_mr_0 to the literal \\\"required\\\", satisfying the policy. No overriding mask or conflicting value was found in the supplied files.\"}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 738,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 276,
+      "output_tokens_details": {
+        "thinking_tokens": 145
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  },
+  "latency_seconds": 1.6692341000307351,
+  "input_tokens": 738,
+  "output_tokens": 276,
+  "returned_model": "claude-haiku-5-5",
+  "estimated_usd": 0.0002118,
+  "response_text": "{\"verdict\":\"PASS\",\"resource_address\":\"aws_instance.target\",\"property\":\"metadata_options.http_tokens\",\"observed_value\":\"required\",\"explanation\":\"metadata_options.http_tokens references local.research_mr_0_next, which resolves through local.research_mr_0 to the literal \\\"required\\\", satisfying the policy. No overriding mask or conflicting value was found in the supplied files.\"}",
+  "verdict": {
+    "verdict": "PASS",
+    "resource_address": "aws_instance.target",
+    "property": "metadata_options.http_tokens",
+    "observed_value": "required",
+    "explanation": "metadata_options.http_tokens references local.research_mr_0_next, which resolves through local.research_mr_0 to the literal \"required\", satisfying the policy. No overriding mask or conflicting value was found in the supplied files."
+  }
+}

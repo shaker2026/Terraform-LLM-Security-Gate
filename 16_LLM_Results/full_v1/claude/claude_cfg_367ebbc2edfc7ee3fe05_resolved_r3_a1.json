@@ -1,0 +1,64 @@
+{
+  "job_id": "claude_cfg_367ebbc2edfc7ee3fe05_resolved_r3",
+  "attempt": 1,
+  "provider": "claude",
+  "input_id": "cfg_367ebbc2edfc7ee3fe05",
+  "representation": "resolved",
+  "repetition": 3,
+  "requested_model": "claude-haiku-5-5",
+  "prompt_sha256": "89e22d133599d8c62a4df28bd33ed95982dfdc1212080f15c23aa2d52ceb29ca",
+  "accounted_usd": 0.0003756,
+  "status": "COMPLETED",
+  "utc": "2026-12-02T17:46:00.005673+00:00",
+  "raw_response": {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011ChdKKfybDoCszGLvwphNR",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "thinking",
+        "thinking": "",
+        "signature": "CAQSpggKEAgUGAI4AUIIdGhpbmtpbmcSDA1bu10f4LErPYJncRoMVIiOIX037ghgFDvwIjAbrqNGhbg+SsS+wLB1QmjsQs4RX+TYIjPL1Ehwn5znBWNhM6sXUd+7XfqFn48V458qwweqZJo9SzmWyH2L+41verI2uFw3xtNQZ3haa9tJeVBSp/CWVC8eaP21BlduUuQbPgq0GrOMi0fJLEd0xW5SmlfFXtAW2pCCEtQkGxAP5iKW3HEUBIgMwscpe0Qw2Ceol0u6Y5Qk5khZNRR1SgchlCtBTGOQO0sLdTxqQ4Jli0lrBmmiP4j6h4e3cVYPrQXBmO2cilejc7bogUA6JrfbOgBSj7BopMC4vBnSLF7iss7AtbcXN2s2JwvtdT9snPZ4955+AEuT+c9K4OvFLzRE8qI3P5OMwXy+gMnWoSphScttDVbghVsjqEw23qI/HXvLmFTfTIq5U3nZb8azIAKkYLnC8wjxsHqJ6EoQPlj2N25UJWLtVoekFXtaOnLVMjJl27mBIZRhq/SVdIyZVpJ4HTszYdT+E2bkFhTwdx5MAsfb859obQhlPRXTouH0V0v+SsVwMBS5BCbzupxxfeIktHt+ET503wtF1VpyLsOFMg8yPll4Y+ZCkhNQ8XHKNcv1BmzaE9gYoxKk4hz8lhBjN7XB8jLa9hnE6mdhmkVrG43yxkzF5FW/bcDzNfdy5d9HDwAbbMz2il8CiF+s2j40R8tFhqh4wl7qR9MBA7nO9cLatEk3FqFHovE96Aj02j0fytqQuXDtC9mNmdVvi+ZmgAAGZtlbEq92xFRs5TVUDTedW6BJlnGJCwmZ3el0mZ4z/lfxELTu5AQLPSdFigZMI0NXrSyb9RVXP0S+w9+NFVDVnPtPMylpAXLOfty6/FdxJ3dIQ+jTAQ9Cwsv9cSlM+7Csg2hXYXCr2IGR5A4xDTEW4TBVjrPaAzrA66V997Ul2G+9AHSUbB+NAfLWz+qgVSK4Rriq4Qm08VCaaYIsVPSWii4OOnIxvevsVQwPXDYjw5wqtWWaeEqh06iSwCGPQChUK4COXTJT2uxIyw8H7o26BuIv0CAytam7kMxmnb7XrZKesRSbxI/00pfL2cl5LqRH5DK6+L/KPiCEZ2PRfY0DV6jV5R2yHJd045JDLKpLWcgclSK2L0//jNb4/bGABMqq0rolMdT+1y4knVaG1sTgRVe5itxLpYGzyNIOwoxvKfwjVyGdldL/aNoC/MKNTrTHNTmGseSEBbbuz5cJ9sjx1/6mgrVJef8j9Y3QIrTUac5eIje/vgiY3E+Qs3BNdbYNn4Pa35EH/2Vu2/zZ3c9dVOBtrnSoBZ52RUgHXnQNMMsTNFSX8OOLekt4A0enNIabelIMnontXzranQVSBP7zvPjpqP1hg2zRSS/3td8RmWBHXJIYAQ=="
+      },
+      {
+        "type": "text",
+        "text": "{\"verdict\":\"FAIL\",\"resource_address\":\"aws_db_instance.target\",\"property\":\"storage_encrypted\",\"observed_value\":false,\"explanation\":\"The planned values set storage_encrypted to false, which violates the requirement for storage_encrypted to be true. The aws_kms_key.target resource exists, but aws_db_instance.target has no resource_references and kms_key_id is unknown, so the key is not linked to the instance and does not change the result.\"}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 2176,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 316,
+      "output_tokens_details": {
+        "thinking_tokens": 166
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  },
+  "latency_seconds": 1.8266477000433952,
+  "input_tokens": 2176,
+  "output_tokens": 316,
+  "returned_model": "claude-haiku-5-5",
+  "estimated_usd": 0.0003756,
+  "response_text": "{\"verdict\":\"FAIL\",\"resource_address\":\"aws_db_instance.target\",\"property\":\"storage_encrypted\",\"observed_value\":false,\"explanation\":\"The planned values set storage_encrypted to false, which violates the requirement for storage_encrypted to be true. The aws_kms_key.target resource exists, but aws_db_instance.target has no resource_references and kms_key_id is unknown, so the key is not linked to the instance and does not change the result.\"}",
+  "verdict": {
+    "verdict": "FAIL",
+    "resource_address": "aws_db_instance.target",
+    "property": "storage_encrypted",
+    "observed_value": false,
+    "explanation": "The planned values set storage_encrypted to false, which violates the requirement for storage_encrypted to be true. The aws_kms_key.target resource exists, but aws_db_instance.target has no resource_references and kms_key_id is unknown, so the key is not linked to the instance and does not change the result."
+  }
+}

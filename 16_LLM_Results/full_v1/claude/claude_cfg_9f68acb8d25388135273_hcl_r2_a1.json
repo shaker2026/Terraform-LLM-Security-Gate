@@ -1,0 +1,64 @@
+{
+  "job_id": "claude_cfg_9f68acb8d25388135273_hcl_r2",
+  "attempt": 1,
+  "provider": "claude",
+  "input_id": "cfg_9f68acb8d25388135273",
+  "representation": "hcl",
+  "repetition": 2,
+  "requested_model": "claude-haiku-5-5",
+  "prompt_sha256": "09944c583f972ea49b1873b42df08f9e33d6d7440de05ac9b98b42f0b6c0371b",
+  "accounted_usd": 0.0002678,
+  "status": "COMPLETED",
+  "utc": "2026-12-02T16:34:24.322212+00:00",
+  "raw_response": {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011ChdDs25EffWSYhEHrxnHb",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "thinking",
+        "thinking": "",
+        "signature": "CAQSqQoKEAgUGAI4AUIIdGhpbmtpbmcSDCKiAxs3dVqaQ7NOihoMuuaQPMFhnu33Q5M1IjBpem9xi9mlGob58QmQKaW0jB1SSZVm7MNjyLZyxH438RYvTM/uuMGMhFuO83/pL2QqxgnzCwS7nZceOBl+Xt+4tqBjTIMhXmPaobfo7qbFUHS5Hgt6u2xO/hsWrUOZey7vtMW93KUmqmM3ebgOY/u4UJ0FkUCQX2+hs2gIRLuqi3+FZp5YzprzgKiwprIydwp6XJtl5Y0huU8nNbLo4m2PsSrj9UmtwQsUOTlabqEhZ2tI8wYYg/q/8RqQfAM2/z4zdkiRu9SDvJcRwLRdaMnbssIg8YiydE+76DcErEpYRFasqbUpvxpIKTtjgBkVq/8TdERNm2HYhs10eaddD5mNpUz8iiLLyNLCZxkI4IKA1mtFPbgbmZE+aLLl5Tq4BDjWw1VDxFufLLelAJJl8ip0d/0hpJ8cKitfoBnl/VXYj3uVTFYgEWZmSmG4G7ec/a9JZlQhMMc3cEoSfxaEVTifsMRE1kEXPV5PMLajPLt4rbDmNEAlvXN01G/O+fl8wIwAi5z6wxpzJ5S8/7UR0HO3VIhRwZHJuAFvTgookjuQp1aSs4ZPBS0O47BK6uaZYYWkho5Tc2Hw8/8LgOfH0hKyR8vuQ5JwZSHTmJCpKF4MoDfJhViW9DQBwRuq2IwmKmJlvvqLP7eFg82HxFv5v9dL6BmbhLn+fzQ0V8q9RBjnRx+Jwlx4rLd/MDzgaJIJZl0marQCEQ8Ku/tvhEZ3cpiPzBdnkTuPJbfSnOOdCz/5K3LWxPNu+AMZOtvaZ0vufoAWklMoYwNnap0mntjILZXYR1CnjN3U5s6MCz9rBHLRK647hpPRSyrIEdMFHtnTZUj6rO1FgrL6EhGKZyT4Ny0viVrR6KwEuMzYNxdS6OyNTV/c15iympyGv9QC8a4Z3LbE/NogLRTxsSiVuBAYVWiLg3H4b8uSJ6FOBcOJ4jz7ZfYqvdde+QCTdehFPNpR5xxAIqo4ya6dja31/hQICaoEYB34MIuMjadtTzQGSzmTd+vS2nvkdI+Td94Ees8s39LG2aPAiOvcEM1UGySqoDCg72ZJ77EYTbciZb2K9aVwyYv4shy7Oz4CQdTxp4F4L8RyQR4n0DDPmyxLouzyTamIbpq8Ys2lcetR1VbOY/YqNaI/F+4+wP4lqagozHmY32ohSyhi7Sp5kEOLO2cbCH5yMCUZ+mFFErPrtbip+MXLLvCgMeUOtTCmGqOGogCaPp4tOrosRb23dUkOfUsIRPX9MDyBmfQTTnaHSA5lcAAm6hp69PiTdzBfX3m/09P3NJ40CcR3ageRC7j1ogJXEzIezbCzMJDBvdyAVz3cCLxcDHq/mrx0wSJKbgyCAQN6FGUFLdS425e+ekZ9U8OpKDps4Wt1Mal1UsrDBewNVMCuO6dJGvaCn7W3VZLrnzTbfZdbkrwQcDtxzHxQF13Os322VYVkkptvkFgHBCoanpvpstpWwp49c3oyXwvtFqhZlQA2nfq5sarBmY33g6+quwzZrlmPGVLyssar1HraSOPQ/7IDuTcQHjhkJU0RGaQ3qiKOtvJnR2m+pxdeSct/eQXtgWu+HjI5pCw44jOqX0k0BMDatc7+ffi5AOYoBxFtqVD+JhCFO3b/hb6Q412k3B2hFu34W+87/nAjW5NhnOIBWirozLl0031fSpVobtSh748flOkdiW5AC+GYJOWnRTmouZ27FaarOLymGAE="
+      },
+      {
+        "type": "text",
+        "text": "{\"verdict\":\"PASS\",\"resource_address\":\"aws_ecr_repository.target\",\"property\":\"image_scanning_configuration.scan_on_push\",\"observed_value\":true,\"explanation\":\"scan_on_push is set to var.research_mr_0, which is declared as bool with default true and no other value override is supplied in the provided files. The resolved value is true, so the policy requirement is satisfied for the supplied evidence.\"}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 708,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 394,
+      "output_tokens_details": {
+        "thinking_tokens": 257
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  },
+  "latency_seconds": 2.2794290999881923,
+  "input_tokens": 708,
+  "output_tokens": 394,
+  "returned_model": "claude-haiku-5-5",
+  "estimated_usd": 0.0002678,
+  "response_text": "{\"verdict\":\"PASS\",\"resource_address\":\"aws_ecr_repository.target\",\"property\":\"image_scanning_configuration.scan_on_push\",\"observed_value\":true,\"explanation\":\"scan_on_push is set to var.research_mr_0, which is declared as bool with default true and no other value override is supplied in the provided files. The resolved value is true, so the policy requirement is satisfied for the supplied evidence.\"}",
+  "verdict": {
+    "verdict": "PASS",
+    "resource_address": "aws_ecr_repository.target",
+    "property": "image_scanning_configuration.scan_on_push",
+    "observed_value": true,
+    "explanation": "scan_on_push is set to var.research_mr_0, which is declared as bool with default true and no other value override is supplied in the provided files. The resolved value is true, so the policy requirement is satisfied for the supplied evidence."
+  }
+}

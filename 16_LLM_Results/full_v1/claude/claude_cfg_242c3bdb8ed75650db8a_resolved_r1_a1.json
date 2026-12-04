@@ -1,0 +1,64 @@
+{
+  "job_id": "claude_cfg_242c3bdb8ed75650db8a_resolved_r1",
+  "attempt": 1,
+  "provider": "claude",
+  "input_id": "cfg_242c3bdb8ed75650db8a",
+  "representation": "resolved",
+  "repetition": 1,
+  "requested_model": "claude-haiku-5-5",
+  "prompt_sha256": "8ca84119a70d2ec818824b62f7bc5270135331440ce92568648265eb13c817fc",
+  "accounted_usd": 0.0003658,
+  "status": "COMPLETED",
+  "utc": "2026-12-02T16:55:34.657516+00:00",
+  "raw_response": {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011ChdFUfEEJLVCk6kiLGrRb",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "thinking",
+        "thinking": "",
+        "signature": "CAQSpggKEAgUGAI4AUIIdGhpbmtpbmcSDGpf39pO5bkZHjaZshoMXg4ke7ZivE3mbFzaIjAPz44FXtfaG3ALBii8go1ydjSblC4+qntWP4F5KWQx4fg0zI+oQWzGBIfMf05YIRoqwwdBLrfRmHFyUTk6URS8ZxmimXd5OLhxhzH4s4rAwxeoPJtBg+OceDAU9Mn7x8nf3/8P+yLj9cy19DWDtKoEn+UnH1qwgGG6/YEiIUzqaZRIAQ8VwwC/90A0M/wA6XCgFMn/gCPcJ3VV0Ro9ewSmJy9fqmkMgx2G9cHRNkPjdYsu/nAVMImfR8FQF4Y6VVaM7OGzA6S5qNLMC070xbZ2I0ajpqsM1YkkZxdFssC7alXoqst2wtC4QtvVOPURmXU28aWTub8kOOcJnaqzLJviXjGjsZes/I4rxiHkoHXQjYsFaY/fsp98JarPH2I7eAydFreH8XyqPLtxAc8fg+WkOgWq0xMwwFo28aAQNDWSW4WntXzliItTUXGlZJb/KAyxGzvFQz+vPipgqm6PXLlItLmzstP99doRxvflxgDlEtzoeUs5AHqoNBgN/Iw+FZYhFOdX1z+Qnzs820XtWoepcfvlcl5Ra77AGX7GMFkV01IZDcG06tU46Uyxgb1uPrwvidpzOUd+0EZEz5RUFbpwo+QH7Tm1Uky/AIqpcjIM/gv1BYV+yzdcTbDS9Jv9becEGbg6AFtrGSb/5KBhiOZd5rsSS9anVaGoiGz0wGUn2x69lpVo5PVPHdVeQBx2ojulofxLvKBhUmCX7/OsOr8oYzEDB/xtvmghR0YDX1qFSnO/Vw/Jtg6k/NPZIWjl9tbqeTbfpm5wtgAMes9C+kodyB8UaW8mOmH9ui9TeDiOk0eApaHDNymv8Y2cBudduaf4Id02P3/b9QOJniLXQRI2KUvo8tjnsRLObrHkLhrJ6zOPk5o40k0YN724BHNs2GYJ6/ipG/3kWL2Pz+SzB141YgrytrAe7pdNAVOVMn7Jf8b8LI1I4xT2UZCBrhgcUGKMH5bElpm5FYZDy2JBeDxZD/CvRHIaW6YD+2I1DEO7M3IUcp48QhqY0FE4wu8r7o9h+Xoykoaai103kPesxga2fmvtaoxB+1WNwWKHR0AOFzTibJj0D4rn6lCIapZ+p+OK2LA6uipJ9OhMhg24W5ZtFsKJys3y4Ag90Kwpvrb0biI1nHkCYF7qKbFxL0WLAXRIQIuQVkr7bEhJ+a+VWhkcW+b+2ZKUZuRcQFgwLT8zPiGWjxyc749ApvtIVX5O00QlJrYIJiI8Es0lTjCz9TTcyOcE3hUUDr4EVE8emGyX6XEW1/2wio/GL+MTxSj1s3vqARchvmmHxJe4NGzd32B7Anz5G8DbdnSDWdWe5UWPt4BQX+1kxS7QUf0U/aat1aUdb8vc5kAYAQ=="
+      },
+      {
+        "type": "text",
+        "text": "{\"verdict\":\"PASS\",\"resource_address\":\"aws_flow_log.target\",\"property\":\"vpc_id\",\"observed_value\":\"aws_vpc.target.id\",\"explanation\":\"aws_flow_log.target has a direct resource reference for vpc_id to aws_vpc.target.id, which establishes intended association with the target VPC. This is planned-state evidence, not runtime delivery verification.\"}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 2088,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 314,
+      "output_tokens_details": {
+        "thinking_tokens": 184
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  },
+  "latency_seconds": 1.6748384998645633,
+  "input_tokens": 2088,
+  "output_tokens": 314,
+  "returned_model": "claude-haiku-5-5",
+  "estimated_usd": 0.0003658,
+  "response_text": "{\"verdict\":\"PASS\",\"resource_address\":\"aws_flow_log.target\",\"property\":\"vpc_id\",\"observed_value\":\"aws_vpc.target.id\",\"explanation\":\"aws_flow_log.target has a direct resource reference for vpc_id to aws_vpc.target.id, which establishes intended association with the target VPC. This is planned-state evidence, not runtime delivery verification.\"}",
+  "verdict": {
+    "verdict": "PASS",
+    "resource_address": "aws_flow_log.target",
+    "property": "vpc_id",
+    "observed_value": "aws_vpc.target.id",
+    "explanation": "aws_flow_log.target has a direct resource reference for vpc_id to aws_vpc.target.id, which establishes intended association with the target VPC. This is planned-state evidence, not runtime delivery verification."
+  }
+}

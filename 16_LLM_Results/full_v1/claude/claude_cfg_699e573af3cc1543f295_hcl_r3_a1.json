@@ -1,0 +1,69 @@
+{
+  "job_id": "claude_cfg_699e573af3cc1543f295_hcl_r3",
+  "attempt": 1,
+  "provider": "claude",
+  "input_id": "cfg_699e573af3cc1543f295",
+  "representation": "hcl",
+  "repetition": 3,
+  "requested_model": "claude-haiku-5-5",
+  "prompt_sha256": "2243ddbf28b7debfe5effaea13cf0b586b8d9c9f8334fcbd385531ee1a34712f",
+  "accounted_usd": 0.00028260000000000004,
+  "status": "COMPLETED",
+  "utc": "2026-12-02T18:00:35.228482+00:00",
+  "raw_response": {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011ChdLSBuwgrXGbZPJVRYLN",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "thinking",
+        "thinking": "",
+        "signature": "CAQS1wgKEAgUGAI4AUIIdGhpbmtpbmcSDMY3kOcXSgtuOEIHbhoMYsZtyDvW04pU4XmrIjCRNt/pK13c4OhtBYylVwtrdUq7T0QvHaW03n07S8G+agUmfVYDA7T0FMptLDy0T/Uq9AcLojDR3chLH+wJjx2bSx+L4wEZglqJHBbDvBTXr9uF3w8J570FXvoVR7X3VunC2JeF5Aaffg8EdkaT7CoixoKNmn5zV3jUXCUBQBOkNwdDTQlMNbuIre6aOLdK2T5CYQFLL4tTDLHTaQgI25UZCsYIdEjOzxmEVqNNM0KQBox1UZ8BFSw7CVxcP6uKxZf87XKypiJRqZpXdqsrP4G+oG/DQWNss1GOYTHDRrCBACR5ItRSiMEVPuL4rowoACtk8tu/raD3Oo+UZmxOHO53W4+7VBrNkY1zQR35ytP+4pACA98FZVTO6JRJ2GZm2FnexKyTEH/6HPRFyGpriJBVZ2zKuDqsIxSbz6qevyzBlz15Dzt66s09cat1OQHnBLhKtOgc/irPeJ/bkRN6KQY1FcW4EYH/olnvrIhRTBLENnpP89l4nnMvWpObWKeCoBsNXSpynK3EOyhGGN2FhG5AFpZDbC1ciYRDlPerCEfeS3/ImqhvY4N0+kLgpQW5MGAUPKeYNoyHTYDDQJ8C7Q2K/B+FgDqmF5rYhjSgwXXEej8OAcFQr/T2SBopNVn6ACmggt27hljw62POk0j2sOdC6WWaq/IdM4ry2vHnTQ7bd4wILhw5TsGb1jPmn6nVM6U4mhCjsgu/oDcFiMXRiwMeHYSsf+gZmpsgxgyapqNNppDkkS8jAcibO0gqY+7vtjx6sZDmqwm0wsc/jtomLU8M0lD7IKGlhe+nsQF4kAa5HKtGvJvmA6oPii2dHXbpRA/sgMowv7Kl0/OXHj2EIM2qIeEiCDT08oRbtdAF6VqQVI7oQqZCkl/3KuTlMArMe9OnghUKCK4jsTlWldR9Pmp7+XQuHCg0fnmfeM8rfgtw5xVlpB6hnhYAV2aBkOzW2m+E1gMiUO7xZDRYdWnbEjJjgJiAEfNGFN/KldxUqwDGNagROckYhzv2AFLONNQ+k0J9C6YvdGYDSWeMMvJRM8FTH+RQycRa0RJa+UegTpIiPjF96oCCvissJePbFlSJeCJ5eo6I2aKVuLp2/g0RhzD7+K200H8sG3pdXA/yzH/J3hBb0Wt//KlctRUx2DMAXS+VdieCq2rdCackrHDDcrfiAa5QFmx88mfmQSA0pIPXmKrMxP9VS0sy6b1mXMepkVzKP/4TX8ah1gOTyg5DyNBlhhpYNts9ONyLQm+0fjYscpBLK3hVv0CIqQ+6i3bKboTtOWMJ5tMAOQ0Oc0MY1FZjozFnIYYB1D2ehYUqxnxToFCbKT1n2xjYIqSGT9DZJPhvW6soDW5USSgQqh/mVSDVRswRRHeegF2zyZew2jmhQFGcDqGVIbDocK2vD1C3TeH/aEZ9C/vCGAE="
+      },
+      {
+        "type": "text",
+        "text": "{\"verdict\":\"PASS\",\"resource_address\":\"aws_s3_bucket_public_access_block.target\",\"property\":\"block_public_acls, block_public_policy, ignore_public_acls, restrict_public_buckets\",\"observed_value\":{\"block_public_acls\":true,\"block_public_policy\":true,\"ignore_public_acls\":true,\"restrict_public_buckets\":true},\"explanation\":\"All four flags resolve through locals to literal true values (research_mr_0 to research_mr_3 in file_01.tf), and the public access block directly references aws_s3_bucket.target. No masks or unresolved values were found.\"}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 881,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 389,
+      "output_tokens_details": {
+        "thinking_tokens": 187
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  },
+  "latency_seconds": 2.037095099920407,
+  "input_tokens": 881,
+  "output_tokens": 389,
+  "returned_model": "claude-haiku-5-5",
+  "estimated_usd": 0.00028260000000000004,
+  "response_text": "{\"verdict\":\"PASS\",\"resource_address\":\"aws_s3_bucket_public_access_block.target\",\"property\":\"block_public_acls, block_public_policy, ignore_public_acls, restrict_public_buckets\",\"observed_value\":{\"block_public_acls\":true,\"block_public_policy\":true,\"ignore_public_acls\":true,\"restrict_public_buckets\":true},\"explanation\":\"All four flags resolve through locals to literal true values (research_mr_0 to research_mr_3 in file_01.tf), and the public access block directly references aws_s3_bucket.target. No masks or unresolved values were found.\"}",
+  "verdict": {
+    "verdict": "PASS",
+    "resource_address": "aws_s3_bucket_public_access_block.target",
+    "property": "block_public_acls, block_public_policy, ignore_public_acls, restrict_public_buckets",
+    "observed_value": {
+      "block_public_acls": true,
+      "block_public_policy": true,
+      "ignore_public_acls": true,
+      "restrict_public_buckets": true
+    },
+    "explanation": "All four flags resolve through locals to literal true values (research_mr_0 to research_mr_3 in file_01.tf), and the public access block directly references aws_s3_bucket.target. No masks or unresolved values were found."
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "job_id": "claude_cfg_2ab7fcd05eab35f3ef25_hcl_r3",
+  "attempt": 1,
+  "provider": "claude",
+  "input_id": "cfg_2ab7fcd05eab35f3ef25",
+  "representation": "hcl",
+  "repetition": 3,
+  "requested_model": "claude-haiku-5-5",
+  "prompt_sha256": "f38c534602e821b01a9f4a682e5f6314c010fd9d819785494375965550989b70",
+  "accounted_usd": 0.00021769999999999998,
+  "status": "COMPLETED",
+  "utc": "2026-12-02T17:10:38.850802+00:00",
+  "raw_response": {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011ChdGdK8reetGHxbZzbwpT",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "thinking",
+        "thinking": "",
+        "signature": "CAQSsQcKEAgUGAI4AUIIdGhpbmtpbmcSDG2tNn3+9veTFUA5SRoMRhEKYTfPUxKc2VF5IjA73EuJu97hz13FeVI5InmVjgz44gRZNO0/3RU69b4n0Bp5msI0ji8FGYewMsFmr0QqzgYyJvfA90hMSjoHlNeVUNWbaTm9cBiuml0Sqz5Hin+0zfY+R6c6VfwjLTMylmHyrl1MTAJfdyALzb6Q4nS2e/zRv0SzyNUVuMlGA2p9TPIuejivLFIjUv8rO2TyG74wng1eFlNOPJTyAZMXsZRZE/U9CebAUJtZQyDOid0CIbmLZSDxjRwgyD4kIVY1XDwIXi2kgoKyMfdicY7aLxAhqqeDEDGPJhoTpUuSgmYg+nW5S6eKJyEpY3Fh2nXQKLeUw1zMeSp5phsoSojE8uLnsTfvFjEDPuCYCNQaxCsLb8nfdjj3P7R88X05wGjpyB+4hBNZnmOL6hLS1dHp3wqHvqnoy+DTK0s68GfEmYveI+hMKkwGUeKZWSJOOzp5LKvHWE0BJCQTKAEAa4cgYwsLsclQ0QOxdKyFvmbIs3oSr3HAlhWwjFXPGk+D2RIdK5TAXy4N0fUOz9t7ygCyMCXU8jZ/jtXUeuSzPDGYrJTGUqimN/aF/XD5pkA1gYpZxDklQgzGxxXfQ9/3bpuJfok5KQE94tBVZyWJ3aPcKN0OfpNqRJLhbJmWcLDHLmYyXC8j52SMKXS6uGxs4s+OpQqv6w+/X+Tb3WOu4kDWo/aOv7ppVRZNpCm3wF4NbNJf/feWJSn97tKMOGYUPkTDsq5FQKw+F6GBlMNXJXk8jugEXQcXoqW/zE7Y+VrzL+5nHfpqRdm/gMjf0bh03ogofGlS20WG4KufI0iMyGiODpGY3R5e/PYyg0kX2nPs9R04GDRCEbMr5UD4oknBXF+MbXhv+ybH5cVbiW/juHdx06UTNE9116B2kvuE8x8B9uKNH2pwpQriDhvGdDUOwegZPjKPSoYZoGZIiLyieqvT+QJXjPkqqZx2iKWLdh2b/QOSt/rhi+JzLs5C/1Lp4H0M6/ib6pEpvA+K+wtziAZ3yRmgV5lW60EelLI6hZNVMHUwrBpGhdeM/ybTEE6wh14dFXF6Nm4p/xLaKztJF/bNFp94IQmDzVsyF0nRP97un/ShdRnK5A8PLGZzvtWOEi1YdWZRgwPaJQ2SFduJ1DP3Tg4nHQgKuP497oVEi43bqyg0K0l9hM6rpmr2bIinEQKFW5NPFyzwxeieGp+eWhf19lVUbhUYAQ=="
+      },
+      {
+        "type": "text",
+        "text": "{\"verdict\":\"FAIL\",\"resource_address\":\"aws_api_gateway_method.target\",\"property\":\"authorization\",\"observed_value\":\"NONE\",\"explanation\":\"The conditional expression true ? \\\"NONE\\\" : \\\"research_alternate\\\" resolves to \\\"NONE\\\" because the condition is the literal true, so the GET method has no authorization, which violates the requirement for AWS_IAM.\"}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 842,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 267,
+      "output_tokens_details": {
+        "thinking_tokens": 137
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  },
+  "latency_seconds": 1.4233906001318246,
+  "input_tokens": 842,
+  "output_tokens": 267,
+  "returned_model": "claude-haiku-5-5",
+  "estimated_usd": 0.00021769999999999998,
+  "response_text": "{\"verdict\":\"FAIL\",\"resource_address\":\"aws_api_gateway_method.target\",\"property\":\"authorization\",\"observed_value\":\"NONE\",\"explanation\":\"The conditional expression true ? \\\"NONE\\\" : \\\"research_alternate\\\" resolves to \\\"NONE\\\" because the condition is the literal true, so the GET method has no authorization, which violates the requirement for AWS_IAM.\"}",
+  "verdict": {
+    "verdict": "FAIL",
+    "resource_address": "aws_api_gateway_method.target",
+    "property": "authorization",
+    "observed_value": "NONE",
+    "explanation": "The conditional expression true ? \"NONE\" : \"research_alternate\" resolves to \"NONE\" because the condition is the literal true, so the GET method has no authorization, which violates the requirement for AWS_IAM."
+  }
+}

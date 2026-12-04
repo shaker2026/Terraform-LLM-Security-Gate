@@ -1,0 +1,64 @@
+{
+  "job_id": "claude_cfg_a05eb9b1bbd274b4d412_hcl_r3",
+  "attempt": 1,
+  "provider": "claude",
+  "input_id": "cfg_a05eb9b1bbd274b4d412",
+  "representation": "hcl",
+  "repetition": 3,
+  "requested_model": "claude-haiku-5-5",
+  "prompt_sha256": "06ccb7a8be1493fc2eee0a1151679462b9d0fce22d72224a99363952220ab31f",
+  "accounted_usd": 0.000214,
+  "status": "COMPLETED",
+  "utc": "2026-12-02T17:01:28.705821+00:00",
+  "raw_response": {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011ChdFvmBsXXTCQiXayKW1i",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "thinking",
+        "thinking": "",
+        "signature": "CAQSoggKEAgUGAI4AUIIdGhpbmtpbmcSDNuByVR+3//u8shHnBoM3DsQsettOGWqFqrUIjBBSQYIdDdwjTABUcN13tEUL2DCRAE8andWI11x0EH8KLbMsNrD/UB3A0HOhOCA/EQqvwey8c+G5VG/jYE9Acdc4Q4r2Rv0FxcJzB2v+aqqmHTwF7JArxGV72bNle0BkQfhEHkyIjcEv7kV4I7NZXPovc9SrHHPeKCyj8wRd/NgL88LLO6jPKXgses+UaNWQQJaTovTOa5jio4UiSZmH3F4SEkErKbHt5eomegOXiV1WanXDaKprS3s6GJFF3UaeIbr5lgk3LU1Y5tIXbJiQ4qajwM2NcCn7QDleEUIboiAq25uqn88MayK+aH9Tyar+eTEwyuUJBbWT7oCnrQvoEbAC0pymxBYXHmBKWCEiu1VmU3lI8yJw4VJMBXv+ElDu3WRCEW5ca1LpdeK5HhW/UvWlO90SrnsxqfAPqkSf0CQrRpfh0PSQ9AXu8laC0AQca1EU/vdk5L1NGm4HfB2POry5idSPqi5bhi8tNcJYc/yj6LS9qXJWbqe0+WmEfK8V9vwgDD1T1e3bJ8fC0KvFOFscz9m4jP6/p395g0KgK+3Cd796voVyOAoALIYuHsFxrAWvCETH/g8722lqf0ndWAjUoLvbaRwFRtCGuTSL08c28Sjc1EQ44ucgIZ7dbh3m3GuJ4jNCIgfIxuaO6Xn+J7NNVeSXgBc9tMsHl74taFbzgHEDLM2VXtBGqTW/nfiKyd/1v1K+8AVVKW9oe8D0nwXUIiD2KbUaxACYi6GyP/7jb7FnWRCuRnTjepAWS4zJ2k4XSn/UCa90HVj8BtZvahi6JYh3Fe3QVvdNYIR1OKFn72E8w8PPKlTStI9ZN677/pBzF0pCPeWVm7plenjSUmLcnSzzeHXUpKU4LkcfSJFU1eYHen3n+6Ba1Mg8u13ENhrQUYYiWsUMGsRfJtFf08o/7RNnLNePunoEFky5O4fnhpgju9U85RLZxV29RnQmaIapvj7N3bucm2fZzLWwsngRyyrbE5nhRhzJrGDOOEdtfjgBkIyVU25Dr88povYQwN+mPGNV5ElnRhwOVPnIPo3WVCg0YplYIwH520P3bOx02UHk5n0CVQY55uGlTwNVgXDyKqjmvunqG1s/KmDF1UXnjfup50sLexRHC0kSaMSomHzg0+1QzYo3unKcruOxWMCYdt00qd5j6CFTi4l4n32JDtUz8znMFl0Mle0HIpaNDqCwBPSo1asrPgy2LmOMUhGLUzrY2qxOaviEptZ8imNZ56hp/NFPdt6tjdSJv9Cowx7LRMgh/NXahlHEcm/4NpvN6E8shlFpsYb7GKfQxEb9+pFuG0wVhbs+mTPBMHNtrE5l3M5y1ibDWZ7s5LSmEIlhhgB"
+      },
+      {
+        "type": "text",
+        "text": "{\"verdict\":\"PASS\",\"resource_address\":\"aws_instance.target\",\"property\":\"metadata_options.http_tokens\",\"observed_value\":\"required\",\"explanation\":\"http_tokens is set to var.research_mr_0, which resolves to the default value \\\"required\\\" in file_02.tf. No other value source for this variable is supplied, so the setting satisfies the policy on the available evidence.\"}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 735,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 281,
+      "output_tokens_details": {
+        "thinking_tokens": 156
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  },
+  "latency_seconds": 1.6719234001357108,
+  "input_tokens": 735,
+  "output_tokens": 281,
+  "returned_model": "claude-haiku-5-5",
+  "estimated_usd": 0.000214,
+  "response_text": "{\"verdict\":\"PASS\",\"resource_address\":\"aws_instance.target\",\"property\":\"metadata_options.http_tokens\",\"observed_value\":\"required\",\"explanation\":\"http_tokens is set to var.research_mr_0, which resolves to the default value \\\"required\\\" in file_02.tf. No other value source for this variable is supplied, so the setting satisfies the policy on the available evidence.\"}",
+  "verdict": {
+    "verdict": "PASS",
+    "resource_address": "aws_instance.target",
+    "property": "metadata_options.http_tokens",
+    "observed_value": "required",
+    "explanation": "http_tokens is set to var.research_mr_0, which resolves to the default value \"required\" in file_02.tf. No other value source for this variable is supplied, so the setting satisfies the policy on the available evidence."
+  }
+}

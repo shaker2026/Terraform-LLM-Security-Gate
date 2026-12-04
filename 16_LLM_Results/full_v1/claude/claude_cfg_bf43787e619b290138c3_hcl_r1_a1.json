@@ -1,0 +1,59 @@
+{
+  "job_id": "claude_cfg_bf43787e619b290138c3_hcl_r1",
+  "attempt": 1,
+  "provider": "claude",
+  "input_id": "cfg_bf43787e619b290138c3",
+  "representation": "hcl",
+  "repetition": 1,
+  "requested_model": "claude-haiku-5-5",
+  "prompt_sha256": "52ae0dcd9039e4bdc515792da8008e53431d50b6ffd85645d13c8dfdae00d95e",
+  "accounted_usd": 0.0001419,
+  "status": "COMPLETED",
+  "utc": "2026-12-02T18:05:01.222833+00:00",
+  "raw_response": {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011ChdLmo9XZPps3QdqdQAny",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"verdict\": \"PASS\", \"resource_address\": \"aws_ebs_volume.target\", \"property\": \"encrypted\", \"observed_value\": true, \"explanation\": \"The aws_ebs_volume.target resource in file_01.tf sets encrypted = true as a literal value, and no unknown masks or variable indirection override it. The volume also references aws_kms_key.target for kms_key_id, which is consistent with the encryption setting.\"}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 709,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 142,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  },
+  "latency_seconds": 1.03716959990561,
+  "input_tokens": 709,
+  "output_tokens": 142,
+  "returned_model": "claude-haiku-5-5",
+  "estimated_usd": 0.0001419,
+  "response_text": "{\"verdict\": \"PASS\", \"resource_address\": \"aws_ebs_volume.target\", \"property\": \"encrypted\", \"observed_value\": true, \"explanation\": \"The aws_ebs_volume.target resource in file_01.tf sets encrypted = true as a literal value, and no unknown masks or variable indirection override it. The volume also references aws_kms_key.target for kms_key_id, which is consistent with the encryption setting.\"}",
+  "verdict": {
+    "verdict": "PASS",
+    "resource_address": "aws_ebs_volume.target",
+    "property": "encrypted",
+    "observed_value": true,
+    "explanation": "The aws_ebs_volume.target resource in file_01.tf sets encrypted = true as a literal value, and no unknown masks or variable indirection override it. The volume also references aws_kms_key.target for kms_key_id, which is consistent with the encryption setting."
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "job_id": "claude_cfg_69c6e690f5aae9070e43_resolved_r2",
+  "attempt": 1,
+  "provider": "claude",
+  "input_id": "cfg_69c6e690f5aae9070e43",
+  "representation": "resolved",
+  "repetition": 2,
+  "requested_model": "claude-haiku-5-5",
+  "prompt_sha256": "8ca84119a70d2ec818824b62f7bc5270135331440ce92568648265eb13c817fc",
+  "accounted_usd": 0.0003743,
+  "status": "COMPLETED",
+  "utc": "2026-12-02T17:12:45.026557+00:00",
+  "raw_response": {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011ChdGncWdGxA9t5E48KFVJ",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "thinking",
+        "thinking": "",
+        "signature": "CAQS7AgKEAgUGAI4AUIIdGhpbmtpbmcSDI1Zk3FU93HZyvVuTRoM4plRFkcJXvzNhuqrIjAo0LsLw3nCcObF5++gAlJJgC2P3CB+aPE58/4pf16S5KiOmQUTardEeMaV5qrH8IsqiQim3B+la3nL+xfa1eu+WKbM6jjeabYRNMjDv5gKjC46ySlyir1BPG1VCE6hofTVTYFBUsYqjPzeEUdnAlNbe+bbQ2JXw4fpLxlCWAMy0EOQmbs6tON3MNxRbkU2ivAB+HCihY+N824fXV6ezuwtK61IWOE/yxwoiz50L7OmXJHTdBYLkab2dy8tcAtGTl+Z1/Ad6HYGGShKPRSVn95lBZZ1tg6Vq5azUxnR+sGCwksoXHx28LM49qN9+y8xx8ZdHMoj/gtYVuFAPKGPWYSJexkf9oWzLclKR3l3nGPoyhrn3yvdbuGeTOY/aMIj/JJMvcvisE2huOqVL84w85bf47Cg0klPjgVS6IknaLWrNqGoeYJK6nZDzDkNgLoCisGSqRYjoZb3JBnEy5nWsZpHLkVtb56qrtIenb3zZQkue01v6V+uYvPrJfJ7qnz2J2mlLBo6ZYqwjr+6Uw2o2xsdh8/qKui4LZMcXMS9LkTvl9rHLRVkg+Ih5xed9QEjZpzCf2zvwB04MfpkgxQnkMd1vOzaEQEmIwx4MW7Gz5/jTHEpZSXtLH19+OucJMoYglTnrBkutayU87Oh9s7rlmmHsFV4s8UGySD/IoXFk6d5Ea/I+9mUkEJPCWwTHdpYZ97eR6NoyUdYX9oGWHS3dqkGdc7+ok25gLBD2Q1LAoPNgfrB6hZEOPRXPpaVOLxZvTDiAk6US/y0xTJW9LKOK2sFFZU4TtfW1jQtV1xvc8kItREx4hZRgIVed6o/4LFC9yX77o9nyz4z4MJbZQJ7EzClaWxCMNY6k6OXNYjJ/fJrxR2ELAmx2AK4b71AKHXXHAHkq2zjwGH1XR4ZjD7CGjSGVcZJpHRbJprZgJ6YBPGl+sXTWY9dcJjlZiNyV7kKFWRL1C+UA9b+GHMRCW4EAsciTUGcgqCYBOlMNopR1ry4xebNaXooXPgtbbBxcttWqN5myETp1lIQpJy6508L6wRTgcOu9EX/ccz32dVEmiqXYSB2ax8C7lB/Ir5cD84ADZ8BvLdG9UBIweg1c3g1ROP/BohT9Wlh0iFj/lSSeTnhl5cpe30LikEZz1bBglhmlR0pRWuLhE6IdKx+U5UBQTTliNcwwxkrc6V9y+qho33c8Lg2JxdIQxz/Hkxx0W2YtDN6LYrSIlK8Ao1iGN2H/x5S3lmzVcTIGsJKotczudB+Zr4jy73hEpygmPxbxs8WmStfId9TLKebsRm6KrqVmzlEaamXyIXw3ucLR1qlf/uxOdpNuBE3CPBff6yKsqf1QHsWbuWhLA/Zr/fIelS4St3EARceWW1jqx3JMox/oCIEyvbAQrjms46I2W6Yij+7CK0GZoj1gi7nnY1I4KORRfPDHBxPc3HeCPfTEWSgGAE="
+      },
+      {
+        "type": "text",
+        "text": "{\"verdict\":\"PASS\",\"resource_address\":\"aws_flow_log.target\",\"property\":\"vpc_id\",\"observed_value\":\"aws_vpc.target.id\",\"explanation\":\"aws_flow_log.target has a direct resource reference for vpc_id to aws_vpc.target.id, which establishes intended association with the target VPC. This is planned-configuration evidence only, not runtime delivery verification.\"}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 2088,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 331,
+      "output_tokens_details": {
+        "thinking_tokens": 198
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  },
+  "latency_seconds": 1.8917795000597835,
+  "input_tokens": 2088,
+  "output_tokens": 331,
+  "returned_model": "claude-haiku-5-5",
+  "estimated_usd": 0.0003743,
+  "response_text": "{\"verdict\":\"PASS\",\"resource_address\":\"aws_flow_log.target\",\"property\":\"vpc_id\",\"observed_value\":\"aws_vpc.target.id\",\"explanation\":\"aws_flow_log.target has a direct resource reference for vpc_id to aws_vpc.target.id, which establishes intended association with the target VPC. This is planned-configuration evidence only, not runtime delivery verification.\"}",
+  "verdict": {
+    "verdict": "PASS",
+    "resource_address": "aws_flow_log.target",
+    "property": "vpc_id",
+    "observed_value": "aws_vpc.target.id",
+    "explanation": "aws_flow_log.target has a direct resource reference for vpc_id to aws_vpc.target.id, which establishes intended association with the target VPC. This is planned-configuration evidence only, not runtime delivery verification."
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "job_id": "claude_cfg_7c57078ff77498507c1b_hcl_r2",
+  "attempt": 1,
+  "provider": "claude",
+  "input_id": "cfg_7c57078ff77498507c1b",
+  "representation": "hcl",
+  "repetition": 2,
+  "requested_model": "claude-haiku-5-5",
+  "prompt_sha256": "ee354c67ed2c790dbb6425149a90f63f6588d31b891a08315ab81f755e4af19d",
+  "accounted_usd": 0.000332,
+  "status": "COMPLETED",
+  "utc": "2026-12-02T17:40:36.863162+00:00",
+  "raw_response": {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011ChdJurJXf55zf1cXy2f8N",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "thinking",
+        "thinking": "",
+        "signature": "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"
+      },
+      {
+        "type": "text",
+        "text": "{\"verdict\":\"PASS\",\"resource_address\":\"aws_ecr_repository.target\",\"property\":\"image_tag_mutability\",\"observed_value\":\"IMMUTABLE\",\"explanation\":\"image_tag_mutability references var.research_mr_0, whose only supplied value is the default \\\"IMMUTABLE\\\". No override such as a tfvars file or -var input is included in the supplied data, so the resolved value is IMMUTABLE, satisfying the policy.\"}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 715,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 521,
+      "output_tokens_details": {
+        "thinking_tokens": 370
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  },
+  "latency_seconds": 2.761154899839312,
+  "input_tokens": 715,
+  "output_tokens": 521,
+  "returned_model": "claude-haiku-5-5",
+  "estimated_usd": 0.000332,
+  "response_text": "{\"verdict\":\"PASS\",\"resource_address\":\"aws_ecr_repository.target\",\"property\":\"image_tag_mutability\",\"observed_value\":\"IMMUTABLE\",\"explanation\":\"image_tag_mutability references var.research_mr_0, whose only supplied value is the default \\\"IMMUTABLE\\\". No override such as a tfvars file or -var input is included in the supplied data, so the resolved value is IMMUTABLE, satisfying the policy.\"}",
+  "verdict": {
+    "verdict": "PASS",
+    "resource_address": "aws_ecr_repository.target",
+    "property": "image_tag_mutability",
+    "observed_value": "IMMUTABLE",
+    "explanation": "image_tag_mutability references var.research_mr_0, whose only supplied value is the default \"IMMUTABLE\". No override such as a tfvars file or -var input is included in the supplied data, so the resolved value is IMMUTABLE, satisfying the policy."
+  }
+}

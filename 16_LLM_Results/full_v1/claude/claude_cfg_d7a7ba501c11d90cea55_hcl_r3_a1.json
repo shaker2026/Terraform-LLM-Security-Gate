@@ -1,0 +1,64 @@
+{
+  "job_id": "claude_cfg_d7a7ba501c11d90cea55_hcl_r3",
+  "attempt": 1,
+  "provider": "claude",
+  "input_id": "cfg_d7a7ba501c11d90cea55",
+  "representation": "hcl",
+  "repetition": 3,
+  "requested_model": "claude-haiku-5-5",
+  "prompt_sha256": "b6de1e4ffc86b08fb640060f44511a0b0155991d58f258ff258943fe8dd8ceb1",
+  "accounted_usd": 0.0002676,
+  "status": "COMPLETED",
+  "utc": "2026-12-02T16:36:27.163866+00:00",
+  "raw_response": {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011ChdE25GDxqoH3sYtHiTqu",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "thinking",
+        "thinking": "",
+        "signature": "CAQStgoKEAgUGAI4AUIIdGhpbmtpbmcSDJqHd/SC9W4iHP1QyBoMXrVslx37ijWBBZPQIjCcPOwVdMaCrv/MqIYMgB/+lInO5mhAF3m5rltRpxHaOHPvuRmChgg9C6mEpfoteDcq0wljK+0Tei8Cad/QS9L7y/eh5r1Iv5MC8CWHS8vc7rXCsEqzFRKVub8xt/6YX/oJOolOYyZ/A35HEPBBLSevrDYNZuQltz0onM2fZD+IH70vRd4Np4knl5/PvG78UNvwAcAgNN+wI9z4Y5O4qBWnnhHtAIx6OKTXoomP5FB1SnQ+qf6gMXILYvqq2tv5YMgp5iKdHuID8ThCDPp2tW4EdyxdjQoCrvS+S90mMv+mUSf+PuK7/mM8lh5RbbyVctzQZPWtf+3kBpgA9vpDz6F9rYVbHpD6FvrcbQh1CJ+nI4OixzelvDQGULqlCxcedCS6UHap/eB/zTlGPnDfz/9JvQ4BsoomQT7p4KPgkykhWgPEtgJ+zsSY0Iqc+94QJYy4h4rM8f5DfQug0I3fff588xtDWZ162FflW0bgrek12hQGF46SeT3dXnda/q3i6256v7R30IGdulL1Mb1g98NxCCQS2cbHD1BbDbI0iHEhkRa/pMaiEd7/c2U7LpHvKeNXpN4pYVf8wBG9GjbYNTmUOdi+kMceHpRox/KNkoFv2PPIDVgi+HgOYbN1kt964kU0Q/yBrYk3Qh+hyvkTMqzYl05Yca8SZiy4nyxWIOl9SOKoe11Pb38vGfmnDNmUgN/kQ32Blqk8Q+EpOj11oWPaWXkW8G+aGg34qYZVSaae8HHUOR31MPDHgI8GgwpC/+oRITW01Rt6LvTrcYG8J43jdwJxErbo21q/dxvaBxbcKs/bEiPnhqdgOaCUMwnAPKGS8ZWbj09cfX1TNd3xkulI77BTaZQC7g/B9aZVBa3CwL7lo+J+Q015MFXVv1XG4xlg9tBL8uxydSjXly9iQ9T7IukfGvLswvhmO8EYai35DEbGqbpy2IvP3C28rcTsHZCvERob5ugKoBbEO9xdNgRdhazyNXeuXoc8NsablDJa0MnnT523w6IPEXEEJsM+Pirr8e26DOHIU0q4ZH5nbiD5CmUTK4sZqIfZJYwaIejzgoUKWJG0tfL4GNvnEUOtXgAKPxLJErp2F/Ytxcesp37uBH83+QmK13ZliG/0l5Y0iQm1jywpnHS3j4bx9ugXc/9k8ZugdVmlc5p9ZWPptSnz3AuGhtYn+VYXgIRWS8YREe5R3w3crSdVLo+5dRzPKl7jbKlKtbBzpQqdqxih7V6CVTw6rSpx+t/lT4Cs/e8J6C5D9cmVs3s2oKZxu7GPagZa0bYlD9Oy1sMwkP1GT9sMR3JcQyIe+DcRJVPphHBvqg6ZO+uQ3+TjurUtIOjniw9/KZ6GehqaClYKpPIr9Wabf6W6cyzqsIkC1nqAyyl/58nQ8OVWQ3boGoqIjMdzULP71SzSaXlVvaPUDFGkD1CvODMVRaYW+kbUtrKgb3gterxnNEMBlZC3k6o4DuFNnIpHLXSXbRn1uPNWjL46U/RAzpmTa6Ie2QmulnM7gfQmM0i74rr7GhZdHrQAA2F3fxUrJSljlSSZcj2cirgaNGdMv4aUphqtbsIP0jGhzbTzs1C/dPxpRQaKRzMwC9VTeQTsoLoDod5huCq4oXrYocZ01z2iLoP89P+zVeZQ1J7TIOqI6w2lC+QJ7VsSgxOXNr7WIx83GMRsIobS0G5UTnWxJCaNUBzr2aBmsBdhlVFgoRK1jD7MNRgB"
+      },
+      {
+        "type": "text",
+        "text": "{\"verdict\":\"PASS\",\"resource_address\":\"aws_cloudtrail.target\",\"property\":\"enable_log_file_validation\",\"observed_value\":true,\"explanation\":\"enable_log_file_validation references var.research_mr_0, whose declared default in file_02.tf is true. No other value source was supplied, so the resolved value is true.\"}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 856,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 364,
+      "output_tokens_details": {
+        "thinking_tokens": 254
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  },
+  "latency_seconds": 2.1394338998943567,
+  "input_tokens": 856,
+  "output_tokens": 364,
+  "returned_model": "claude-haiku-5-5",
+  "estimated_usd": 0.0002676,
+  "response_text": "{\"verdict\":\"PASS\",\"resource_address\":\"aws_cloudtrail.target\",\"property\":\"enable_log_file_validation\",\"observed_value\":true,\"explanation\":\"enable_log_file_validation references var.research_mr_0, whose declared default in file_02.tf is true. No other value source was supplied, so the resolved value is true.\"}",
+  "verdict": {
+    "verdict": "PASS",
+    "resource_address": "aws_cloudtrail.target",
+    "property": "enable_log_file_validation",
+    "observed_value": true,
+    "explanation": "enable_log_file_validation references var.research_mr_0, whose declared default in file_02.tf is true. No other value source was supplied, so the resolved value is true."
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "job_id": "claude_cfg_6a46f2e703619bf3f29f_hcl_r2",
+  "attempt": 1,
+  "provider": "claude",
+  "input_id": "cfg_6a46f2e703619bf3f29f",
+  "representation": "hcl",
+  "repetition": 2,
+  "requested_model": "claude-haiku-5-5",
+  "prompt_sha256": "8ff3ed002c075eee659ce263925b59b1195ce69635e941c57225defd429b62d6",
+  "accounted_usd": 0.0002995,
+  "status": "COMPLETED",
+  "utc": "2026-12-02T17:15:36.292848+00:00",
+  "raw_response": {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011ChdH1EsF5fejgC9inKQF8",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "thinking",
+        "thinking": "",
+        "signature": "CAQSwwgKEAgUGAI4AUIIdGhpbmtpbmcSDIP/zflDM7S4NbjlRhoMXLI1IKsGQka5BdOsIjCK4SwAeZxFCsrwUExnF2iBb7BpaFil+vEsgsFgvGiC0gsIizUqnTefD8enPSbUn9gq4AeanFqo2wNN6/hosLiFdrjuX9s8goIK0xDLgDZesLMFn3l0027jlBY5/D54W0BwjIgpDESmDIFyGEQIx2AyM0rodl09eQH1M9+CrKr+h07prrMFBwoEel0EOYTxPExKig18hUGgXw31C+CeFl3/caOIzVKj92g18YLj7bX6f9gFZqxvrTBwbqMSSDxRO+NCyWNcX+BshpKKtARWnUXIGtLLl9LFglFyqLLqKFzV2U5u568t7P6J3Yxf8Y3DC/Kr15zkff1MkwExB+T2K9w/xken7Ea9NQenfCbqwWU8jRaA5buDeyXQkpGMN5vSIy9iuS3XjIErZ68qRv0zJER2v4EwOlrYXfR/dKiRLlUgRK2f3bhrY7DkUqHk3NJEzKr9uDeVk0Md68dUSUYUesWJBEmMyUxdXgnLgtSDfS3yoZWo+bVu7hUDlwrf4LAIH7eC7djVgJj1UM3S03DAxzIBmx+dvXtpmKVFCiEs1dH4gHuTLorRMLIrZZ+nfMLU4Q+rWZF2fyj/g4LYbVJdL+Mq+ZLgzXhrEBNxR2reng1Cp5hXOrVqBbt7Zijiy++70rwaBaSSmnToobibtPuIPOAWN38SNqAQv16xgZlvBgk4VIo/ldGsqMXu04HYuq4zxrKVzjOMmn5WmAU/V+gLuENFRXUV8EYz7toebHLhlkwYV4JdBVm/Z4pXAdagFSSPzfTnI/wIl7DDthQcoEKkKAizfMvtE5Mg9/m4QFhNnF9M5YDJSD7RMgEKknBg1RHgfuUaKkWidSXfwAD/5VoDV00A/ecuYj67DTrXv5fgqML+ws1MfUy6VgfJaznZ8+VDqwH9yKbPyAbxPr8qEkkc7l1EzmfWqqv5cOMV5BiYqYcqKOYhS8hLxkllk0xbSGq9YvxBSXIXl3qMknaE2pXcnWeOw9McXvMHWZyDzC0xUEP+JrF+olEHhIVp7yiMLidCCSzpV9g6qrtjeInOJLjE/3I8+yuBTIG/jSCqeIlczNUCFEPwfbnVYut005KgCpq6UpWaJVRyaJrzL48jJz5RjumMRu4R9BJVedXaIcGr2/gsjBJVR5GsQwtGgo1oA7Q6rKcXOQmZz0+Z5ZRIgk4FALg4Ml2/XpJw6KxM3LvI6829llMxMOg00oSTS+5EAasQdIUEgFWoPa/IT2OfGhX+Joc7aKdBaFqipddF5UqiT2ZwSUckHCuLXjzu7cmlRnRYanxvf6SRhUNqYuDLaT4dqWE4pTlB74rBvQ9x3ONTdE4NXqypjf9GOAYbs3D5ihDYi0nAK0MMteLPa9TtYJ1hdSoWCFzXFJm6H/NslX69XFskTSVVSBgB"
+      },
+      {
+        "type": "text",
+        "text": "{\"verdict\":\"FAIL\",\"resource_address\":\"aws_s3_bucket_public_access_block.target\",\"property\":\"block_public_acls, block_public_policy, ignore_public_acls, restrict_public_buckets\",\"observed_value\":{\"block_public_acls\":false,\"block_public_policy\":false,\"ignore_public_acls\":false,\"restrict_public_buckets\":false},\"explanation\":\"All four S3 public access block flags resolve statically to false via local.research_mr_0_next through local.research_mr_3_next, which reference locals set to false. The bucket is directly associated with the block resource through aws_s3_bucket.target.id. This is a configuration-level finding only and does not infer effective public accessibility.\"}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 965,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 406,
+      "output_tokens_details": {
+        "thinking_tokens": 172
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  },
+  "latency_seconds": 2.093951700022444,
+  "input_tokens": 965,
+  "output_tokens": 406,
+  "returned_model": "claude-haiku-5-5",
+  "estimated_usd": 0.0002995,
+  "response_text": "{\"verdict\":\"FAIL\",\"resource_address\":\"aws_s3_bucket_public_access_block.target\",\"property\":\"block_public_acls, block_public_policy, ignore_public_acls, restrict_public_buckets\",\"observed_value\":{\"block_public_acls\":false,\"block_public_policy\":false,\"ignore_public_acls\":false,\"restrict_public_buckets\":false},\"explanation\":\"All four S3 public access block flags resolve statically to false via local.research_mr_0_next through local.research_mr_3_next, which reference locals set to false. The bucket is directly associated with the block resource through aws_s3_bucket.target.id. This is a configuration-level finding only and does not infer effective public accessibility.\"}",
+  "verdict": {
+    "verdict": "FAIL",
+    "resource_address": "aws_s3_bucket_public_access_block.target",
+    "property": "block_public_acls, block_public_policy, ignore_public_acls, restrict_public_buckets",
+    "observed_value": {
+      "block_public_acls": false,
+      "block_public_policy": false,
+      "ignore_public_acls": false,
+      "restrict_public_buckets": false
+    },
+    "explanation": "All four S3 public access block flags resolve statically to false via local.research_mr_0_next through local.research_mr_3_next, which reference locals set to false. The bucket is directly associated with the block resource through aws_s3_bucket.target.id. This is a configuration-level finding only and does not infer effective public accessibility."
+  }
+}

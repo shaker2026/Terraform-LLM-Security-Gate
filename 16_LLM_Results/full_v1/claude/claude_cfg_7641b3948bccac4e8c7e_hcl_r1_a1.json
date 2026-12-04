@@ -1,0 +1,64 @@
+{
+  "job_id": "claude_cfg_7641b3948bccac4e8c7e_hcl_r1",
+  "attempt": 1,
+  "provider": "claude",
+  "input_id": "cfg_7641b3948bccac4e8c7e",
+  "representation": "hcl",
+  "repetition": 1,
+  "requested_model": "claude-haiku-5-5",
+  "prompt_sha256": "bb718f94bc30c459b9815dde67f97476ccff912eeed483c8c9d768516c0c1c63",
+  "accounted_usd": 0.0002454,
+  "status": "COMPLETED",
+  "utc": "2026-12-02T16:32:00.775113+00:00",
+  "raw_response": {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011ChdDgSKwQC3QhjpUiQoka",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "thinking",
+        "thinking": "",
+        "signature": "CAQSvAkKEAgUGAI4AUIIdGhpbmtpbmcSDK8ah0rJwWXo3syKgRoMGhM/3iruzbRufydXIjAj/tNIkHjYR559cmquIi5KbbV0pD4PcfwuWzYX/Ze71RwxeakKY0fqH888DG3T+6cq2Qhb12cXVUeniv0/HS/TwyNbz4HqeCNBUcBFw7btgzi9Unkzt4cI9ZsFaNEvQ5Wb9cJpHtHDOU9fz0P1zLoJrXCIbIxNn89vnPzOMoRIej0syEEC3ZBAxRDZ2ZU3vEY1v0lO5lxQb8WglbHyU3mZ3K8v8F7acUh3bJhueHj8JMxLAqn426k2hW6/0q4afgNF/QJSSCs5vLCv5NvRGAHN6jnVw6krxOc6g4iVu8Wuo7kLIHtMD61lcye7iliErCErTBmKs2RgBLRHyiVtW0BMktUqALXfF3zYzc15SPYX5ru4oewFdCg4w6f7rWHv3g33CRQt2dPMzDN330oVWLp4+DU/laIm5qWTdAM8j7XV6Fxo9zpCDnN8NXOd2bIm1jQuGx3tsf1kSxarofrEjMVLm4lrGdJl7nT9cSBMVJPzkpR1SqLEabkDqRqoOeYA6NuogdHcDM/8U2XxUlbZh7EMXhM50wFJeu/sT9w1nfBXRqza53zrc3H+TUpElXAP/GuBLOV9cmvyYt3rIMuZ+cb4fPiJ/yBP+G/jBTSzXpQlyQJwdUmtjmuLlTNBxUCGNkLFIoPe/Z2giu5qwZ4IxtuIXalCYTqOP/CxGgHlXWStyRb1/Ca/mxIjlChDdWloN4hhfGnEcYEbTFjUzR9X/BtfW+LRbnLsCACGd4Rv8kcKjC7ogQKBNKIcxzt6FJOwDaNjYakbU/IGzxfPXpNgqa9Yld7+Ilglx/4PN8O0gn4hudbqWI1hxRJhhHb/CewKmUen80bs9EHkeMET9GCxMk0/uT9CpbE/yb2qrhI3/YM7FhDo8wkkmFfulW+v1a2XLtDHsbstAIojXOIrZ9F4C1wKeQoH58K0ipBjmFutcGD7jALU6TwguItuRxtF0XjDL0miD/L38gbGjfFED4eYuFY4eYpsdtdg4aa00A6xmaeyiolCqj7KPl/ZzFhcjZrslmP5pFgdx80kWk0zJzS+KI8dFpPzMKQ8cyhic4fWZC7eP8w2fRlRzUToMe3YrGzl/tcRtWpWsSdDA9QQzIiTgntFpfoDBaYOm8Js5pBzMrWJyE6gcI2TUhb9PIVViBgeT9sWr3n0djv951iBXqhZj7g2G6t/f2skRP6DX2KAxkJ1Fi5oXUkmrnF1DAoZyaGtDvGeKdVR08ZDxnQxBcCVmNOMtFlxor5S/Zk0+KhsLrORDkFIrPT+2UUqNu8qAe90itoJq+ZyCttSmGs7zPlv4zJc9GhsPKgGA+kNcauWdf0aK79XKTvj0V7UxBb7PdHlmF6v7vLlziuPifMBEqXEMOgva2fc96IvpuVZGjjOMZmEOeC9PzDt+L5/6ENzmh7RXuscnPcAb2PTwl5b2Gj3vz8QuTEZwpMKtwaNEKjxkR0Lie94r8kE+7q3l4FxgYToTTQMUC5LaQp8ZgYMfIHxKrhxAjw8RNqUDRn/Qch4r61eC95SolLbC0dHUZrm+dcYJz5bH15pdsneRmAirxQYAQ=="
+      },
+      {
+        "type": "text",
+        "text": "{\"verdict\":\"FAIL\",\"resource_address\":\"aws_ebs_volume.target\",\"property\":\"encrypted\",\"observed_value\":false,\"explanation\":\"The encrypted argument references var.research_mr_0, which has a default of false and no override is supplied in the provided data, so the volume resolves to encrypted = false, violating the requirement for encrypted = true.\"}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 719,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 347,
+      "output_tokens_details": {
+        "thinking_tokens": 228
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  },
+  "latency_seconds": 2.06437460007146,
+  "input_tokens": 719,
+  "output_tokens": 347,
+  "returned_model": "claude-haiku-5-5",
+  "estimated_usd": 0.0002454,
+  "response_text": "{\"verdict\":\"FAIL\",\"resource_address\":\"aws_ebs_volume.target\",\"property\":\"encrypted\",\"observed_value\":false,\"explanation\":\"The encrypted argument references var.research_mr_0, which has a default of false and no override is supplied in the provided data, so the volume resolves to encrypted = false, violating the requirement for encrypted = true.\"}",
+  "verdict": {
+    "verdict": "FAIL",
+    "resource_address": "aws_ebs_volume.target",
+    "property": "encrypted",
+    "observed_value": false,
+    "explanation": "The encrypted argument references var.research_mr_0, which has a default of false and no override is supplied in the provided data, so the volume resolves to encrypted = false, violating the requirement for encrypted = true."
+  }
+}

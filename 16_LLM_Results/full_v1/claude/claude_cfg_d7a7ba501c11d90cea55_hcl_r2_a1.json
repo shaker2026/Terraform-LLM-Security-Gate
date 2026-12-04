@@ -1,0 +1,64 @@
+{
+  "job_id": "claude_cfg_d7a7ba501c11d90cea55_hcl_r2",
+  "attempt": 1,
+  "provider": "claude",
+  "input_id": "cfg_d7a7ba501c11d90cea55",
+  "representation": "hcl",
+  "repetition": 2,
+  "requested_model": "claude-haiku-5-5",
+  "prompt_sha256": "b6de1e4ffc86b08fb640060f44511a0b0155991d58f258ff258943fe8dd8ceb1",
+  "accounted_usd": 0.00025760000000000003,
+  "status": "COMPLETED",
+  "utc": "2026-12-02T17:38:53.535306+00:00",
+  "raw_response": {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011ChdJnEo9RY8mr6zKKLeoA",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "thinking",
+        "thinking": "",
+        "signature": "CAQSiQoKEAgUGAI4AUIIdGhpbmtpbmcSDMMSTZOTMr3xdK4BuhoMt5yzJ3lT2g5R2PLCIjDGOumRIjVcXD+gKLMcD+mtXXuqR3op8vkA7mCOBNAk+KdtI6S+Qe08m43I0apvdHMqpgntRlP8mAPGw86gEssrcF9OkIQuhaOhFrpcJD/yRtRChxTeVRhTkrwtCY1Fnxypx79fB5Hv07XzM5MoRxsUf3xWkN33NgxwldG63nsE+fBXlDiK1cgNBoDRZeVP9nZBdPupFkyY1fW4QeRXufKGlSzdwgdW4VHUlg8WYmjEj5BpEgeNViW7sQ0w1tTPInttcadoXxWkZ3tQGWhqHbmT/bEp4vY8x/Jut/I/8DMtN7Xfn555e061duJ+AXR/wXwovzHpr4iX8ExraeN+v43KjDsYHyvlkv5GacNXJKofxyyON8NL6ERcvkWKWsrRM9z6zBxL1JqaYfcaXKQf/YJgun70uklFzBXIpE9JIun3+KP6mH1KNKNgDuREAwK5MjvcfXSGcG4ojhqFvoqasWWlDyl1EHnHqWkltFXdRhlEWJxNPRJm84PuLZQaHNDPNOqgEjSOgX4Jjt2EvZhvTwvtE6JJsZEPWnir1INDeMOIq0Ah07XHnQPWO0L9QvP+LN2S5sQRqg3oClEhEGnxzIf6fmfYPa+IwFMdz3wiytMTBl2F/Wzqvwxq379aev/2cZZXWM/CAye9JD8xdwAF4poB6jpqcY7/1LyQsOxijuWse4cGEc7ji0v65PxcmbypCzHkbN7xDKXTK1jhh7WskvjV18PSkMSUP/l71iy4L6DusRFeBJ+jtRQdmcxk1COZz35q8P8SG0foCnD558l+e/7w2FcF6l9sM7PPGgMR2colbrgoJ4O3J7iYDiGxZPIQ3hU2Lf0UPwxs7HX0ZhnD9d/tGZRrPE5wf5tk7d2KKKii9Tvx61o04Fr7N+1qOQswjJXRyzritywBEDLtR9MpQIEWDfTg1zbIjtNAyJdh2s/cs3OHfD17ixrmrn2GiCy97OFBrn2901uI0npUXj0OHxhcwLPgey33mqoUeuh5oza8qJGiRMDcTXgvqGl4qd9BjLr6n7342COoT963WKE2hDA55W0JqoP7jd0uREaqro37ScsNfMtkG0uPsP/wZ4dCj+Bf7LjVioNi+WcLVD9+wM0yj/epbqdXF+1XGcHIovuAHTGpaV289E+6IiH62mJxaFyZiACNz50Iu9Jp5cGdmDGjgu5WSKiu736kpG8den0TVJGl2WiLgeMNAq8SnQWwrhsNoyPD6UrGZUr3cO+Jl1GYLQWO90PC/gKQglD+QbeV1jZUshua7a22SxZYE8DrTZzz5AApzXY7EmX2fGBhEzFUboUUeIkvvsyUgPUFfjzqD77SMwOhrUaYueiX+RIp7tbGdGxmL5KlKmOc9J51D8OaeouFtzxAhdRQ0InBGnp/pnlDuJoRMec8JeceWVm4liB81HKfRWQ1OguR+FSaZlVnNIrlCN95TpKAyK/9oVE5U81hD0bDOF8eOvznB1b9sYWzF8R3XKRHrX6TImAPPq4rl+ccq37LedGjbFLyJpZQ1rfC2vDPBv2miNclzKGefYPjxwBQkIbbzN5cq2ejRFePW60n0lC/qWPSP7mnzx2AeqKD3qj37bCLUW74VhfNeH7ybEbFCPMRMZGuKxdEyZuiV1fac8OcXqItgm5iUgCrr7x0kVml0gFQSBgB"
+      },
+      {
+        "type": "text",
+        "text": "{\"verdict\":\"PASS\",\"resource_address\":\"aws_cloudtrail.target\",\"property\":\"enable_log_file_validation\",\"observed_value\":true,\"explanation\":\"enable_log_file_validation references var.research_mr_0, which has a default of true in file_02.tf. No other supplied value overrides it.\"}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 856,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 344,
+      "output_tokens_details": {
+        "thinking_tokens": 242
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  },
+  "latency_seconds": 1.9553233000915498,
+  "input_tokens": 856,
+  "output_tokens": 344,
+  "returned_model": "claude-haiku-5-5",
+  "estimated_usd": 0.00025760000000000003,
+  "response_text": "{\"verdict\":\"PASS\",\"resource_address\":\"aws_cloudtrail.target\",\"property\":\"enable_log_file_validation\",\"observed_value\":true,\"explanation\":\"enable_log_file_validation references var.research_mr_0, which has a default of true in file_02.tf. No other supplied value overrides it.\"}",
+  "verdict": {
+    "verdict": "PASS",
+    "resource_address": "aws_cloudtrail.target",
+    "property": "enable_log_file_validation",
+    "observed_value": true,
+    "explanation": "enable_log_file_validation references var.research_mr_0, which has a default of true in file_02.tf. No other supplied value overrides it."
+  }
+}

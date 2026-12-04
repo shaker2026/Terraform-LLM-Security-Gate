@@ -1,0 +1,59 @@
+{
+  "job_id": "claude_cfg_2b2d8281342c2e0fd081_hcl_r2",
+  "attempt": 1,
+  "provider": "claude",
+  "input_id": "cfg_2b2d8281342c2e0fd081",
+  "representation": "hcl",
+  "repetition": 2,
+  "requested_model": "claude-haiku-5-5",
+  "prompt_sha256": "dd17558603032aba634ab616c3d19c9ac2cae3c498d4af423c8ece9bbc2d8755",
+  "accounted_usd": 0.0001274,
+  "status": "COMPLETED",
+  "utc": "2026-12-02T17:18:34.017419+00:00",
+  "raw_response": {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011ChdHELnot8gcxjbHigobf",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"verdict\": \"FAIL\", \"resource_address\": \"aws_kms_key.target\", \"property\": \"enable_key_rotation\", \"observed_value\": false, \"explanation\": \"The aws_kms_key resource in file_01.tf sets enable_key_rotation to false, which violates the policy requiring enable_key_rotation to be true. No overriding mask or variable reference applies to this property.\"}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 639,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 127,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  },
+  "latency_seconds": 0.9116652000229806,
+  "input_tokens": 639,
+  "output_tokens": 127,
+  "returned_model": "claude-haiku-5-5",
+  "estimated_usd": 0.0001274,
+  "response_text": "{\"verdict\": \"FAIL\", \"resource_address\": \"aws_kms_key.target\", \"property\": \"enable_key_rotation\", \"observed_value\": false, \"explanation\": \"The aws_kms_key resource in file_01.tf sets enable_key_rotation to false, which violates the policy requiring enable_key_rotation to be true. No overriding mask or variable reference applies to this property.\"}",
+  "verdict": {
+    "verdict": "FAIL",
+    "resource_address": "aws_kms_key.target",
+    "property": "enable_key_rotation",
+    "observed_value": false,
+    "explanation": "The aws_kms_key resource in file_01.tf sets enable_key_rotation to false, which violates the policy requiring enable_key_rotation to be true. No overriding mask or variable reference applies to this property."
+  }
+}

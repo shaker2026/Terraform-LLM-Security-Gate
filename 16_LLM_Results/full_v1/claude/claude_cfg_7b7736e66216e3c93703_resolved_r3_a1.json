@@ -1,0 +1,64 @@
+{
+  "job_id": "claude_cfg_7b7736e66216e3c93703_resolved_r3",
+  "attempt": 1,
+  "provider": "claude",
+  "input_id": "cfg_7b7736e66216e3c93703",
+  "representation": "resolved",
+  "repetition": 3,
+  "requested_model": "claude-haiku-5-5",
+  "prompt_sha256": "89e22d133599d8c62a4df28bd33ed95982dfdc1212080f15c23aa2d52ceb29ca",
+  "accounted_usd": 0.00035160000000000004,
+  "status": "COMPLETED",
+  "utc": "2026-12-02T17:34:44.723330+00:00",
+  "raw_response": {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011ChdJTtjQg3YeHXgN7XHTE",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "thinking",
+        "thinking": "",
+        "signature": "CAQS/wYKEAgUGAI4AUIIdGhpbmtpbmcSDGcS8X3oMwVmQRH0ZxoMmkgVFEV6tlktJLEyIjDfVH75FTuEjczCCvZunAD5qw2ePNa+Ck2fM0fq8FYJ0HX3gK6qqzxkQBjBHSv5lEsqnAbNrxGXz80ihj4LkZc0NYajytWyo3eH+eZkLgKu/LBewEidIJHVMYW0wzx+9H7lOpdoT/EeGuBNvIy7XAEFZtafK/Pjt6LlhGEV2mFDz3r+51643kEuA0C81eVdplSBPGDYkYmSGTdvuA3ZCLIibsCyCE/2U7aFFawgXYPvUi/5u7EdR+yto0C/92MWmvBmvWZh7p3maYmaH+c69xNAtgRMGtWrFL9zz/h5NRzlgmb9gX83O6Uv+w9zSkY031SJRJ4kB7SuO8WvWz0qna3es0zIlMLT3KzULT0zkO9qYuZBtxyrWGK+W16YoFz3/G3/1rq4x2XW/koyJTgGJIVtSagBa/ONMNAw9O31Sg85XuC0j2bnorvpdt45S7naLDpsFK/9lr36R5KvTPPsk6A3bHue7NoCGkYokX/t+LFREl5VGgSlduE3e4MV3oLwgfhCR8p+UFue5rfjkAr9bLmE0UaVGRsLO4fZww8pGd0jcObM7qljjcPNL97dNCE74gZkC6IiyjnxoE8pRXrg7OvJNHQtPELs+5L4K5isP9NJ+DFFXE5NK1t33JJ3NjQ2EL2sW1OCiJ+OTFYMdu9u9g/1wANqBRXXNvyO9MNvt691UL8jN7fMM9IcXtG6Vlhs/JPk5CGw2RkT5wZd7A/ujE6/RBPutVqxVnbTJdyNYwlAYXNo9ZcO+3gbR8UFzPRxgnSto6TYo20EkkT6BPOobSSLmH46ey5qLnU5mTMa1VvfIcfmv/gm0i5VHaOhX+idsu1n+v/plMQKowH+UOL98yLJ4UJZ7MueMKHxlErmPry1abiAqSNCiK1b2qGc0mYnqOfVl0PEWp3q6WdwpqvedneV373Xxzx18d3EXBYWmN/vItV2QeOBvLRf4IFANBOSpuNpzxYef8N7iqrP+n7HupEE7hTGMTPgbQEJgLTgK66Hj5J7NpIyHWz8HSfw7u5eADYVf4nLhnUzb/8HHFK+uHQoRoxZZPs/H7hppYxVZMH9o24CPBjBJfIH7Cq2DhT5rOEJxkz6Q/zWKD9oGUmWEqQwBWZwVrfv7rPn5J/ZVXddGAE="
+      },
+      {
+        "type": "text",
+        "text": "{\"verdict\":\"FAIL\",\"resource_address\":\"aws_db_instance.target\",\"property\":\"storage_encrypted\",\"observed_value\":false,\"explanation\":\"The planned values for aws_db_instance.target set storage_encrypted to false, which violates the requirement that RDS storage_encrypted be true. The kms_key_id is unknown and the instance has no resource_references to aws_kms_key.target, so the KMS key is not treated as associated and does not affect this result.\"}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 2176,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 268,
+      "output_tokens_details": {
+        "thinking_tokens": 114
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  },
+  "latency_seconds": 1.565015299944207,
+  "input_tokens": 2176,
+  "output_tokens": 268,
+  "returned_model": "claude-haiku-5-5",
+  "estimated_usd": 0.00035160000000000004,
+  "response_text": "{\"verdict\":\"FAIL\",\"resource_address\":\"aws_db_instance.target\",\"property\":\"storage_encrypted\",\"observed_value\":false,\"explanation\":\"The planned values for aws_db_instance.target set storage_encrypted to false, which violates the requirement that RDS storage_encrypted be true. The kms_key_id is unknown and the instance has no resource_references to aws_kms_key.target, so the KMS key is not treated as associated and does not affect this result.\"}",
+  "verdict": {
+    "verdict": "FAIL",
+    "resource_address": "aws_db_instance.target",
+    "property": "storage_encrypted",
+    "observed_value": false,
+    "explanation": "The planned values for aws_db_instance.target set storage_encrypted to false, which violates the requirement that RDS storage_encrypted be true. The kms_key_id is unknown and the instance has no resource_references to aws_kms_key.target, so the KMS key is not treated as associated and does not affect this result."
+  }
+}

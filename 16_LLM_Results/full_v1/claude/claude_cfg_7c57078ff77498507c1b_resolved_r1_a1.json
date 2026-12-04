@@ -1,0 +1,59 @@
+{
+  "job_id": "claude_cfg_7c57078ff77498507c1b_resolved_r1",
+  "attempt": 1,
+  "provider": "claude",
+  "input_id": "cfg_7c57078ff77498507c1b",
+  "representation": "resolved",
+  "repetition": 1,
+  "requested_model": "claude-haiku-5-5",
+  "prompt_sha256": "c2bff29be9c196753a0a145d64efb89afc7b117133fc83b27cf7a2022968a2af",
+  "accounted_usd": 0.00014790000000000002,
+  "status": "COMPLETED",
+  "utc": "2026-12-02T17:30:41.182257+00:00",
+  "raw_response": {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011ChdJ9wYpXmzU8KCaMov8N",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"verdict\": \"PASS\", \"resource_address\": \"aws_ecr_repository.target\", \"property\": \"image_tag_mutability\", \"observed_value\": \"IMMUTABLE\", \"explanation\": \"The aws_ecr_repository.target resource sets image_tag_mutability to IMMUTABLE in its values, satisfying the policy requiring IMMUTABLE rather than MUTABLE. No unknown mask overrides this literal value.\"}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 744,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 147,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  },
+  "latency_seconds": 1.0059666999150068,
+  "input_tokens": 744,
+  "output_tokens": 147,
+  "returned_model": "claude-haiku-5-5",
+  "estimated_usd": 0.00014790000000000002,
+  "response_text": "{\"verdict\": \"PASS\", \"resource_address\": \"aws_ecr_repository.target\", \"property\": \"image_tag_mutability\", \"observed_value\": \"IMMUTABLE\", \"explanation\": \"The aws_ecr_repository.target resource sets image_tag_mutability to IMMUTABLE in its values, satisfying the policy requiring IMMUTABLE rather than MUTABLE. No unknown mask overrides this literal value.\"}",
+  "verdict": {
+    "verdict": "PASS",
+    "resource_address": "aws_ecr_repository.target",
+    "property": "image_tag_mutability",
+    "observed_value": "IMMUTABLE",
+    "explanation": "The aws_ecr_repository.target resource sets image_tag_mutability to IMMUTABLE in its values, satisfying the policy requiring IMMUTABLE rather than MUTABLE. No unknown mask overrides this literal value."
+  }
+}

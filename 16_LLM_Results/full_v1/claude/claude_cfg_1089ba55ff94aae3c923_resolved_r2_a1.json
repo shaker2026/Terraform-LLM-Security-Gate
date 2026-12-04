@@ -1,0 +1,64 @@
+{
+  "job_id": "claude_cfg_1089ba55ff94aae3c923_resolved_r2",
+  "attempt": 1,
+  "provider": "claude",
+  "input_id": "cfg_1089ba55ff94aae3c923",
+  "representation": "resolved",
+  "repetition": 2,
+  "requested_model": "claude-haiku-5-5",
+  "prompt_sha256": "0bfdf7be7e7a0066de889e28c3a7e4d3b8329ce55824d207538305b8b20cf622",
+  "accounted_usd": 0.00025939999999999996,
+  "status": "COMPLETED",
+  "utc": "2026-12-02T16:44:08.747724+00:00",
+  "raw_response": {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011ChdEc6e2XWYRN87xwQkTS",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "thinking",
+        "thinking": "",
+        "signature": "CAQS7wYKEAgUGAI4AUIIdGhpbmtpbmcSDKs8XaRIq1jYL7xQbRoMc8xmpNgUqVb+i9FCIjCBljrpHnItvHvTKuMpzGrYdicIrkekNCdXsZGIp12Q2V7wWioj6bf8x72mfFL9RCkqjAaPu/U7+EBwpk6BLUnKU5UQeKwOb37k6KUXhda1qzFezUfqHhwfppkfXReuuZhgWU5pdxPSDmS2cE399kuxnJdKG5WafvbQx9DznOn+eGG93yGxmnR1sRzlHWqBWLGCdRzlZ56sNBtBX1vciFZ8/APj/spbYkFOwu9AqzKt8V1YNjCCo2dzC3sfhp6wlzDb8C+BFHYR1FB8fkeJp3QwQxFCIKdDrR/iinhfCiIAC2RmiDS2emhcdb0kPi6C5FcKJVrGoVppzJdJVaaWIELZ7xxOjTx7VtODf/pJ2zqHAQVem7vEgcs/4eOHiCUy3NwI21LpV00a7MWSkk8tcGQt1Unvo34dcDL+94g0HaEES0mZ2dubHUF9krPXyIi1pMKiPUBDTvhmzumSfyXH//jFKZbnBtfVtOUl9rSinvl0tSVbWRlnK/9OZ3K3ozc9AU2ZPYW4TyZznFThU+2byIv7dBnoXXLsElCInNGRGr+9PO8mM3fSms8yutFsWGB5juCsty78DVmXKvifLdcR3f1/M0E3u/4orXDHcFyvK584wSpbbKa7BN+cXxnx/u4FXwVykL3Uh5gFKFDsqUbf93a4b3mglhtJRYK3YZ3gZYQuaEFk9vNMl2qLmzuaYiUYcjDbRoDwkN81rwwZwdRFXN/8+Q+8O00WxsJwpWkRMRk+Nf57N+AtwLOaJA66vTcXClIPK6jyqfSB7uCpLjtIlVu2E2Dem05tqE2k89Bxy85Lqo+Ouu4nG/+X5wiW8t8Zf3xS79cUU4F+7PpNk/ylM5AXB/5zkT0HoE3QdjU4d+0AmZ1BJ06QSt2pjJJbY2X+9w4iqpsPSMHy2eOnl8IaY8oAs0dNYwa/gE8geiaKI42CaLCuWyUpwVv7QcAuZ9tH/hX/KVftdrXnTFQ/OvCCsmpw24LcvioCI7iQpYvLE1VZGS76uBtn6EON5hwLQIjQugJWu1KqxV3VyxjnW5qQmmnckA+71UZz/GMjW3jguQAo2eWPd146XqxodkeTLa2znjWxZ3yWGA2CrgG8h/Eqd9gYAQ=="
+      },
+      {
+        "type": "text",
+        "text": "{\"verdict\":\"PASS\",\"resource_address\":\"aws_api_gateway_method.target\",\"property\":\"authorization\",\"observed_value\":\"AWS_IAM\",\"explanation\":\"The API Gateway method sets authorization to AWS_IAM, which satisfies the requirement to use AWS_IAM rather than NONE. Other method settings were not evaluated.\"}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 1444,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 230,
+      "output_tokens_details": {
+        "thinking_tokens": 113
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  },
+  "latency_seconds": 1.2385452000889927,
+  "input_tokens": 1444,
+  "output_tokens": 230,
+  "returned_model": "claude-haiku-5-5",
+  "estimated_usd": 0.00025939999999999996,
+  "response_text": "{\"verdict\":\"PASS\",\"resource_address\":\"aws_api_gateway_method.target\",\"property\":\"authorization\",\"observed_value\":\"AWS_IAM\",\"explanation\":\"The API Gateway method sets authorization to AWS_IAM, which satisfies the requirement to use AWS_IAM rather than NONE. Other method settings were not evaluated.\"}",
+  "verdict": {
+    "verdict": "PASS",
+    "resource_address": "aws_api_gateway_method.target",
+    "property": "authorization",
+    "observed_value": "AWS_IAM",
+    "explanation": "The API Gateway method sets authorization to AWS_IAM, which satisfies the requirement to use AWS_IAM rather than NONE. Other method settings were not evaluated."
+  }
+}

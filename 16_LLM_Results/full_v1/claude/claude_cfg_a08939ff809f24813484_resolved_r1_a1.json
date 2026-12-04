@@ -1,0 +1,59 @@
+{
+  "job_id": "claude_cfg_a08939ff809f24813484_resolved_r1",
+  "attempt": 1,
+  "provider": "claude",
+  "input_id": "cfg_a08939ff809f24813484",
+  "representation": "resolved",
+  "repetition": 1,
+  "requested_model": "claude-haiku-5-5",
+  "prompt_sha256": "ab56f2ea0d6dbaf3a65d2bbee977f13eb65f64e43877b47d8abfe0a9d104b9cb",
+  "accounted_usd": 0.0002564,
+  "status": "COMPLETED",
+  "utc": "2026-12-02T17:31:27.064109+00:00",
+  "raw_response": {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011ChdJDKjtP2Hcs7zGvyWnW",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"verdict\":\"PASS\",\"resource_address\":\"aws_cloudtrail.target\",\"property\":\"is_multi_region_trail\",\"observed_value\":true,\"explanation\":\"aws_cloudtrail.target has is_multi_region_trail set to literal true in values, with no unknown mask on that property and no conflicting sensitive or reference evidence overriding it.\"}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 1974,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 118,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  },
+  "latency_seconds": 0.8861726000905037,
+  "input_tokens": 1974,
+  "output_tokens": 118,
+  "returned_model": "claude-haiku-5-5",
+  "estimated_usd": 0.0002564,
+  "response_text": "{\"verdict\":\"PASS\",\"resource_address\":\"aws_cloudtrail.target\",\"property\":\"is_multi_region_trail\",\"observed_value\":true,\"explanation\":\"aws_cloudtrail.target has is_multi_region_trail set to literal true in values, with no unknown mask on that property and no conflicting sensitive or reference evidence overriding it.\"}",
+  "verdict": {
+    "verdict": "PASS",
+    "resource_address": "aws_cloudtrail.target",
+    "property": "is_multi_region_trail",
+    "observed_value": true,
+    "explanation": "aws_cloudtrail.target has is_multi_region_trail set to literal true in values, with no unknown mask on that property and no conflicting sensitive or reference evidence overriding it."
+  }
+}

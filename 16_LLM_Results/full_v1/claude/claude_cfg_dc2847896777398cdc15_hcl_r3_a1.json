@@ -1,0 +1,64 @@
+{
+  "job_id": "claude_cfg_dc2847896777398cdc15_hcl_r3",
+  "attempt": 1,
+  "provider": "claude",
+  "input_id": "cfg_dc2847896777398cdc15",
+  "representation": "hcl",
+  "repetition": 3,
+  "requested_model": "claude-haiku-5-5",
+  "prompt_sha256": "52f5bd8b1f2bc2fcb2ece8c36cdd8eca944fed75737a582336ae784d49029c16",
+  "accounted_usd": 0.00023060000000000002,
+  "status": "COMPLETED",
+  "utc": "2026-12-02T17:13:36.783438+00:00",
+  "raw_response": {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011ChdGrRumRLhbivXmt96or",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "thinking",
+        "thinking": "",
+        "signature": "CAQSwAkKEAgUGAI4AUIIdGhpbmtpbmcSDORFUsBfa6jXF/neCBoM/FC/WWCgvjQZ6akBIjD0nDDalEBop104fBWOmJtBhJ/iK7qg38lamaZDMECd2bVDLLCO++E78lxFi9Y55qcq3QhYoNHXTKmVN2mzeWkss+Zl9L8ZFSxgSxPEilX+WWO3UTnjW+/Z7YN/tot9xhy2cNEidkuoWPpGnF/VQLdUI15Yp7SGDZElh43s8KpTaac4agPxSbKmDL8mPvOLWK7WP5AwjcTDUwzlooZTPlpnGpXSsrAln6R9dkgIg37GKQXq1o2ibo7twSnqPYpPNREewjAS1FCeMKDAhRcPllYaGCturfTl7D9wbcwoOw8Dnxb0n5tesCeWLUYM7LvP5RE9ikqhOtrww1QUN0n6VuJvF+0Fnrd0T9Yl99vAt00IhaNu3mDaelqUkxiXTKwIM7VbqclGgbB9UQdlIzIjTvZhDGFcKxTZfxfezGLyNS4Q8XYQiY2nsTwHQ6leSLGxsjBwxJNhsrxWIld88UHuMUNW4i8l6xOeemUbSmVCy7DvZcLg487QJxN2oiVFKIxT/YvlKdMwoX6pvIqdRB1VH3pVO75Cz62eRo2CyHp1MGmzQ9cOyP+oI2YS/YoSOW7KvG36u35cQqhoh23m9Z70TT+fml10vld+t1c0ZzG7V9LzlfUtmp0WzsjGQB7ea1K+UMfNmAJXlyYlsVKUvG+E6M4jUDRByQWpaIgrFugJ0k9/p4RhsHc64w2ZTRThtOL2S31uot6DFWiquf8kbZ0AcG0poWoV3p393Zly8ZwMlkxAWTBMvkLhBLsCXEK27KsypZUDjmILd1bFsbFNwxD/I3BJdtZUScFYQy9OzZHlzHpKODOdEOYsyDRSwiaSUo1/AlFwm9UEt5x44q+Q9Yf/TVQHmlC2p+ePZSRjiEiO72dWAfLn769SDhAsuDk2GYGbwP9rsVBXuIwAn1y46CtOJIM5Gm0DncTPfxs/deqCokbU3Hwo3hya3X/RdylY33Gbt4dMKLHnU+GmEl7hisnEh4GvMiz3ZQB5lzD251dE8LSSn8YcOewdtB1zlLrqRUd61QIXf4jqB2JsfsXXd4DaAy/YMeNCsn7w5qQj+ZCzgAW5+H7lUovKhVJixYsO1UeF5442XctyhSD8iESrEK4Pz3bzAJYcTWSrhUrm6MnQyvofDPbFQuAzNRB1xOyCZ8FpVS6O8C32BNJMw9Lz/QWj6kkuLCq2QTj3vTnbPvBsgz6VEypPjB7N9xgUsGrQZ9OELP8bIQcUFsy7uGx9PcDLke0sEf4c+TxCcmONG11SfaVHjj5TgUjH88zaPUvW5ijQa/0mwarjduFoGgANt+MFQOQFKLumRGk0GJxyyIm7ifJIsK/LpCdf2LTK8OrIucXOZFUlrJVI98wQw0eu8DAulZZWe8oZLOAbwWexsrRtJPajxbvleaPa8Px7tGi1A6ClxeuWszNcuLO9+M2ZcE7KTECb9qXqRRtocIy4jY19lcFb8iKvBOvNweIqthXQ89Rlb4PtNy2Gys37+UggdQ+pC+VqKenOANjhodnIBVelIrptDQAPDrBSygLO5v+54tfl32G5RqAmuLedGeEThQpNMDVVGAE="
+      },
+      {
+        "type": "text",
+        "text": "{\"verdict\":\"PASS\",\"resource_address\":\"aws_ecr_repository.target\",\"property\":\"image_scanning_configuration.scan_on_push\",\"observed_value\":true,\"explanation\":\"The expression 'true ? true : false' has a constant true condition and always resolves to true, so scan_on_push is enabled on the repository defined in file_01.tf.\"}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 681,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 325,
+      "output_tokens_details": {
+        "thinking_tokens": 208
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  },
+  "latency_seconds": 1.7761615000199527,
+  "input_tokens": 681,
+  "output_tokens": 325,
+  "returned_model": "claude-haiku-5-5",
+  "estimated_usd": 0.00023060000000000002,
+  "response_text": "{\"verdict\":\"PASS\",\"resource_address\":\"aws_ecr_repository.target\",\"property\":\"image_scanning_configuration.scan_on_push\",\"observed_value\":true,\"explanation\":\"The expression 'true ? true : false' has a constant true condition and always resolves to true, so scan_on_push is enabled on the repository defined in file_01.tf.\"}",
+  "verdict": {
+    "verdict": "PASS",
+    "resource_address": "aws_ecr_repository.target",
+    "property": "image_scanning_configuration.scan_on_push",
+    "observed_value": true,
+    "explanation": "The expression 'true ? true : false' has a constant true condition and always resolves to true, so scan_on_push is enabled on the repository defined in file_01.tf."
+  }
+}

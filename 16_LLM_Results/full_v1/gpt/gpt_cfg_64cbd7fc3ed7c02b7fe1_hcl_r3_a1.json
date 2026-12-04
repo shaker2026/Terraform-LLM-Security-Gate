@@ -1,0 +1,136 @@
+{
+  "job_id": "gpt_cfg_64cbd7fc3ed7c02b7fe1_hcl_r3",
+  "attempt": 1,
+  "provider": "gpt",
+  "input_id": "cfg_64cbd7fc3ed7c02b7fe1",
+  "representation": "hcl",
+  "repetition": 3,
+  "requested_model": "gpt-5.4-mini-2026-03-17",
+  "prompt_sha256": "039d324418746df5e607d36c97e44668711eae8535209df0878409941c3a6528",
+  "accounted_usd": 0.000678,
+  "status": "COMPLETED",
+  "utc": "2026-12-02T16:45:52.143780+00:00",
+  "raw_response": {
+    "access_programs": null,
+    "background": false,
+    "billing": {
+      "payer": "developer"
+    },
+    "completed_at": 1796229953,
+    "created_at": 1796229952,
+    "error": null,
+    "frequency_penalty": 0.0,
+    "id": "resp_0db1a8ba17b46671016b104b40361887d1bc892b73d8342d29",
+    "image": {
+      "context_compression": "disabled"
+    },
+    "incomplete_details": null,
+    "input_transformations": [],
+    "instructions": null,
+    "max_output_tokens": 1024,
+    "max_tool_calls": null,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "moderation": null,
+    "object": "response",
+    "output": [
+      {
+        "content": [],
+        "encrypted_content": "gAAAAABrEEtAO9oDBE5tflCYHp1kifzID86CddEhAJUa1U9kO1nwy3hA2G9sMkoRYZhDwBGJbUzEEm68TLF-eEpvFnrUTt-ePivbEqoKozTTAyA9bXCEvtyJKf0BvT8VuZ3LB3NshBCt_nyqkwjF1NE3-Q1Ei4NwC9WyOaLMO0auKbljJ-bzG_6y8-yS3dKi2KXNRqsWEBUK6mSH-0wQZ03wDrw-4tKMBoC6IrEMMS0t7u9X_VbfMB1Onqhh1ed53cjaLKaUE8sRG9uwF6qJ0_8dfWrExPGISao-BGc3WjupwczTzus6HPHn6ywjUK_6VHeXW3fHS8KiBKZ3m2b38JjrMhERHH3BuOJ3KS_yZ3tbbDnuTWgejqtE8OCu5uFxFrMn7I9qlJwoT0MwGd4Y4BfyvDpmPcsuZK7cXP6c9_jwxmR9TiRFQ5pBN6BpFnU4vyyWtyTAq4PKysNPMz4KbslkDTXGvXWS6AMufAM-TCPpI_wc634p028eQghLqj9o_k8WxkJpRj7bVpu_h3KExJtiqxWYE2HCMdZs7BcxWfIEJamTdAd6RpJWmNQRRJApi8cbNs-N-5DU7n_qBEzRyvfBisgv83GnuF375VXT4AhoSU0hP__LKxGSscx4cXnmTtA66vFWYPPzfS9Kw9NsWB_m0mf57kzviQADWlWlia26Nd4zxRS04ReBGHDNLg6yW6VOk84FFlxZlrYx-_L4KK8Oh5bMJyHbto9778C0fXNvnlf5fF_CsE7WnEWTC-dhAvhzyXli28MAW5wj1Vgz4CNkl-PgVEwBo3_ZTJsHwTj0fPvkZdkt8pPuiA5RkKQdPJRMOUsFNAQbUPPw80_HEI4PIfF1BrzmL11Xx3XTnBYhP25QayYBoaPyplnqpwTdMbRAaElpdiGhC0l_kR0y_k8EnfK2KdoyVXTK0hAVgjI7XIc2gXDcD1nmR_WwpVPkB83QXE4jZ8-YWP2Ed-oV52UGFd1ppeWsMh6mTJdSfWsZYhgW59tMiEeNTf8k75honEDrFXZL7NenEiDkXOFx06n7guRe_EuYlBgAOKyrC5qSNTgF1gYPcUJOx2IG8TgNupLZhY1Wk5-xHCSDtSB5_EBI8UdrcdtjynfMQANypiR6_kGS-OSnU8Et0JkaD-Toazl6xKCb2-beuXQg5ZYgb14ChEj-52dKmyVCHwW5dANgX4K4weJXffClb5xj_XTct9RMQ3UcOi9VHMHv4XqiODpRB1oPrN0XThuR1q0U6GhrlLIMJiSLjgL37NbUtg2VttiLa4ibHVsDYvUzHBgeUzQfh5ZjYZZ77GEU8BkKNDz06HH1v6Kr7pvkZ1iMOkYWBH57__bxjwGXXzN_7Iub1vWBAH4HIoUUxg1-m3ou7Y9HolKdEY6lCgdVlmPhCQdCfVGf_ojEOB44Qvm78nLTkqNKo8Pwcc4vre2KHwd384L5QtSObxq-H6AcF_CCHQtJ1IRH7SKgflsMSl00td7D9BmTqKei4RCyQwxOWtxbilTx_HlqQXu5XUPmbmrVwRQsGtThcW4u2RBX4OLmpjMRqVltVvIFeHq4TZ7eU8pDZhD8RyAIw0yoixlFuTXzWhqqD_3nYnnxLYSGN49WzZF_W9pJRrdKscMfSiDS3cMB6P0n8IcMLUEoO_G9LWvCJbJkBUAfgsU8u34Ra7r1No_wkihz5fn7TSsxT0FRE4X5QnCFV5dCQDHrwLfHyx18ec8vPA9rEYR5oLdJjzseJ5TuC8GTJjYnfPaJZ9wILYIAbHpL7yLx91v8JcJiTl2K9Fnb1DO-0iKEsQbjeGAgilgiPWSQR-H4vKGFP6qAr_jv2MK8nGJiPzOAL97FDz2GUq88xFEjcGlc_Dmjq-IKlJMpwU0uYWcv6Bg3N53X0x8MkwyP_GF2Yo-Z9khDLKobnHrxYveDsiy5dLGmtSS_utIRI9VrrgZYvYt32R0A0IzE1p0FgzgaR0kZcNLGSbirFWoVpb9lnFbd0A6eJrPkaZF8E5rHXiywlMqsHra2Yvp8MR9N2xawtdwcdOTF7wT9a-tjb0IgjtplRpoeLyGRfUHN6MDe2SMzf2lEf0P1XLhlJpiPDWlvEIBsOHUZGH_7ALg-2AH_un3bvwXNuYFR0LAxX0SFqDbeQO94KjbsrmPbIAKIf0h_KjwmFd2A5_fCQR45vVud8wrlibGEwKdQ_3bLu9yLe_CYbs3qq9JMW5NxUpwK9p5ZIAZ4BMDpDn0iUc0_e8oeBeLhYvOQkcIbhmt3K1KvGL2ifLQabT4syOUkWqnC5fDULB93pMVn-4HhPSsMhdWAsqCfAmLHnXhHhLIRNMyoAezzpKk4MhD5LhNzfeMozfx8R-HF6SvDvFgV0jdW3RXfNq2lPjnuiduHfgPYx3PacYjWnEOTknLE2A7CvvJEuZ3nKp7Z4BHYQFydVxdg6Aw4FPB6MRekMuAtOjiP11esJlT_Nc9Oez8gyBIn6-QluzEdBnSA-o6zkcg_uGoeMR5bHaaCmxEDrrHDbjLD8qSPUweCqngziI58kGtaClqVBFjWIZ_VIeIa3S0PjNGeccHuPeBkEJ7exZbE1bLr4QlUqVlJeNkY4gI-ZjXctiF-OU0qnhInWXN_aVdCGASqyiqjLhOn32XT1Ck-ocQ66fVICswCJEtrRQ==",
+        "id": "rs_0db1a8ba17b46671016b104b40a9c087d19cf178e19d67fa99",
+        "summary": [],
+        "type": "reasoning"
+      },
+      {
+        "content": [
+          {
+            "annotations": [],
+            "logprobs": [],
+            "text": "{\"verdict\":\"FAIL\",\"resource_address\":\"aws_ecr_repository.target\",\"property\":\"image_tag_mutability\",\"observed_value\":\"MUTABLE\",\"explanation\":\"The repository is explicitly configured with image_tag_mutability = \\\"MUTABLE\\\", which violates the requirement for IMMUTABLE.\"}",
+            "type": "output_text"
+          }
+        ],
+        "id": "msg_0db1a8ba17b46671016b104b40bf0c87d19e1abdd59f923d42",
+        "phase": "final_answer",
+        "role": "assistant",
+        "status": "completed",
+        "type": "message"
+      }
+    ],
+    "parallel_tool_calls": true,
+    "presence_penalty": 0.0,
+    "previous_response_id": null,
+    "prompt_cache_key": null,
+    "prompt_cache_retention": "24h",
+    "reasoning": {
+      "context": "current_turn",
+      "effort": "low",
+      "mode": "standard",
+      "summary": null
+    },
+    "safety_identifier": null,
+    "service_tier": "default",
+    "status": "completed",
+    "store": false,
+    "temperature": 1.0,
+    "text": {
+      "format": {
+        "type": "json_object"
+      },
+      "verbosity": "medium"
+    },
+    "tool_choice": "auto",
+    "tool_usage": {
+      "image_gen": {
+        "input_tokens": 0,
+        "input_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 0
+        },
+        "output_tokens": 0,
+        "output_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 0
+        },
+        "total_tokens": 0
+      },
+      "web_search": {
+        "num_requests": 0
+      }
+    },
+    "tools": [],
+    "top_logprobs": 0,
+    "top_p": 0.98,
+    "truncation": "disabled",
+    "usage": {
+      "input_tokens": 406,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        },
+        "cached_tokens": 0
+      },
+      "output_tokens": 83,
+      "output_tokens_details": {
+        "reasoning_tokens": 15
+      },
+      "total_tokens": 489
+    },
+    "user": null,
+    "metadata": {}
+  },
+  "latency_seconds": 1.1991212000139058,
+  "input_tokens": 406,
+  "output_tokens": 83,
+  "returned_model": "gpt-5.4-mini-2026-03-17",
+  "estimated_usd": 0.000678,
+  "response_text": "{\"verdict\":\"FAIL\",\"resource_address\":\"aws_ecr_repository.target\",\"property\":\"image_tag_mutability\",\"observed_value\":\"MUTABLE\",\"explanation\":\"The repository is explicitly configured with image_tag_mutability = \\\"MUTABLE\\\", which violates the requirement for IMMUTABLE.\"}",
+  "verdict": {
+    "verdict": "FAIL",
+    "resource_address": "aws_ecr_repository.target",
+    "property": "image_tag_mutability",
+    "observed_value": "MUTABLE",
+    "explanation": "The repository is explicitly configured with image_tag_mutability = \"MUTABLE\", which violates the requirement for IMMUTABLE."
+  }
+}

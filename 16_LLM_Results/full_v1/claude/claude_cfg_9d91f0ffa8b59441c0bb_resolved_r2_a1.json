@@ -1,0 +1,64 @@
+{
+  "job_id": "claude_cfg_9d91f0ffa8b59441c0bb_resolved_r2",
+  "attempt": 1,
+  "provider": "claude",
+  "input_id": "cfg_9d91f0ffa8b59441c0bb",
+  "representation": "resolved",
+  "repetition": 2,
+  "requested_model": "claude-haiku-5-5",
+  "prompt_sha256": "10641619e8b391320bb0afddf2530fdf8206d57a5a376f922281a0bcf16149c9",
+  "accounted_usd": 0.00022410000000000003,
+  "status": "COMPLETED",
+  "utc": "2026-12-02T17:01:21.795709+00:00",
+  "raw_response": {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011ChdFvFWCLtJjQ2HRR5yWK",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "thinking",
+        "thinking": "",
+        "signature": "CAQS+wYKEAgUGAI4AUIIdGhpbmtpbmcSDDwwtayb1eUrkOB86BoMwb1Pv6N//X5+WVnaIjAtuuYL2dRix4CGkLgsDwIDpC6WMGEM/6d8pZCiiQ6EfygwXS2/LfJUOS5j2t18eYUqmAaVNmwiZ2jxryVMF0a8d6dwRyEmWObwZAZVpuphnx+GC8FqlqhNLeq8mxUpszHDk/QjsTA6jU28dRdI0zP235OgM3UAGkB96Og2dcYhuzMV8JlaQRm+Md/sXm5usx98GLRDwGzSJsvP2Vnae1KIePBVWjQrng20ejVJlvInmGbuExfObYBQpiItIG8GmTK9+WJTSfI3rDtsTFzFr8ykQVcJRbCdHVBYXhW+FRbKMALKFvLF1y7QDE00pjRjQ4fcVm9OXAW1bytpt6YF97ZsmuZVebyd0y5KNYyCwuVvNf4lhQvVkbalvzeOzPmFDcc6HjNUr2FSJ6yRyPlpuCvlqS6kSrTGda01rJX3P43Y+KZ7ReH3P0tMNQD5CYJK2b2JNeyVX+xB4nsRQyHz65VVJ7uMlFZX2NQqToaQUpzV2Ok7wXodxxZNEEEj9vzOQiJsYt61IGPmAV6I4GU1wAn0sFL40Xj5i0nmSnNParXy08jHuWRRX+EOYQANMDooXCGhiSznQ2dQrXdmkh6w3gxcm/NrOdQm+VgJv7laWlrV/4rneVhGIM4aFfnrpqpSqu6Jfl9sAUxC6gtrgldVN8TEc9lU7KUgvhFVPkzc4/pXgioH/NO+LYMPaj/Ijxq9mYHv0uNkjwkgiqAoH9QWZJwa1bYNMjm/eVGEM2cK3dA/cr4zZ7VBUFW6zgttNJuD+SYT3l7lUS+83XhVXeWgRM5wQ27BHYgbIgsWgcFkIFGfRFpA+GZ/q5mVZ8/URewn+W3ARc8G0W3VBzQaSdaNMH8pIOtH1QkVKuYMb2Ho8QoqeOyMubZtGUUeX6fwYVXr3xsVOljoyxEGyvVwlp0lhFw4Q9r5go2eBUoSVfsnM2jF5eLjCNmZG1rOecaqBT8Fo+9sg3E+LYfAOMb4t4Y31005m0RwScHNJaY8h6s+E24hYWEnuUSxRBRSKao3eYYZZKb6Sk1VJouSsDE29nPjq0Krv+sCKJoxRGYsFlc8qoLdv1B3JtWZ6ZSmW0UPz6u3NV9M5ibm0raxRNNAsiC8PGENbxje1Q5YRDs/NcoYAQ=="
+      },
+      {
+        "type": "text",
+        "text": "{\"verdict\":\"PASS\",\"resource_address\":\"aws_ebs_volume.target\",\"property\":\"encrypted\",\"observed_value\":true,\"explanation\":\"The aws_ebs_volume.target resource sets encrypted to the literal value true, and encrypted is not marked unknown in after_unknown, so the policy requirement is satisfied in the supplied plan data.\"}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 1056,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 237,
+      "output_tokens_details": {
+        "thinking_tokens": 117
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  },
+  "latency_seconds": 1.399123900104314,
+  "input_tokens": 1056,
+  "output_tokens": 237,
+  "returned_model": "claude-haiku-5-5",
+  "estimated_usd": 0.00022410000000000003,
+  "response_text": "{\"verdict\":\"PASS\",\"resource_address\":\"aws_ebs_volume.target\",\"property\":\"encrypted\",\"observed_value\":true,\"explanation\":\"The aws_ebs_volume.target resource sets encrypted to the literal value true, and encrypted is not marked unknown in after_unknown, so the policy requirement is satisfied in the supplied plan data.\"}",
+  "verdict": {
+    "verdict": "PASS",
+    "resource_address": "aws_ebs_volume.target",
+    "property": "encrypted",
+    "observed_value": true,
+    "explanation": "The aws_ebs_volume.target resource sets encrypted to the literal value true, and encrypted is not marked unknown in after_unknown, so the policy requirement is satisfied in the supplied plan data."
+  }
+}

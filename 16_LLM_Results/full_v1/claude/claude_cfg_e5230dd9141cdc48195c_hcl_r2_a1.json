@@ -1,0 +1,64 @@
+{
+  "job_id": "claude_cfg_e5230dd9141cdc48195c_hcl_r2",
+  "attempt": 1,
+  "provider": "claude",
+  "input_id": "cfg_e5230dd9141cdc48195c",
+  "representation": "hcl",
+  "repetition": 2,
+  "requested_model": "claude-haiku-5-5",
+  "prompt_sha256": "8a685c43868de037231bc2ed8ef15bb7e981fbf37beb408e3af5bbda80de9335",
+  "accounted_usd": 0.0002629,
+  "status": "COMPLETED",
+  "utc": "2026-12-02T17:02:21.854720+00:00",
+  "raw_response": {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011ChdFzg7ebD38NK3mwBTkB",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "thinking",
+        "thinking": "",
+        "signature": "CAQSqgoKEAgUGAI4AUIIdGhpbmtpbmcSDGcWOjV0T4T1duUDchoMkDGRticS9Oxn3F1ZIjAeDuEyPZTijyvg81OP8OKuDQiQSX8ALJTHuSkxUFW8ctzfY37Zi96YQ5bf8rKiY7UqxwnTeVxodT9EnT2l926uS3OexvKNJQj0RmedemYsPUl7xv2s2LaySqxaEjwkHdxmaO/W5oa+/nOe0vtx2A+OYnZiJO4neGXLkJhyZv3UZGIf2etdzS5gEs5LZVrLJ6jogJ4ppFofVdfBXCcm9abn00TWI+u/G4yF4Fltpzz1vcObF+en/IHeR05ngnufnvNfQglk7Pt8ASklJeGtEVOA+D2a9e7swRBNJtm9NuK04Hg4m3RmZBXKjInS57zhoy7JVt/whwYhFIRkLJxdYlXf84TvyRPHSdV1dXKwamxswVAmRCZJWFlqI+6xEzxy2Al7LGht/2H5Wtc1pVp69K0lZyIYibdj9FDS6bC1OuIL7Hj+bEhSVBRmxl2RvriiyCSt2vtXKdadwVBlIv0GnfZBbAo6FZvIx3vVOFIkt65ndALAkb9VZa9ypk0dmf+/l+bLOh4L+qob4mIgP9uEjFAuhwhxMckTY6m04Mnk+V4J1xLx150y3CQT9m63iR0REHSCnl561p5pzj9wN8rTz9c5W8p/AHfz7kRWRAdWIJABGpJu6NYsYHzMbVx5GJtxp3vdFpUGkCpBGGcf9xuIE/dNKM/Kx02zDyVgjMI217wCJx5SCwj0/MXn6n0wmuNm3PLE2xlhxarvUoXARuo53IEvlNlAVP7kJpt4Xg0LLrF7hNPtF7MQKLQmWnvGmAw4KN2+KRSkNnwFd/ZpZL7WMcQmyYN+2DRtK3fs31unGgDGR8JbEtFCfHSILiZabCoe8+DapvdRhxNjbpycYxFjitsdOsTTXRQm/bh4Mp6EGJc1Kp90thHPHBV4qEf2noYaMxmKc5UiRUe/wiN8RbXkUO1BNKe8n64WL6uBgSe6Bx8mb/LR2pX1KCr0opEYPC9u1r1Wyg12UtZbzxzWE6CTRuh1p6sHBDesBjSW2pvYtO7/PIFRturaahiXo5DSr7AZe6Z8lJ7XRQzGk9ZaCSzqM3OIJu4IOveTBb8jkNwlD4nNwfFnGNDS+dsyY+fznmqFeYtB51kCrpdUJTgIg2ur9VaDLtyEWbXAYDdHWxuHQY+bKCUnMEyVQ+ekHW3AooFNi6uXQkTU10h3XBTYDX8AMMYovGJvMV+Hq/ifOuY5BHGhCgubSWud9tX0Gz0puOK72ud75DnoOWnKVk2RRK2PzgoXvEL4eJyint461HmYotNUE/elQdiku/rHGSzqNQCPbhbNvwz/i6R0QPCsu1hCwwKij43jqZjhI9n3mp3L+lMyDwnM/GKQyo6hcsO5ov+vvh2swarnCJn/Wx6l/jYk+YrjxezTpL+jcI6LoLrJJF1L1Xs4CYGuBsYzG1oCG+BRcL0jq3vEWYRg+oVJ9fMTwmo3EaG51aVNBJzYZAp5zinJmxB01hQuq0+44v0nxZmJdQ0AZIybITY7XfasHcQMbveLEa54Tw2yurxYCkYf0jZ8UaY4s7lUPZc4/nIIsy8MbfJgiUr7sVDE10l5QLfrg1IJ7bAyjcfPJ/IRIx4bb1e/WWrpFvz6rvS9W01KxcotfS5sOP3D1bsiWsrO7M0ygerU81fGluOmasO4GcH0TI4s9v0CtdixIg382vFiH5A+z0P7x17kl9v0+reeFZuEH/0Fhan/6t/kJxu1WRgB"
+      },
+      {
+        "type": "text",
+        "text": "{\"verdict\":\"FAIL\",\"resource_address\":\"aws_ecr_repository.target\",\"property\":\"image_scanning_configuration.scan_on_push\",\"observed_value\":false,\"explanation\":\"scan_on_push is set to var.research_mr_0, whose only supplied value is the default false in file_02.tf. No tfvars or override is supplied, so the effective value is false, which violates the requirement that scan_on_push be true.\"}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 719,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 382,
+      "output_tokens_details": {
+        "thinking_tokens": 242
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  },
+  "latency_seconds": 2.0451746000908315,
+  "input_tokens": 719,
+  "output_tokens": 382,
+  "returned_model": "claude-haiku-5-5",
+  "estimated_usd": 0.0002629,
+  "response_text": "{\"verdict\":\"FAIL\",\"resource_address\":\"aws_ecr_repository.target\",\"property\":\"image_scanning_configuration.scan_on_push\",\"observed_value\":false,\"explanation\":\"scan_on_push is set to var.research_mr_0, whose only supplied value is the default false in file_02.tf. No tfvars or override is supplied, so the effective value is false, which violates the requirement that scan_on_push be true.\"}",
+  "verdict": {
+    "verdict": "FAIL",
+    "resource_address": "aws_ecr_repository.target",
+    "property": "image_scanning_configuration.scan_on_push",
+    "observed_value": false,
+    "explanation": "scan_on_push is set to var.research_mr_0, whose only supplied value is the default false in file_02.tf. No tfvars or override is supplied, so the effective value is false, which violates the requirement that scan_on_push be true."
+  }
+}

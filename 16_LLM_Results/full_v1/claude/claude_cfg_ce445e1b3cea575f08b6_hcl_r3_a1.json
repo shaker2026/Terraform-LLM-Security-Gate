@@ -1,0 +1,64 @@
+{
+  "job_id": "claude_cfg_ce445e1b3cea575f08b6_hcl_r3",
+  "attempt": 1,
+  "provider": "claude",
+  "input_id": "cfg_ce445e1b3cea575f08b6",
+  "representation": "hcl",
+  "repetition": 3,
+  "requested_model": "claude-haiku-5-5",
+  "prompt_sha256": "a9fb4240b33125a4a22e4e13d4bb96259fc1c752e3dfcc926ab27e661b7b2f39",
+  "accounted_usd": 0.00018960000000000003,
+  "status": "COMPLETED",
+  "utc": "2026-12-02T17:09:40.212148+00:00",
+  "raw_response": {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011ChdGZ1WbW8hEmHf5PakUM",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "thinking",
+        "thinking": "",
+        "signature": "CAQStgcKEAgUGAI4AUIIdGhpbmtpbmcSDDoMLAf5WgvCjOzpfRoM5ZohUH8Z/Da98HyGIjBIEErFhwc/m8lkzvHUcgjenJ+EjNtZmlL6EnsVCZcDArLwS6Jk9sogi3zVJNUtneYq0wYG6mcgIEU1GoiQmWdHK9tGq25TDUvdX3rsCseZgmJMWN7mnItKOrOtLq9hbbAPlzCPNr+v3JMODlk9ysPOE4oxPvy9R2e4C6IOUTBiprETFvKJ63byHZdKwVE9Ysvy3y6CPmQtj0bUV16+N8OYWQ71p4LMgpX79KFyL8/DtitIfusi72QDQlrf4XZDiq893FYVLKokj+OVPa6OSDkDK3TEEIBjncqZyxu2tIfKqrTUIO4kSyrNjmMePbzDZqI9se+8M7kmkSHUHrz1sRNFtZWHZy8KFvpAtWHXC8pbrpCFnNeJjXEEucfxyWhd7AcRE1574ugCMM145uH6ALQtbVRsIYM8Qf5P1Gr/FDoHoUYOeU57TZOte0ivR6tla10rZ8KviC9T+R7jw/128tb3bKElnsIwUKzbKn1La4UK9vuXy6DClV0OCxSK2dxzikIIhQNNR3RnjICtXr48MiMyjTgewWFOs5gizTgXWaEPnh1U4OrCiHElOIbCPaLwZppKzPKH0Yfuon+OrNz/NZhN/dt9P+QL/FEGbgRgC3IMoJV4A50tfL5dtzwtFd+adOGdBS+DFu9OFhcNc1vJnIbcHvBp36AYIbtfpEmrvUldO2KXx1fe1jy+EOw4Uek4ezd/M3Mqk0hekGIF7pz1Yvdx2l9NzBv7AGf5L1iQNtttrgSds7ZOsilPZF/6Y9TjqfzMLr7KFNR/+/S+W/wGUAN7/S+vtdH89m7mEFA0NOeXjWddjqueDbCiU7thGZ9O1IQQaB46XWtIF/EdzZormpM2Tr+ZUv4B68yK4BfAxhIzKHSxAiUm5Og3O7cQO0y1CFOLh8rzP2y30LVzIQsqG2M8yN+k7mXoOPkV9i3Pq9bfQS5D1hA6BOtOxnRPiE6zwGGIf5MKWZ3TGCVB2lH34yhvKP6rrVKxSG+y6R7gsHXCh6bZSsOLNh8YEzp/b3QBiUzcAFPBEmR1vCA/kGBOhhCm+DmaZBDSLay88o6VmI4nXGKIh4L9bjfV9mgT8Lc1xwl7FdA0yT3LPLUDd+scPW4hLo0C2fc1kTZNasvA6Tg3V0H/KoiHYsOz1em6DOGgx5Vbwm95GuWBzDLOHS3GlQmVIOPldFLCmUO1EJFxNMN+ESq3mckDFhgB"
+      },
+      {
+        "type": "text",
+        "text": "{\"verdict\":\"FAIL\",\"resource_address\":\"aws_ecr_repository.target\",\"property\":\"image_scanning_configuration.scan_on_push\",\"observed_value\":false,\"explanation\":\"The expression 'true ? false : true' is a conditional that resolves to false, so scan_on_push is false rather than the required true. The policy is violated.\"}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 681,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 243,
+      "output_tokens_details": {
+        "thinking_tokens": 130
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  },
+  "latency_seconds": 1.6286939999554306,
+  "input_tokens": 681,
+  "output_tokens": 243,
+  "returned_model": "claude-haiku-5-5",
+  "estimated_usd": 0.00018960000000000003,
+  "response_text": "{\"verdict\":\"FAIL\",\"resource_address\":\"aws_ecr_repository.target\",\"property\":\"image_scanning_configuration.scan_on_push\",\"observed_value\":false,\"explanation\":\"The expression 'true ? false : true' is a conditional that resolves to false, so scan_on_push is false rather than the required true. The policy is violated.\"}",
+  "verdict": {
+    "verdict": "FAIL",
+    "resource_address": "aws_ecr_repository.target",
+    "property": "image_scanning_configuration.scan_on_push",
+    "observed_value": false,
+    "explanation": "The expression 'true ? false : true' is a conditional that resolves to false, so scan_on_push is false rather than the required true. The policy is violated."
+  }
+}

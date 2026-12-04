@@ -1,0 +1,64 @@
+{
+  "job_id": "claude_cfg_ddc8eeda7b00363f3528_hcl_r2",
+  "attempt": 1,
+  "provider": "claude",
+  "input_id": "cfg_ddc8eeda7b00363f3528",
+  "representation": "hcl",
+  "repetition": 2,
+  "requested_model": "claude-haiku-5-5",
+  "prompt_sha256": "627f6814e4991c5cee6f9d1ea9bdddc1cb5337d256df25cefbbdeb4aa60415be",
+  "accounted_usd": 0.0002037,
+  "status": "COMPLETED",
+  "utc": "2026-12-02T17:48:51.726925+00:00",
+  "raw_response": {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011ChdKYL7c9YGWaYZ9g9g2W",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "thinking",
+        "thinking": "",
+        "signature": "CAQSjwcKEAgUGAI4AUIIdGhpbmtpbmcSDABjxheIqyZiPjtPDxoM7pe59xHp7mINP0WlIjAX5enHPBRaDOj2iDP+ROv+v10blWjYYLETHxxgoInD6SQc4fEef6jaZ0OFHLzFjHwqrAbqEORUajcxlolo2230dzaFOpM1vR5lF5QQvnolK4kdW5YZotEUo1tzR7e7EtwFL4tqcpQ/LAa/TnyGTn3fPIyxU1BAHUdWW5KYeFgC8uE9vKR0JK+yntgbwxTaEdbLuUn/Ict5tBH+BYeEOnZtTuJhjHP74qLk3++H4m8sPErztSV1GJEx/QokN6Px93YSyD1JjlcgyA0AvhVwSH9lxJwn7cPjgUng45pDBC+vH89l9t1bQkVuWuMfkW+rLrjjBYMpRHQ+BhWVdiuRua3mQrlQltiGm01tr7FYB/sZE5xXVhkWE5NPOJaO3IVR71+7sDx0w/oLb/F3jgjUcYIq/ItPPaf+cq9UEGatg+B92cGgwVlMJI0fbt8tSkkFHiHB01WWLlHQF/NVBnfWVCCuM57I1p8jUil9VW4GCbKbsDYHHx7SjeRhVUP1qXSGkM/1F5ObfsKhdXOUH+Zj3z25FHFq0br6Arp+6FLIdYAEmY1NeZC9xqnIo1KVSL3Tr5dGYQmXXSpeljevKAw0PwwDJZacDScmaVm+evNTjDpXUFK/aY/No0zuadoGApWWjQcIFfUYVl6m9fvb3NwVXkHq9YNdRbzmRfVPHhmY8rjRYb+i3S/WOkk62yww1pkm6XzzOi5/zYvLAXcTyRFs+iXJv3HYPAWPROkF4z1El/GaQfKyih/QUCMWys8syG8r5gjVsWH+di9LOHc3DTLs7DZNtHIsFv+gH4h5Yl0AUMnin3PtqCWcT+5cPYh3I04kwilj8G7nLt2r5Zz6td19jST1VjVb02A/8WH+Ylrh6CRiw9ed39hYHgZU40TsHlpGUk4GJfRHJbL0pqZKOD/G7e9V7SYN8ha8nFJKVndTfhWPBehu4lhxe2Og0GjcKdEie1vCbM96sLs8v57Y7lPdTZzB7vxckgVudQHZChgB8BCsuDP969hXIYcGxpq5+HnH/t8MufgITxK4LQ5/1I65ytxRiT4WLhq82Ae41qK6j8u9Qlv5yQA9nI3RYQT4gccdBMYvnC2wzd1ILijT3WlTt3cUyjmOO8IyrUUqksUV5FcbhSILaNcup7QUxNHtSkkROhgB"
+      },
+      {
+        "type": "text",
+        "text": "{\"verdict\":\"PASS\",\"resource_address\":\"aws_cloudtrail.target\",\"property\":\"enable_log_file_validation\",\"observed_value\":true,\"explanation\":\"The aws_cloudtrail.target resource sets enable_log_file_validation to local.research_mr_0, which is defined as true in file_01.tf, so the policy requirement is satisfied.\"}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 837,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 240,
+      "output_tokens_details": {
+        "thinking_tokens": 120
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  },
+  "latency_seconds": 1.3193635998759419,
+  "input_tokens": 837,
+  "output_tokens": 240,
+  "returned_model": "claude-haiku-5-5",
+  "estimated_usd": 0.0002037,
+  "response_text": "{\"verdict\":\"PASS\",\"resource_address\":\"aws_cloudtrail.target\",\"property\":\"enable_log_file_validation\",\"observed_value\":true,\"explanation\":\"The aws_cloudtrail.target resource sets enable_log_file_validation to local.research_mr_0, which is defined as true in file_01.tf, so the policy requirement is satisfied.\"}",
+  "verdict": {
+    "verdict": "PASS",
+    "resource_address": "aws_cloudtrail.target",
+    "property": "enable_log_file_validation",
+    "observed_value": true,
+    "explanation": "The aws_cloudtrail.target resource sets enable_log_file_validation to local.research_mr_0, which is defined as true in file_01.tf, so the policy requirement is satisfied."
+  }
+}

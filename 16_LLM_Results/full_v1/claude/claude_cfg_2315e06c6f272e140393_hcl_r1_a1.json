@@ -1,0 +1,64 @@
+{
+  "job_id": "claude_cfg_2315e06c6f272e140393_hcl_r1",
+  "attempt": 1,
+  "provider": "claude",
+  "input_id": "cfg_2315e06c6f272e140393",
+  "representation": "hcl",
+  "repetition": 1,
+  "requested_model": "claude-haiku-5-5",
+  "prompt_sha256": "cb8bcd9edafcf055bc119248f0efd695dedcc68a47f32bc1351d67fbcb5ff44a",
+  "accounted_usd": 0.000245,
+  "status": "COMPLETED",
+  "utc": "2026-12-02T17:07:42.656614+00:00",
+  "raw_response": {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011ChdGQKhUs6FarnYY7NVhv",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "thinking",
+        "thinking": "",
+        "signature": "CAQS6QcKEAgUGAI4AUIIdGhpbmtpbmcSDBaWEDTKxLC4FWTpChoMBOTiEx7ItHSv3305IjDc3BKPA6RzN4zkpplYHzVqeJHOsplYdOC2q6hQFAERx+LT+JpLwPpo0blRzqkt0rYqhgdMf8atHirUVl54x7sNnniSKkOYgaqPH//14CvyH61rYb+HMSrXKc6nghXoG7PH1vTCV9wDqJg0ZSw83tzI/95lMx1FPGzae37kwQ/UAs3j4FthyNkuiawMvh9reVTGqlgOOTVh5moISEe/fFgYx5pa/kW8Hi+SVYYxQX1vE/aXJcu5VrzTNDZGVxPSPQiXB+iQDDf0Evc7xSVfV6GPi2c865am8Oh4cIW/+IpEtmFR+GZh/YowCZrVYb6344p5kqPUdRtnh0q6m6AHeaZ91U8PXClEOdEy9z15m1r/hfdfv5ysv6sK//1L+WSph4nTtLf0+1D+IeJ8gTy2kw7a9I1gNc0n7jpPk3bwVVx7EMKACWhL90In8d/5YBJXwEv0jLHfHwOSOYxZe/+Z1KDzsmIYXJZnoMaTLWeC5BuIocKLNWvfhtxqgc79VVu5tnQCxSHIM37Umc64XvMP8hxMdvbQWHO2X/0qSROhXO1FjR/MYNFHGnM50TRphvl8cQ0d95+xfVFRtDUOqut9H91c1kxhG4eGwh89gxTb1rt5nCHmz6OxDF9yCrPEo57+nXyuUX65PcmZm4yERnoq8qOsIJxWAQM+4ZqkmW8v8zB8He7PeW+GokRSZRGTTNggLe0lYXc78tQTQdRMECg5yDU6ekM6H8aHWm2hO35fM2xKkoteRK058GX2eCAlMBcFpHjeweaYy0vijC30ujT0nyNhxesGw7BrDg0q2sIxmuLoh2HY3wC8tNfcNSfm1oyfzag+Bpnlbe5sa2hUP1RjorySLoEtdcFv9TI7WOSKgg0NBh7cQIRmPXEQA9r5CE5ZHL6DVFT9v4agIt3Vc9uQKwUaXJ2dp6X35qzgjh8Q9vfwtBnj/K8JUkvU0In38NwH7cQ/YZ1vjDfFttNZW6QYnLNjGR18lnMMwFwfyWCl3uIEpRYvyQ0BMqRLZFmYoSR3VLES7FH5xjI04h6765YRYj+EVWOeFYFj5V2/A+DqzJlA0ssF3QIOdz3i5tDerxaQny4MCm5nguj1TBhmB+jflhXw6jmtmFcDlUNw+wCqip0DM+8Xxo6WLZZtfDoWuFHLsY5f3HpGuHRa9fDEJHIvztncrT3rWaXuQF5NqHRpwiRGu4UtudAWA9mqkcFBCiSWLty2tHJze6AkPgj0ekXZDxnBXgnWrP47fCJ3dub6X3pwjKXrsQkXeQIx8RgB"
+      },
+      {
+        "type": "text",
+        "text": "{\"verdict\":\"PASS\",\"resource_address\":\"aws_cloudfront_distribution.target\",\"property\":\"default_cache_behavior.viewer_protocol_policy\",\"observed_value\":\"redirect-to-https\",\"explanation\":\"The default_cache_behavior block sets viewer_protocol_policy to the literal value redirect-to-https, which satisfies the requirement and is not allow-all. No variables or masks affect this value.\"}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 950,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 300,
+      "output_tokens_details": {
+        "thinking_tokens": 160
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  },
+  "latency_seconds": 1.4329955999273807,
+  "input_tokens": 950,
+  "output_tokens": 300,
+  "returned_model": "claude-haiku-5-5",
+  "estimated_usd": 0.000245,
+  "response_text": "{\"verdict\":\"PASS\",\"resource_address\":\"aws_cloudfront_distribution.target\",\"property\":\"default_cache_behavior.viewer_protocol_policy\",\"observed_value\":\"redirect-to-https\",\"explanation\":\"The default_cache_behavior block sets viewer_protocol_policy to the literal value redirect-to-https, which satisfies the requirement and is not allow-all. No variables or masks affect this value.\"}",
+  "verdict": {
+    "verdict": "PASS",
+    "resource_address": "aws_cloudfront_distribution.target",
+    "property": "default_cache_behavior.viewer_protocol_policy",
+    "observed_value": "redirect-to-https",
+    "explanation": "The default_cache_behavior block sets viewer_protocol_policy to the literal value redirect-to-https, which satisfies the requirement and is not allow-all. No variables or masks affect this value."
+  }
+}

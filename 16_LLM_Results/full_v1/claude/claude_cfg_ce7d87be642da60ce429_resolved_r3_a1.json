@@ -1,0 +1,64 @@
+{
+  "job_id": "claude_cfg_ce7d87be642da60ce429_resolved_r3",
+  "attempt": 1,
+  "provider": "claude",
+  "input_id": "cfg_ce7d87be642da60ce429",
+  "representation": "resolved",
+  "repetition": 3,
+  "requested_model": "claude-haiku-5-5",
+  "prompt_sha256": "b1407a9ab78fee67b90725e8c47aad5246702cd4c38e75cc7a2038169b871fb6",
+  "accounted_usd": 0.00032189999999999996,
+  "status": "COMPLETED",
+  "utc": "2026-12-02T17:20:37.565637+00:00",
+  "raw_response": {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011ChdHPSrRqnDpCUthZEJPK",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "thinking",
+        "thinking": "",
+        "signature": "CAQSlggKEAgUGAI4AUIIdGhpbmtpbmcSDJmxKfrZZ+CaGxLfnBoM9UiZ2QnkyBVCmy+XIjDmpOzXdDM/8DJvsfdkoHt8/dxexh4I+ONAnBZsuXmkNHm00IeLOVURCXFAP76SejsqswfhdBDUIsbNIZxmWoovLzUqmoy9Yfs1uVAK5ENpgdSVuTH2SsDbGMegAwSgsxs71pxWl+drDRS4aJfLj4Wvi/vIovv5qWI9UPx/fuKOsuOGOvjV/WE0JzTSP8KzpuT3pbUTF6YypqMD038ZQfE2QH53gwg4CpmDVD1U02S62190yfnn+Jv1KV7AGXL2snSL/2cg8kcocF8s5yPqCCdVQiwzttZ3Wk66aDDRdq6+E3V0UyIOy7hmFx+kDOziv+xlzYrqHlCFK2u9F2RBVIDoMe/34Eedi3xOEfndamWcM0teGq7IpGXSJKbkPAtw/nbR3ygyoVfG5EC/WR90NhdavXWmMgdFbbjkvdg5nJcZe4H1YQqlOrzdcf1ul205V5/N2jaGl46+jzLHzB4GPW8+GRNkjJ2dxYcGQgOymCeQodPQmXZjX3Qv0DSd7u3B8H8RQ3SnHAFtmZ2gcCme/YaVkDTyT6oh0PVg+mdECDeViWHw+FyZzKgBoVxqwe1mBpwpAZIDmR5DGiKcusToWbeg1NkucepQDRsGohONnwq4G1nA6lshPlL1OjeyXfUHKTAFQpc5lt5ZlbH9hAAq+TuOC6CxKEg/eVurJoIbY7FlyqcJ6OyY9MaYd31VfxmQem88o7PKStRBmPCBp/yaZry+ovUY/CToyYY/NrEfihLGFbOEg8RI4adQ/H3VfTv/iYWeL87i0GR10xkhkhE6uKRfEwa7H/nNMeabpB/yuykXqz9tCjN6oQXNnmeq4UZrGjXzJRa/80+Os8vXhGSrSxAz/E35BzDiSq8jPOWcu3Csxb2u6NPwlF5L+qFrQIWIf3XgDIHDkCdfMJxrqt8gbKNZiP/+dOEnobvBCnyQTmjyBrmHq366iGVf+JWw4LDjA0Ed+oLo09F3jnJDPbs7daKjwussbs1sLwPu1vouE43xsU3OALCBzl59ilsgv5RCbMX63sV7A8GNBcxFUpAT39VxUWVYvj37OEP+I+BcsIRvAnuUs6jZ2ouFzi5iex8tpsqZz34SE7VAZuLQ7jypxffMLzM/S6rvjDhXmE3VyVed36/Qy0y2aAFmgk6MCUqAllRoYx9DKkFub/5D5Xeu8xyahbVRhGcBKtS63jSAx4kIP29A3k6fv/qO/39QqKrV6r9endqCa+QnO7kzQA6EIzAxZSGStd0VQD7mYvcr4EAxc+T5dluusMLEXfi/uV3rHYVsYMf7ZASdBPxJC6VazX4Wa1PhRFsrNtrR+39TmcnvzC3iU7/6bxgB"
+      },
+      {
+        "type": "text",
+        "text": "{\"verdict\": \"FAIL\", \"resource_address\": \"aws_cloudtrail.target\", \"property\": \"kms_key_id\", \"observed_value\": null, \"explanation\": \"The CloudTrail kms_key_id is null, and its resource_references only cover s3_bucket_name. No direct reference to a planned ENCRYPT_DECRYPT KMS key exists in the supplied data, so the policy's explicit key requirement is not met.\"}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 1614,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 321,
+      "output_tokens_details": {
+        "thinking_tokens": 176
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  },
+  "latency_seconds": 1.7083586000371724,
+  "input_tokens": 1614,
+  "output_tokens": 321,
+  "returned_model": "claude-haiku-5-5",
+  "estimated_usd": 0.00032189999999999996,
+  "response_text": "{\"verdict\": \"FAIL\", \"resource_address\": \"aws_cloudtrail.target\", \"property\": \"kms_key_id\", \"observed_value\": null, \"explanation\": \"The CloudTrail kms_key_id is null, and its resource_references only cover s3_bucket_name. No direct reference to a planned ENCRYPT_DECRYPT KMS key exists in the supplied data, so the policy's explicit key requirement is not met.\"}",
+  "verdict": {
+    "verdict": "FAIL",
+    "resource_address": "aws_cloudtrail.target",
+    "property": "kms_key_id",
+    "observed_value": null,
+    "explanation": "The CloudTrail kms_key_id is null, and its resource_references only cover s3_bucket_name. No direct reference to a planned ENCRYPT_DECRYPT KMS key exists in the supplied data, so the policy's explicit key requirement is not met."
+  }
+}

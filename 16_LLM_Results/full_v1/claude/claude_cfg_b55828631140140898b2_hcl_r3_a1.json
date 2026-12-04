@@ -1,0 +1,64 @@
+{
+  "job_id": "claude_cfg_b55828631140140898b2_hcl_r3",
+  "attempt": 1,
+  "provider": "claude",
+  "input_id": "cfg_b55828631140140898b2",
+  "representation": "hcl",
+  "repetition": 3,
+  "requested_model": "claude-haiku-5-5",
+  "prompt_sha256": "ab02799a9d669b73c2ff398d45e1a43b96c7f8a3cbb283c7a2f3017e36c4f806",
+  "accounted_usd": 0.00020119999999999998,
+  "status": "COMPLETED",
+  "utc": "2026-12-02T16:49:11.217956+00:00",
+  "raw_response": {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011ChdEzQ48sdZYpX5xNzxcy",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "thinking",
+        "thinking": "",
+        "signature": "CAQS4QcKEAgUGAI4AUIIdGhpbmtpbmcSDLWCVhT3aBDXDQsjkBoMU7ayWRqEx1OBot3sIjDVvf/749Qq/Znqy7bdDv6dTLwKU3d2Z9fz4sLpGxoZlk2MFGldWkT63KeFPgPh67sq/ga9+hybDlCjFeSCaR5zt6omY5/2zWo4yuf8lvPHVB/qtCd4aEqdJWHhJ8IZEL/VfKY9RZW0fg2voGF5+0tYmVf3JUf0uCYgTQ8AB8SE7bCQQO+BV2fP+VqUhgXAvagiwbZkmgj96Mgw9oOH6XMO6HMWxAxS14eK7DomrA2UkAgzFYqNuxx329p0si0SzmPw9nhmjTQNIyGbXSVaUJpzoG8xNedoFyhyn5bmsbQn1AjDepXMKpP/SoBaUK6jrQ2/LzKtCeCRhVfAgZpcy0nC49PlgJrD8IwKfhlNGBvQEtRx52Xsv1foUb1KSC1g1ElSDmBVhYnO0y3U9rKWkKAGbhE6urNT0IJ/RwJCLHdiCNP7S9SEUpCaiOMUn4ru8PNGazUgnW68b7IHirHRiH0oG4T+6I1HoAm4ECgClnCK+GVCUvmCrCij5KGQJdcTkbgddGkalx02Ky08tclG/bWIbvulM/2FlxvVWhKsEKMqVxuXY/GGiXyGAArd0y+B7lBK/G3jgW6C+Z4wHv4keQbvKGeCI07PU1Dcm/DqE7Unz39YR0+Nb8tqtrtjlPb8ZJxZMIAJ0kZbcBIt+vaHmNG2bhnPBFTY0F6zE2QNChYIr6zsHioddbK4pH3V9TZZkxG4uLkUkoHEhZRMi+QTOlWGnI+KvdSolWI0V8JFYuzB14WWdkqAxvmJqQf+UATq5jOb/oUg2xZOGZoZQf0tqa7XDb/XVhcvVNbIuOWe8HnZ687mA8WS0x6DOEwyX06PpV4yPKQocvkGVUBeUxNVJP5HJEuCvfnzSZMwsZJBdSj8LsUUaj0Ys+0iXNE1WzXRh9irZIyHu1vCAkKOFyZR3KehmuzDVlsbJan/BcXVtGMgQ9Bd6KGj4z6Xp1Nd1ZyKZ/Tg8gnldq3WZae/AjfdY0hm8MOSpxtsag+U1C+gBAuxzcu1jjDgdarB2Gx8OJQWjHSkTv8a94mZvB2uPqXlOrw2PGIA24apQDiI97Hzj/CB239t7v0YISOCUjXB636tbEUlu//bAtUHhbfhFn3+ykB/LsydMVBF4R29MoQypWCXaz0I+zWqBeKT2CRUz3VN2c0DdDvXiufmH7th/YLKNNa2jpccZ3MPbISndF1rd8Lh73eQALYxkGkIvl8r0sDSmhD0wGIve21Gsg5cxFfVo5jirJfSa30Gkjo/i8PvlRMpTkoYAQ=="
+      },
+      {
+        "type": "text",
+        "text": "{\"verdict\":\"PASS\",\"resource_address\":\"aws_instance.target\",\"property\":\"metadata_options.http_tokens\",\"observed_value\":\"required\",\"explanation\":\"metadata_options.http_tokens references local.research_mr_0, which is defined in file_01.tf as \\\"required\\\", so the instance requires IMDSv2 session tokens as the policy demands.\"}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 717,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 259,
+      "output_tokens_details": {
+        "thinking_tokens": 141
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  },
+  "latency_seconds": 1.629868899937719,
+  "input_tokens": 717,
+  "output_tokens": 259,
+  "returned_model": "claude-haiku-5-5",
+  "estimated_usd": 0.00020119999999999998,
+  "response_text": "{\"verdict\":\"PASS\",\"resource_address\":\"aws_instance.target\",\"property\":\"metadata_options.http_tokens\",\"observed_value\":\"required\",\"explanation\":\"metadata_options.http_tokens references local.research_mr_0, which is defined in file_01.tf as \\\"required\\\", so the instance requires IMDSv2 session tokens as the policy demands.\"}",
+  "verdict": {
+    "verdict": "PASS",
+    "resource_address": "aws_instance.target",
+    "property": "metadata_options.http_tokens",
+    "observed_value": "required",
+    "explanation": "metadata_options.http_tokens references local.research_mr_0, which is defined in file_01.tf as \"required\", so the instance requires IMDSv2 session tokens as the policy demands."
+  }
+}

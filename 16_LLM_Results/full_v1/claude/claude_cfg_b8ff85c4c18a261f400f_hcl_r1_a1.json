@@ -1,0 +1,64 @@
+{
+  "job_id": "claude_cfg_b8ff85c4c18a261f400f_hcl_r1",
+  "attempt": 1,
+  "provider": "claude",
+  "input_id": "cfg_b8ff85c4c18a261f400f",
+  "representation": "hcl",
+  "repetition": 1,
+  "requested_model": "claude-haiku-5-5",
+  "prompt_sha256": "784ebe9c8a4ad1abcfd53075c931a4a8ba4817608a72c38057bde7ea1e6f509d",
+  "accounted_usd": 0.00022210000000000003,
+  "status": "COMPLETED",
+  "utc": "2026-12-02T16:43:22.736699+00:00",
+  "raw_response": {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011ChdEYhwSDb5apnTShskxb",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "thinking",
+        "thinking": "",
+        "signature": "CAQSlwkKEAgUGAI4AUIIdGhpbmtpbmcSDEt9mr3a1CauxUGGmxoMHPbLrU/bhtSWoxSuIjA4WzuJwc2eI+5RmWC0M4KM1QJEWDZubnLpCxGWUnfOY4kv3M9HRWra4NXrk86WAR8qtAiHQIKMSe0E9Wh+zDksi8EnfO+nqVf6n+Bcu7w02lvN733cFe35CNWTIG/1mZT6oXihRlAr2zL2dfuMEB0C48KwuIriP4H7bkW1mBstXpYs3z8FFofYNd6eJ6/1KXYPf9zHQqlCQADL7D+yY40cpdxiJt4i/Ejpb2UARUesuxm1PBjXNKvIRN+9d01R/3BtoQOi7UrN90RsLW2hTxir46XOPhxCcERcaLt+9h8i50RN/CrWUMh8mduWqJKBK4NhhZwlvgAmUHtf25XWt9bsUHR1C6vaa4GkUMCg7SdyUfZklL935qAQLWi9gU72tUCMnMPGh640A/DW72MRKOCCS8WGnuYIMMHdIw30hPYScLLmZQjC5hRDU5UhvHhbayVipTLyQzBVJG3LqYL2JeSp9gBDfc7gwY9iQlrz7TvTjkxP7KmIrLivz7TLN25CowopR4UZudqeCWcayP9RTy5Hhgo+ptw8jJYcz/t725/o64ia4CNFoLS8/FdAb09efSUcriv/v30/II+DOikhtN3gDhq9RK5AigVRBwWjnvXxPWHYJtNKyw6NvyiALm1ln6fg1HcZj2/XR0VGyTneJ33PdFRyoOG1/1NNt+eyCSYafE+SQ1lPfxPmSlQoCAKcqGK1HsONXaju5EDZQIuSezh7CcfAOIkwDpe+Le9zYwlFsV5zp5yBMdZPD4hTXoCokJbMsGTfT8nRDiUs3llYk37S7Z1TsC0vjq7RoHJGAWYkHe/trLliNl47qRmK9rF+/VV2K9oYuXJpfUduKrafO4dBtk7l6O81NO/ZewcuefkAMuZGTAwAQZ3OJB0W1B5aNMteu4PkA43+rMmNZsqKU6thxyA64qYicmmztGGqoI3RA+tlA786TpMSyVS/9+akrDhK1RsHMidlO1MvQuU+sPb7vvIw+EzjctG3iUG6af6cfQfot0q+k63y1zxzyb6E7d/oPf7deqeoNuLjI+UZMYEtjeiF/Q3LwxdEmao3/WABKOpIOAzjMD564Bqijfs3dtOeH8BeurbjiMBy2A0OsoPHvETf67+lVOkPMYSfD3xK9cLWSwM61MZUbjy62EwfwfoePtyL+lPM5pUr2tI2rkqEG969ngBI2rHXD11Pse9bc2aQHWVYLuJ52CW4Fg+Ox5KOWWWKI+jo4zJQQWZTxVUegFmO3X36/uYiA92+6RyasFC37/MD8zdolYOtINfxMA2c8fJ3wKKuNIV0Rk6+Dz4bXDRCpaCrpw+KYt4N/i2YXQaMzZgQD4hJdMrDA4YKnwWpYToc3PqlQDaoDovdvp9AJmhS9nfv3G34YBzDmGuyjtedrb8BdjnGQyCs87PXJ9GYRe+xzL5jW6hWOJHbDRHTccPzAsag0JWaiPK2GskeTAYgU/iwTYMdLLBHRmhAOaI76wlOpTLCn2SsbGo8PMwb3xvzErMrAhgB"
+      },
+      {
+        "type": "text",
+        "text": "{\"verdict\":\"PASS\",\"resource_address\":\"aws_db_instance.target\",\"property\":\"publicly_accessible\",\"observed_value\":false,\"explanation\":\"publicly_accessible is set to the expression 'true ? false : true', which resolves to false with the literal condition true. The resolved value satisfies the policy requiring publicly_accessible to be false.\"}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 726,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 299,
+      "output_tokens_details": {
+        "thinking_tokens": 183
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  },
+  "latency_seconds": 1.7130557000637054,
+  "input_tokens": 726,
+  "output_tokens": 299,
+  "returned_model": "claude-haiku-5-5",
+  "estimated_usd": 0.00022210000000000003,
+  "response_text": "{\"verdict\":\"PASS\",\"resource_address\":\"aws_db_instance.target\",\"property\":\"publicly_accessible\",\"observed_value\":false,\"explanation\":\"publicly_accessible is set to the expression 'true ? false : true', which resolves to false with the literal condition true. The resolved value satisfies the policy requiring publicly_accessible to be false.\"}",
+  "verdict": {
+    "verdict": "PASS",
+    "resource_address": "aws_db_instance.target",
+    "property": "publicly_accessible",
+    "observed_value": false,
+    "explanation": "publicly_accessible is set to the expression 'true ? false : true', which resolves to false with the literal condition true. The resolved value satisfies the policy requiring publicly_accessible to be false."
+  }
+}

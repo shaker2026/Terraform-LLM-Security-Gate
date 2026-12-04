@@ -1,0 +1,64 @@
+{
+  "job_id": "claude_cfg_f2749386f5a596a01f06_hcl_r3",
+  "attempt": 1,
+  "provider": "claude",
+  "input_id": "cfg_f2749386f5a596a01f06",
+  "representation": "hcl",
+  "repetition": 3,
+  "requested_model": "claude-haiku-5-5",
+  "prompt_sha256": "098acc4d4a603cae7ae229b6fa9ad3752e49cecbf6bbda5ae47babcf805b9149",
+  "accounted_usd": 0.0002697,
+  "status": "COMPLETED",
+  "utc": "2026-12-02T17:06:34.612392+00:00",
+  "raw_response": {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011ChdGKJknTP53EGk71xaNH",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "thinking",
+        "thinking": "",
+        "signature": "CAQS6wkKEAgUGAI4AUIIdGhpbmtpbmcSDFs7BKlu5/JdUHQqfhoMumlcHstXqwMlgmIqIjCsCgbtjWjB67AKAlFk+m6bSZ7SBGCr07K7euRcu9nNvJW445l2id88b3cG76YJn9QqiAk026NzOxjqLsIkJPSG8gJagnO7SrworfrtiGcjDlULRrGUsBM66EvsTJPWXPG0+oy43znmjfuG/F+fYziwfvCJCjPx4ilb6s6Wu3SF18h60lH5Z7ji8e3gBlL+Jq5OdCy0iG/5yqV9kx+HdnX94XBHc6VWUIWaIh0PIH+mSmrYCgmBrY/qloGHn9+kPnPxNBZDxl7WfR5Cap0sF9D3iDZQ1C9cZMOBacXVhexJOhzqsAqKaUemPCF59OXUQdzxl/UvQktAZcsYFeHRT6Wf5e69u8QMxESgQhoKPmXX58hs+dY8Vrat7obM2BHN4fprccAsV+cKDqlK2wykX5cK/pqs8XcHxEmMEtvmh+E+khQNpy5P9rc7pjWMAVOxOEUDkrT6AApW4AF5YAOYQQJh4gy3c6uhEMNiDOhkUgmCkFuI3trIKmPiN2wT63wglS7M5gq8onQakcCgEEP5Wumv34pJm792Gi3QYtE7bKP6oXoCWCdxFlt81u9jSESgtCx+ngySF8yHblNXGl7lAkDcMqPGnigsqfimOVrk7giZvKleZRa3Ntg+BqSB8Vbx4xLMVzpL4Z0UWNk6S6VMWvdW0JBVRTNdRdwPhmsetnkExSKEuBd2qtRCKRmBNuze2xpgo5SXpdsoUoPXBP++EecEgIaDpCQxse/1wCldoh41Erm0bRltObGFko8+NEoX/wmFSfPKaB4a+nhvAoqY8U0M/uRnLLG0JhmLtoaR0CUykjm8acUxihJkNS6k2kYcmUPRC0UjUcoj7p+zrThTjOWkij1eFbkfRAjBCwDi82Mu5nHo5UuNs+oOcczhCe+e9KilblugvAnOg2r5RfxZMiraZ3/xe1cVwdZpiUHA+PXeaa/qXOqUOeOwa0XzX+bbYZvYY4OmFtkzGRnppwzlSIDCV2RDXzsbEmFi16WeUAMjpVGLYzddC0Y8EkuCLJm/zYBsW8SQd1ilgMddXzu0shLQ1l+lziMPS8ZjtfaW+QeM0jgyXnDX5E/Dk+gDHBlgK9fbw/D0Cx2Dc2249FPsxCpyRaz4+S7reTKhSWFlWfq40gS86vqTyL04qC+77nZiTfqL6Dq/eB2l/hJLaAyCQ8XLWEwbc3oRWYVi18cAbduwA0iCSMkFKY+Fp4O0wzXu5uDkbr9DTHD3Me0TgYanPNEUFV1TeDTwHcpXH/CGTH1aSCOxaT/FdCUQn7fyZ8nOMhylyiH3ncbLJtA1i2Tg+5SVGFJwf/3yleJpwdQswC2D5Mr5kZIy1nK83n5X+0JDJeULNX2vr5NkKCkSB1yQ8mVB/jShyWdcdssMGslAyT6bD00uoWH2zdTIhpVMod2WR4PBTwZ5qHIgxUHwQudCTCNW6ibZW+oKluguBvi0oIXz/MzUznWIlW28hlgKVVroKF2wxL/09qMX/y1HNScr89jOk3EO6j4Rrp3UgtymfPhFD3Dr5Tv0Z5w8z/k5Qh9tZyzvVLumCAwAFHq6x6Ne1/gf/yAOFp7q4IZZGDnr8s0/0UJSn+8AAGRuhp2R+qxVY9WfdNCpIrS8gXmkbRgB"
+      },
+      {
+        "type": "text",
+        "text": "{\"verdict\":\"PASS\",\"resource_address\":\"aws_lb.target\",\"property\":\"drop_invalid_header_fields\",\"observed_value\":true,\"explanation\":\"aws_lb.target sets drop_invalid_header_fields to var.research_mr_0, which is declared as bool with default true in file_02.tf. No other value for the variable is supplied, so the resolved value is true and the policy is satisfied.\"}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 872,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 365,
+      "output_tokens_details": {
+        "thinking_tokens": 231
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  },
+  "latency_seconds": 2.0176052001770586,
+  "input_tokens": 872,
+  "output_tokens": 365,
+  "returned_model": "claude-haiku-5-5",
+  "estimated_usd": 0.0002697,
+  "response_text": "{\"verdict\":\"PASS\",\"resource_address\":\"aws_lb.target\",\"property\":\"drop_invalid_header_fields\",\"observed_value\":true,\"explanation\":\"aws_lb.target sets drop_invalid_header_fields to var.research_mr_0, which is declared as bool with default true in file_02.tf. No other value for the variable is supplied, so the resolved value is true and the policy is satisfied.\"}",
+  "verdict": {
+    "verdict": "PASS",
+    "resource_address": "aws_lb.target",
+    "property": "drop_invalid_header_fields",
+    "observed_value": true,
+    "explanation": "aws_lb.target sets drop_invalid_header_fields to var.research_mr_0, which is declared as bool with default true in file_02.tf. No other value for the variable is supplied, so the resolved value is true and the policy is satisfied."
+  }
+}

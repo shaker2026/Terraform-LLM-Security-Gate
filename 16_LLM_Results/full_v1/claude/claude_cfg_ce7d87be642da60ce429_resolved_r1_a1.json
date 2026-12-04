@@ -1,0 +1,64 @@
+{
+  "job_id": "claude_cfg_ce7d87be642da60ce429_resolved_r1",
+  "attempt": 1,
+  "provider": "claude",
+  "input_id": "cfg_ce7d87be642da60ce429",
+  "representation": "resolved",
+  "repetition": 1,
+  "requested_model": "claude-haiku-5-5",
+  "prompt_sha256": "b1407a9ab78fee67b90725e8c47aad5246702cd4c38e75cc7a2038169b871fb6",
+  "accounted_usd": 0.0003234,
+  "status": "COMPLETED",
+  "utc": "2026-12-02T17:41:42.783092+00:00",
+  "raw_response": {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011ChdJziQQWYE3DvzZfT4Mz",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "thinking",
+        "thinking": "",
+        "signature": "CAQS3AcKEAgUGAI4AUIIdGhpbmtpbmcSDL4w+jl9Ag+vFPLn8xoMovVboPxLQVYCsVtAIjArP50RF43J6g1LdB5kdGs2GXDB8Xeo+F9Oc1nao9Z/dXeez7XR5FHm9wbbFQp0vTgq+QY5QSNXRi46kL0zjmba62D2za7iPmdhVs8uWQHMajhwBXS3v3SDZfBj1PBrWv3vp/HfZMArMwKBF8yQ8RG9BzNOfkC1uTyK0T/2/7o+QAmPr9YS51c9mVX8l0z5fSswsxKQ0BMvSt847LbOZc35h2e7/ctbQtSPWpDyZk1o9osNJqkTQvCL61vF1tQTu114OTa6J/CMnfLbuLYsIWvC2dBoxyjpg88C9MxbzxXK468hXi3Po6VvOSkQWt/NAV4sm6U1q237ZYuO1Ruh3sWa/2jbSvojTGgNvqW22OfNiDPb6C1JbfKFU12MoAQlHm1VinaRPxVMT0mHSr3fAC0+3WW2gHnfxo5aUw2NDXR75UX1dXAM1A08AAlgrK3ALIUTxlmMrHGLm5lFTaBkpM5RAyADnz6pPQgcolGPCwWRszHPzZ/01L44FlhruLMsNrHwrNmFdXmPM45lRgH8fpWg5F8sPMF8c8xR8XSuxURuG6ST/Ilk+eJoXetZ1UcMWRCWH47aeEcxRy2x+GgbW4PxB6jlmbmdsdWGNCNWPpicQMbehIrYYfys8GdD/L2tzPqDQofWbEBdxA9sa2fByRcR/XYwJvHMB7yXz0iYDi5jk9O7lmIH7XOKLDiHFWg18Po3x3daTezxWWH+XBKhM7OAuRSgeK/zZiv+9Ro0Nv5OAR0uuIjVa3ibnHm7eE7oDz2Jsmh3uJvvV7EQ9HxFtgAzCnrR3QqFedacNuvguWAk/WxY/PY/TkPDhCmvr7TeyRG2GoPtjb5mbITs25lJN8YpWrPRT87OYuIRJnFI+xIz5JhuZ9dvszZDT3+OOaoXoGDHEXTKcP8aNy5pK50slmNABLLIZ9Y4rnmuWX6sgs8UZqaTAc9y56t0s6hE426ieYJFb311ditSSffnARaF1BIKE6rqhWolE80WxmGkJxAAgMZapCjf6Azg53Z498DJZxATj61BwGD4T97k2be5FFvos4aFIAMapB7fBAG0YrE60l92nevXmgbvb3upfLjeLv7Rgbmmm05djgzyPZvFnXQoPkXUzFdlYWK/r1vC8Zp2A3Xg0NlJY8M8reyfOJ4LQlTReVG5R0NK567l3Mix1SCavQ/22VPt3F78ZPhZ2VgNFSGk3BECAjFhc44/zPv3jS3OnlpWOI58HgZOZoKTlBvlVOYg7Q/Fa5emYj00GAE="
+      },
+      {
+        "type": "text",
+        "text": "{\"verdict\":\"FAIL\",\"resource_address\":\"aws_cloudtrail.target\",\"property\":\"kms_key_id\",\"observed_value\":null,\"explanation\":\"The CloudTrail kms_key_id is null, and no resource_references entry links kms_key_id to a KMS key. The only reference is s3_bucket_name to aws_s3_bucket.trail, and no planned ENCRYPT_DECRYPT aws_kms_key exists in the supplied data. Null without a key reference violates the policy.\"}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 1614,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 324,
+      "output_tokens_details": {
+        "thinking_tokens": 156
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  },
+  "latency_seconds": 1.6088723000138998,
+  "input_tokens": 1614,
+  "output_tokens": 324,
+  "returned_model": "claude-haiku-5-5",
+  "estimated_usd": 0.0003234,
+  "response_text": "{\"verdict\":\"FAIL\",\"resource_address\":\"aws_cloudtrail.target\",\"property\":\"kms_key_id\",\"observed_value\":null,\"explanation\":\"The CloudTrail kms_key_id is null, and no resource_references entry links kms_key_id to a KMS key. The only reference is s3_bucket_name to aws_s3_bucket.trail, and no planned ENCRYPT_DECRYPT aws_kms_key exists in the supplied data. Null without a key reference violates the policy.\"}",
+  "verdict": {
+    "verdict": "FAIL",
+    "resource_address": "aws_cloudtrail.target",
+    "property": "kms_key_id",
+    "observed_value": null,
+    "explanation": "The CloudTrail kms_key_id is null, and no resource_references entry links kms_key_id to a KMS key. The only reference is s3_bucket_name to aws_s3_bucket.trail, and no planned ENCRYPT_DECRYPT aws_kms_key exists in the supplied data. Null without a key reference violates the policy."
+  }
+}

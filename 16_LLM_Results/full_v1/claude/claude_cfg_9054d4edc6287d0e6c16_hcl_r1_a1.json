@@ -1,0 +1,64 @@
+{
+  "job_id": "claude_cfg_9054d4edc6287d0e6c16_hcl_r1",
+  "attempt": 1,
+  "provider": "claude",
+  "input_id": "cfg_9054d4edc6287d0e6c16",
+  "representation": "hcl",
+  "repetition": 1,
+  "requested_model": "claude-haiku-5-5",
+  "prompt_sha256": "df307c2f305cf3db2d392f3c25d090b52059bbb45f246aa60d19c4758ed40e8c",
+  "accounted_usd": 0.00023710000000000002,
+  "status": "COMPLETED",
+  "utc": "2026-12-02T17:03:19.722454+00:00",
+  "raw_response": {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011ChdG4wqKECMmBR4zcxV2k",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "thinking",
+        "thinking": "",
+        "signature": "CAQSoQkKEAgUGAI4AUIIdGhpbmtpbmcSDKoTfdSMzpqlk8lGohoMbjX8pl2io7nlgQsmIjDHSGXifmEKNMnXm2YEHVkyMith+RMQNE3R723ByLDF/20+T6Drl1V9AmJRROq/wXUqvghXCFJJzXxCbK8cAZI2aZIBnAxT9WTdCd+ZH7INGllZn0wJ0DL30Gtc7RiPnUzWakGGoG7n2wmxUdQmD5JLWIildjP94BZOCMQ38ultnm7LIKECMx7eRrN4KI3E2oHqpAJM03X859D8UhhIaqgyhQXpiKubDPHIFLNo0LdSINsobJq2EhzFR4s/AQfExaHzb7xISERGE+U6ePIcLjM/y6cv11KjZQuQraLZn/eKfc+Llyw/KEDdWf2CzzoWnvODWGYwZYPcZg6D2b/vwZlbZBJZayjBwEpyKQ1rtNatvXGgjFzGskzLjJGg5Qt+LnW8Y8CoQyT3WINSF6Rk+gTgRsJKwYihpVdQ4vr/JHF20bmzi+KxQwqFs8Ly4ENIpAoU+cunwrUf9Pij6tK1yTkdV6gPb39NKLBM9bo6Z/ptIUveF0jrcYrhiIFypzNTOHmhMKw31yXek3iHDzoYDzuiTB33ntgWenB51a7igNa944Tumeoio8ZigfAEQnDgk56THhUTqo+gfNh0pieU4XA8rd8EeaP+s6HIKAcdBv6nguBfuMLFP3fRqpKbFE8lDtsVIQmqp632AecC1+U3tTBLoKHj3C+TwbRMgepnLG0aJsphmw+2riadEONhNryU74+LVVy4BFxHYoYZVPkt2MQNm7uYnRvRw1OKpNsrlxS3TVSKyDSA0zVif+BDR5mmAwxYfkxzfG/+TNfYAxBLv2ZvpLM4RRx7SJ4CWwmSGBgGBHLoHUwhX8X7jNxXY3dEvpREgIPKFyjjQ9XtkcFMbtgvES1XO3A3F9D97SYZomZaB8CCvf8/cHEo4q41hX3ZzhUsIpn1gqn+pGSVKz3Jz4osfK6+JkS+fmsdM77gX6FfCFi8X8wSvlGc6V3pnTqBILl3KsPfCSGP4oRlu0/eQOK6n4CSlxAN3pwmoNe54jvAFWqfqUhZLy5XM70N1EPbafIGgjQnfw3NH+qmRU9olssRCMF12ZH7FoMwz9DDluieIQvHaFGebcLiIO82FALVRxQV4IVXgxKkYX//OJrWm6AdEoNIHxurIWTjShfdDGKVMKd9hi2b/MBH+1fCR9wnHwWZTloSv3Yg49nQ3sYTM01B25AOfOhfBoz3YeDud4oIP+6Tm89w4mMUlDOhYkLk63+VFdSFzNRqabMzV7g4uXm4nlbGEqGKMhM3dpiEPcDw4u2i0NiLSPNsDWFnX2+486zqyC1l/oOffXyDd1EDSVyScFtKxGQ2kSxdX7YJ57LnsM+ehm0N32iG/LGJk/cH7zVUw8tOmj+KxG/r0ZOGnXOZL7tBvDp/eCNZoNlTpp7/FBoWlZAeK7ly5txd/n2NSq6qlz/Xdtf+B9dsNjPu12GcZ79WrQivuZVXgPDpyo2M1h+bieq06tCUu9K8H6TY7jF4fxNxWk2DAC27JTHm8qixilUR+UL4h1bZdM5SR9olaxkYAQ=="
+      },
+      {
+        "type": "text",
+        "text": "{\"verdict\":\"FAIL\",\"resource_address\":\"aws_instance.target\",\"property\":\"metadata_options.http_tokens\",\"observed_value\":\"optional\",\"explanation\":\"http_tokens references var.research_mr_0, whose only supplied value is the default \\\"optional\\\" in file_02.tf. No other value override is supplied, so the policy requiring \\\"required\\\" is violated.\"}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 736,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 327,
+      "output_tokens_details": {
+        "thinking_tokens": 205
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  },
+  "latency_seconds": 1.8206845000386238,
+  "input_tokens": 736,
+  "output_tokens": 327,
+  "returned_model": "claude-haiku-5-5",
+  "estimated_usd": 0.00023710000000000002,
+  "response_text": "{\"verdict\":\"FAIL\",\"resource_address\":\"aws_instance.target\",\"property\":\"metadata_options.http_tokens\",\"observed_value\":\"optional\",\"explanation\":\"http_tokens references var.research_mr_0, whose only supplied value is the default \\\"optional\\\" in file_02.tf. No other value override is supplied, so the policy requiring \\\"required\\\" is violated.\"}",
+  "verdict": {
+    "verdict": "FAIL",
+    "resource_address": "aws_instance.target",
+    "property": "metadata_options.http_tokens",
+    "observed_value": "optional",
+    "explanation": "http_tokens references var.research_mr_0, whose only supplied value is the default \"optional\" in file_02.tf. No other value override is supplied, so the policy requiring \"required\" is violated."
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "job_id": "claude_cfg_36aa46f6e9a84e40c309_hcl_r1",
+  "attempt": 1,
+  "provider": "claude",
+  "input_id": "cfg_36aa46f6e9a84e40c309",
+  "representation": "hcl",
+  "repetition": 1,
+  "requested_model": "claude-haiku-5-5",
+  "prompt_sha256": "a55b5bdb4c8e4d19e5fcaf1652a4cd018effe24c645ca270d87a0ccef9c5ef64",
+  "accounted_usd": 0.0002123,
+  "status": "COMPLETED",
+  "utc": "2026-12-02T17:45:01.325318+00:00",
+  "raw_response": {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011ChdKFM5BHZJWxTK2V7Qpu",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "thinking",
+        "thinking": "",
+        "signature": "CAQSkAgKEAgUGAI4AUIIdGhpbmtpbmcSDAF2Ct2oPf1vG4HiMxoMGiGaYot7XiP8emDMIjAtmdmnFSqZPsH2+c9aaTMfEQIkWX6xQj9Hp7FEEe07bHTSkowMIDfCdQ70JCn/IXYqrQf44jTkUMtuMDVv5sa1w08D+PJfj3LLOBcT7Uo+gYi9j8P3nIil1yLJYJ80T9PvwybXrpiOCzs0U7llbGbOazb2oQS+D7/+c3XgYtNqtWqj5TfOlQk9eBl6w3q7XP8BquUX+dNKsUo3giu+20F6AFx+ZGpEyI/fP4qFxj+EHDrbOJBGk0jrwAQTyTeUFzPWlx7/vb2Zb1AHpfB9SSGWArYqFezmKiFHFPI+sYDjMLahgk9TaR8tQwTifQoddH4Xkq1WjJP/xL1P9/wMmTCh4kXhMmEaDKqTQqUccONogsR+0uNE7gnB68JU7TgNbN10PyijU9ax1r/SqdiSidJBMo51zghRATt07givZJQUHGzr+72S7ylcGnk3GVL+mBYTQFZsSpgaUgiw1IOvwcA2hBMrhxVPdqg9jqLW34Xi2JFvuwIzB+N8nWG4S5HXbIBcPCiauo4osCH0W7fOzxLiRJSiZx599Cu/SqvbTFJIShJDgrz1JVbnuIRe1IFgeqI1hMRZ3A6NfUYAzuYzx7vwMHzum8CvO8dQlviOf/aj3/LlUh5uiJIX9IVV5h6uTw6/fXc/IS/MEO9e733jXXZT70/kwceR6FNrbdIN/uWNvgtfPlbJQTky4d7ps76uFwa2Jd40UA8Hdk0RF0tTyYvYDSOYXnx1oxUMKan0l5yvsH4PU4lvdHGXh/rOk5DSdBCxzQ4ng6MOc0NBlaZZtSiiu0rLOdulNYGNKEmpacjAU2u0mEeUKuUKdWXHGMCw49lHoW6Hprals6cpJ5gAFLcQLq2TOxc2TvhNi1T60Y2NTziS+8ggLy8+RKUbDS/EhO1IGNkzPJzbKHaizAS62xUnG/Yn/8ImBL0/KovCzJ7nl8LgI8LhhmG6Q8J1B00k4+L4E5VnysQh5FUbl4/nJovfXa2aqUb/FyJL1UGMynp41ycARtayGiuZtDsTyfvGnZbfV/4mqveRPNWZJjvWkiOKJdT4gr3VfV+9i6b0NiUbmkNQFDVmouYTdWv1L3pWWf/z7wTGS/ssPAmGb264YFd4BcQieJE4TaOgoGqYUVvHVvNs4dQq6sHCcU2vIsTZS/RIkgjYNnxItsZ84O89PFOQh71zwouLaf/bMkom7iI14cY6y++48ZtH3MDGRiL+07y9mJo8FD9uh798jcqrwSJrvgEW8t5qSlYsds7D0EK849CzeqrnFy4+yEbryOXyAohLjA9ijxqV0jXAusFJGN2i8/SAJN3fE4BwpouDfZH0shgB"
+      },
+      {
+        "type": "text",
+        "text": "{\"verdict\": \"PASS\", \"resource_address\": \"aws_kms_key.target\", \"property\": \"enable_key_rotation\", \"observed_value\": true, \"explanation\": \"enable_key_rotation references local.research_mr_0, which is defined in file_01.tf as true with no conflicting definition supplied, so the KMS key has rotation enabled in the provided configuration.\"}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 663,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 292,
+      "output_tokens_details": {
+        "thinking_tokens": 170
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  },
+  "latency_seconds": 1.5769338000100106,
+  "input_tokens": 663,
+  "output_tokens": 292,
+  "returned_model": "claude-haiku-5-5",
+  "estimated_usd": 0.0002123,
+  "response_text": "{\"verdict\": \"PASS\", \"resource_address\": \"aws_kms_key.target\", \"property\": \"enable_key_rotation\", \"observed_value\": true, \"explanation\": \"enable_key_rotation references local.research_mr_0, which is defined in file_01.tf as true with no conflicting definition supplied, so the KMS key has rotation enabled in the provided configuration.\"}",
+  "verdict": {
+    "verdict": "PASS",
+    "resource_address": "aws_kms_key.target",
+    "property": "enable_key_rotation",
+    "observed_value": true,
+    "explanation": "enable_key_rotation references local.research_mr_0, which is defined in file_01.tf as true with no conflicting definition supplied, so the KMS key has rotation enabled in the provided configuration."
+  }
+}

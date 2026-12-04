@@ -1,0 +1,64 @@
+{
+  "job_id": "claude_cfg_8c7322655a76397a84f2_resolved_r3",
+  "attempt": 1,
+  "provider": "claude",
+  "input_id": "cfg_8c7322655a76397a84f2",
+  "representation": "resolved",
+  "repetition": 3,
+  "requested_model": "claude-haiku-5-5",
+  "prompt_sha256": "6f673ed707da42143187efe24ff88a5b9e09586ae3d31b2279649070534eeb89",
+  "accounted_usd": 0.00024380000000000002,
+  "status": "COMPLETED",
+  "utc": "2026-12-02T16:33:12.627293+00:00",
+  "raw_response": {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011ChdDmjnof3kfg88zMEmyK",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "thinking",
+        "thinking": "",
+        "signature": "CAQS/QcKEAgUGAI4AUIIdGhpbmtpbmcSDKofZJN06EhgTA2dmxoMEH+l7e3JozfpWyC4IjA2bsiQ1JDD9VCue0qbq5c0Khe2H1sAWY4m6Lax37oplpfDqsGozJFWtjwKI3dHRQoqmgcks4QgJE6Yzydns6mGJ5e3pCR67NPPzSFlh2GG4p5/4pmTast1J2cKUVV1X+eEkthbBtzg6n69SW2LWlAq6TtAlmvliGI7Fw+wMNtZemTs7YOCrDMGodjoIf51NQyefRqUiKKIeP0ZMZ8hxXw/DFWfoJ4VmgbF4uI2dDm2qp4NsZ707YeGLmHiRVEG3mVjfqPPQMgk8zpvPIDPb1OWmSLaO/4eSjsQe5PWAKQkeJ3E5WuB8r7FqanKUAubL2Ud/QjoVYd3g5QTtgJ1apx5BS8zvjHCi+Sbcn9AI2+rfHLzM5a2CG7FGNQkxfi550ol+/pTgtU+Z+IaG3mSZwodjC8hn1s6brm8iFi+RE50GkQq8YFwnUh1RZPJpkdsnuNPQZsvi8bOPDaZus+vqpGAEyfzam112OQ5hG79ZniVv4U9tsy6TSGIIKFWcCwUoADyeroZTVPvxm4zIxG/3S302xUiOTL1tXnDzPGx8v6rDNwUVthaCjk0jkV/pJpzk3C0Dq7GKPRAYBKpsiKQEuJ7Mfs48pqLMqf8T43VRPQygu+8JSeHc/BmAYC9bm9v4V25GBlA2FnrrgwiLYrezflJzmTFdleD9iZbTammzf2rzYsFc/dOWX011PWEFOh85RxoJcJvHKUSn0xpC72IOZBeF5+YlKnXKtW4MJEZ/qNgdijF/119pcS45VgORHFdWZddoOxBkDSQBRQHkKgN8gWCGcQEo2zDxhdifEHt2+kVXltzTopnWEii1dmNn034kw78E10kilYVTRC7Gske5j7g8Ztsih4fzf9XXkfXxcfUiXxXmVf/OQWUQCo1t6f0VVOvj+tZyDtcMQu0CY+4P+4YGV8R/4inZAMsYAmMamaLHI336yG/krriUUU/PlqnKlTFwX4J24kGmbArPQrF8tPll5cEZHtcJRDWrxeyjRjjhkctNvaYkEqS3+7JDplXfh/RGUg8Zi2xWsY1VvqiHGG84V/MXZpFOepPg4p02cIQFCBXS8SLoRywg4qXCcRf51Dt5/6hTz3y33ElOuj69sL5hoHAQgVJ3GNbiPOJi2pqAnwqzKKKeVAKpTxJQzUQV1zBXiacLliLvvyuzKu0O6cpzEhz6yEPhX7OEaKv7dgheENwc6Uam8AxY/g7mNV9r65iwmeNCVkNu8bRgoE9KZFIvZiSwYEUN1d00SanLsi8u6/TBWJx+krNOoyWeZC7qYHRwPKR+e2Ha6EIgzdAGAE="
+      },
+      {
+        "type": "text",
+        "text": "{\"verdict\": \"FAIL\", \"resource_address\": \"aws_ebs_volume.target\", \"property\": \"encrypted\", \"observed_value\": false, \"explanation\": \"The planned values for aws_ebs_volume.target set encrypted to false, which violates the requirement that EBS volumes be encrypted. The associated aws_kms_key.target does not change this, since encryption is not enabled on the volume.\"}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 988,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 290,
+      "output_tokens_details": {
+        "thinking_tokens": 158
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  },
+  "latency_seconds": 1.6047548002097756,
+  "input_tokens": 988,
+  "output_tokens": 290,
+  "returned_model": "claude-haiku-5-5",
+  "estimated_usd": 0.00024380000000000002,
+  "response_text": "{\"verdict\": \"FAIL\", \"resource_address\": \"aws_ebs_volume.target\", \"property\": \"encrypted\", \"observed_value\": false, \"explanation\": \"The planned values for aws_ebs_volume.target set encrypted to false, which violates the requirement that EBS volumes be encrypted. The associated aws_kms_key.target does not change this, since encryption is not enabled on the volume.\"}",
+  "verdict": {
+    "verdict": "FAIL",
+    "resource_address": "aws_ebs_volume.target",
+    "property": "encrypted",
+    "observed_value": false,
+    "explanation": "The planned values for aws_ebs_volume.target set encrypted to false, which violates the requirement that EBS volumes be encrypted. The associated aws_kms_key.target does not change this, since encryption is not enabled on the volume."
+  }
+}

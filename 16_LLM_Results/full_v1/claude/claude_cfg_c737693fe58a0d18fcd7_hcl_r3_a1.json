@@ -1,0 +1,64 @@
+{
+  "job_id": "claude_cfg_c737693fe58a0d18fcd7_hcl_r3",
+  "attempt": 1,
+  "provider": "claude",
+  "input_id": "cfg_c737693fe58a0d18fcd7",
+  "representation": "hcl",
+  "repetition": 3,
+  "requested_model": "claude-haiku-5-5",
+  "prompt_sha256": "a8d7c7d6eb7093217b1419247f6817b586fd46943f20bf1e3e79825fd4af74de",
+  "accounted_usd": 0.0002439,
+  "status": "COMPLETED",
+  "utc": "2026-12-02T18:01:36.647505+00:00",
+  "raw_response": {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011ChdLWiWZ5cBZV7EdasQuA",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "thinking",
+        "thinking": "",
+        "signature": "CAQSiwkKEAgUGAI4AUIIdGhpbmtpbmcSDG5ar5ihsMcnAb+MURoM4+gbg4sokTgZsEawIjBis+/o7lxh92W9tIslu6bT6VduT9X39DPWct+VOvVOJpWJyVQ9uMhMC7dnDxAp+yUqqAg8xdpH3IlEV93cRZXZC3VqbNQM/XD0ejOknKX8hZCu0Op3qrVpDyG1rl+94ltEeIKoX0Ik2g2YMSlgBNwMVuepCMCCT5eA5ZtzTQDxGfJob9xbFjUpCccFeUPK0A9lOdA/BNo6W5qaDpIrgMExKi8/5uNDztiwvaLuwUCT/IVuEZmnZwQYBB+hjJ+dwCJPBq/5AoWWzTfB9QORRbKA8W5RUe8I2ROCzdq5C9VOPSpQ+mlx7gkudeDLv7FVPL69apkAOr/l6y9PDgA0GQE64zVmXsfcd2QsiCNZv+Ujb9QakU4uv1OKyeeFURR8bMpzPPhuKqhE/VPsvGx44VUnzhZNqBt/oAAgq89iJ246+Q5u3+RRt1T+KnkF9X8MNAHELfy7mBBnQVSDKhi6i0T3+q2aCzn3JzR4GENrAPV5HxWm5pgYDNHul0quERiAD+Ltm4tGZF6kYY1WO13VM/w751k9Q/uXKPQ3bm+R3bILj/b50Geq/Jk5jhYyF9nqmR38kbj4yFe2O4ArWpgpz5hLtFhICF3DhOAKD9S/QW3vIS/MoNflYxW5WhVO071jjy90nO2u8VwwP0XbqLHcLQwqPewMShMlUdviqQMDL7d8GsDfucatX2Kn5o7a2gBqs/MR3FwlYbLZAcMOaldOKz7Xb7AtMi1B/9YFUY1OauuM59oe+FK6gt7INf5XT05J2jbG6HQ5+qcCjVQ4uwv8JRHRks4s/0qfKD5WVGRM2VnHKiKXZMwGal4gbF6ZGmqbX6XEWNugYV/ksWZkXxeNKaA7A0hKgms7bWcW41bJmoQbfXe1uHOea+4fjgeVJ2mE5Orgi3vu5KHabPcba6WI+cNePkXwu+7RygDJmiL988k9KyrJ3Vs8MxtCHBcuDMcomEUERM5iRawdgyO4Lwt4FnQVqk1aTrbi6A5W0li7EvOFcKJOInDtCtd7S6qrEfd9AV6tavLpkdwn/Jjoti9EPboggTG8QfWDNIQU8oFj4D/CjpqTGa96asHky/2IgNUkea7GCL279gHJGviqaN9eCFO9pL6WwapFn7JMD/L6jhsKELAx2u5H4ddqBSzU4Z89KsFZEPPUw7AUy1/RWAFowGNvkBaB02juZXqcN1mB1KM7vWABaCT0Zx0/kSj6v2wPawWq9dJ4vViqCT49hAJdJ/yR4VMQ2oSYVLpBSLprIC1G+D4s1G3l72Ihzj6ijoalnhBilzaDWUzNY3Vj0rFFWLWSfPrwI4HzFwU5MuZPAvSEOneTcYH1FPqSsRW4JmvW0rmKOXvFw4SM2wf1/3KWSqUq0Tf4AvUmGfMFjJkUUjSg4NaHABSUhY5byxBQGNFCn/VmVyGBdtbz1WIT2KlOD07Qe6rCYh6r1JjYcn1o78X5iZFs0SKGmXBj2pn3+rvqWSsW9dXbobZRjqR2ahgB"
+      },
+      {
+        "type": "text",
+        "text": "{\"verdict\":\"PASS\",\"resource_address\":\"aws_cloudtrail.target\",\"property\":\"is_multi_region_trail\",\"observed_value\":true,\"explanation\":\"is_multi_region_trail references var.research_mr_0, which has a default of true and no other value is supplied in the evidence. The CloudTrail resource therefore resolves to true.\"}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 844,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 319,
+      "output_tokens_details": {
+        "thinking_tokens": 204
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  },
+  "latency_seconds": 1.8929312000982463,
+  "input_tokens": 844,
+  "output_tokens": 319,
+  "returned_model": "claude-haiku-5-5",
+  "estimated_usd": 0.0002439,
+  "response_text": "{\"verdict\":\"PASS\",\"resource_address\":\"aws_cloudtrail.target\",\"property\":\"is_multi_region_trail\",\"observed_value\":true,\"explanation\":\"is_multi_region_trail references var.research_mr_0, which has a default of true and no other value is supplied in the evidence. The CloudTrail resource therefore resolves to true.\"}",
+  "verdict": {
+    "verdict": "PASS",
+    "resource_address": "aws_cloudtrail.target",
+    "property": "is_multi_region_trail",
+    "observed_value": true,
+    "explanation": "is_multi_region_trail references var.research_mr_0, which has a default of true and no other value is supplied in the evidence. The CloudTrail resource therefore resolves to true."
+  }
+}

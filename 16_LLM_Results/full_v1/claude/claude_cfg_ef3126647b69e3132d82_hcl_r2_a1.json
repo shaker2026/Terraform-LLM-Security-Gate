@@ -1,0 +1,64 @@
+{
+  "job_id": "claude_cfg_ef3126647b69e3132d82_hcl_r2",
+  "attempt": 1,
+  "provider": "claude",
+  "input_id": "cfg_ef3126647b69e3132d82",
+  "representation": "hcl",
+  "repetition": 2,
+  "requested_model": "claude-haiku-5-5",
+  "prompt_sha256": "5cacf28c55224e2f275b01502f8e66bb3348543fa07d8fa26c2a53e794f97ef5",
+  "accounted_usd": 0.0002669,
+  "status": "COMPLETED",
+  "utc": "2026-12-02T17:04:33.346005+00:00",
+  "raw_response": {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011ChdGANTnmR2tMKisr6pa4",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "thinking",
+        "thinking": "",
+        "signature": "CAQSxQoKEAgUGAI4AUIIdGhpbmtpbmcSDMY/esH6yrxz2CNCXRoMxR61ewMfg8cWwqJFIjCYzDwWM019jJOXq/Hcsxo7ADnU3ymM6E74wgADCDEMIi4HtAQw9oDK/l59Iq4Wi7gq4gnUno5n9B5KRS/NSciciJqZ35ycHC66VreG+0bM+yzTBaUe/4gBg7HAxUZazlLMPL6uTTk8+Buc7s5Ojpjc1+FgmytAC3B/sV0hLxuTx/hgwShQPsQy/XVOqAXjNVTldQyQ3MocLQepGwStZiaviH+URksB0S7Tc/zP+Q6/CTWui6uWsRmybCfTGiAS2vYa+4oJ/EpjTgNSP2V2f2riChnyDnQYX4SP13VugHnvsk2viuha8GXyUOsmWbjCvC4077DzgTFW4fd7qqYg4SzSg+ESC7HoeRiBa64cAv2LckBdv9Ui0/tR2BS0E+YrWPmG+531VwT4SEGYqicAuQjk3yEjX7BceKWwChd7b+xJuezE7/IvJjWurs6dN151SbI1DGkstFol3lDVooH44CzSL2fDMo8NrjkttgEtgWwSxKleIbfX2gEIA5LRzs8wPsTS5Jw+wiNCmvjkYaEBQK/JRRBJSJTGc90Equqz5hbke/6XTe9U9IVkG2qlB3gmeYPAbHWzSfs1p4UAAyCRwQBnf5Gc9yMfzottiuoNeu6LPwZqqO7yoy9Wd7OahIZnrLuUPuUNOOd6uhqSI11oBgeezfwQmq2TBvny6rS4F11VHFG4Ypz4b3Yt8pdAvzaJHttjIfHlB9YzA3NCKkJnFqfHbjZcBm0m65nP1JO8VRwbDXRSBZUyfzXZcvclp6xgfAk6EB55v0Y89H4bD1GQ0E094uqjMkf4lIrzJUsLxY7NTIM16AoW3euaEz1TvDlHX5NBCOD2X3KL6jgUKXcRuD+dSmHVyVIqEG3CErHrq533kKYZFuNwamu2TZFc8qJAim6UCwvw0OxUKqeXHLvvpmUag/HuuFSvmup16DmWmdpS1kkYRJABTUzaBejwVQi9DHIYBcjtlNKPVxGM0OTyFl1/JWtc8v/Zg0RCTFiXagH89hx1+jWofZV/nfSJfEUg5OVZ1cmEgIeJqp2OVTY/SoIViRuLv32emO1eAEMEQRWDAtjuU01su5eoPLIAqvrSenFxQBS4yNtE7RYv2ZYVcfEr6GUF2KEE8i0whyNePjAVBULQTFn5fWhj9S6fbc5wlBkBgiCtdnp0IzFpay653Ka0HyVfmAzZJTEmvO+/jt+xVIhwdXhbepSAK9aff4JGiXbZhPQVaj6ozYUvNWKXBPKeuEAn1QcVj5oF825UgcdUYyTzpEjVx5dzSL/FUKUpEDy9pbvZimPV7fngvwA/afKckM0whmVqMcqjpN14dlobeortJQ1lb5gmROfIZCHBH5XcqpOvqu5jth38tzq15aTXY3l0jXKDEGEngYUsRtYBa1VpBMgcKfiozK1bf1iiwtUMd3HP7LvdlNOwgxFVMNT0mTo28O4Uiih1V1ZcGTnFqUOwQFf7pxfQias4vIYzPh0OcfBD2ByqNX/2uvLFkl66xZZ3POfo2SKDAR9zwhLPjBQILcVWPLF8DpN2DxzkciR+nofdZWyYiUH74gbexOZR06pOAzS6bVk2NtFSbisFFf9r+XJPFjocBjnDgOMdOa+hij/21CJGnGdLnHo7aUOasPUZngfW8jUCMYxqYo52iCsoVesCU7DqPn+xMh1wQSrWA0bVp4R12VyVcM3YlhvcC4e5rhEHQ301MO4nyh8FVRztWlknpKpYNKwYfxhIZkf5oF31hhgB"
+      },
+      {
+        "type": "text",
+        "text": "{\"verdict\":\"PASS\",\"resource_address\":\"aws_ecr_repository.target\",\"property\":\"image_scanning_configuration.scan_on_push\",\"observed_value\":true,\"explanation\":\"scan_on_push is set to var.research_mr_0, which is declared in file_02.tf with type bool and default true. No overriding tfvars or unknown masks were supplied, so the resolved value is true.\"}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 719,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 390,
+      "output_tokens_details": {
+        "thinking_tokens": 260
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  },
+  "latency_seconds": 2.2712403000332415,
+  "input_tokens": 719,
+  "output_tokens": 390,
+  "returned_model": "claude-haiku-5-5",
+  "estimated_usd": 0.0002669,
+  "response_text": "{\"verdict\":\"PASS\",\"resource_address\":\"aws_ecr_repository.target\",\"property\":\"image_scanning_configuration.scan_on_push\",\"observed_value\":true,\"explanation\":\"scan_on_push is set to var.research_mr_0, which is declared in file_02.tf with type bool and default true. No overriding tfvars or unknown masks were supplied, so the resolved value is true.\"}",
+  "verdict": {
+    "verdict": "PASS",
+    "resource_address": "aws_ecr_repository.target",
+    "property": "image_scanning_configuration.scan_on_push",
+    "observed_value": true,
+    "explanation": "scan_on_push is set to var.research_mr_0, which is declared in file_02.tf with type bool and default true. No overriding tfvars or unknown masks were supplied, so the resolved value is true."
+  }
+}

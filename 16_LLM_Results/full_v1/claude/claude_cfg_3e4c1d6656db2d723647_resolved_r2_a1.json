@@ -1,0 +1,64 @@
+{
+  "job_id": "claude_cfg_3e4c1d6656db2d723647_resolved_r2",
+  "attempt": 1,
+  "provider": "claude",
+  "input_id": "cfg_3e4c1d6656db2d723647",
+  "representation": "resolved",
+  "repetition": 2,
+  "requested_model": "claude-haiku-5-5",
+  "prompt_sha256": "8e97fdc7c6e970defca07eeb74da08c70e2593ec39cfaff7dd8859a700110736",
+  "accounted_usd": 0.00042239999999999997,
+  "status": "COMPLETED",
+  "utc": "2026-12-02T17:09:28.071670+00:00",
+  "raw_response": {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011ChdGY6RVUjw2trj8cr7Uk",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "thinking",
+        "thinking": "",
+        "signature": "CAQS1gkKEAgUGAI4AUIIdGhpbmtpbmcSDMLXoBz7LpHtfFsMCxoMjk6L/AaofTKp01njIjDzPnzaTbcmcS/0ISTW2ZSH0HGmlhb6uOz3ruWe6KV+SPWnvgwIYH/N/SMwjA8B7MQq8wjx7ZBWkCrHEPFSD79L7lQuIotZmpXmLy83lVkr/Fprh86rv6U7pveeT5HX6vFxSIjH2hfkrOnWToG/MicSmGzUVMR8yKHylCiLgqY5h3mYyOZIeFJw4ccHnyb+aOd+VXc+EtzH+6dvcGpXlF3PyMqPvcXZXpOlkcW1ZDRpJy/PpSVG7sxWMZ613C5FeU8PJExZJZ0IQLxYs4phBxJE2L7FMkjZItGAe3ck0xeyHY/dFlOBY5cUctGNmIxiV6YV7UaNwAu7wtd8hUDh3L+ystiDcYljSZxeX+gECV5dDEM9WaX13cdaXohV8/ikARt65Wp5FB07uiNrTOA3JsMkFCTIqAJ+V4L7JPPb2/F/sX44Df+CHkxOSca7+WnsL0vk2CUdpWdkUVWHfaJtxupkmT9Y8abSANOVmsArZaP5qTap73eRQFSrsAV3o5DMzRtnVKPJ2Qbcso/36ANlyvAU1YewcoaBlbsoLvukVmONjqy/BKxef4rMNFDq9iLiHQ+yWM+AkbnxQQvjPapaBZbkSae2dczbuvbt6LMclKM+flugBqgHxH75Pxw0B2Pwq7ualxxLW03wgVx4gC2oOE6Hd9xsD56GrTg7+Vnk5Y+J2pdUyhmIWnLp1cbsDq7ZRGTzYvzpHBeN/hK6VNaXBFNIqSqnMLYHb9zXV9d09ZHko89nBh1pZbimyqfmF7Y6d7g/uD3i5k5he67wFDJzkoePL/WW4JQiH1ygqxc1WQIUnVZjTlJK6aI5fB0SYNww6pILpb/5jZMEvfWkIhKs2p0cRVvvZviPQoo/sLKczq+I5ofjCzURL2Fega/oEJ2nEF2XH5WT8MX6fnQ8hTzDPtFHt4I50xUaqGT/cA9rsWY9dv76ZcEy5Ei8XsmXlirnZdaWQ6CzcNonGoa+YHRn8EZTlZ9viBDixRHYqCQmWtvVbBcPgmz/Ms/R1/jUpbnlB65pf3B0ZgcyJNTZhG3+NzzmE3JlmEpBPq20BcLJAQm2t5rMh7rlZIQGM7PtbvD4xc99BpEDO7g3aD1nRJHJnulw3fOKuAsulFilr0TY5cnaipGdj+D6k/T7NDdsr3ySifB65UTSir26O9vP3mleIogsON8jy8k358Q5B4KBI0q01zZ7L0awlKqje6YcH7LdIseBbQ8w/ihO0BDZPIBkKbsXEjM9XEh4AGj0stRDFNPyILcf10IPJr8O8ur6lXO0DLPG25vq2kuMZwwfbrv7x6pMB4h7zi+CBfej+Virpm3eHfLZLW8OYT8q48GFieEK39ectpZiw9oT75bfyD/84lWygfAsjI1DwkrgitTcjdff37EOk+sj/fbx4fqbv4/Fsn3EsSODCr0Cm0OYwXwX04gKVUf5GFjeUI9CLNbyL0hTEgJ10jKcALnzRjOZ+g3jgWMOppuNMe0qVL8kTJc1ExtitUNamPgRfV47HuzYfhqrsrXuOIy0eAIuWIlFWYwtqL+ajBz3gZ3wx7t519cp2GhLNkd4rAfXvy9yZt+zjoaaKWBZW3mLGRgB"
+      },
+      {
+        "type": "text",
+        "text": "{\"verdict\":\"PASS\",\"resource_address\":\"aws_cloudtrail.target\",\"property\":\"kms_key_id\",\"observed_value\":\"aws_kms_key.trail.arn\",\"explanation\":\"The kms_key_id attribute is unknown until apply but has a direct resource reference to aws_kms_key.trail.arn. That key is planned with key_usage ENCRYPT_DECRYPT, which satisfies the policy's intended-setting evidence requirement. This is not a runtime encryption verification.\"}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 2039,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 437,
+      "output_tokens_details": {
+        "thinking_tokens": 270
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  },
+  "latency_seconds": 2.2857962001580745,
+  "input_tokens": 2039,
+  "output_tokens": 437,
+  "returned_model": "claude-haiku-5-5",
+  "estimated_usd": 0.00042239999999999997,
+  "response_text": "{\"verdict\":\"PASS\",\"resource_address\":\"aws_cloudtrail.target\",\"property\":\"kms_key_id\",\"observed_value\":\"aws_kms_key.trail.arn\",\"explanation\":\"The kms_key_id attribute is unknown until apply but has a direct resource reference to aws_kms_key.trail.arn. That key is planned with key_usage ENCRYPT_DECRYPT, which satisfies the policy's intended-setting evidence requirement. This is not a runtime encryption verification.\"}",
+  "verdict": {
+    "verdict": "PASS",
+    "resource_address": "aws_cloudtrail.target",
+    "property": "kms_key_id",
+    "observed_value": "aws_kms_key.trail.arn",
+    "explanation": "The kms_key_id attribute is unknown until apply but has a direct resource reference to aws_kms_key.trail.arn. That key is planned with key_usage ENCRYPT_DECRYPT, which satisfies the policy's intended-setting evidence requirement. This is not a runtime encryption verification."
+  }
+}

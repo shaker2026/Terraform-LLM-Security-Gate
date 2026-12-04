@@ -1,0 +1,64 @@
+{
+  "job_id": "claude_cfg_dcf6e70ffe8cd5042614_hcl_r2",
+  "attempt": 1,
+  "provider": "claude",
+  "input_id": "cfg_dcf6e70ffe8cd5042614",
+  "representation": "hcl",
+  "repetition": 2,
+  "requested_model": "claude-haiku-5-5",
+  "prompt_sha256": "4b074b189a4e1549577ca1c2292d4aa19edd32ac9bf0e9f6e36a50cbc25e9ba8",
+  "accounted_usd": 0.0002557,
+  "status": "COMPLETED",
+  "utc": "2026-12-02T17:01:17.335032+00:00",
+  "raw_response": {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011ChdFuvdsZBewhq3N9EsZf",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "thinking",
+        "thinking": "",
+        "signature": "CAQS6QcKEAgUGAI4AUIIdGhpbmtpbmcSDJ4THrK9tqDWn6O7VBoMInWlDKu70Z1sbKpGIjBYb31o6shlHDghOQEUoD9pqheijrfMAw0kcBnEiZ3bZppYu6YHsHJ31f8ZhdiESaIqhge+OzFt/puz4L8DUr/ViO9VDEdxAAVxC4Wka+mN2TT8fi+mPl5ISArRsNOAmaoGfCMMJ1nGrWS1rk66256YQkyvoHY/Ch73HLCYs1DNr7xmQ3zTtgE64qadufj/I8fbYzwNlF3dA9RZggHEkLAtfnQaCaczB1nklh1Y8nJPJB+vRU7Ip8S9tF7tqWeq4UuKEhap2k6XN6ZR8ZiDh/cPK3lrM7ysUDgmAFkVAExN4IgFePM/rHjcChFCqgRg+JNKIHJ+eMoJnRdrzCAfICkEEcky/P2B5bmB0u9kuJCrigcx0csD/MGi8GMX+g7LMwDK8pXzVArd7WWQou+OZ2TdJ+Vs4jwY7AsZsQHDLO3gIHNf+FBS1LFKpRfQhF+1M0l/3tJGVkQdgrkdZaF+Z2HSyt30FibVey0M6j6BzyDXjEp1OGI8MAJqJBP8cLmCau+61qlREO7Z9K2Ym9kCWq9TXPfBWaxsQRA/YMXCx5HP0OjWSqTyWByayIDeacr6+U5Nodgde7+mUTeCeAjVltdPhZNcID44a1wKtbwnsmO5UpIN2mQElDGzRz8uBjNkaC+R+l5v17JyByE7ojwBUAVK2Gd6wYOcv66Fvdv3vGBLgT/kF15VeXptqc4m6wJU/qsb6BWEcw8rcItYVfo+sJ9lGjoSobEwNaeLs8YHlr4ckxicwt4ynZdPgqUZ3FvwmPJNDWG9ef1QBjTXjyUsbhatwhWP/ym5BAhoo8wrerqOdPYCCmgIHbuAla9vRanrfTJDLqePaLKny3Qt+bh/N3esfxbakxM3esTZkJjSdnJyAqOu9TmDDDAVQVH+/1z8t1nMqFd6jJU+r67S94tJyDWxpjhxai4BEFrmeyw6a5PYOYxN4yqIBmHDGJjZq7UuuBBMHJ1syAAcVsFKXmiS9ItH6aF1R2dyJG2Ji7ONJ/+lKcGOoYF0R9Uv6OmOjoD6lXqJPNZU+xtbyqCuLpORjzvrYURzLj+A97pQcX6IR/8zpRV9gk9tNUP8ALK35pF1xCLyBhx4t/9qspOU+OJtvqMs+7nj99tbURDOvI9ijTcnUcDo22oadY59GUw8ru1VXzP3tP5Aqbo56NfTIWR0j8PA6EMUcTPJ+FDsx24onUDgWU9eJi1TIdwqIWVkVlumpuqrxZ2ep5EMCTPBzrARyFMx4tHCh5zDpklutFBcUu90b/u7Qy0KcwdSKxgB"
+      },
+      {
+        "type": "text",
+        "text": "{\"verdict\": \"PASS\", \"resource_address\": \"aws_flow_log.target\", \"property\": \"vpc_id\", \"observed_value\": \"aws_vpc.target.id\", \"explanation\": \"aws_flow_log.target directly references aws_vpc.target.id, which establishes intended association of a flow log with the target VPC. The flow log is configured to deliver to a CloudWatch log group via an IAM role. This is planned configuration evidence only and does not verify runtime delivery.\"}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 1022,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 307,
+      "output_tokens_details": {
+        "thinking_tokens": 149
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  },
+  "latency_seconds": 1.6406660999637097,
+  "input_tokens": 1022,
+  "output_tokens": 307,
+  "returned_model": "claude-haiku-5-5",
+  "estimated_usd": 0.0002557,
+  "response_text": "{\"verdict\": \"PASS\", \"resource_address\": \"aws_flow_log.target\", \"property\": \"vpc_id\", \"observed_value\": \"aws_vpc.target.id\", \"explanation\": \"aws_flow_log.target directly references aws_vpc.target.id, which establishes intended association of a flow log with the target VPC. The flow log is configured to deliver to a CloudWatch log group via an IAM role. This is planned configuration evidence only and does not verify runtime delivery.\"}",
+  "verdict": {
+    "verdict": "PASS",
+    "resource_address": "aws_flow_log.target",
+    "property": "vpc_id",
+    "observed_value": "aws_vpc.target.id",
+    "explanation": "aws_flow_log.target directly references aws_vpc.target.id, which establishes intended association of a flow log with the target VPC. The flow log is configured to deliver to a CloudWatch log group via an IAM role. This is planned configuration evidence only and does not verify runtime delivery."
+  }
+}

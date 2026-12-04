@@ -1,0 +1,64 @@
+{
+  "job_id": "claude_cfg_367ebbc2edfc7ee3fe05_resolved_r1",
+  "attempt": 1,
+  "provider": "claude",
+  "input_id": "cfg_367ebbc2edfc7ee3fe05",
+  "representation": "resolved",
+  "repetition": 1,
+  "requested_model": "claude-haiku-5-5",
+  "prompt_sha256": "89e22d133599d8c62a4df28bd33ed95982dfdc1212080f15c23aa2d52ceb29ca",
+  "accounted_usd": 0.0003726,
+  "status": "COMPLETED",
+  "utc": "2026-12-02T17:24:43.659786+00:00",
+  "raw_response": {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011ChdHhaz5Y6PDFj1c4iXzD",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "thinking",
+        "thinking": "",
+        "signature": "CAQS8gcKEAgUGAI4AUIIdGhpbmtpbmcSDMm791CcmEkvJvlOsBoMLmoUg0Kr86ZjSZp1IjC73FKif9rECtSH4///LOw7ubyQ5xS2ba5B0B3XyxXgrhvA32OST1j4mhvjJO/NBMQqjwcPshiEMUiNbbRuXjg2gIJIQr9eWdhRdgkalepe1WLWChYKF2MC92vJwT7mp9jly0SW5MOCAIBL6Ow4PUwPBNyZkCcj1IcgA8Cn2zUJAnKreIwILHWDNnWq7l84GipONlzcfbn4wIoU2Me0HNUKeOLHu6TmLq+pZqUoRfn3cFlepZlu3FwcsJPS2ev8tly8tQbWZl5VGDQPs08SPQeV7hTsxiPMv3/z3XVkcFl6vf9ToKrCgrMP8cFcCRnK+wQcG2b91prq1qZTtqScW+tSdqUFJHxdTZGHnf4ZGGdO7TCFi+CO6BoQsbZMrnYeBmGJjChRtCYMMljDZ6xBYWWEllgg1QRb7kIAudCKPWZ4X4buAMujRnU6NiA45hVjkywdXHUVM/jyQjkq1w84BDzeUMHGTZ4Mi0hSpkIJwwuCYMyD+f/SOAkHzOTwWtnKzTkl2I6NCPrOxhKd+DPKeGdjfEOB7JZNDE0MljEuKsUPhcsnxJBlWLc8mvNa8bu0RGwDyMgxhlT2SPXxypJauu343o5a7ZFEfpWJOsCkSsIUpmqa9WeLPtEeINsgEk3/G1pfBy/QivIv72F9diTcYhfHxjCDQ298X9hJ2x5mpkPrY9ZYw2KuT2ho5dD5EAk369UMXP+oEK/VaqVCfGl3S+zH9fL/mNhyfelAdya7JGvG4NK+D8xQG6rz9dB1Expl/CgSOsQplWzsWj3soCYCTnLe8bHmnpnjVbArRHyWkDGdXo69V7odQfAWtPuV7PYavXzjmERCWiPo1LT5A8ltUySszuItj1myP4GI/+Oc5Axtbzq02XwoF/Qb8X0zaFfn4+DiFUK4coEhNXFqXyQ1XFKZrxu9EkdVCgSxhdlajVLpx1yLgFQxVOduoXyK4KUbUjnL4wSmHM5MuM+1IyofTn2S6z4Vk8ZA7ZEIUPfHZl8B+lwMidDo7OtpAKL4Y8LdOxE85x3AE8UDO9WheEyxVWD6fMT/cr27gH2JSJmfe/JBKp1J0XMRO9T9vTUcdmWJlhMLPYRisaPulzZd8UHOqnxA3v40HYoTr7/YXjKhpunBQNMJ127c6lq4YL23LBc5XRfs3BhosNxkGE10HiVQdkKBM9k8ijqp3aXPGo3rmQhRaCcrERCAYAdOxmt2BOGtz3idqI+RbNr5FItHU/3TMrpWEUNYUGG8gGWnik/8WXslq2n3/+YM1/uYV5Y9i9Captb+NRgB"
+      },
+      {
+        "type": "text",
+        "text": "{\"verdict\":\"FAIL\",\"resource_address\":\"aws_db_instance.target\",\"property\":\"storage_encrypted\",\"observed_value\":false,\"explanation\":\"The planned values for aws_db_instance.target set storage_encrypted to false. storage_encrypted is not marked unknown in after_unknown, so the literal value applies. The policy requires true. The aws_kms_key.target resource has no direct reference from the database instance, and kms_key_id is unknown, so the key does not change this result.\"}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 2176,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 310,
+      "output_tokens_details": {
+        "thinking_tokens": 149
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  },
+  "latency_seconds": 1.7996823999565095,
+  "input_tokens": 2176,
+  "output_tokens": 310,
+  "returned_model": "claude-haiku-5-5",
+  "estimated_usd": 0.0003726,
+  "response_text": "{\"verdict\":\"FAIL\",\"resource_address\":\"aws_db_instance.target\",\"property\":\"storage_encrypted\",\"observed_value\":false,\"explanation\":\"The planned values for aws_db_instance.target set storage_encrypted to false. storage_encrypted is not marked unknown in after_unknown, so the literal value applies. The policy requires true. The aws_kms_key.target resource has no direct reference from the database instance, and kms_key_id is unknown, so the key does not change this result.\"}",
+  "verdict": {
+    "verdict": "FAIL",
+    "resource_address": "aws_db_instance.target",
+    "property": "storage_encrypted",
+    "observed_value": false,
+    "explanation": "The planned values for aws_db_instance.target set storage_encrypted to false. storage_encrypted is not marked unknown in after_unknown, so the literal value applies. The policy requires true. The aws_kms_key.target resource has no direct reference from the database instance, and kms_key_id is unknown, so the key does not change this result."
+  }
+}

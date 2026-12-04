@@ -1,0 +1,64 @@
+{
+  "job_id": "claude_cfg_31d80ab89cde9c69893c_resolved_r1",
+  "attempt": 1,
+  "provider": "claude",
+  "input_id": "cfg_31d80ab89cde9c69893c",
+  "representation": "resolved",
+  "repetition": 1,
+  "requested_model": "claude-haiku-5-5",
+  "prompt_sha256": "b1407a9ab78fee67b90725e8c47aad5246702cd4c38e75cc7a2038169b871fb6",
+  "accounted_usd": 0.0003344,
+  "status": "COMPLETED",
+  "utc": "2026-12-02T17:24:50.316248+00:00",
+  "raw_response": {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011ChdHi5a386SVoz4BiWnPy",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "thinking",
+        "thinking": "",
+        "signature": "CAQS6QgKEAgUGAI4AUIIdGhpbmtpbmcSDDvqVoW7uXHv1lc+4hoMfmFfbP3asEikkFhwIjBEK9FNjFRjPjY1qwQpy0aLj4/m6K3RGSc1HSHwW2oE0HZVRx5GP06ab0il9lGwK0kqhgjpUPwIr+Bq0JPuUE6DAJwXYELfGgAFsvvYOark4qJZSzlH2EFEH7wEuRZ3qdkDaPMWGvKiM+dCCqrtBa7Idh/qM/RpHYzg7TLbaSornxmNIdob0JCUXEWe/iP7mdaAbbyOVn4cU8yyc0ZboqMUA3eDlsKw0ruYUyRVfu26prkiWkHa/ez92sbO9OnVsMkIKYr8VzhS9J9VPbxMPgODtogcHoZNxIbRpZ/hPtXh0OTcf4v2Qw+N4QGXIgG6EiwfXm1PxEpgv8lBZAgkSiOZLUuJcJeSVyeOhtFAwReEKwAA9xT2DlLaMF5Z0G8qF+NxY2vya+nIQ6Ae7WuCKwWvi/z+h2QH17te7k+DJ9IYDckRquOTjRPIi6bIFGuAD6v6z5ew4OcMYrwVGGCqlfrMbl+FNF22YPJ6VvOCK2DunlyKtAeMM3HWSW7QPbRU3NQFoRAfpNPnpvDvdkYxrH1c/9fEyw8Sk+FJhbGqWJl1FarPTDHDQ3ifkdBvAdz14oMlNlTa5Hf6ns05wXej9/sO1RhHHhwG7vNO1Xcdrmj9uAOP62UHrOxy9+WGFf6eclNqn7KTvneJERTdnGOO012ojwO+tG4jtmS5FBwiUvM8xZScZxvVLzOu//0vL5j6+08006XFkmBhspI4A5+vs0GmjA2o1WMnI+VVjDDUawGCN4kO2ApOpSUYSmI3xDM6K/8FsiKnJ+hFENFMZYX4gI0oQuDFcD6bKe2YUupbTb5W+qLrUBE2qMRY6kM/WVZs9eSfyRWURx+ccuOSH2ptd1Oefni2SLvFiI3g53+JNfpiRRXkNd1kzkSXwvV1HulxgDtZF56T0kAfdeyHCIAJCV/cKTQlilv6vyccR3ube4/Vi7Am9OdptzTw5pkW0JTpOprxyo5KgEKIH0sl/GAleheJ8nlt8aZ4Wkr2bNBtZka2hykNPXRQpaoIIztVyqJqzYa3pYtjPGBVtek4LdqKT+VryWI+xF3qlNzngDooh4BsZJz9xfCfBVBKJGVY1EBAED9DEybwMJiZcaMKQyCcJ1vVMXE62noWrtZS7vdtqR7koigdGu9icPvzGR1xAXsp+HVlcPz0S731VzTgUkqLnB7BLIzg7qymp8gKY8yaP701ez+tv1dH00GWYT0JD7NSNcgMzQ2bDXEjM/TcBrObpWhvCa+SfbWa+jj0v+et/JACLgUucf/iA6Gv8F3GhB9ntRgnI5mk8fEjf+sKTNGdP78q3lXuHfcDA7ZQxnfiopKfIVIVT/yqPxQCQF3VzDbt/4hfJZh+dESInVJHINDns67NxuLxG072Hct1bYvqHKhPrw7gpnkAg8Z9ppfoMDa3ibbUaW1OFwSywyj8rerpSGdP/+iiYhryBfuSGAE="
+      },
+      {
+        "type": "text",
+        "text": "{\"verdict\":\"FAIL\",\"resource_address\":\"aws_cloudtrail.target\",\"property\":\"kms_key_id\",\"observed_value\":null,\"explanation\":\"The CloudTrail trail has kms_key_id set to null, and its resource_references contain only the S3 bucket reference. No KMS key reference or planned ENCRYPT_DECRYPT KMS key appears in the supplied data, so the explicit key requirement is not met.\"}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 1614,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 346,
+      "output_tokens_details": {
+        "thinking_tokens": 201
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  },
+  "latency_seconds": 1.7764868999365717,
+  "input_tokens": 1614,
+  "output_tokens": 346,
+  "returned_model": "claude-haiku-5-5",
+  "estimated_usd": 0.0003344,
+  "response_text": "{\"verdict\":\"FAIL\",\"resource_address\":\"aws_cloudtrail.target\",\"property\":\"kms_key_id\",\"observed_value\":null,\"explanation\":\"The CloudTrail trail has kms_key_id set to null, and its resource_references contain only the S3 bucket reference. No KMS key reference or planned ENCRYPT_DECRYPT KMS key appears in the supplied data, so the explicit key requirement is not met.\"}",
+  "verdict": {
+    "verdict": "FAIL",
+    "resource_address": "aws_cloudtrail.target",
+    "property": "kms_key_id",
+    "observed_value": null,
+    "explanation": "The CloudTrail trail has kms_key_id set to null, and its resource_references contain only the S3 bucket reference. No KMS key reference or planned ENCRYPT_DECRYPT KMS key appears in the supplied data, so the explicit key requirement is not met."
+  }
+}

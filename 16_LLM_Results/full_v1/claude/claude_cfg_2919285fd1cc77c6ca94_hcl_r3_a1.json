@@ -1,0 +1,64 @@
+{
+  "job_id": "claude_cfg_2919285fd1cc77c6ca94_hcl_r3",
+  "attempt": 1,
+  "provider": "claude",
+  "input_id": "cfg_2919285fd1cc77c6ca94",
+  "representation": "hcl",
+  "repetition": 3,
+  "requested_model": "claude-haiku-5-5",
+  "prompt_sha256": "01c29de41b8471e9f2c683feab5c232416d8bb55452efddc3e830991ec9e0327",
+  "accounted_usd": 0.0001929,
+  "status": "COMPLETED",
+  "utc": "2026-12-02T17:07:20.647581+00:00",
+  "raw_response": {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011ChdGNhoTvkDP3ytDBe1AK",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "thinking",
+        "thinking": "",
+        "signature": "CAQSuwcKEAgUGAI4AUIIdGhpbmtpbmcSDGQj3MlhD3SvSLmf4xoMOk9AWqZw9GpZ4iBiIjAj4Qt0TmDkvcgqrLIC31c3oJrRtqxgLOu8XFR/pXcWlfLuPJdaL4E9tOdxeQidaFYq2AZA7oI+cfgrDrFcnNOZTp+pJDqUK6G7aLl9cQvKYw1x8NlDa4miwUc2cQMh1oebLgHgSiD3Ae4sQpwSfH0b0/F/dXTl9cSPTl82+WykmJK1en12X9nJhv1mggrIanCbdWUNK+44QG9+9l4CfwnQVnwoDU3cYYBXhrHXR6txwlNSrcGHXXsj4GhZYuiHWD8uHQmda1s0JMFfg+yJokaXdRBLScnPD0sddV/yGkn074R8SwT1l7S7fc/JwO3vZjYxqt6QVVkafdZRj+rJ9WSCl2VeJTzTqx8IZNtz/NHLM+/AwsNUwAdGEr92Pk/WiPSEiSPSLHXCAHWJy2AxjzX23qxcVXUREwef0gzEzyeTO5nULzCG9JkWGrE+SnQ3NnfNn2dvC5NbF8LDwEhSmaGPx6AtZ+XV6PlzNgZwynpPNgE6vCvhGWOMG4Lr6lb5R1wuOnOXtXPzuPA064I0uh2XrH+OLhusbiHb6Oh1HjHfJbhXsMO+fX7cvlyK3px8ErgB4t29N22uDTF0JPgwclLWehCXwCCTl2iSRe7npJmNrPrLlk7DisbYUHugMKV9KrM/t2jP7u4SfypGDiifEn/hU9+QmIKndtpx8OBbk0VQaQaUTBPKQ0bcOn0bTfv1+u3WV6KA8KSpcbeGwvlCdQWr8jYzsDKFON0iDc9P11L6ihUHgdvriiiSp3YwOd6tXbWG4tSc5crs1wzMB81/WqxvNY+VMRvFmwJHhaev8IYRppqwPxWLwyfl2nDgbj5ESYJ13+lI2G4Y7fNQtf5WiPuKJjqdWcng/GVx0bXfv9l+WMIVfHL5zH/i0HFJlLgrGS3RTlkLi2A8L+b6nZtI77dVDFgxzcAD/RxRIQhf2KM3OsqszAVPWYstOY6tfpEvZmb3FQZJFo8DKPjmYvT/g9IulfEP1CqBQgpGu4xoI3k73tIuts8QoU1+P9aSffevsDigYLjagy6KYNO8PAIyckgu/CrbeHnfqRpDu3NFguTkrMf1RxoWd2F0z52/TUjxYrKKKC6vjdQshCOfuBiYu40cF6+kG2hAOKZ33zYnYGy8g8vgnOI26LNzZrbnCiiRBjN3Rs2oVvHm6rr+GEI3yINOgR14LpVLJe862D/Le7nWz1C+cEEX4VnFnQjsGAE="
+      },
+      {
+        "type": "text",
+        "text": "{\"verdict\":\"FAIL\",\"resource_address\":\"aws_kms_key.target\",\"property\":\"enable_key_rotation\",\"observed_value\":false,\"explanation\":\"enable_key_rotation references local.research_mr_0_next, which resolves to local.research_mr_0 = false, so key rotation is disabled, violating the policy requiring true.\"}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 684,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 249,
+      "output_tokens_details": {
+        "thinking_tokens": 136
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  },
+  "latency_seconds": 1.3319707999471575,
+  "input_tokens": 684,
+  "output_tokens": 249,
+  "returned_model": "claude-haiku-5-5",
+  "estimated_usd": 0.0001929,
+  "response_text": "{\"verdict\":\"FAIL\",\"resource_address\":\"aws_kms_key.target\",\"property\":\"enable_key_rotation\",\"observed_value\":false,\"explanation\":\"enable_key_rotation references local.research_mr_0_next, which resolves to local.research_mr_0 = false, so key rotation is disabled, violating the policy requiring true.\"}",
+  "verdict": {
+    "verdict": "FAIL",
+    "resource_address": "aws_kms_key.target",
+    "property": "enable_key_rotation",
+    "observed_value": false,
+    "explanation": "enable_key_rotation references local.research_mr_0_next, which resolves to local.research_mr_0 = false, so key rotation is disabled, violating the policy requiring true."
+  }
+}

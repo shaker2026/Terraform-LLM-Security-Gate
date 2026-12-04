@@ -1,0 +1,64 @@
+{
+  "job_id": "claude_cfg_363b40103e22a077f26b_resolved_r1",
+  "attempt": 1,
+  "provider": "claude",
+  "input_id": "cfg_363b40103e22a077f26b",
+  "representation": "resolved",
+  "repetition": 1,
+  "requested_model": "claude-haiku-5-5",
+  "prompt_sha256": "8e97fdc7c6e970defca07eeb74da08c70e2593ec39cfaff7dd8859a700110736",
+  "accounted_usd": 0.0003784,
+  "status": "COMPLETED",
+  "utc": "2026-12-02T16:28:18.992665+00:00",
+  "raw_response": {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011ChdDQ61rm3gou5mdENSXm",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "thinking",
+        "thinking": "",
+        "signature": "CAQS8wcKEAgUGAI4AUIIdGhpbmtpbmcSDGTDXazCnRctsBK7aBoMiU9b1FdTcrgdsMtyIjBCLyDU5RtLIcNlJcwbrZ6OeLsGZwuPaaP3SIN3jCm/IgSVxpDW/VtYMrpnDW9V0ecqkAd2JyrcF0KWcMvmxLbc4KJBeSHrOzGrvjnhM2KSBVn/9ZmR/lGrFOyJ1TSWZRwiEF1fzNNfUJQiTh5ig4ugPL1smfK2qhoInTnS5N1BrrQgN9Bzy9KWRMVQBeN3+lu83O1O6ZeEgJZaRWbhaHYvU88oWhotTkIMR0Gu6JVtinzoAmBGPMPh19eangyh21wS6zlQRNQxmLIAuc4kYhm1IyAOh+VLKPzClW9B288NxMDelRRT8Sa54ee3WG8DEI2imWi2ogVfLbP5r/iWICVsYaSG9mhgYuW2ixwU/nqeL8HtqqChXiAJv8b6u+KwyLYHGBLBBEn+Vy8aMXaTGKOJekz7ashfpK5n7nxluYFgKqcR2Gp75NOXUySzGpnXEWsW/pM4zaQzv5EWWpKAt4YluOXtvx7YQnRnxSj2kztgAbfljjwMJJq9kE9Ert9fNZ9znW/0EVY0+CAmJXXJujJMMxbrbYFRkVcPPys5zr6qP78R7oq/zeJbHxWAoc0lZvLMUTnLqStI9JWdQQgSBWbhxJg2egXv3lg2aBbWQeli692yiUQMgTWN3KcOve/lqIG3n7u41pZh2wWtTpZyYtBUplzVnCr6wTV6sGTBpRpw6I224MQj6Z3yvc9WyBGAir22NzPhqyG5eosDTgZh/3JjrCXv4iuktNdCZ8678S9k/7BDoTNt863lcwz2gxsZuGKhcJajao/UCCdxkV7Xq0juIsLJG72IcSzrlkhB4eCbkAZRsL1EsT1h7sKo0c6Kt+1t+kBFS+Bz+RJYXhRfSi5iedvfSoVyKnqmPu2bofikKRGRDot6tkpGI/TSYuQGYBVk5zF16WTbfKRICJjs82FuqP6q9khfb6jnMdKxJXBkXEKP4LXkC95evWoP0KY6s6/o07FRI5X4TWKxHGuoXb2bbhRYJLXiqkIg0F5FcTHE8ewPdiP/XIm9AqcxqnxJuGMFB3mXYyzHerllhw59XLIaDsHGrihDMkzASJOYYm1LihVK+D5Lp/kP73vmHEDEjuTFB/Xs1BaT/pTh9uPo2jVF+2TXrU5XiNgdG/GRtJDrqVUTF+PJypuHV17BBQUCu2kXZaZjXq+ozzq7Q1eqQdBOshwL5cD1z+ALxedRvaikkhtpULzHi+39dyPTY4sgbXcqxLBrcsHJSfPgTjJwLaPOLNvV7NLbu2O5z0c7oblas1+tTPzmtbOI3dzqktViA/se1sMYAQ=="
+      },
+      {
+        "type": "text",
+        "text": "{\"verdict\":\"PASS\",\"resource_address\":\"aws_cloudtrail.target\",\"property\":\"kms_key_id\",\"observed_value\":\"aws_kms_key.trail.arn\",\"explanation\":\"The kms_key_id attribute has a direct resource reference to aws_kms_key.trail.arn, and aws_kms_key.trail has key_usage ENCRYPT_DECRYPT. This is sufficient evidence of the intended explicit key setting under the policy, not runtime encryption verification.\"}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 2039,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 349,
+      "output_tokens_details": {
+        "thinking_tokens": 184
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  },
+  "latency_seconds": 1.6312698000110686,
+  "input_tokens": 2039,
+  "output_tokens": 349,
+  "returned_model": "claude-haiku-5-5",
+  "estimated_usd": 0.0003784,
+  "response_text": "{\"verdict\":\"PASS\",\"resource_address\":\"aws_cloudtrail.target\",\"property\":\"kms_key_id\",\"observed_value\":\"aws_kms_key.trail.arn\",\"explanation\":\"The kms_key_id attribute has a direct resource reference to aws_kms_key.trail.arn, and aws_kms_key.trail has key_usage ENCRYPT_DECRYPT. This is sufficient evidence of the intended explicit key setting under the policy, not runtime encryption verification.\"}",
+  "verdict": {
+    "verdict": "PASS",
+    "resource_address": "aws_cloudtrail.target",
+    "property": "kms_key_id",
+    "observed_value": "aws_kms_key.trail.arn",
+    "explanation": "The kms_key_id attribute has a direct resource reference to aws_kms_key.trail.arn, and aws_kms_key.trail has key_usage ENCRYPT_DECRYPT. This is sufficient evidence of the intended explicit key setting under the policy, not runtime encryption verification."
+  }
+}

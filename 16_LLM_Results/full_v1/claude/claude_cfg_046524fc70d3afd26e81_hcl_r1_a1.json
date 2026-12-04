@@ -1,0 +1,64 @@
+{
+  "job_id": "claude_cfg_046524fc70d3afd26e81_hcl_r1",
+  "attempt": 1,
+  "provider": "claude",
+  "input_id": "cfg_046524fc70d3afd26e81",
+  "representation": "hcl",
+  "repetition": 1,
+  "requested_model": "claude-haiku-5-5",
+  "prompt_sha256": "97ab6582e9bea2f87b482ce42b0f9801646d718d5ed210a711c444487297b894",
+  "accounted_usd": 0.0002596,
+  "status": "COMPLETED",
+  "utc": "2026-12-02T17:52:56.767999+00:00",
+  "raw_response": {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011ChdKrPqMEsDBB4vGTi5rW",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "thinking",
+        "thinking": "",
+        "signature": "CAQS6wkKEAgUGAI4AUIIdGhpbmtpbmcSDHWRnvabc7GHwtvWHxoM9R1nb48cu3os+XsbIjCeBEcQuN5jtUxdwZV2Z0mfRBQWgLjLp859C5r15YDfpWRnseVo20doJ7jIB06L0DAqiAnt9V6jGxAsZXOs6AzB0G5pMYAxeAl1ve45akB3c6Ym+Af8Bjtmz7r1wZ62F6IbBXu567dPCow4J+76CyxjtX4Ajks1Jeev/qLIsxZF52iaP1wJKeEBDuh5JYB0EGtsFUMvM1p7o1iKevxhdOO8EAeFwlgkP9+NvLnPDMpVDPbRyYfjDLRRtKRo2E/kcLdAq8ThQhKClLTTRATX139U4D7Xk6hPoKpLAzx6kEiY2A6WhWKB7/GWgiQeuBCYILaoIUXXbSqiKeWWIUbr2SMoZyybRGEItpotT9myEEP5hSArhdSUq6wljdJXT3YigOKWTgUnWBQ+Q5ao5OFLZ/yexXpkPhEndkaNJ9O3M0BP7PQX4vcN1C8YQTS6CM3ElPixQgJmEcHc7A6euo8zy96IqNbMQYHn7pCpPZXVcT+0D9Al7RTC0hX4KW7AoXCW8pvhpu/Oe2KFH+V5PNUbf7d1jBDBxZO9sHHUD8lQc/3F8ivRehsnzOMlGh07kob9DkP4gN8g2+Ila3s0VMHpBt7/gnWjc+JaET2kFFvn/Z8ZY4LunFuKpyMsJmCw3psBydtGYnyTHNR+OSdYGOhk6FjCiYinDPq8NLYs2bV5aFSup7iNGzkITnMcznhnZOXjxeFDo9/FPoHylk31HkNWaTvnf3IZpfaIxhI0TT+9xHh3OLPi7J4g2bhu9QRprWxnttUepuZBe7cMeqtm9mH4Ve34fBnrOQGFP8DqpYGPUkw9u3lc3SFpMqv6JOmmDD+kRRjLdV7DNQrZdrvzKviWhRsr5wgVoXIta9uKR647ZYpEgqh2X22HhuLYJllsV6Aj6BZwT/NSGN2ADAJxnWF10rBzsLLtFOWvS0sl9i7YaPYBCAkjdY+btTlfb0kvR7vMPVxjnQWQqpS7l2/Ah+PLH9Pic43qjXCDhSV3mApgVfRE6pVFpY8ROkZJPZlh9He5wr5JwrkVe3M4iKm5n/13txq9d4cc961E7MV85W9ah8TgZCx7iT00DYYAEcZsjrIecraAUp/V7U9HfgDMdgAN5quGvngtgJNTI42XWQq+fAHIzsTGJwuUeMKfxqpKSc2P1DjOrse66aT6wH169ZkbCdtMvIgTnmclLrnx7GdRZOASCQ7aphux7Ug6ZkcUT9Faiflf5UaNQR/grwfNlzSw0L/GvpSvSLTjQ/amVVWZucu8YYbgdiq7h+7jvtDLg3bnMI3pgf8roOVvmHWzSBexjvf9HcSY7HdrEGjq3PoSarvC/yUBooQm17v1cLn6ALx9EkxfV3QN8e6HXeGp6tuqoui5AcNIafBXfl64v9K0EpW0/1hX91V0fh5p/CileABoo+GDeiRqpHuW8u7Bq2D5L1nbCSIncdJN0c1Z43n7r2u0YTo+RuEbmJCIG7SGpWnN+EfbqaCXXc+WJfi3KQOeS3ilLcPAaI4XwYMQkWtaFdJf73ASsmLMOiGTj8CGc/2LBOsZaq9/GWBL1YVrwa78tX0TiS82iP/CobxtejRgNJBwdv6ddxXaCrAR5oeZCy5itmzp4zw/D5r/rh8LHhgB"
+      },
+      {
+        "type": "text",
+        "text": "{\"verdict\":\"FAIL\",\"resource_address\":\"aws_lb.target\",\"property\":\"drop_invalid_header_fields\",\"observed_value\":false,\"explanation\":\"drop_invalid_header_fields is set to var.research_mr_0, which has no override in the supplied data and therefore resolves to its default of false. The policy requires true.\"}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 861,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 347,
+      "output_tokens_details": {
+        "thinking_tokens": 237
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  },
+  "latency_seconds": 1.9225094001740217,
+  "input_tokens": 861,
+  "output_tokens": 347,
+  "returned_model": "claude-haiku-5-5",
+  "estimated_usd": 0.0002596,
+  "response_text": "{\"verdict\":\"FAIL\",\"resource_address\":\"aws_lb.target\",\"property\":\"drop_invalid_header_fields\",\"observed_value\":false,\"explanation\":\"drop_invalid_header_fields is set to var.research_mr_0, which has no override in the supplied data and therefore resolves to its default of false. The policy requires true.\"}",
+  "verdict": {
+    "verdict": "FAIL",
+    "resource_address": "aws_lb.target",
+    "property": "drop_invalid_header_fields",
+    "observed_value": false,
+    "explanation": "drop_invalid_header_fields is set to var.research_mr_0, which has no override in the supplied data and therefore resolves to its default of false. The policy requires true."
+  }
+}

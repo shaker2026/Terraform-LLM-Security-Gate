@@ -1,0 +1,64 @@
+{
+  "job_id": "claude_cfg_abc0132b82f9e568a6a4_hcl_r1",
+  "attempt": 1,
+  "provider": "claude",
+  "input_id": "cfg_abc0132b82f9e568a6a4",
+  "representation": "hcl",
+  "repetition": 1,
+  "requested_model": "claude-haiku-5-5",
+  "prompt_sha256": "4528c98772ecd4ac54d95a829b9a79ed895adf21027a5ac491b02f5ca1fac2cb",
+  "accounted_usd": 0.0001895,
+  "status": "COMPLETED",
+  "utc": "2026-12-02T18:06:01.266875+00:00",
+  "raw_response": {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011ChdLrDsvcg5P7qFma1Vab",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "thinking",
+        "thinking": "",
+        "signature": "CAQS8AYKEAgUGAI4AUIIdGhpbmtpbmcSDNrXJJYV6luXPMjSrxoMpsADQ/Cr28P0PpRmIjAqOuEwltQqBaPl5OOmYVjdKLXG9IBpyOSoDZ/IWlOwE5HhOR2v9Za+V63XVmXtm2MqjQZehPLYvNtaEAi3e9GKNIOZwefPLWL3PuLEyU4if5RmRXqu9MTGd2eEoqSJp+33JiSxlhz0cywgttgBWY66JUz1oydzuK+oA/Io1bh4OlgacQ5NO4A6NmA2rSMeC3PxPLkoo3xqIeHETWYhgYavss/e+qevmLF0GSS9nEbo9JcOb6ru1KMR3bfQe9qCKEgILfL1t1tsmmgBjmMWYzoh5hBV/yk6mNQ5m1NxjpAs60X31FYbcVjjJCLIk1vR5rbzMoRWgrZulE713u6IrP/rzHC3adOKzfRTGV4YsLc4rOhLVCaP9rxn7j9yEpQG6hPeqFiDeexbswYKZsRzMBREunBC574WTZpyPHwBbv7LqvqQc8vjfSisUOLcQI2AheOPeCDHizormGcLB52bslrvm5m6/C6YLdxsXoL7srl/au5NhJ/hmD87JOKr5aujyur+ULAUCtYGmR1hXAXOzcg2/77mgfoVgpFKwBfRDJg3oZOyaUD/yCw1DAnigKb6I/Wk0ha1cll9/UwCAyFl7F5Telfq+CH0o/pD07okeR2n5qjfo7R0A1sJnQKsU+nPtvntxDBr1osgjcHy2dPs5pafbF52U01/B57xuEKIypbK+WInwh6eBTsC8nE6K4tLogloWrBQn7oNsN5VB/KTnu2aiLmpdNs9K0AfowhwOgmnf+lnwHkqG5WyWHDe7zIqOuZ0b0eKym3mEsVxsew7HFH9+OjZ9GkEEC7e/Qtvb1llP3jVmtPXQ8dcRGiwE7RKMXuhu84S4w5WvmHQTqty7NxrRasoKvPANHQWNpRJtpdsgWE1rsP4FTPzIjc/400sc3uTsBhlWvrPGBRNE/ejPf2qFnKpf8aazr4x/j9DzOzqjn3FArzazYgNJGHbn7B8mVy+u4nFSSPwkueFlTo1/8B0/PoaERn2qpeHEcBAGc+k2Zo94Hs9miAOY57FVIXtUrx1ene2EDhh+hyMuaQZIo+qVyQvhyzTOiRrREsN6THcLgJz8K23GmQhqVWVzuI8JW1xhef3zqkZQUck2qStN28oGAE="
+      },
+      {
+        "type": "text",
+        "text": "{\"verdict\":\"FAIL\",\"resource_address\":\"aws_db_instance.target\",\"property\":\"publicly_accessible\",\"observed_value\":true,\"explanation\":\"publicly_accessible is set to local.research_mr_0, which resolves to true in locals in file_01.tf. The policy requires publicly_accessible to be false, so the RDS instance is configured as publicly accessible.\"}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 745,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 230,
+      "output_tokens_details": {
+        "thinking_tokens": 105
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  },
+  "latency_seconds": 1.3580495999194682,
+  "input_tokens": 745,
+  "output_tokens": 230,
+  "returned_model": "claude-haiku-5-5",
+  "estimated_usd": 0.0001895,
+  "response_text": "{\"verdict\":\"FAIL\",\"resource_address\":\"aws_db_instance.target\",\"property\":\"publicly_accessible\",\"observed_value\":true,\"explanation\":\"publicly_accessible is set to local.research_mr_0, which resolves to true in locals in file_01.tf. The policy requires publicly_accessible to be false, so the RDS instance is configured as publicly accessible.\"}",
+  "verdict": {
+    "verdict": "FAIL",
+    "resource_address": "aws_db_instance.target",
+    "property": "publicly_accessible",
+    "observed_value": true,
+    "explanation": "publicly_accessible is set to local.research_mr_0, which resolves to true in locals in file_01.tf. The policy requires publicly_accessible to be false, so the RDS instance is configured as publicly accessible."
+  }
+}

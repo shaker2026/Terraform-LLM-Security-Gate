@@ -1,0 +1,64 @@
+{
+  "job_id": "claude_cfg_f221022fa208e16364fa_hcl_r1",
+  "attempt": 1,
+  "provider": "claude",
+  "input_id": "cfg_f221022fa208e16364fa",
+  "representation": "hcl",
+  "repetition": 1,
+  "requested_model": "claude-haiku-5-5",
+  "prompt_sha256": "bc4e3c5a99fbbe612bdf741944186a0c46f7dd6b47945af3e1343964f43e156f",
+  "accounted_usd": 0.00026589999999999996,
+  "status": "COMPLETED",
+  "utc": "2026-12-02T18:08:42.077779+00:00",
+  "raw_response": {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011ChdM45MJexJUstica8NGh",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "thinking",
+        "thinking": "",
+        "signature": "CAQSlAsKEAgUGAI4AUIIdGhpbmtpbmcSDK4MkYBxKI/OcbXWIxoM8GWWEACQLWbp+havIjAW8G3SRxi+2WE0je1sScTPrbL9+S10EsKHtKZUdKvqJZWJolYNDn2zdRHfgoU1ySYqsQoWvG9YifKyYTVs+TJEhF/bPT2t1dUI2tJPBYqLybPoI+Hu9P31AOSkm2gyU7Rl5PoiAXsDrNX9+yzP9kSt8wHY0RSg2PEWEOcXQIfVv8mrNOvvgUKqFVB0XWaBgNJ8mqsW1yNw6BzPz6bXgJEPhYHnALTMEa+aH1b6yAeewBQ9N1ZfwmnLfaCN8IT45KyXsreD81QOxrNLT96jevVymGBDyYWGoimiNXDOlAH4SVqP6+PV+PqE2lyCBqu36cFVlRQbHMbO6JIxFK0uY/3flwXfG/X75yXCdWQ4kAwSyeX19A4QGjQhfsxKkyCMK2y9JMCx3hs6T84pFZy5QggX7gMbUt86kUOgMTRiPtyThqFnEJuhd7UnDFx46f9Bx06qQst/z/EDnCuI6XYEURABHYXq8yCHZtEoXY+cpfhmEwk4ZR1y7fkU2hg71PIwxm9KtbWFgkfNnuKGSMp4y6WhXvXxVQFnogAv3tZPX6uvFL5O+FeQ6EA/kqEO4FWccNkV+j4+adZR5B0qxglNGTUn/6VOz7oV3PzRDsp77LKjeDyO7tY6EHEZUu/+yk7FzihTF35iGspJxkjYww0ZhGohwqYPVQJyRqVg8lYSd47RrclMVDhg/432qFOTBlRdACOB/RRJitMIDOXGq3h17XbJb9EtjpgZcT3/KW8BK2xuLwFAu9Wla+tj54tX1aUOFgIE6r8tSZHYzKkqwRQVsDU02mwmbjoUcEp2rPpQKJtb8ws6X7m/+1MxUuYbtN6IAIvNa6iz4iAXrX4n2Va2fScviO5iXTb/2Z4ZR8kxbf6sgUEr4295F5aP+eMZ0nGxwez2EA3TCy72CLdXbOIYlnugvF8wUPUEt80FjpUvoNCaY8hogjTuAHR8hvy/yKyfdifk5iKKH53cd6vT2FllTTwaARU8c1jLnosRwbi8SSPAzOkp510K/TmD0ygpBF7x6MPjmQ/ae0P4gwQs9OISXpdqq75CI/g6BYyxwVzLisdU2a6/t5P6pYiyq9Cm6fNrg5W0wLzxRAlEt09DZGy06e1M9clMDQeXnMxiJfFcvA8Nn1QARGMGQrHrMLzvgPT8sAP9GrdSqHtxDQgtbqKTts/7ZoJ0f+nghRErDT2WHV5Q4OYmeF/sU7t1604vpxjGSNwDo5cU8IKe5IqZG+URBT1fzYiyeBYCeHNFu8+NJdntNzpPPdhBL8+fs/djz+//INscnSlTdl1O58yQ+oJveUckU2vVjUDHoNSYkIRLy9/kbQthstBb63ErDNcA8xfwbLA48NevBu1nN/ZD8DlwOipW5qA85koYl4o8RgD/Lg3Ig9c3hHi8W720QNorO8hS8ULjXnkW3jjTPjxKoNG1If6BAVpSmnAHMxXvk7TiFnqzcIJKxYtmKZGAGNUCjY2WEpp00ClYvQ6AXT5/CXMUzTsizlQhXBqEAmk8QNrcwmO+VVkZs8QxsWPaog9t8KWOCfZs2+ly+pfvTd3HLXFBAw6SVK4riSbjXmK5e/Oyo4XPxDi3ReqZ3lK+Rg87QS93jbz5woWghTTZw467WJLLddLjSEIDQc9cuu3NSUG+vGL3J5IceSj55lvv48tLqJgV9jlE8zg/eku0WIbfyp8nl7gCDsOjFp+xQL2QTtoAbKzhhVYsPYaLheW3G+zNrtReQrCXnJ3QwLNi8qIYk9ejcwevDyrP2Zn2xoMtSLisplcWMzzLTPSqe6Ztjh0zVtA37rMgmslkE4VclVkuX/H6cMPC1UAXA7fOzUqy7McsZKMrDfqq0F4YAQ=="
+      },
+      {
+        "type": "text",
+        "text": "{\"verdict\":\"PASS\",\"resource_address\":\"aws_instance.target\",\"property\":\"metadata_options.http_tokens\",\"observed_value\":\"required\",\"explanation\":\"metadata_options.http_tokens references var.research_mr_0, whose only supplied value is the default \\\"required\\\"; no other override is supplied in the provided data, so the resolved value satisfies the policy.\"}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 724,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 387,
+      "output_tokens_details": {
+        "thinking_tokens": 267
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  },
+  "latency_seconds": 2.1877900999970734,
+  "input_tokens": 724,
+  "output_tokens": 387,
+  "returned_model": "claude-haiku-5-5",
+  "estimated_usd": 0.00026589999999999996,
+  "response_text": "{\"verdict\":\"PASS\",\"resource_address\":\"aws_instance.target\",\"property\":\"metadata_options.http_tokens\",\"observed_value\":\"required\",\"explanation\":\"metadata_options.http_tokens references var.research_mr_0, whose only supplied value is the default \\\"required\\\"; no other override is supplied in the provided data, so the resolved value satisfies the policy.\"}",
+  "verdict": {
+    "verdict": "PASS",
+    "resource_address": "aws_instance.target",
+    "property": "metadata_options.http_tokens",
+    "observed_value": "required",
+    "explanation": "metadata_options.http_tokens references var.research_mr_0, whose only supplied value is the default \"required\"; no other override is supplied in the provided data, so the resolved value satisfies the policy."
+  }
+}

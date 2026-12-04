@@ -1,0 +1,64 @@
+{
+  "job_id": "claude_cfg_a05eb9b1bbd274b4d412_hcl_r1",
+  "attempt": 1,
+  "provider": "claude",
+  "input_id": "cfg_a05eb9b1bbd274b4d412",
+  "representation": "hcl",
+  "repetition": 1,
+  "requested_model": "claude-haiku-5-5",
+  "prompt_sha256": "06ccb7a8be1493fc2eee0a1151679462b9d0fce22d72224a99363952220ab31f",
+  "accounted_usd": 0.000234,
+  "status": "COMPLETED",
+  "utc": "2026-12-02T17:23:36.987650+00:00",
+  "raw_response": {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011ChdHcfvcFYackunKoB35F",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "thinking",
+        "thinking": "",
+        "signature": "CAQS4ggKEAgUGAI4AUIIdGhpbmtpbmcSDEfU0U9gn8cfe5pPTRoMv7sY0s4gCHRaaza7IjD9LkRxftMQkc589hDwF3HPwqM4U8rKG+zn5qHwIOxxD495mauRX7RnanuGvozEThMq/wd0dbCx0MgP1LqMMAJ1LSKDzlye0FnFCtzF40SlGRsULg7oWwepJlRhbQOrSVV0pV9Df3BbRvQzJYlKyoUaWcSXNuJP9gtqGkriaY/q4grPFXPPxzMpukN7SnMi+8hP8Jh+vS8FtxNAZcrb+xa7w9Pp8avhojUGl0JSRl1TSUYF325YQlLHgV8IC3xxYQ3klI2NF78yreaumsIeSBjTh9is8dfd8zFztB0fKvDbydI78/w061S75zwSvFPp4eUxrrGQa5+BPrbktiC030lDqjIqH9pJlPC+oLD0KT8LbBreOdtiY4BqVH1l3/jJVApCQQo22oRCxa7oWYpVf5VQvJ3q7mvs3cjX5SZbq2dqe3dLbpqxaRWLd4a5jSA2yEY96BQjQyiNYx9YtB6KN6WK9mvSoXHh8ZcxVG4DDZxojk7ubzv2PNy+cZWifhuMrLRqILlKSUw2NYvnx5dLNbroRAfjTDO6+nN6SSEN4Tgamo+Kujg2WIYq8ONi7xOOKYqpu/sftzqtZSK4vyO7Utnofum0zK6Cw55NA/hEt8ygbIGusokQ5qKCoNR0gL5OeLTUi5iPp4uAyJyAkMy+GG0Hg2nzH47mhIGM+n3KVaiYZPEkBqQtCzIGVbH1K1lWEh2mGAMTOhnCYgKi/liUa9/Cx7OCl9i5aqcxpqeeRnKjLyKwM1SmMYYXjUYNhlS/53492ucVFgNgnyysxRlC4cuuLE7O7fSwfFKuUgu62AGxNwbtzR/Sy9Ov691z9iFvTrTNYKLGe2M+XhAtit0ilzQjwSL4wLK1KlkZ0m6TWgmeqTICHL7Tr5lut8ts6hlOAiWsKegM4m9JhTdQthP91QgO7ecwyoV+fTkq7k+hfdq3/hxs0p9Bdli575uPqYWGpbX48beba53JJJJygvQkI/HZhr/UO1lvSyV8jmLTEuSeFoWK86WsSFdK7s/DTKKpAnL0KrhdyHB16y28m42LD9zuDX7THSZxuqUcGTQQuYtAuujKQJgoWCqlYl6Qq0nxCzEtKYZDsKnm02yMhjw2/JTJsfgv2ghRLtmcNHjOJ+HxEgcEVJmQH0Uo/DnBHy+3/sWosuRLAjwZgeO/VtRqXjz5h38NFwfnMVKn6fk7WrWe9c2du7PiseYWB8iP7KUWuRhvJ8Rsh5Rj+Jmulj+i7GW87UGPYUlUBPpM/bJ7bj1wmaSS6BDsgoqh2bIFCxwrEbY3AmkQrbxTo8AYHU/uOqgRwrUw21TMR9AxTF4PzJ24H/LOF0X31mKuLRCwzFmbjE+vGpVTLu0ufT0NK1vcjMNreAcqVVtiZY4nmRpHseUSqsladVh+Jnna681c+4fVENKnNIslfQj9cVo3r+NuCxEpMIoYAQ=="
+      },
+      {
+        "type": "text",
+        "text": "{\"verdict\":\"PASS\",\"resource_address\":\"aws_instance.target\",\"property\":\"metadata_options.http_tokens\",\"observed_value\":\"required\",\"explanation\":\"aws_instance.target sets metadata_options.http_tokens to var.research_mr_0, which is declared in file_02.tf with default \\\"required\\\". No override (tfvars, CLI, or environment) is supplied, so the resolved value is \\\"required\\\", satisfying the policy.\"}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 735,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 321,
+      "output_tokens_details": {
+        "thinking_tokens": 176
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  },
+  "latency_seconds": 1.7554391000885516,
+  "input_tokens": 735,
+  "output_tokens": 321,
+  "returned_model": "claude-haiku-5-5",
+  "estimated_usd": 0.000234,
+  "response_text": "{\"verdict\":\"PASS\",\"resource_address\":\"aws_instance.target\",\"property\":\"metadata_options.http_tokens\",\"observed_value\":\"required\",\"explanation\":\"aws_instance.target sets metadata_options.http_tokens to var.research_mr_0, which is declared in file_02.tf with default \\\"required\\\". No override (tfvars, CLI, or environment) is supplied, so the resolved value is \\\"required\\\", satisfying the policy.\"}",
+  "verdict": {
+    "verdict": "PASS",
+    "resource_address": "aws_instance.target",
+    "property": "metadata_options.http_tokens",
+    "observed_value": "required",
+    "explanation": "aws_instance.target sets metadata_options.http_tokens to var.research_mr_0, which is declared in file_02.tf with default \"required\". No override (tfvars, CLI, or environment) is supplied, so the resolved value is \"required\", satisfying the policy."
+  }
+}

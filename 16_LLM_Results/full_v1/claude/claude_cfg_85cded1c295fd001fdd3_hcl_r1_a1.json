@@ -1,0 +1,64 @@
+{
+  "job_id": "claude_cfg_85cded1c295fd001fdd3_hcl_r1",
+  "attempt": 1,
+  "provider": "claude",
+  "input_id": "cfg_85cded1c295fd001fdd3",
+  "representation": "hcl",
+  "repetition": 1,
+  "requested_model": "claude-haiku-5-5",
+  "prompt_sha256": "08f9a39e93651586e001a78b7c5da99c441215f08216b045d8c9f27c56e0ad4f",
+  "accounted_usd": 0.00027360000000000004,
+  "status": "COMPLETED",
+  "utc": "2026-12-02T18:03:04.398249+00:00",
+  "raw_response": {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011ChdLdBeNomueT1so1oeYu",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "thinking",
+        "thinking": "",
+        "signature": "CAQSygoKEAgUGAI4AUIIdGhpbmtpbmcSDHgi9iJQrDGfzOgfhxoMR4ZVsQ6ju30twj3LIjA+HKuNyoUersOaQom4W6pWlHv3vuLPI6Q3S/fiREPnSszdWZ+bHEWtycUi6kBMZ3Yq5wnWFFGx9pJx8EjI8pBHORVOywDMTL8Ge+jWdTUJ4I/2c9ccpPsz6I8au8Tac2y5niBhz3SfvyXoC2vervzLgIgqwsxofzn9A9bGOnhi82DzcCbwUs3JbVnB660/tm1t6ZOpst64v7iqJ/UPqSf50N89R9Lfc/JW5sVDOF1Qpi/Khxr0RS4AguBK9i3zJoJrbsNtgLSXVonE+r4kHqTCGBzAi69H5FYH+CM/rSbGlvn4iabBv5cVJZZr9/kCMPIHHAVlB40D4u9fNZGXP1pkLulDB7o7anLgJumXoWErKYF22u0Rn8RjEdrO14QuhhePV+Kvaw8lC8eer9iqqA1GPE4UTFmpK2OcWG58qQ/tNuU21oqSdxuWGzgLz2XBQpi93jkj1xqgHfZ1cuOLy/1d+CVXowfpvDK2ri0cVgRYlHRmdXwzEspT30tCXdUtf6hp5gjJZNHDvoRmKBQZhMVmgi15lTxbvLQuSoozfcZzagd480QIFbNWhzkTOU3DIkiASdyofZXBp7Gl3bgj9f9/sQnXRPNJ2hhNuiGokyBHIk7dJVKs4UIj/VMs5uaVwQY+6xhMWXf65dx13kLN/tIt2werGd2Auc870TG6I7KcLmGP1yYrd2ltegHlrqUpomV+ZFJ7qAhO0BmEoJ6sUy2a3zaERLuoTa79iXDo6rE5tpcvV8l0k4tMgrNCiK+k+rke40O9KxxiMipPsWxkkOoD9cnX98pDTT6pweIeiFXQqRiWbKwyAVUY3wID5HLz94wx9HHx9tUgDYy4lccvrN5IwkGzg1PvV2TvaBOEn9wbCQadDjUWQ9MDNT8PIHzcrM+f723B3jbiPz5s9Hb81RFXlO48yR0uG2/5jzVxlwg1xRgRCFJ5+bcOSmM/bmlZ2ureE4nWSBTTx5zFNlrV0jy1AOVKjEeCgQzhaQpijOXzgaxQlewpOPnDE6d2KpQhIQvQNJnWyb8hZK3AE/+y65mqQmxuQ0b0fvCSepkTrgS8lnnJa/AU2v6Nq6PatX4JiHc+OpsMgUtFTzn93vj98ghQ9na/Vm0yEkWnov+WgriKI6cbHcoXVkd7oBoc+1fXCqsxDwnSP/DEPEtuWNFs+M2r6FR5yKs46ityJvV2qyKCGqh4xX1wjxyz9czTW+bhb6tg2VQfLrD/h3f3CoZMYumTO6RN061lgdZBkPVLKa7RL4DyLTDmSbuYXBstC9Y/PhoWgaUpm4xA9ZHc/9x5Gdv5JJZNOIDteVMxcX0ATZ2YFvjS2yt1MmIQUurxqqjo2W1nErc6gRzhtYILIXYWo5AU8CLDmZ2wXNAk9+RBt7SsKMIh0Iu111PnyDhBvZuH6JzJziqnV7fwl6tllX7o9R2tpqM7vuSyBCAcn2ua7RHOdFAaY16+KT6naemAOBkELlx4aowFzsv9hCJK3frl2L3/OjGk/5gSWmbsj1IGnS9it8kqOLvY5nO5syKeNQlu988awAU8tPsUy/234i/0Y+WI/RJ2aROTGdKZDEJOMeCx0qHTZydbNbavbZXufaYcujV251MVjanYvDrAHgJ9mnQiCK1DD2Vi07XSOcvK9uDGnNYaTXB9P9OjKj98w/mIypN5tQpMGBJR10SiOtcke7vmcfTgpFuMbC1gIAgTNGofF+pYGypXkPcffjAeyJ/HZ1fGJhvRBRrU8FYCGAE="
+      },
+      {
+        "type": "text",
+        "text": "{\"verdict\":\"FAIL\",\"resource_address\":\"aws_cloudtrail.target\",\"property\":\"enable_log_file_validation\",\"observed_value\":false,\"explanation\":\"The property is set to var.research_mr_0, which is declared in file_02.tf with default = false. No other value assignment is supplied, so the resolved value is false, violating the requirement that it be true.\"}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 856,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 376,
+      "output_tokens_details": {
+        "thinking_tokens": 256
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  },
+  "latency_seconds": 2.013497499981895,
+  "input_tokens": 856,
+  "output_tokens": 376,
+  "returned_model": "claude-haiku-5-5",
+  "estimated_usd": 0.00027360000000000004,
+  "response_text": "{\"verdict\":\"FAIL\",\"resource_address\":\"aws_cloudtrail.target\",\"property\":\"enable_log_file_validation\",\"observed_value\":false,\"explanation\":\"The property is set to var.research_mr_0, which is declared in file_02.tf with default = false. No other value assignment is supplied, so the resolved value is false, violating the requirement that it be true.\"}",
+  "verdict": {
+    "verdict": "FAIL",
+    "resource_address": "aws_cloudtrail.target",
+    "property": "enable_log_file_validation",
+    "observed_value": false,
+    "explanation": "The property is set to var.research_mr_0, which is declared in file_02.tf with default = false. No other value assignment is supplied, so the resolved value is false, violating the requirement that it be true."
+  }
+}

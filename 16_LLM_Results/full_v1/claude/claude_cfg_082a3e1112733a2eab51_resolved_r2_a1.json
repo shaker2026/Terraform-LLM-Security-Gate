@@ -1,0 +1,64 @@
+{
+  "job_id": "claude_cfg_082a3e1112733a2eab51_resolved_r2",
+  "attempt": 1,
+  "provider": "claude",
+  "input_id": "cfg_082a3e1112733a2eab51",
+  "representation": "resolved",
+  "repetition": 2,
+  "requested_model": "claude-haiku-5-5",
+  "prompt_sha256": "89e22d133599d8c62a4df28bd33ed95982dfdc1212080f15c23aa2d52ceb29ca",
+  "accounted_usd": 0.00036310000000000004,
+  "status": "COMPLETED",
+  "utc": "2026-12-02T17:07:17.689518+00:00",
+  "raw_response": {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011ChdGNV5yNhC6HfdRJh44z",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "thinking",
+        "thinking": "",
+        "signature": "CAQS2gcKEAgUGAI4AUIIdGhpbmtpbmcSDMb0Nb3rG9ME6cPhaxoMCU54xaDi8auqm37eIjAsGT0NFZPBlt59TNI5RlP3VPSMe6seJT/0ouGXUYH3NN05fZnyoU02xT7gxLCkluQq9waL8kI5zpVU6a3W7di7eXXDW7+PEpSAicYGoHiXI80zr7IXlvbTiTR9M0eAOyRebUgN1Qj5CggyiwLsGa/cKF2aymUrGDtjY4xzIR4d8F9lLJlVX2D7fWdEcJiC5cLikllZ1FOX/fVZPTAGTPqO1BIXFS7Q8R9DXHUA1YKUdBbTbxPPGdzRLceucRw1pvMGumx3ALTLeuszhe1g4e6mFn0gppRORRevTh4Xx8hbn6yVp9ekyyVqsGojszAA6TektR4X8lHFCpIGfI36erth/kljjY8e3P8iMc3MpPxbohyQUnnHTzkgUvmt+JrwXYCmf+1cwqApf2eJFyfqpm95Trncz65Q5fX3ciInBmdCYBB0C12nmA50sim9ekV/9J7qZbgygFTCr/7u4aNMJ6XUDwFW3/FHtQDtDxr2F3lRGUs2xw+sjNDN8LKvqsfjqZ06PoFiduLc7voCbw3twQAfsyoYtcqs70IAzOVlR26mz3Q6Zzd4oDdweNnV8eV28QMtIO0zg9mtCKU2/nqvLB8X/XGXSsNGZUeIkzLOHcoQ00Z2wK8CQ6Ygdv8ijn9j9knU6k7gbRu78BuH27kkLkwiu99X6WvxavsusfBe0IIPj4monpngaWcwfiVyLzdPGH/anxGKEhY9z4Z+LwvnZkjawjE0D+x6QnENjPRG5YVv1hUb0t+TSAx8FnUDsY42hgWZita+f5re55ft5YZHe8dAiNQyMYxlxy0Ju6Pt7XXnKWGtJ2bp6BlA6MT0PvXV84C3sqxxY2wznm8zq11oudnjCa9qh2OwgtguYm/kqeNqwOwVEbN3gLaLOUGvfk9Jo8dmzcA4rGdtfPCpyIMgyM+XEbQl0PLA9HcG4HTQKfbKgG+oJnOSefMBfCJ3imQPkCT79gQ4kA4rxuhmbStQMoW2ILRvYCWZiiGQ9tXJB8pSP5IMXl1N3tI5d4BELvY0wfF7QnmWS1aQWpb/ZMSMaJ/KeQDqMcxdYaIcNU6mDhuNDsgDLMe7NyRjgjlgEvVTKPbbufiyAlBtX7DYoNqHgextk65Y8eZSzLSUg2dXMdXwgmeQBa8RCPWK3Ddggbca4XAIBsdoqooR8idZVQwp5oAIpLqacElnt+IWVLCUXJyAwPyYX0bd39LW/IhXds85jyuyfyfzGGutrZhc5KaozlyhEWdhZuTa0cfukhgB"
+      },
+      {
+        "type": "text",
+        "text": "{\"verdict\":\"FAIL\",\"resource_address\":\"aws_db_instance.target\",\"property\":\"storage_encrypted\",\"observed_value\":false,\"explanation\":\"The planned values for aws_db_instance.target set storage_encrypted to false, which violates the requirement that RDS storage_encrypted be true. The value is explicit, not unknown or masked. The separate aws_kms_key.target has no supplied reference to this instance and does not change the result.\"}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 2176,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 291,
+      "output_tokens_details": {
+        "thinking_tokens": 145
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  },
+  "latency_seconds": 1.8388094999827445,
+  "input_tokens": 2176,
+  "output_tokens": 291,
+  "returned_model": "claude-haiku-5-5",
+  "estimated_usd": 0.00036310000000000004,
+  "response_text": "{\"verdict\":\"FAIL\",\"resource_address\":\"aws_db_instance.target\",\"property\":\"storage_encrypted\",\"observed_value\":false,\"explanation\":\"The planned values for aws_db_instance.target set storage_encrypted to false, which violates the requirement that RDS storage_encrypted be true. The value is explicit, not unknown or masked. The separate aws_kms_key.target has no supplied reference to this instance and does not change the result.\"}",
+  "verdict": {
+    "verdict": "FAIL",
+    "resource_address": "aws_db_instance.target",
+    "property": "storage_encrypted",
+    "observed_value": false,
+    "explanation": "The planned values for aws_db_instance.target set storage_encrypted to false, which violates the requirement that RDS storage_encrypted be true. The value is explicit, not unknown or masked. The separate aws_kms_key.target has no supplied reference to this instance and does not change the result."
+  }
+}

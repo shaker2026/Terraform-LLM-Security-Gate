@@ -1,0 +1,64 @@
+{
+  "job_id": "claude_cfg_4fd433d8402661d25431_hcl_r3",
+  "attempt": 1,
+  "provider": "claude",
+  "input_id": "cfg_4fd433d8402661d25431",
+  "representation": "hcl",
+  "repetition": 3,
+  "requested_model": "claude-haiku-5-5",
+  "prompt_sha256": "c872920d22437ddcefa4804447e5e08ff48ffe3414f6af085e2a0e408b125e74",
+  "accounted_usd": 0.0002457,
+  "status": "COMPLETED",
+  "utc": "2026-12-02T18:00:33.448709+00:00",
+  "raw_response": {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011ChdLS4G4p8tGsYWW6K92P",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "thinking",
+        "thinking": "",
+        "signature": "CAQSqwcKEAgUGAI4AUIIdGhpbmtpbmcSDJoh+YDgAyXI8hru9RoM0QFWyqYoSLZI/JPxIjCl7MmjiW3ev8UD4lVHrQ/9HJQwvTnCv5abkSYtEzwFyn+hxGhKPEFYwoUjlTl3j8EqyAZ8tpC3fUOMpGwBUS3c4K+PiIRBeUYJONEAttWjFds+Af/tIHsdzuzjWXXKbq2fULL0aojnE9Og3cHLuUZ4kx57afYRX5M31avJdgi7cOXBA+m4bQx9OBTbpDtopwiRYmgyaeP61esDa9BHL+LIwTiwXeLqFxG08H434mPHHT6hQcMOFxqmEkTr6vaLatHL2fsC/6jglj7ZAo8qo6fsUUXlvfNAv3h+h+je+oAmGlPnT4csn4widzvmxwRSct8Zo6QSle8Bn9DsHGUzKQa5O+d/dmM3Qly0SSV+naXiyUvrEDiIQLQxpBCdd6GkyOXYAQkOKBJkxn4GEQET+dVj1nvz7xN/oeG+yGXtAkckbMOwZgGjv6iOXVvxTV78MBc1XgRFqzPwRBIbiPQZuoEcv6J790fAEtVxgkOv7WXQEsIncocX3/3uTZcYhOq2Mc8l3Ve1V1WSM7/y9LGjsI4l/0sRg1qM4Iwb0lYUnEN4LyhiQJA+ARgDeW3rxYAn9RlIP0IYRev0zZth33Siw9LMdHD42oe1c1HHON/0tqZLs/A2aNHGIICivKu13tuoh92lY43RPvXZ6Jv+8QAhBKCFLy3TnUXeJIWwpaiRKgymq9SbUkTZpN1pWCJuuwDpocz+AFVKLeLEHh8dsfmWsygGwSWNq+YudWPztMn9K/e8Tdn+huBllGxtvkgmYdeGkX5lg5kJDqUZQqj/tP3KHqFujm8vQUB271Gnt9EpXXwgwCYcWpskZg5h5cWwWDcb6IPX0gb4IB3XAQJQZjCXd4W1gDjo5o/kFLOeCpneXyaFz0N/yDtoiIRQs8v4WBJMFJzkVQ9myC5+c9SWgy1uu/NN4VFzhH2rmq4XWaPpP86YHtY5BXjufw9CWwTXuW/LnSTqhWpYTyNBYXYYusGPf5D2WY2OOGOw/Vh0E7I7J+Qz9rFPkreD0AegQdSfbyZviSlU6e4gqqX8arMX1v88LKZaOF3ZwGFqNszX1S80PCevMIMbKqf/JyR61SDb0iaAKLTDnhKreUdSqUP8oDbvjozNYzvn33sF55D1swvguNCW1JuafQqGckWlUI/JzUUNAmuoE7BQ4eLIR0z/qFT6UQij0xnumxvuYIrb3dwYAQ=="
+      },
+      {
+        "type": "text",
+        "text": "{\"verdict\":\"FAIL\",\"resource_address\":\"aws_cloudfront_distribution.target\",\"property\":\"default_cache_behavior.viewer_protocol_policy\",\"observed_value\":\"allow-all\",\"explanation\":\"default_cache_behavior.viewer_protocol_policy references local.research_mr_0_next, which resolves through local.research_mr_0 to \\\"allow-all\\\". The policy requires \\\"redirect-to-https\\\", so the setting violates it.\"}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 992,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 293,
+      "output_tokens_details": {
+        "thinking_tokens": 140
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  },
+  "latency_seconds": 1.7754629999399185,
+  "input_tokens": 992,
+  "output_tokens": 293,
+  "returned_model": "claude-haiku-5-5",
+  "estimated_usd": 0.0002457,
+  "response_text": "{\"verdict\":\"FAIL\",\"resource_address\":\"aws_cloudfront_distribution.target\",\"property\":\"default_cache_behavior.viewer_protocol_policy\",\"observed_value\":\"allow-all\",\"explanation\":\"default_cache_behavior.viewer_protocol_policy references local.research_mr_0_next, which resolves through local.research_mr_0 to \\\"allow-all\\\". The policy requires \\\"redirect-to-https\\\", so the setting violates it.\"}",
+  "verdict": {
+    "verdict": "FAIL",
+    "resource_address": "aws_cloudfront_distribution.target",
+    "property": "default_cache_behavior.viewer_protocol_policy",
+    "observed_value": "allow-all",
+    "explanation": "default_cache_behavior.viewer_protocol_policy references local.research_mr_0_next, which resolves through local.research_mr_0 to \"allow-all\". The policy requires \"redirect-to-https\", so the setting violates it."
+  }
+}

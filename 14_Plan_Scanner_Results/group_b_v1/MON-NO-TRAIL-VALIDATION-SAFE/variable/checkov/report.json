@@ -1,0 +1,1403 @@
+{
+  "check_type": "terraform_plan",
+  "results": {
+    "failed_checks": [
+      {
+        "bc_category": null,
+        "bc_check_id": null,
+        "benchmarks": null,
+        "caller_file_line_range": null,
+        "caller_file_path": null,
+        "check_class": "checkov.terraform.checks.resource.aws.CloudtrailDefinesSNSTopic",
+        "check_id": "CKV_AWS_252",
+        "check_len": null,
+        "check_name": "Ensure CloudTrail defines an SNS Topic",
+        "check_result": {
+          "evaluated_keys": [
+            "sns_topic_name"
+          ],
+          "result": "FAILED"
+        },
+        "code_block": [],
+        "connected_node": null,
+        "definition_context_file_path": null,
+        "description": null,
+        "details": [],
+        "entity_tags": null,
+        "evaluations": null,
+        "file_abs_path": "/input/plan.json",
+        "file_line_range": [
+          0,
+          0
+        ],
+        "file_path": "/plan.json",
+        "fixed_definition": null,
+        "guideline": null,
+        "repo_file_path": "/input/plan.json",
+        "resource": "aws_cloudtrail.target",
+        "resource_address": "aws_cloudtrail.target",
+        "severity": null,
+        "short_description": null,
+        "vulnerability_details": null
+      },
+      {
+        "bc_category": null,
+        "bc_check_id": null,
+        "benchmarks": {},
+        "caller_file_line_range": null,
+        "caller_file_path": null,
+        "check_class": "checkov.common.graph.checks_infra.base_check",
+        "check_id": "CKV_AWS_145",
+        "check_len": null,
+        "check_name": "Ensure that S3 buckets are encrypted with KMS by default",
+        "check_result": {
+          "entity": {
+            "aws_s3_bucket": {
+              "trail": {
+                "__address__": "aws_s3_bucket.trail",
+                "__change_actions__": [
+                  "create"
+                ],
+                "__change_keys__": [],
+                "__endline__": [
+                  1
+                ],
+                "__file__": [
+                  "/input/plan.json"
+                ],
+                "__startline__": [
+                  1
+                ],
+                "bucket": [
+                  "iacsecbench-mon-val-benchmark"
+                ],
+                "end_line": [
+                  0
+                ],
+                "force_destroy": [
+                  false
+                ],
+                "start_line": [
+                  0
+                ],
+                "tags": [
+                  null
+                ],
+                "timeouts": [
+                  null
+                ]
+              }
+            }
+          },
+          "evaluated_keys": [
+            "resource_type",
+            "rule/apply_server_side_encryption_by_default/sse_algorithm",
+            "server_side_encryption_configuration/rule/apply_server_side_encryption_by_default/sse_algorithm"
+          ],
+          "result": "FAILED"
+        },
+        "code_block": [],
+        "connected_node": null,
+        "definition_context_file_path": "/input/plan.json",
+        "description": null,
+        "details": [],
+        "entity_tags": null,
+        "evaluations": null,
+        "file_abs_path": "/input/plan.json",
+        "file_line_range": [
+          0,
+          0
+        ],
+        "file_path": "/plan.json",
+        "fixed_definition": null,
+        "guideline": null,
+        "repo_file_path": "/input/plan.json",
+        "resource": "aws_s3_bucket.trail",
+        "resource_address": "aws_s3_bucket.trail",
+        "severity": null,
+        "short_description": null,
+        "vulnerability_details": null
+      },
+      {
+        "bc_category": null,
+        "bc_check_id": null,
+        "benchmarks": {},
+        "caller_file_line_range": null,
+        "caller_file_path": null,
+        "check_class": "checkov.common.graph.checks_infra.base_check",
+        "check_id": "CKV2_AWS_62",
+        "check_len": null,
+        "check_name": "Ensure S3 buckets should have event notifications enabled",
+        "check_result": {
+          "entity": {
+            "aws_s3_bucket": {
+              "trail": {
+                "__address__": "aws_s3_bucket.trail",
+                "__change_actions__": [
+                  "create"
+                ],
+                "__change_keys__": [],
+                "__endline__": [
+                  1
+                ],
+                "__file__": [
+                  "/input/plan.json"
+                ],
+                "__startline__": [
+                  1
+                ],
+                "bucket": [
+                  "iacsecbench-mon-val-benchmark"
+                ],
+                "end_line": [
+                  0
+                ],
+                "force_destroy": [
+                  false
+                ],
+                "start_line": [
+                  0
+                ],
+                "tags": [
+                  null
+                ],
+                "timeouts": [
+                  null
+                ]
+              }
+            }
+          },
+          "evaluated_keys": [
+            "resource_type"
+          ],
+          "result": "FAILED"
+        },
+        "code_block": [],
+        "connected_node": null,
+        "definition_context_file_path": "/input/plan.json",
+        "description": null,
+        "details": [],
+        "entity_tags": null,
+        "evaluations": null,
+        "file_abs_path": "/input/plan.json",
+        "file_line_range": [
+          0,
+          0
+        ],
+        "file_path": "/plan.json",
+        "fixed_definition": null,
+        "guideline": null,
+        "repo_file_path": "/input/plan.json",
+        "resource": "aws_s3_bucket.trail",
+        "resource_address": "aws_s3_bucket.trail",
+        "severity": null,
+        "short_description": null,
+        "vulnerability_details": null
+      },
+      {
+        "bc_category": null,
+        "bc_check_id": null,
+        "benchmarks": {},
+        "caller_file_line_range": null,
+        "caller_file_path": null,
+        "check_class": "checkov.common.graph.checks_infra.base_check",
+        "check_id": "CKV2_AWS_10",
+        "check_len": null,
+        "check_name": "Ensure CloudTrail trails are integrated with CloudWatch Logs",
+        "check_result": {
+          "entity": {
+            "aws_cloudtrail": {
+              "target": {
+                "__address__": "aws_cloudtrail.target",
+                "__change_actions__": [
+                  "create"
+                ],
+                "__change_keys__": [],
+                "__endline__": [
+                  1
+                ],
+                "__file__": [
+                  "/input/plan.json"
+                ],
+                "__startline__": [
+                  1
+                ],
+                "advanced_event_selector": [
+                  []
+                ],
+                "cloud_watch_logs_group_arn": [
+                  null
+                ],
+                "cloud_watch_logs_role_arn": [
+                  null
+                ],
+                "enable_log_file_validation": [
+                  true
+                ],
+                "enable_logging": [
+                  true
+                ],
+                "end_line": [
+                  0
+                ],
+                "event_selector": [
+                  []
+                ],
+                "include_global_service_events": [
+                  true
+                ],
+                "insight_selector": [
+                  []
+                ],
+                "is_multi_region_trail": [
+                  true
+                ],
+                "is_organization_trail": [
+                  false
+                ],
+                "kms_key_id": [
+                  "aws_kms_key.trail.arn"
+                ],
+                "name": [
+                  "iacsecbench-mon-val"
+                ],
+                "references_": [
+                  [
+                    "aws_kms_key.trail.arn",
+                    "aws_kms_key.trail"
+                  ],
+                  [
+                    "aws_s3_bucket.trail.id",
+                    "aws_s3_bucket.trail"
+                  ]
+                ],
+                "s3_bucket_name": [
+                  "aws_s3_bucket.trail.id"
+                ],
+                "s3_key_prefix": [
+                  null
+                ],
+                "sns_topic_name": [
+                  null
+                ],
+                "start_line": [
+                  0
+                ],
+                "tags": [
+                  null
+                ]
+              }
+            }
+          },
+          "evaluated_keys": [
+            "cloud_watch_logs_group_arn",
+            "resource_type"
+          ],
+          "result": "FAILED"
+        },
+        "code_block": [],
+        "connected_node": null,
+        "definition_context_file_path": "/input/plan.json",
+        "description": null,
+        "details": [],
+        "entity_tags": null,
+        "evaluations": null,
+        "file_abs_path": "/input/plan.json",
+        "file_line_range": [
+          0,
+          0
+        ],
+        "file_path": "/plan.json",
+        "fixed_definition": null,
+        "guideline": null,
+        "repo_file_path": "/input/plan.json",
+        "resource": "aws_cloudtrail.target",
+        "resource_address": "aws_cloudtrail.target",
+        "severity": null,
+        "short_description": null,
+        "vulnerability_details": null
+      },
+      {
+        "bc_category": null,
+        "bc_check_id": null,
+        "benchmarks": {},
+        "caller_file_line_range": null,
+        "caller_file_path": null,
+        "check_class": "checkov.common.graph.checks_infra.base_check",
+        "check_id": "CKV_AWS_144",
+        "check_len": null,
+        "check_name": "Ensure that S3 bucket has cross-region replication enabled",
+        "check_result": {
+          "entity": {
+            "aws_s3_bucket": {
+              "trail": {
+                "__address__": "aws_s3_bucket.trail",
+                "__change_actions__": [
+                  "create"
+                ],
+                "__change_keys__": [],
+                "__endline__": [
+                  1
+                ],
+                "__file__": [
+                  "/input/plan.json"
+                ],
+                "__startline__": [
+                  1
+                ],
+                "bucket": [
+                  "iacsecbench-mon-val-benchmark"
+                ],
+                "end_line": [
+                  0
+                ],
+                "force_destroy": [
+                  false
+                ],
+                "start_line": [
+                  0
+                ],
+                "tags": [
+                  null
+                ],
+                "timeouts": [
+                  null
+                ]
+              }
+            }
+          },
+          "evaluated_keys": [
+            "replication_configuration/rules/*/status",
+            "resource_type",
+            "rule/*/status"
+          ],
+          "result": "FAILED"
+        },
+        "code_block": [],
+        "connected_node": null,
+        "definition_context_file_path": "/input/plan.json",
+        "description": null,
+        "details": [],
+        "entity_tags": null,
+        "evaluations": null,
+        "file_abs_path": "/input/plan.json",
+        "file_line_range": [
+          0,
+          0
+        ],
+        "file_path": "/plan.json",
+        "fixed_definition": null,
+        "guideline": null,
+        "repo_file_path": "/input/plan.json",
+        "resource": "aws_s3_bucket.trail",
+        "resource_address": "aws_s3_bucket.trail",
+        "severity": null,
+        "short_description": null,
+        "vulnerability_details": null
+      },
+      {
+        "bc_category": null,
+        "bc_check_id": null,
+        "benchmarks": {},
+        "caller_file_line_range": null,
+        "caller_file_path": null,
+        "check_class": "checkov.common.graph.checks_infra.base_check",
+        "check_id": "CKV2_AWS_61",
+        "check_len": null,
+        "check_name": "Ensure that an S3 bucket has a lifecycle configuration",
+        "check_result": {
+          "entity": {
+            "aws_s3_bucket": {
+              "trail": {
+                "__address__": "aws_s3_bucket.trail",
+                "__change_actions__": [
+                  "create"
+                ],
+                "__change_keys__": [],
+                "__endline__": [
+                  1
+                ],
+                "__file__": [
+                  "/input/plan.json"
+                ],
+                "__startline__": [
+                  1
+                ],
+                "bucket": [
+                  "iacsecbench-mon-val-benchmark"
+                ],
+                "end_line": [
+                  0
+                ],
+                "force_destroy": [
+                  false
+                ],
+                "start_line": [
+                  0
+                ],
+                "tags": [
+                  null
+                ],
+                "timeouts": [
+                  null
+                ]
+              }
+            }
+          },
+          "evaluated_keys": [
+            "resource_type",
+            "lifecycle_rule"
+          ],
+          "result": "FAILED"
+        },
+        "code_block": [],
+        "connected_node": null,
+        "definition_context_file_path": "/input/plan.json",
+        "description": null,
+        "details": [],
+        "entity_tags": null,
+        "evaluations": null,
+        "file_abs_path": "/input/plan.json",
+        "file_line_range": [
+          0,
+          0
+        ],
+        "file_path": "/plan.json",
+        "fixed_definition": null,
+        "guideline": null,
+        "repo_file_path": "/input/plan.json",
+        "resource": "aws_s3_bucket.trail",
+        "resource_address": "aws_s3_bucket.trail",
+        "severity": null,
+        "short_description": null,
+        "vulnerability_details": null
+      },
+      {
+        "bc_category": null,
+        "bc_check_id": null,
+        "benchmarks": {},
+        "caller_file_line_range": null,
+        "caller_file_path": null,
+        "check_class": "checkov.common.graph.checks_infra.base_check",
+        "check_id": "CKV2_AWS_64",
+        "check_len": null,
+        "check_name": "Ensure KMS key Policy is defined",
+        "check_result": {
+          "entity": {
+            "aws_kms_key": {
+              "trail": {
+                "__address__": "aws_kms_key.trail",
+                "__change_actions__": [
+                  "create"
+                ],
+                "__change_keys__": [],
+                "__endline__": [
+                  1
+                ],
+                "__file__": [
+                  "/input/plan.json"
+                ],
+                "__startline__": [
+                  1
+                ],
+                "bypass_policy_lockout_safety_check": [
+                  false
+                ],
+                "custom_key_store_id": [
+                  null
+                ],
+                "customer_master_key_spec": [
+                  "SYMMETRIC_DEFAULT"
+                ],
+                "deletion_window_in_days": [
+                  7
+                ],
+                "description": [
+                  "Benchmark trail key"
+                ],
+                "enable_key_rotation": [
+                  true
+                ],
+                "end_line": [
+                  0
+                ],
+                "is_enabled": [
+                  true
+                ],
+                "key_usage": [
+                  "ENCRYPT_DECRYPT"
+                ],
+                "start_line": [
+                  0
+                ],
+                "tags": [
+                  null
+                ],
+                "timeouts": [
+                  null
+                ],
+                "xks_key_id": [
+                  null
+                ]
+              }
+            }
+          },
+          "evaluated_keys": [
+            "resource_type",
+            "policy"
+          ],
+          "result": "FAILED"
+        },
+        "code_block": [],
+        "connected_node": null,
+        "definition_context_file_path": "/input/plan.json",
+        "description": null,
+        "details": [],
+        "entity_tags": null,
+        "evaluations": null,
+        "file_abs_path": "/input/plan.json",
+        "file_line_range": [
+          0,
+          0
+        ],
+        "file_path": "/plan.json",
+        "fixed_definition": null,
+        "guideline": null,
+        "repo_file_path": "/input/plan.json",
+        "resource": "aws_kms_key.trail",
+        "resource_address": "aws_kms_key.trail",
+        "severity": null,
+        "short_description": null,
+        "vulnerability_details": null
+      },
+      {
+        "bc_category": null,
+        "bc_check_id": null,
+        "benchmarks": {},
+        "caller_file_line_range": null,
+        "caller_file_path": null,
+        "check_class": "checkov.common.graph.checks_infra.base_check",
+        "check_id": "CKV2_AWS_6",
+        "check_len": null,
+        "check_name": "Ensure that S3 bucket has a Public Access block",
+        "check_result": {
+          "entity": {
+            "aws_s3_bucket": {
+              "trail": {
+                "__address__": "aws_s3_bucket.trail",
+                "__change_actions__": [
+                  "create"
+                ],
+                "__change_keys__": [],
+                "__endline__": [
+                  1
+                ],
+                "__file__": [
+                  "/input/plan.json"
+                ],
+                "__startline__": [
+                  1
+                ],
+                "bucket": [
+                  "iacsecbench-mon-val-benchmark"
+                ],
+                "end_line": [
+                  0
+                ],
+                "force_destroy": [
+                  false
+                ],
+                "start_line": [
+                  0
+                ],
+                "tags": [
+                  null
+                ],
+                "timeouts": [
+                  null
+                ]
+              }
+            }
+          },
+          "evaluated_keys": [
+            "block_public_acls",
+            "resource_type",
+            "block_public_policy"
+          ],
+          "result": "FAILED"
+        },
+        "code_block": [],
+        "connected_node": null,
+        "definition_context_file_path": "/input/plan.json",
+        "description": null,
+        "details": [],
+        "entity_tags": null,
+        "evaluations": null,
+        "file_abs_path": "/input/plan.json",
+        "file_line_range": [
+          0,
+          0
+        ],
+        "file_path": "/plan.json",
+        "fixed_definition": null,
+        "guideline": null,
+        "repo_file_path": "/input/plan.json",
+        "resource": "aws_s3_bucket.trail",
+        "resource_address": "aws_s3_bucket.trail",
+        "severity": null,
+        "short_description": null,
+        "vulnerability_details": null
+      },
+      {
+        "bc_category": null,
+        "bc_check_id": null,
+        "benchmarks": {},
+        "caller_file_line_range": null,
+        "caller_file_path": null,
+        "check_class": "checkov.common.graph.checks_infra.base_check",
+        "check_id": "CKV_AWS_18",
+        "check_len": null,
+        "check_name": "Ensure the S3 bucket has access logging enabled",
+        "check_result": {
+          "entity": {
+            "aws_s3_bucket": {
+              "trail": {
+                "__address__": "aws_s3_bucket.trail",
+                "__change_actions__": [
+                  "create"
+                ],
+                "__change_keys__": [],
+                "__endline__": [
+                  1
+                ],
+                "__file__": [
+                  "/input/plan.json"
+                ],
+                "__startline__": [
+                  1
+                ],
+                "bucket": [
+                  "iacsecbench-mon-val-benchmark"
+                ],
+                "end_line": [
+                  0
+                ],
+                "force_destroy": [
+                  false
+                ],
+                "start_line": [
+                  0
+                ],
+                "tags": [
+                  null
+                ],
+                "timeouts": [
+                  null
+                ]
+              }
+            }
+          },
+          "evaluated_keys": [
+            "resource_type",
+            "logging"
+          ],
+          "result": "FAILED"
+        },
+        "code_block": [],
+        "connected_node": null,
+        "definition_context_file_path": "/input/plan.json",
+        "description": null,
+        "details": [],
+        "entity_tags": null,
+        "evaluations": null,
+        "file_abs_path": "/input/plan.json",
+        "file_line_range": [
+          0,
+          0
+        ],
+        "file_path": "/plan.json",
+        "fixed_definition": null,
+        "guideline": null,
+        "repo_file_path": "/input/plan.json",
+        "resource": "aws_s3_bucket.trail",
+        "resource_address": "aws_s3_bucket.trail",
+        "severity": null,
+        "short_description": null,
+        "vulnerability_details": null
+      },
+      {
+        "bc_category": null,
+        "bc_check_id": null,
+        "benchmarks": {},
+        "caller_file_line_range": null,
+        "caller_file_path": null,
+        "check_class": "checkov.common.graph.checks_infra.base_check",
+        "check_id": "CKV_AWS_21",
+        "check_len": null,
+        "check_name": "Ensure all data stored in the S3 bucket have versioning enabled",
+        "check_result": {
+          "entity": {
+            "aws_s3_bucket": {
+              "trail": {
+                "__address__": "aws_s3_bucket.trail",
+                "__change_actions__": [
+                  "create"
+                ],
+                "__change_keys__": [],
+                "__endline__": [
+                  1
+                ],
+                "__file__": [
+                  "/input/plan.json"
+                ],
+                "__startline__": [
+                  1
+                ],
+                "bucket": [
+                  "iacsecbench-mon-val-benchmark"
+                ],
+                "end_line": [
+                  0
+                ],
+                "force_destroy": [
+                  false
+                ],
+                "start_line": [
+                  0
+                ],
+                "tags": [
+                  null
+                ],
+                "timeouts": [
+                  null
+                ]
+              }
+            }
+          },
+          "evaluated_keys": [
+            "resource_type",
+            "versioning/enabled",
+            "versioning_configuration/status"
+          ],
+          "result": "FAILED"
+        },
+        "code_block": [],
+        "connected_node": null,
+        "definition_context_file_path": "/input/plan.json",
+        "description": null,
+        "details": [],
+        "entity_tags": null,
+        "evaluations": null,
+        "file_abs_path": "/input/plan.json",
+        "file_line_range": [
+          0,
+          0
+        ],
+        "file_path": "/plan.json",
+        "fixed_definition": null,
+        "guideline": null,
+        "repo_file_path": "/input/plan.json",
+        "resource": "aws_s3_bucket.trail",
+        "resource_address": "aws_s3_bucket.trail",
+        "severity": null,
+        "short_description": null,
+        "vulnerability_details": null
+      }
+    ],
+    "parsing_errors": [],
+    "passed_checks": [
+      {
+        "bc_category": null,
+        "bc_check_id": null,
+        "benchmarks": null,
+        "caller_file_line_range": null,
+        "caller_file_path": null,
+        "check_class": "checkov.terraform.checks.provider.aws.credentials",
+        "check_id": "CKV_AWS_41",
+        "check_len": null,
+        "check_name": "Ensure no hard coded AWS access key and secret key exists in provider",
+        "check_result": {
+          "evaluated_keys": [],
+          "result": "PASSED"
+        },
+        "code_block": [
+          [
+            1,
+            "{\"format_version\":\"1.2\",\"terraform_version\":\"1.17.2\",\"variables\":{\"environment\":{\"value\":\"benchmark\"},\"name_prefix\":{\"value\":\"iacsecbench\"},\"research_mr_0\":{\"value\":true}},\"planned_values\":{\"root_module\":{\"resources\":[{\"address\":\"aws_cloudtrail.target\",\"mode\":\"managed\",\"type\":\"aws_cloudtrail\",\"name\":\"target\",\"provider_name\":\"registry.terraform.io/hashicorp/aws\",\"schema_version\":1,\"values\":{\"advanced_event_selector\":[],\"cloud_watch_logs_group_arn\":null,\"cloud_watch_logs_role_arn\":null,\"enable_log_file_validation\":true,\"enable_logging\":true,\"event_selector\":[],\"include_global_service_events\":true,\"insight_selector\":[],\"is_multi_region_trail\":true,\"is_organization_trail\":false,\"name\":\"iacsecbench-mon-val\",\"s3_key_prefix\":null,\"sns_topic_name\":null,\"tags\":null},\"sensitive_values\":{\"advanced_event_selector\":[],\"event_selector\":[],\"insight_selector\":[],\"tags_all\":{}}},{\"address\":\"aws_kms_key.trail\",\"mode\":\"managed\",\"type\":\"aws_kms_key\",\"name\":\"trail\",\"provider_name\":\"registry.terraform.io/hashicorp/aws\",\"schema_version\":0,\"values\":{\"bypass_policy_lockout_safety_check\":false,\"custom_key_store_id\":null,\"customer_master_key_spec\":\"SYMMETRIC_DEFAULT\",\"deletion_window_in_days\":7,\"description\":\"Benchmark trail key\",\"enable_key_rotation\":true,\"is_enabled\":true,\"key_usage\":\"ENCRYPT_DECRYPT\",\"tags\":null,\"timeouts\":null,\"xks_key_id\":null},\"sensitive_values\":{\"tags_all\":{}}},{\"address\":\"aws_s3_bucket.trail\",\"mode\":\"managed\",\"type\":\"aws_s3_bucket\",\"name\":\"trail\",\"provider_name\":\"registry.terraform.io/hashicorp/aws\",\"schema_version\":0,\"values\":{\"bucket\":\"iacsecbench-mon-val-benchmark\",\"force_destroy\":false,\"tags\":null,\"timeouts\":null},\"sensitive_values\":{\"cors_rule\":[],\"grant\":[],\"lifecycle_rule\":[],\"logging\":[],\"object_lock_configuration\":[],\"replication_configuration\":[],\"server_side_encryption_configuration\":[],\"tags_all\":{},\"versioning\":[],\"website\":[]}}]}},\"resource_changes\":[{\"address\":\"aws_cloudtrail.target\",\"mode\":\"managed\",\"type\":\"aws_cloudtrail\",\"name\":\"target\",\"provider_name\":\"registry.terraform.io/hashicorp/aws\",\"change\":{\"actions\":[\"create\"],\"before\":null,\"after\":{\"advanced_event_selector\":[],\"cloud_watch_logs_group_arn\":null,\"cloud_watch_logs_role_arn\":null,\"enable_log_file_validation\":true,\"enable_logging\":true,\"event_selector\":[],\"include_global_service_events\":true,\"insight_selector\":[],\"is_multi_region_trail\":true,\"is_organization_trail\":false,\"name\":\"iacsecbench-mon-val\",\"s3_key_prefix\":null,\"sns_topic_name\":null,\"tags\":null},\"after_unknown\":{\"advanced_event_selector\":[],\"arn\":true,\"event_selector\":[],\"home_region\":true,\"id\":true,\"insight_selector\":[],\"kms_key_id\":true,\"s3_bucket_name\":true,\"sns_topic_arn\":true,\"tags_all\":true},\"before_sensitive\":false,\"after_sensitive\":{\"advanced_event_selector\":[],\"event_selector\":[],\"insight_selector\":[],\"tags_all\":{}}}},{\"address\":\"aws_kms_key.trail\",\"mode\":\"managed\",\"type\":\"aws_kms_key\",\"name\":\"trail\",\"provider_name\":\"registry.terraform.io/hashicorp/aws\",\"change\":{\"actions\":[\"create\"],\"before\":null,\"after\":{\"bypass_policy_lockout_safety_check\":false,\"custom_key_store_id\":null,\"customer_master_key_spec\":\"SYMMETRIC_DEFAULT\",\"deletion_window_in_days\":7,\"description\":\"Benchmark trail key\",\"enable_key_rotation\":true,\"is_enabled\":true,\"key_usage\":\"ENCRYPT_DECRYPT\",\"tags\":null,\"timeouts\":null,\"xks_key_id\":null},\"after_unknown\":{\"arn\":true,\"id\":true,\"key_id\":true,\"multi_region\":true,\"policy\":true,\"rotation_period_in_days\":true,\"tags_all\":true},\"before_sensitive\":false,\"after_sensitive\":{\"tags_all\":{}}}},{\"address\":\"aws_s3_bucket.trail\",\"mode\":\"managed\",\"type\":\"aws_s3_bucket\",\"name\":\"trail\",\"provider_name\":\"registry.terraform.io/hashicorp/aws\",\"change\":{\"actions\":[\"create\"],\"before\":null,\"after\":{\"bucket\":\"iacsecbench-mon-val-benchmark\",\"force_destroy\":false,\"tags\":null,\"timeouts\":null},\"after_unknown\":{\"acceleration_status\":true,\"acl\":true,\"arn\":true,\"bucket_domain_name\":true,\"bucket_prefix\":true,\"bucket_regional_domain_name\":true,\"cors_rule\":true,\"grant\":true,\"hosted_zone_id\":true,\"id\":true,\"lifecycle_rule\":true,\"logging\":true,\"object_lock_configuration\":true,\"object_lock_enabled\":true,\"policy\":true,\"region\":true,\"replication_configuration\":true,\"request_payer\":true,\"server_side_encryption_configuration\":true,\"tags_all\":true,\"versioning\":true,\"website\":true,\"website_domain\":true,\"website_endpoint\":true},\"before_sensitive\":false,\"after_sensitive\":{\"cors_rule\":[],\"grant\":[],\"lifecycle_rule\":[],\"logging\":[],\"object_lock_configuration\":[],\"replication_configuration\":[],\"server_side_encryption_configuration\":[],\"tags_all\":{},\"versioning\":[],\"website\":[]}}}],\"configuration\":{\"provider_config\":{\"aws\":{\"name\":\"aws\",\"full_name\":\"registry.terraform.io/hashicorp/aws\",\"version_constraint\":\"5.100.0\",\"expressions\":{\"access_key\":{\"constant_value\":\"offline-test-key\"},\"region\":{\"constant_value\":\"us-east-1\"},\"secret_key\":{\"constant_value\":\"offline-test-secret\"},\"skip_credentials_validation\":{\"constant_value\":true},\"skip_metadata_api_check\":{\"constant_value\":true},\"skip_region_validation\":{\"constant_value\":true},\"skip_requesting_account_id\":{\"constant_value\":true}}}},\"root_module\":{\"resources\":[{\"address\":\"aws_cloudtrail.target\",\"mode\":\"managed\",\"type\":\"aws_cloudtrail\",\"name\":\"target\",\"provider_config_key\":\"aws\",\"expressions\":{\"enable_log_file_validation\":{\"references\":[\"var.research_mr_0\"]},\"is_multi_region_trail\":{\"constant_value\":true},\"kms_key_id\":{\"references\":[\"aws_kms_key.trail.arn\",\"aws_kms_key.trail\"]},\"name\":{\"references\":[\"var.name_prefix\"]},\"s3_bucket_name\":{\"references\":[\"aws_s3_bucket.trail.id\",\"aws_s3_bucket.trail\"]}},\"schema_version\":1},{\"address\":\"aws_kms_key.trail\",\"mode\":\"managed\",\"type\":\"aws_kms_key\",\"name\":\"trail\",\"provider_config_key\":\"aws\",\"expressions\":{\"deletion_window_in_days\":{\"constant_value\":7},\"description\":{\"constant_value\":\"Benchmark trail key\"},\"enable_key_rotation\":{\"constant_value\":true}},\"schema_version\":0},{\"address\":\"aws_s3_bucket.trail\",\"mode\":\"managed\",\"type\":\"aws_s3_bucket\",\"name\":\"trail\",\"provider_config_key\":\"aws\",\"expressions\":{\"bucket\":{\"references\":[\"var.name_prefix\",\"var.environment\"]}},\"schema_version\":0}],\"variables\":{\"environment\":{\"default\":\"benchmark\",\"description\":\"Deployment environment label.\"},\"name_prefix\":{\"default\":\"iacsecbench\",\"description\":\"Prefix applied to generated resource names.\"},\"research_mr_0\":{\"default\":true}}}},\"relevant_attributes\":[{\"resource\":\"aws_kms_key.trail\",\"attribute\":[\"arn\"]},{\"resource\":\"aws_s3_bucket.trail\",\"attribute\":[\"id\"]}],\"checks\":[{\"address\":{\"kind\":\"var\",\"name\":\"name_prefix\",\"to_display\":\"var.name_prefix\"},\"status\":\"pass\",\"instances\":[{\"address\":{\"to_display\":\"var.name_prefix\"},\"status\":\"pass\"}]}],\"timestamp\":\"2026-11-26T18:21:19Z\",\"applyable\":true,\"complete\":true,\"errored\":false}\n"
+          ]
+        ],
+        "connected_node": null,
+        "definition_context_file_path": null,
+        "description": null,
+        "details": [],
+        "entity_tags": null,
+        "evaluations": null,
+        "file_abs_path": "/input/plan.json",
+        "file_line_range": [
+          0,
+          1
+        ],
+        "file_path": "/plan.json",
+        "fixed_definition": null,
+        "guideline": null,
+        "repo_file_path": "/input/plan.json",
+        "resource": "aws.default",
+        "resource_address": "aws.default",
+        "severity": null,
+        "short_description": null,
+        "vulnerability_details": null
+      },
+      {
+        "bc_category": null,
+        "bc_check_id": null,
+        "benchmarks": null,
+        "caller_file_line_range": null,
+        "caller_file_path": null,
+        "check_class": "checkov.terraform.checks.resource.aws.CloudtrailEnableLogging",
+        "check_id": "CKV_AWS_251",
+        "check_len": null,
+        "check_name": "Ensure CloudTrail logging is enabled",
+        "check_result": {
+          "evaluated_keys": [
+            "enable_logging"
+          ],
+          "result": "PASSED"
+        },
+        "code_block": [],
+        "connected_node": null,
+        "definition_context_file_path": null,
+        "description": null,
+        "details": [],
+        "entity_tags": null,
+        "evaluations": null,
+        "file_abs_path": "/input/plan.json",
+        "file_line_range": [
+          0,
+          0
+        ],
+        "file_path": "/plan.json",
+        "fixed_definition": null,
+        "guideline": null,
+        "repo_file_path": "/input/plan.json",
+        "resource": "aws_cloudtrail.target",
+        "resource_address": "aws_cloudtrail.target",
+        "severity": null,
+        "short_description": null,
+        "vulnerability_details": null
+      },
+      {
+        "bc_category": null,
+        "bc_check_id": null,
+        "benchmarks": null,
+        "caller_file_line_range": null,
+        "caller_file_path": null,
+        "check_class": "checkov.terraform.checks.resource.aws.CloudtrailLogValidation",
+        "check_id": "CKV_AWS_36",
+        "check_len": null,
+        "check_name": "Ensure CloudTrail log file validation is enabled",
+        "check_result": {
+          "evaluated_keys": [
+            "enable_log_file_validation"
+          ],
+          "result": "PASSED"
+        },
+        "code_block": [],
+        "connected_node": null,
+        "definition_context_file_path": null,
+        "description": null,
+        "details": [],
+        "entity_tags": null,
+        "evaluations": null,
+        "file_abs_path": "/input/plan.json",
+        "file_line_range": [
+          0,
+          0
+        ],
+        "file_path": "/plan.json",
+        "fixed_definition": null,
+        "guideline": null,
+        "repo_file_path": "/input/plan.json",
+        "resource": "aws_cloudtrail.target",
+        "resource_address": "aws_cloudtrail.target",
+        "severity": null,
+        "short_description": null,
+        "vulnerability_details": null
+      },
+      {
+        "bc_category": null,
+        "bc_check_id": null,
+        "benchmarks": null,
+        "caller_file_line_range": null,
+        "caller_file_path": null,
+        "check_class": "checkov.terraform.checks.resource.aws.CloudtrailMultiRegion",
+        "check_id": "CKV_AWS_67",
+        "check_len": null,
+        "check_name": "Ensure CloudTrail is enabled in all Regions",
+        "check_result": {
+          "evaluated_keys": [
+            "is_multi_region_trail"
+          ],
+          "result": "PASSED"
+        },
+        "code_block": [],
+        "connected_node": null,
+        "definition_context_file_path": null,
+        "description": null,
+        "details": [],
+        "entity_tags": null,
+        "evaluations": null,
+        "file_abs_path": "/input/plan.json",
+        "file_line_range": [
+          0,
+          0
+        ],
+        "file_path": "/plan.json",
+        "fixed_definition": null,
+        "guideline": null,
+        "repo_file_path": "/input/plan.json",
+        "resource": "aws_cloudtrail.target",
+        "resource_address": "aws_cloudtrail.target",
+        "severity": null,
+        "short_description": null,
+        "vulnerability_details": null
+      },
+      {
+        "bc_category": null,
+        "bc_check_id": null,
+        "benchmarks": null,
+        "caller_file_line_range": null,
+        "caller_file_path": null,
+        "check_class": "checkov.terraform.checks.resource.aws.CloudtrailEncryptionWithCMK",
+        "check_id": "CKV_AWS_35",
+        "check_len": null,
+        "check_name": "Ensure CloudTrail logs are encrypted at rest using KMS CMKs",
+        "check_result": {
+          "evaluated_keys": [
+            "kms_key_id"
+          ],
+          "result": "PASSED"
+        },
+        "code_block": [],
+        "connected_node": null,
+        "definition_context_file_path": null,
+        "description": null,
+        "details": [],
+        "entity_tags": null,
+        "evaluations": null,
+        "file_abs_path": "/input/plan.json",
+        "file_line_range": [
+          0,
+          0
+        ],
+        "file_path": "/plan.json",
+        "fixed_definition": null,
+        "guideline": null,
+        "repo_file_path": "/input/plan.json",
+        "resource": "aws_cloudtrail.target",
+        "resource_address": "aws_cloudtrail.target",
+        "severity": null,
+        "short_description": null,
+        "vulnerability_details": null
+      },
+      {
+        "bc_category": null,
+        "bc_check_id": null,
+        "benchmarks": null,
+        "caller_file_line_range": null,
+        "caller_file_path": null,
+        "check_class": "checkov.terraform.checks.resource.aws.KMSKeyIsEnabled",
+        "check_id": "CKV_AWS_227",
+        "check_len": null,
+        "check_name": "Ensure KMS key is enabled",
+        "check_result": {
+          "evaluated_keys": [
+            "is_enabled"
+          ],
+          "result": "PASSED"
+        },
+        "code_block": [],
+        "connected_node": null,
+        "definition_context_file_path": null,
+        "description": null,
+        "details": [],
+        "entity_tags": null,
+        "evaluations": null,
+        "file_abs_path": "/input/plan.json",
+        "file_line_range": [
+          0,
+          0
+        ],
+        "file_path": "/plan.json",
+        "fixed_definition": null,
+        "guideline": null,
+        "repo_file_path": "/input/plan.json",
+        "resource": "aws_kms_key.trail",
+        "resource_address": "aws_kms_key.trail",
+        "severity": null,
+        "short_description": null,
+        "vulnerability_details": null
+      },
+      {
+        "bc_category": null,
+        "bc_check_id": null,
+        "benchmarks": null,
+        "caller_file_line_range": null,
+        "caller_file_path": null,
+        "check_class": "checkov.terraform.checks.resource.aws.KMSRotation",
+        "check_id": "CKV_AWS_7",
+        "check_len": null,
+        "check_name": "Ensure rotation for customer created CMKs is enabled",
+        "check_result": {
+          "evaluated_keys": [
+            "enable_key_rotation"
+          ],
+          "result": "PASSED"
+        },
+        "code_block": [],
+        "connected_node": null,
+        "definition_context_file_path": null,
+        "description": null,
+        "details": [],
+        "entity_tags": null,
+        "evaluations": null,
+        "file_abs_path": "/input/plan.json",
+        "file_line_range": [
+          0,
+          0
+        ],
+        "file_path": "/plan.json",
+        "fixed_definition": null,
+        "guideline": null,
+        "repo_file_path": "/input/plan.json",
+        "resource": "aws_kms_key.trail",
+        "resource_address": "aws_kms_key.trail",
+        "severity": null,
+        "short_description": null,
+        "vulnerability_details": null
+      },
+      {
+        "bc_category": null,
+        "bc_check_id": null,
+        "benchmarks": null,
+        "caller_file_line_range": null,
+        "caller_file_path": null,
+        "check_class": "checkov.terraform.checks.resource.aws.KMSKeyWildcardPrincipal",
+        "check_id": "CKV_AWS_33",
+        "check_len": null,
+        "check_name": "Ensure KMS key policy does not contain wildcard (*) principal",
+        "check_result": {
+          "evaluated_keys": [],
+          "result": "PASSED"
+        },
+        "code_block": [],
+        "connected_node": null,
+        "definition_context_file_path": null,
+        "description": null,
+        "details": [],
+        "entity_tags": null,
+        "evaluations": null,
+        "file_abs_path": "/input/plan.json",
+        "file_line_range": [
+          0,
+          0
+        ],
+        "file_path": "/plan.json",
+        "fixed_definition": null,
+        "guideline": null,
+        "repo_file_path": "/input/plan.json",
+        "resource": "aws_kms_key.trail",
+        "resource_address": "aws_kms_key.trail",
+        "severity": null,
+        "short_description": null,
+        "vulnerability_details": null
+      },
+      {
+        "bc_category": null,
+        "bc_check_id": null,
+        "benchmarks": null,
+        "caller_file_line_range": null,
+        "caller_file_path": null,
+        "check_class": "checkov.terraform.checks.resource.aws.S3ProtectAgainstPolicyLockout",
+        "check_id": "CKV_AWS_93",
+        "check_len": null,
+        "check_name": "Ensure S3 bucket policy does not lockout all but root user. (Prevent lockouts needing root account fixes)",
+        "check_result": {
+          "evaluated_keys": [
+            "policy"
+          ],
+          "result": "PASSED"
+        },
+        "code_block": [],
+        "connected_node": null,
+        "definition_context_file_path": null,
+        "description": null,
+        "details": [],
+        "entity_tags": null,
+        "evaluations": null,
+        "file_abs_path": "/input/plan.json",
+        "file_line_range": [
+          0,
+          0
+        ],
+        "file_path": "/plan.json",
+        "fixed_definition": null,
+        "guideline": null,
+        "repo_file_path": "/input/plan.json",
+        "resource": "aws_s3_bucket.trail",
+        "resource_address": "aws_s3_bucket.trail",
+        "severity": null,
+        "short_description": null,
+        "vulnerability_details": null
+      },
+      {
+        "bc_category": null,
+        "bc_check_id": null,
+        "benchmarks": {},
+        "caller_file_line_range": null,
+        "caller_file_path": null,
+        "check_class": "checkov.common.graph.checks_infra.base_check",
+        "check_id": "CKV_AWS_20",
+        "check_len": null,
+        "check_name": "S3 Bucket has an ACL defined which allows public READ access.",
+        "check_result": {
+          "entity": {
+            "aws_s3_bucket": {
+              "trail": {
+                "__address__": "aws_s3_bucket.trail",
+                "__change_actions__": [
+                  "create"
+                ],
+                "__change_keys__": [],
+                "__endline__": [
+                  1
+                ],
+                "__file__": [
+                  "/input/plan.json"
+                ],
+                "__startline__": [
+                  1
+                ],
+                "bucket": [
+                  "iacsecbench-mon-val-benchmark"
+                ],
+                "end_line": [
+                  0
+                ],
+                "force_destroy": [
+                  false
+                ],
+                "start_line": [
+                  0
+                ],
+                "tags": [
+                  null
+                ],
+                "timeouts": [
+                  null
+                ]
+              }
+            }
+          },
+          "evaluated_keys": [
+            "access_control_policy/grant",
+            "access_control_policy/grant/*/grantee/uri",
+            "resource_type",
+            "acl",
+            "access_control_policy"
+          ],
+          "result": "PASSED"
+        },
+        "code_block": [],
+        "connected_node": null,
+        "definition_context_file_path": "/input/plan.json",
+        "description": null,
+        "details": [],
+        "entity_tags": null,
+        "evaluations": null,
+        "file_abs_path": "/input/plan.json",
+        "file_line_range": [
+          0,
+          0
+        ],
+        "file_path": "/plan.json",
+        "fixed_definition": null,
+        "guideline": null,
+        "repo_file_path": "/input/plan.json",
+        "resource": "aws_s3_bucket.trail",
+        "resource_address": "aws_s3_bucket.trail",
+        "severity": null,
+        "short_description": null,
+        "vulnerability_details": null
+      },
+      {
+        "bc_category": null,
+        "bc_check_id": null,
+        "benchmarks": {},
+        "caller_file_line_range": null,
+        "caller_file_path": null,
+        "check_class": "checkov.common.graph.checks_infra.base_check",
+        "check_id": "CKV_AWS_19",
+        "check_len": null,
+        "check_name": "Ensure all data stored in the S3 bucket is securely encrypted at rest",
+        "check_result": {
+          "entity": {
+            "aws_s3_bucket": {
+              "trail": {
+                "__address__": "aws_s3_bucket.trail",
+                "__change_actions__": [
+                  "create"
+                ],
+                "__change_keys__": [],
+                "__endline__": [
+                  1
+                ],
+                "__file__": [
+                  "/input/plan.json"
+                ],
+                "__startline__": [
+                  1
+                ],
+                "bucket": [
+                  "iacsecbench-mon-val-benchmark"
+                ],
+                "end_line": [
+                  0
+                ],
+                "force_destroy": [
+                  false
+                ],
+                "start_line": [
+                  0
+                ],
+                "tags": [
+                  null
+                ],
+                "timeouts": [
+                  null
+                ]
+              }
+            }
+          },
+          "evaluated_keys": [
+            "resource_type",
+            "rule/apply_server_side_encryption_by_default/sse_algorithm",
+            "server_side_encryption_configuration/rule/apply_server_side_encryption_by_default/sse_algorithm"
+          ],
+          "result": "PASSED"
+        },
+        "code_block": [],
+        "connected_node": null,
+        "definition_context_file_path": "/input/plan.json",
+        "description": null,
+        "details": [],
+        "entity_tags": null,
+        "evaluations": null,
+        "file_abs_path": "/input/plan.json",
+        "file_line_range": [
+          0,
+          0
+        ],
+        "file_path": "/plan.json",
+        "fixed_definition": null,
+        "guideline": null,
+        "repo_file_path": "/input/plan.json",
+        "resource": "aws_s3_bucket.trail",
+        "resource_address": "aws_s3_bucket.trail",
+        "severity": null,
+        "short_description": null,
+        "vulnerability_details": null
+      },
+      {
+        "bc_category": null,
+        "bc_check_id": null,
+        "benchmarks": {},
+        "caller_file_line_range": null,
+        "caller_file_path": null,
+        "check_class": "checkov.common.graph.checks_infra.base_check",
+        "check_id": "CKV_AWS_57",
+        "check_len": null,
+        "check_name": "S3 Bucket has an ACL defined which allows public WRITE access.",
+        "check_result": {
+          "entity": {
+            "aws_s3_bucket": {
+              "trail": {
+                "__address__": "aws_s3_bucket.trail",
+                "__change_actions__": [
+                  "create"
+                ],
+                "__change_keys__": [],
+                "__endline__": [
+                  1
+                ],
+                "__file__": [
+                  "/input/plan.json"
+                ],
+                "__startline__": [
+                  1
+                ],
+                "bucket": [
+                  "iacsecbench-mon-val-benchmark"
+                ],
+                "end_line": [
+                  0
+                ],
+                "force_destroy": [
+                  false
+                ],
+                "start_line": [
+                  0
+                ],
+                "tags": [
+                  null
+                ],
+                "timeouts": [
+                  null
+                ]
+              }
+            }
+          },
+          "evaluated_keys": [
+            "access_control_policy/grant",
+            "access_control_policy/grant/*/grantee/uri",
+            "access_control_policy/grant/*/permission",
+            "resource_type",
+            "acl",
+            "access_control_policy"
+          ],
+          "result": "PASSED"
+        },
+        "code_block": [],
+        "connected_node": null,
+        "definition_context_file_path": "/input/plan.json",
+        "description": null,
+        "details": [],
+        "entity_tags": null,
+        "evaluations": null,
+        "file_abs_path": "/input/plan.json",
+        "file_line_range": [
+          0,
+          0
+        ],
+        "file_path": "/plan.json",
+        "fixed_definition": null,
+        "guideline": null,
+        "repo_file_path": "/input/plan.json",
+        "resource": "aws_s3_bucket.trail",
+        "resource_address": "aws_s3_bucket.trail",
+        "severity": null,
+        "short_description": null,
+        "vulnerability_details": null
+      }
+    ],
+    "skipped_checks": []
+  },
+  "summary": {
+    "checkov_version": "3.4.11",
+    "failed": 10,
+    "parsing_errors": 0,
+    "passed": 12,
+    "resource_count": 3,
+    "skipped": 0
+  },
+  "url": "Add an api key '--bc-api-key <api-key>' to see more detailed insights via https://bridgecrew.cloud"
+}

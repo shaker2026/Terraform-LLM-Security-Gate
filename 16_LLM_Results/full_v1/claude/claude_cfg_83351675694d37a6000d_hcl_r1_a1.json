@@ -1,0 +1,64 @@
+{
+  "job_id": "claude_cfg_83351675694d37a6000d_hcl_r1",
+  "attempt": 1,
+  "provider": "claude",
+  "input_id": "cfg_83351675694d37a6000d",
+  "representation": "hcl",
+  "repetition": 1,
+  "requested_model": "claude-haiku-5-5",
+  "prompt_sha256": "30c50d0bf399bec4ed94024a695d3cdbf8703e0d3bc6949382d128358a31915f",
+  "accounted_usd": 0.0001654,
+  "status": "COMPLETED",
+  "utc": "2026-12-02T16:49:23.093952+00:00",
+  "raw_response": {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011ChdF1GksisrQhUKrajL4q",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "thinking",
+        "thinking": "",
+        "signature": "CAQS0gYKEAgUGAI4AUIIdGhpbmtpbmcSDLFtgKiGwpC0SyiCuhoMISPvxHLiwybCtoIKIjBdaOV6s6tyxk4WB5CuJ/Meby/teyGa/6HzvfXkM8pTVEzp/sDSxRLdARBLvA7Q024q7wU7sk49zU+nAzkUs6ZGq8O7WEesWbJG8YfNXYNUH/8RoJ9bYx1J0UcIMG5upvehVy6VqDOBCU5sY0ipZBkuDC0m+frKEoeVbxX3Bmf4rEDWrrIcBsoHGVIJVDmmj3/xRLIRIkx4gNumAF5+weFzdSr+Xw8Ag4zstD4ZFW39phhX2YY5EFi0pYAqjkzwiWUsVH4dPLZVz4+nW9vZyqWKiVjCOog8v6WlEXzW6c22oeoX0BYKb8C9al11KR2AD6mYfTSQDkfMzyumorI9nvf8LnLvVgfysAJ51RTMvPTvYGQqKCHkQoFAzFPqRzMvSxoSJ3c03zku2z2CKKOrBNj2SGvXXCd4AE7q9cQFRwQ2ec/Xz50j5R3lKAMqeft93T3NO+qrVtZTl2wXqO3Z4YRTQZ4XKmXVRViuF2gzxcIYfv5Auzz5jAU4KzNgoFRUH0sdA4TfLWTAUVLRDZUkhzJgN4+4/qusj8n8DxBQ7tSGK5f0GU29K24hI/An21UqXlTOA9rGNYcyHVLDyOrxDddrZKT1CmzSGLdwXRMHydVul6yrKXG4kfVVCpQ8Ph9O+ERGv7C1qI/xX24QXZCkdOL0a19XzhpnHwuqtlPCZlcOjyCmjlRie3peLvEdfyaB2bhhsLTSnck0WicgtTo4We7V+Yn1ky2YkHq8jMjBRMPX1MsJ3tcZ7417PnX4GmFC0hykcY2GpnrVdIturfboVjyWAn2ndlgVLERpj8sd54ERT5mA0gUznYy+4kEdKzzkjAGaIbhW/vpSqFbPo3Um00RQ6U6Q/uGYgun7S1FPmXXLgl1i3SMz3VNVslcqFu4zX6aI57F+ClhIt+PDOq6Yux3FwsNxXaNnXZK/JGVY1xqv/E+krbLdxE0Ecju/e1EU8p/zwg0dhUCUnv9QEyttMjiaLL+tmrOgjf/ywXM0SGy7Nt/avKiBV+Etgtm5/btxtdb3wJDKTAns5ctBx9ODCaurpbE/nBqtnj6nRVlor9ssdpUOGAE="
+      },
+      {
+        "type": "text",
+        "text": "{\"verdict\":\"FAIL\",\"resource_address\":\"aws_kms_key.target\",\"property\":\"enable_key_rotation\",\"observed_value\":false,\"explanation\":\"The expression 'true ? false : true' is a conditional that resolves to false, so enable_key_rotation is false rather than the required true. The policy requiring key rotation is violated.\"}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 644,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 202,
+      "output_tokens_details": {
+        "thinking_tokens": 90
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  },
+  "latency_seconds": 1.3145661000162363,
+  "input_tokens": 644,
+  "output_tokens": 202,
+  "returned_model": "claude-haiku-5-5",
+  "estimated_usd": 0.0001654,
+  "response_text": "{\"verdict\":\"FAIL\",\"resource_address\":\"aws_kms_key.target\",\"property\":\"enable_key_rotation\",\"observed_value\":false,\"explanation\":\"The expression 'true ? false : true' is a conditional that resolves to false, so enable_key_rotation is false rather than the required true. The policy requiring key rotation is violated.\"}",
+  "verdict": {
+    "verdict": "FAIL",
+    "resource_address": "aws_kms_key.target",
+    "property": "enable_key_rotation",
+    "observed_value": false,
+    "explanation": "The expression 'true ? false : true' is a conditional that resolves to false, so enable_key_rotation is false rather than the required true. The policy requiring key rotation is violated."
+  }
+}

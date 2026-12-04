@@ -1,0 +1,64 @@
+{
+  "job_id": "claude_cfg_b55828631140140898b2_hcl_r2",
+  "attempt": 1,
+  "provider": "claude",
+  "input_id": "cfg_b55828631140140898b2",
+  "representation": "hcl",
+  "repetition": 2,
+  "requested_model": "claude-haiku-5-5",
+  "prompt_sha256": "ab02799a9d669b73c2ff398d45e1a43b96c7f8a3cbb283c7a2f3017e36c4f806",
+  "accounted_usd": 0.0002082,
+  "status": "COMPLETED",
+  "utc": "2026-12-02T16:58:31.188831+00:00",
+  "raw_response": {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011ChdFhibVcvxbKoXXoULKk",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "thinking",
+        "thinking": "",
+        "signature": "CAQS5AcKEAgUGAI4AUIIdGhpbmtpbmcSDHyZpdLIpG4jHSzePxoMXxjs9Wno4dCnEvrHIjC6EB/x7W4twlPJsQE5qgNMhwQbzYdHDnr3E13jsv43WkSJxLk8j4vzY24Abg/sAVUqgQeTX5+gGkRMqSPucl7XFumvxJioGH6ueRt+tiq4sTzHt/WDIHljxtTfH5lfPosO4mdUte5m6F8xjSy1KKyzNxIjCDcoUPZpjSQfkwaV5oG3SbrpCR0RMn8wMuzvcsxKZRU0C+ouprM35ClPfr9zY2MwpgGb6A2knKxzioa6Hyzu71iGiJlpGrptTqgqqchZBDruXVjM8Y2Krp4iWE0qEFPrgWqsv9wZDtK4oG8+M9fUQJ6REqEp8k+5u/Zm6/uMe6bL0LCGKZVdXDBrfo9KkCCpA8r4BXylRHmO9gto/LRl2kBw7HpYBgCIJiRz4hFrGTuh91xgVlx4qEl89Mh8vlIkKSYvd49wP3joXbmejwYTORRe1oQExGyJ8wPRB4Xq2mjkxoXsCvKPOuITjGjD5sd1yOiScUbY0v4BvxvKunIgEw+RHhiunIAL29wG8h92rLJK/bpMsuJWNUAKPARBylG1hBUa6W869k7kQKqLbvujFwU5R84fUA9EAs6SgxdElieVW0a5nKYQ5lVROFSTGXnerR7jPncTxeH80tiru5KjS/3Ad35URt5D9H/s6CYQfdw+w6fWOFFJOOvKzUij4QGfMfeLYxj2b65nSXKvOHaeuQTGUTpsODFaxDeEugObKpCVuuuG/sPcJaNuhEd3XZHJC41NBF9uK9WM9lPtcxDC39GqXVMiLDHlxG4sjDz0ip8qBfjPuENTBr9dE5QiTN3jy38Ykx0SF/xPyosit0U1rw17r8ATk2FPAMT7jgF9kxy6kLfqwO8ECKjtOwoI0EFyFe1pLQIgS3jddXYoTk47x4llpXCIl7eVJI1OYq+oso8Iw8aVoqiJUjfrli2JgS811ZiKqQmJQoEmb7KhLYWg0gbpdlBp/8WuGUGmruS2DvhYRcdvQ4CA4c4QMFPuAHxGCUHLHtG1dB74pRIZdcPTtMLz9ADRQ/lMSL9kjHaCslXQMZqGiSv77m8r+QSrznyEDbRUXSyUH1VCV7vFc6rPc5Gs6gWkgxJw4IU/w5AUtZsTJxvv5O8PB82T3mfojCZ6gZLoW5+aY5OKy5IkfBnHWKo8MM5RD9C4t/bplXd9B19YSFFtMkWXObrNDc76jZ4ElwnefSY/0bateyhHRyduWmzAjjUveNzu16Brw7E9d+Dqa6AWI7KFLc+Tc3Nye4JndAWklzNYzZ84Op3UGKhJ8lsYAQ=="
+      },
+      {
+        "type": "text",
+        "text": "{\"verdict\":\"PASS\",\"resource_address\":\"aws_instance.target\",\"property\":\"metadata_options.http_tokens\",\"observed_value\":\"required\",\"explanation\":\"http_tokens references local.research_mr_0, which is defined in file_01.tf as \\\"required\\\". The reference resolves to the required value, so the policy is satisfied. This is static analysis only and does not verify runtime state.\"}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 717,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 273,
+      "output_tokens_details": {
+        "thinking_tokens": 147
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  },
+  "latency_seconds": 2.0724345999769866,
+  "input_tokens": 717,
+  "output_tokens": 273,
+  "returned_model": "claude-haiku-5-5",
+  "estimated_usd": 0.0002082,
+  "response_text": "{\"verdict\":\"PASS\",\"resource_address\":\"aws_instance.target\",\"property\":\"metadata_options.http_tokens\",\"observed_value\":\"required\",\"explanation\":\"http_tokens references local.research_mr_0, which is defined in file_01.tf as \\\"required\\\". The reference resolves to the required value, so the policy is satisfied. This is static analysis only and does not verify runtime state.\"}",
+  "verdict": {
+    "verdict": "PASS",
+    "resource_address": "aws_instance.target",
+    "property": "metadata_options.http_tokens",
+    "observed_value": "required",
+    "explanation": "http_tokens references local.research_mr_0, which is defined in file_01.tf as \"required\". The reference resolves to the required value, so the policy is satisfied. This is static analysis only and does not verify runtime state."
+  }
+}

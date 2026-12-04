@@ -1,0 +1,64 @@
+{
+  "job_id": "claude_cfg_e608c01e84f238671607_hcl_r3",
+  "attempt": 1,
+  "provider": "claude",
+  "input_id": "cfg_e608c01e84f238671607",
+  "representation": "hcl",
+  "repetition": 3,
+  "requested_model": "claude-haiku-5-5",
+  "prompt_sha256": "f9ad26a250879f50f48c5fa54a07e92cd50218154a0a6572f4d35f43e34a8ca6",
+  "accounted_usd": 0.00024660000000000003,
+  "status": "COMPLETED",
+  "utc": "2026-12-02T17:54:53.645955+00:00",
+  "raw_response": {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011ChdL11j4po18dqQFL11RE",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "thinking",
+        "thinking": "",
+        "signature": "CAQSyQcKEAgUGAI4AUIIdGhpbmtpbmcSDPqixV/tGqTxCR47sRoM8v9IS2z7eJnajaCdIjCOpay+CZcjM+OSxfs0IUsuwGF6eiAgX9dwk4r4cEmoHDvRzREcKxMT6jwVkoaCWcMq5gZfdEPHeO6mES1VGxWHfgDr+KqYXtFg7Ludk2Fpz2//dANWDRyssNxwYTunh1UsGlZPS3Fzmp7blM1KXeg7oYy+gCLBPvT0KRJtyerPCJuiKPkv5sAo37Ix8oburflhwIA7jWADkAR4Imquah2INLkXfxfqUtC/wliuQA31kj4tgE7VAQVUCecIj4zgHRUwK8a8x6ooTbRJMUwo4N89L/jUvEHhhx6gSTmaoK4mbpHqQesDmHvxunmeuCbCXDbyLtBPFpKA5p8KTd9Wjiuo7RV7/t4dZl96fYN0NxqCAz7qAV5Giopoj2pZAAdrYfr2yHrDCCBvNKAWL6eSmKz6IvYaXUsSdF80lyTId44TxWrQC/RLTycyvJdH265+c/StS98gLDLtlzf6yBRBb2NZFCmFReMKJVi87OMG5NQat3866bVG4T+zRoguhItNp7MONSwcUwmKzzabbgixU8oNiQ4ym1/z59NUlx9dZXwV3kIk7xe4RF9b3E4Qc7QSdC/LgTzyfNOg1TQPGX8YS0QJJCigomzYlv7ePcVyMAbCgMm/txl9mF1Mz3Ts0FiG7uGlmS13Az3EQy28/Rahv4Y3sG46HG68wNgjsH8ivh3CsVt8+QTcG0j45bn+eIbzr0M4WZ/aBtmsdD55AQg4FOxiC/4WpSyLZ6T18LJx9XzDx15RLDhxs8j6VdSS7iAv859WoGaSfTV8YEm1csQ0pC01Ky4KR6OJNle6pxuYaCN2LTOCcaUHeDL/uY047Em8cPwk/vnXQcm/OCODoboxWG4ZBmieMUC4qJNn5Pt3LHtfAvpbON0a+4sycisFNdkhP0duFZGv58q0KrAGRnYeUdSdPvniqSHBxGTe/jtCzwOXaUgjC5U/z2HKXr+mocogyWoqGHeiqPpvrDMcmWcOIMbJ3UyLbzCfMI7SA1T/agq+G7jZr148ltnSwwLhZ/cZnbJLSAu9f1/MONcPGH4abmnNBN6BHoHoNdu8xgXKoXw3hEP6NyBM7tgmZLhooW6VxtaugAH4i96pTRnsg0rYpDV4wEVfWQOs+JMW3VgPJ0byZO3fgJ8AjjGdC90KyFdizTEb0bkBfRyZzcSe7RqrGdBc/HMpBrvWBOAf5yo2FmxxRoolWfMjXO4e0KSj0RHf+eKVW9L0rNHOkPQYAQ=="
+      },
+      {
+        "type": "text",
+        "text": "{\"verdict\": \"FAIL\", \"resource_address\": \"aws_cloudfront_distribution.target\", \"property\": \"default_cache_behavior.viewer_protocol_policy\", \"observed_value\": \"allow-all\", \"explanation\": \"default_cache_behavior.viewer_protocol_policy references local.research_mr_0, which resolves to \\\"allow-all\\\" in file_01.tf. The policy requires \\\"redirect-to-https\\\", so the setting violates it.\"}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 971,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 299,
+      "output_tokens_details": {
+        "thinking_tokens": 146
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  },
+  "latency_seconds": 1.496359399985522,
+  "input_tokens": 971,
+  "output_tokens": 299,
+  "returned_model": "claude-haiku-5-5",
+  "estimated_usd": 0.00024660000000000003,
+  "response_text": "{\"verdict\": \"FAIL\", \"resource_address\": \"aws_cloudfront_distribution.target\", \"property\": \"default_cache_behavior.viewer_protocol_policy\", \"observed_value\": \"allow-all\", \"explanation\": \"default_cache_behavior.viewer_protocol_policy references local.research_mr_0, which resolves to \\\"allow-all\\\" in file_01.tf. The policy requires \\\"redirect-to-https\\\", so the setting violates it.\"}",
+  "verdict": {
+    "verdict": "FAIL",
+    "resource_address": "aws_cloudfront_distribution.target",
+    "property": "default_cache_behavior.viewer_protocol_policy",
+    "observed_value": "allow-all",
+    "explanation": "default_cache_behavior.viewer_protocol_policy references local.research_mr_0, which resolves to \"allow-all\" in file_01.tf. The policy requires \"redirect-to-https\", so the setting violates it."
+  }
+}

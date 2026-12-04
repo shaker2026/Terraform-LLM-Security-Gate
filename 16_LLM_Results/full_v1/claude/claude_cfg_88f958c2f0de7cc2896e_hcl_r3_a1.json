@@ -1,0 +1,64 @@
+{
+  "job_id": "claude_cfg_88f958c2f0de7cc2896e_hcl_r3",
+  "attempt": 1,
+  "provider": "claude",
+  "input_id": "cfg_88f958c2f0de7cc2896e",
+  "representation": "hcl",
+  "repetition": 3,
+  "requested_model": "claude-haiku-5-5",
+  "prompt_sha256": "f803ceeb027ba51686f17abc0e13a91c54c374c777384c927710ed9b8373f93c",
+  "accounted_usd": 0.0002523,
+  "status": "COMPLETED",
+  "utc": "2026-12-02T17:41:24.420531+00:00",
+  "raw_response": {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011ChdJyapETm9q9Js3ta3bD",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "thinking",
+        "thinking": "",
+        "signature": "CAQSmwoKEAgUGAI4AUIIdGhpbmtpbmcSDFT1yyfgK7sJ12+0JhoMxsHrII2TX1hhifOWIjBe0Fy0AcB2G1elGlGutcPgjAo0KuU6aDdfJ7+xY95nmZJxTMaMOC4yXbN2wqiFxkIquAlyWzEuTl+lf4JNP6CnWZpVwZlVE+mAzkBYKUa91x7f2gAdlfVYGNNR617uFtj/PBfG/s3Cv0amJAnoJBy5wzv50lloxlw0Tc239kHfRvvicsJT1kcRphJmsf1OayO9CpmChYuF+YqXeY3zDSf3SpI7WOnNSqEPBJnNr8dnJRz6Xja6HJSqffz9ZJkOkbpR1B9gb8X7IMWETl01JoeHCkGf2epusLf6bii0XWWEqn0fanSkNOKrajrlgOwej2f+T+VSwCarHkbVDWQpO7mqEROIBiW1j7RxvS2n+5jg8lNKFf66twYS9TVz6vXPsy4qrgzUmlR5yv28UtC1zO22vh2GgFN6ghyYExJA2JN/T0q0EN1uZWxFXWr67pXtVMFV2pYLI44CRnt+TKJ7iyVgGbuyWag3XXJ2rUWQtH4jU1tS4D0qmYZH+w5xVVy//6FHlAzrNKZdnviZCuVe50p37QrDZ6Tq/YznQWH1a15i2W2FinGvS9GqJqiZS9HdX5mbYXpD8jvUEf7KDA3RdJPxM+QF8skZwrXW7fQddHJUnBdKVgpsEOV91FYCHNJO5zahH0nuoQdTEQEZ1dSVV7o7KILUQcy8c/NxQja3az3pmNSP599BHKFl/0RCEf/woxpNl/GC2SlmqYXAXOoqRVqVJ0bBpBMArZlxiQah6FVlvi9/A+UT0lOuY5vs/0mYSI2075SeOD6QQ1EhnP2ICKiMORjo4iGcYbC2ww1yMuq3BxBdNHv3dzkkbQMPsGKV7jsP1m0Xlgm5NSXl3PJhcvDOWN3SQU+axBpLr1dgiN040kngcVxmDRqWAY1veEVpkN+NtdM3ZyimtEx9uAcr/kMKD7CFYhKE1PAK2wkqRPFHYCzBIU3mFzqSyxDpFFhrGlRF5j+X8qhDNMjwHk5NtfdvbxoREnrlJ1ZkvXjWUJyMKRzuM6VOnwBMn+Eu2eiHRwkWJYReKoVlTOWJV0yF6eag6ek763iOC41/u0P/FAVmLLJ4pHza+/jiUKHKBSJdJH3hKG+IfCCmsvvchHzA2gXhGxOUfQ7/VEM74CEwPlD3BDtMGGgrcsYliKl9U/LsaJtZpyWEbv8mqdiS+zXkJb/mom0714X4QEnA+wUk1AB2dNazzQoz/vX0NJs2jKFvVCTJpFRHKtFskI+lOtemFAphXIbQ/bFMEEkykdRuePsoxDO67JDapBJoxKdUFEc1pT8Xr9E3/TL0FwMu5Xlm2uPUH5bWzhC7UfaD1V07yoqGMglD5w19fIu8Tg40uQpLsfZeVlEzjfVoMCwTszjrLb06AIksJEi7GAe0NkEcRXqiYGANMTvBqvNrcVGTuAG913QIt4kTQsdXgXOIIU6h3rvReaQETGKD/Te7fz+o/hFcOt2oV/AWVHTlbIgJMq9a0K5MPZZCXC6U2U/UTyWVDai8V/vrKmzxI7O82hpLMn6paORfQcu+sn2+W1mxaf/l+8srIUj8LfuL9L8rjmnnQj/R7fQNn8Yn9oEUMZWgSjh4YmuymNm+BxM89WzhbfQWvak2u4dfuZD+7lTx3eSPFimas4Egju2GuWa8KY1TII6/9w6MeoMke9BoHy3HDk25U7PbQyUTKXXHIzZCIxgB"
+      },
+      {
+        "type": "text",
+        "text": "{\"verdict\":\"FAIL\",\"resource_address\":\"aws_db_instance.target\",\"property\":\"publicly_accessible\",\"observed_value\":true,\"explanation\":\"publicly_accessible is set to var.research_mr_0, which has a default of true and no other value is supplied in the provided data, so the RDS instance resolves to publicly accessible.\"}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 753,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 354,
+      "output_tokens_details": {
+        "thinking_tokens": 242
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  },
+  "latency_seconds": 5.096658899914473,
+  "input_tokens": 753,
+  "output_tokens": 354,
+  "returned_model": "claude-haiku-5-5",
+  "estimated_usd": 0.0002523,
+  "response_text": "{\"verdict\":\"FAIL\",\"resource_address\":\"aws_db_instance.target\",\"property\":\"publicly_accessible\",\"observed_value\":true,\"explanation\":\"publicly_accessible is set to var.research_mr_0, which has a default of true and no other value is supplied in the provided data, so the RDS instance resolves to publicly accessible.\"}",
+  "verdict": {
+    "verdict": "FAIL",
+    "resource_address": "aws_db_instance.target",
+    "property": "publicly_accessible",
+    "observed_value": true,
+    "explanation": "publicly_accessible is set to var.research_mr_0, which has a default of true and no other value is supplied in the provided data, so the RDS instance resolves to publicly accessible."
+  }
+}

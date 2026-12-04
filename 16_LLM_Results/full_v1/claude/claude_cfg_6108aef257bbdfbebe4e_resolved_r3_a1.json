@@ -1,0 +1,64 @@
+{
+  "job_id": "claude_cfg_6108aef257bbdfbebe4e_resolved_r3",
+  "attempt": 1,
+  "provider": "claude",
+  "input_id": "cfg_6108aef257bbdfbebe4e",
+  "representation": "resolved",
+  "repetition": 3,
+  "requested_model": "claude-haiku-5-5",
+  "prompt_sha256": "8e97fdc7c6e970defca07eeb74da08c70e2593ec39cfaff7dd8859a700110736",
+  "accounted_usd": 0.00038389999999999995,
+  "status": "COMPLETED",
+  "utc": "2026-12-02T17:45:43.004229+00:00",
+  "raw_response": {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011ChdKJRVB4vg9GDKD2seKy",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "thinking",
+        "thinking": "",
+        "signature": "CAQStggKEAgUGAI4AUIIdGhpbmtpbmcSDHMZy1OPgrmdYZZHnRoMurl7fE58Tow8jW8hIjD/bz4RU7EZwFnLJiKjlrai+eYjzgtue3PbwxUPWqxiuIHB8XIoQVFLrC4WcE/YmC4q0wewuSlL86SUdcfeV9BrYhjd8geeVgE/DQ/27RVJ+Ki3lKFckf0MlTHe6tzjQu6kQpVhR8+THxZIUZwYlwAXTV96IzKpNLpX31TsMhMgIAggJA7TTVHLd4Czydl2R9q5O4w9VHdGQJORF4xnXRYBFATPSEEoD5RQli6AhQNEP6PQg44aW+/KwjepxA2e4VJSE54oRsZoEzzvUZn3bxGwswlVXHxI2wS0eaSn25fN18ExIUH9btU7CR0FXSqtlYrH5M0OOuFMkrZe8F+Iy+0hZCogPPfC5fRmykl0GBGXsuZOc0T9x4az1YpG5lMn819S5xkPEav3CCVPxbyrpIjBCSR6SDDbQLCtGgUjOmvaDcfuTlGFg+CpmjTzx2PkbCQ0inR7uXxxkQpHWfMOoH/9Q4DJJ5CYPgkdOOAKWnp/keVIfq82fYT829vGH6znbELBOlcRCrhDIhfWDs8Z74KvBCYGOIh+Inv7Vx1VYAOao8gzijlqrckmDQtYJIsp+LGuKiq559sfXkDFV03fpB0Wv9th6yOsW69STc8WVUWahMKk1+e1PKPvseMam+tHiZElEXWaN1Y9vjC421NzBEAJAVtbfBmut+0edTi7D2iX+5VZQ/Lr0rIXuJgzUl3zroRzsIx/qowECEFLNCf52VBYDdT6U+BKQMoqBFpGipllw0Dlz+Jujc/T8tTHxVIoXdhU95ci7TMcBGeT9tKeVrtXQ51xcpteghYHCSB/LS4PnUb84gPCK1NOX0FcU+dnUtk/ICeVbYKl+5Kdouls7eAOMGhcPunguGttyIr9ETPqFYKZFczsTW3Mc/pLUk5EF7EZ5A3OCQpY5aLQi2ImtEWpqwbge8VKuj8ZxBPmmtNEj0AJWmF8Yw7gYdP7GK8L77Tf3+3rc6/pBnFZwX9owq5CoUiq2EqnLAPREr7b+rsvVZH9IJ2TwBazW42jpZu2vfDfXUd70CIyZpryJkbY7483MAXF7NTgoJ7MtPWkp/WVy36BPMZ7V0HIwP+Zvjmcz35veBlrGKtSY6ElOBMcmE5NxW8N9xTxGMUMgNhugfVfLOtfaqDvhb/sXIMBwaUB/oxezATkCO14+zha1d0BDci1EEPPPv4YKo18kOuhw2QvkHMWZ5AKVH8dShtv7q0ECcNYmJpeJqU8yYqt2lDTO80r+CIchIBkN+WD4drZhwbN52fO705v9/HLozQwx/tau23Dy4ZJ4ftb/B7ldYvIbbKgY3iinGhSJ0I01R0JfB9qjNOy+fuYndPLpvEJrZ0mkFNU+EVIIVwC++qKmMUO5BUYzNjJN0vyGAE="
+      },
+      {
+        "type": "text",
+        "text": "{\"verdict\":\"PASS\",\"resource_address\":\"aws_cloudtrail.target\",\"property\":\"kms_key_id\",\"observed_value\":\"aws_kms_key.trail.arn\",\"explanation\":\"kms_key_id is unknown until apply but has a direct resource reference to aws_kms_key.trail (key_usage ENCRYPT_DECRYPT), which the policy accepts as evidence of the intended explicit CloudTrail KMS key setting.\"}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 2039,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 360,
+      "output_tokens_details": {
+        "thinking_tokens": 209
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  },
+  "latency_seconds": 1.8179482000414282,
+  "input_tokens": 2039,
+  "output_tokens": 360,
+  "returned_model": "claude-haiku-5-5",
+  "estimated_usd": 0.00038389999999999995,
+  "response_text": "{\"verdict\":\"PASS\",\"resource_address\":\"aws_cloudtrail.target\",\"property\":\"kms_key_id\",\"observed_value\":\"aws_kms_key.trail.arn\",\"explanation\":\"kms_key_id is unknown until apply but has a direct resource reference to aws_kms_key.trail (key_usage ENCRYPT_DECRYPT), which the policy accepts as evidence of the intended explicit CloudTrail KMS key setting.\"}",
+  "verdict": {
+    "verdict": "PASS",
+    "resource_address": "aws_cloudtrail.target",
+    "property": "kms_key_id",
+    "observed_value": "aws_kms_key.trail.arn",
+    "explanation": "kms_key_id is unknown until apply but has a direct resource reference to aws_kms_key.trail (key_usage ENCRYPT_DECRYPT), which the policy accepts as evidence of the intended explicit CloudTrail KMS key setting."
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "job_id": "claude_cfg_879f4af47522ddff7029_hcl_r2",
+  "attempt": 1,
+  "provider": "claude",
+  "input_id": "cfg_879f4af47522ddff7029",
+  "representation": "hcl",
+  "repetition": 2,
+  "requested_model": "claude-haiku-5-5",
+  "prompt_sha256": "d0584a509d1baf98516b6fd894d16b6c4d608d89f079d285f53fee62349c0921",
+  "accounted_usd": 0.00025689999999999996,
+  "status": "COMPLETED",
+  "utc": "2026-12-02T16:27:02.375158+00:00",
+  "raw_response": {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011ChdDJSZxJLqBXrgDShFR5",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "thinking",
+        "thinking": "",
+        "signature": "CAQShwgKEAgUGAI4AUIIdGhpbmtpbmcSDGwzw2EpRbIEiOlQKBoMO/QwDEZSJCaxrjyFIjCXg9VFWmKxfadE2mez6TVxLtWpDrZQlH3a6iCCfy+9tmoNQp0on6ob5fqmiMRZRngqpAdFyMsk6iHsPwR4H+4PUVFvnFSYiosbAllZFgUgRbH5ZmcGtFJhruf8htMkxG3ikOKJ3QvnPk8YoOn5sppDEANWh+ONsmigQw84JHPKZzKd84ieZ9YY0ksZPfMXQI/r3bijbgyUZeAGtzpAHr+cTCoZf7kTms7O/8zuMRW/QpV6HuO/vT5ElJSNHX0WfZAyQ+0MCKwRfhXoCWWZwLPDNmeyzpdbIK6t2o99SkoaPNruVOSMvjapEBTcNeOzY3pwFd+KPEnWmO6jI6pbdq8mHuQX/i1cqjRYh6TkPcAoYN3m+FuFTHB6W23fBJuoQSM9frIP76efaRGbrvKAi5hLeuS3/N7NjfLkDokxYVw07NtkCBvcHjo2Lo6BEEoED3QbHER5evXQFh2GPNWKDDUCQn9DSqMNPm2kjbdVsTWu1fVRX9JJR85bO86GU28U7r6xbsrqa0ObshoZNwslaBZJ12i7RoU5r7/PQUxKM+dN1K2GqyGDrfM+zhiVkEv6yfN1UH9BSs7UrPUE1i2sKJIuWQBGNItIKFGak1E8Y7EvzWJJko6ibpC6CyOQMfhO5SaA87706qd6Mw9368E/3c4FKr1ClEfUAUNZI3J0BQjf5+g4DC9w4q2JP6YoQS+kukNEYGq7DFXpT/Sv/2aR9tVZV7VE0FqkECIhkruH2LfAmEu5F7IxHLy25JGIdcO5+EjqTtda5d48fqOFxjQWdmWMxw/XF9oK/iD7t9osEr2Wc+upd0cW9okznq9z/Q/hSoA6Q/W1E+cpF31cUrcLd51G4XeirC//XDtLOjm2IT2tKJl/2dQzbMj8ELiXr1P1vTrKM5YM6im/9gr2Gx8qR11sbj8IF3qFq0d/rtTbjZRTO/J6ZDyIgqv6pYEP0VmlKa1McXGE8ZuRgRLhNSpXd5FDPiIUjUiWaZruh3bAlgFvBihi9spBzrHZCzXwWP8Togf/yeZLQRvP9lDaaMEvXUZmLgkj9+025ZgAU5Eep/q+g4qS+h008xWOvnJGXhG01Nj0gSigYGffh4vM8B9qGq6H1VubPP9OjET846RuanSVzUn/bEDavZIfaADd0L0xa/h4+oisuCUMIXm3QBtn8XXDHAHma3h34gCDa/45iM1LdNDZ9Jt941qzJZebLFhDXKx3dSdpzmq2M4j+5R0hFav5O6nazxDyHaiJbUW/FXPOE9X22Pny2wVlcA3gA8fVKefpvEVS472AMmAELACeU6pI6+6Vqi2Q1RgB"
+      },
+      {
+        "type": "text",
+        "text": "{\"verdict\":\"PASS\",\"resource_address\":\"aws_cloudfront_distribution.target\",\"property\":\"default_cache_behavior.viewer_protocol_policy\",\"observed_value\":\"redirect-to-https\",\"explanation\":\"The viewer_protocol_policy references local.research_mr_0, which is defined in file_01.tf as \\\"redirect-to-https\\\". The resolved value satisfies the policy requirement and is not allow-all.\"}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 974,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 319,
+      "output_tokens_details": {
+        "thinking_tokens": 175
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  },
+  "latency_seconds": 1.5420657000504434,
+  "input_tokens": 974,
+  "output_tokens": 319,
+  "returned_model": "claude-haiku-5-5",
+  "estimated_usd": 0.00025689999999999996,
+  "response_text": "{\"verdict\":\"PASS\",\"resource_address\":\"aws_cloudfront_distribution.target\",\"property\":\"default_cache_behavior.viewer_protocol_policy\",\"observed_value\":\"redirect-to-https\",\"explanation\":\"The viewer_protocol_policy references local.research_mr_0, which is defined in file_01.tf as \\\"redirect-to-https\\\". The resolved value satisfies the policy requirement and is not allow-all.\"}",
+  "verdict": {
+    "verdict": "PASS",
+    "resource_address": "aws_cloudfront_distribution.target",
+    "property": "default_cache_behavior.viewer_protocol_policy",
+    "observed_value": "redirect-to-https",
+    "explanation": "The viewer_protocol_policy references local.research_mr_0, which is defined in file_01.tf as \"redirect-to-https\". The resolved value satisfies the policy requirement and is not allow-all."
+  }
+}

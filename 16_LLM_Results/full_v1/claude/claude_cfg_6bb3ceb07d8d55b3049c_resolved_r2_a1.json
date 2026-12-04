@@ -1,0 +1,64 @@
+{
+  "job_id": "claude_cfg_6bb3ceb07d8d55b3049c_resolved_r2",
+  "attempt": 1,
+  "provider": "claude",
+  "input_id": "cfg_6bb3ceb07d8d55b3049c",
+  "representation": "resolved",
+  "repetition": 2,
+  "requested_model": "claude-haiku-5-5",
+  "prompt_sha256": "f154fac00d04df5ae81215b472b357c611d622c5ad6848e4e34bd505203a656b",
+  "accounted_usd": 0.00038620000000000006,
+  "status": "COMPLETED",
+  "utc": "2026-12-02T17:42:29.580076+00:00",
+  "raw_response": {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011ChdK4ASQgsDUKme3Tz5Wg",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "thinking",
+        "thinking": "",
+        "signature": "CAQSvgoKEAgUGAI4AUIIdGhpbmtpbmcSDP/iAm5iG+FuOYymmxoMNsrrYxPe+fIDkZmZIjAbVZAbWs/dRZ9gBzJD9GX80bF+3vKi4cvON+wo0+UozQ5LsuDG6no9VymzeUrJd5sq2wl279ZuiaIaYKrBdfE+WOEjAfIAqf/8GUN/oD8wEDRe25dht3cUkFps4xqNJ1BFk150XwdoqUpikRN3ZmN/AFydq939Gu9WvhSiB1MoXoG/YWHTTkHfpTUnWjSYkXooPUChKKdhKNsVjTE5dClriGPcEuAJ7c/jc/7RGIkI+jb5w/bSz9ZS+rGicfu+/YDtYxy2R4NrQL+jcuyeb63FXCS0ppX8R4Wi6EzChwxCRh93sHo51f/8Icq9/mjbjZiZNph+nlo7hW4lu9AuNsaGJtcQedqrO4OalKFQFjvmq85e2uompdEpiRFNXo+2JoDv8U2njxtHTm70mpKsqi4+5EpmdKD5ImhyeFPJqS2EFpc2ebPydJQoiax+5m+zcWMj3yUD6/lXMLU9NHzcpkXGnhXXkGEZtyWRVp8oMA6VK1JniAToGpNMcPGHnXSJIsmz/OwBoiT8/9wxjM878XqOZeQUFfOqyviRUcyc9cijIWmTkZ1y1LmvWq+jFJzpcqAiHxOkmHRGW/lx3c6LXSyJ6QThKZkqZ9Jq6DugYBO4jVQIS89TtAZsBUYl72sjim91ycSWInnpKyloUbOxhwAol3n+PZWXWRxgVMxMVpMXpQzwFhNDejEPWfOlXj3JH94kpYvSGLwwlT/ooEMl9oH7wmX4FxNROozjvnCcg66dGFEOZ1We7hliPxMdmbxQnnnXQUCzA1UkQQzjYKsYM2SJW6ZZOCmAGsh+c07PVAQiiIOGwyAMBdm1k0J96tc2AZbyqPJGOsBAkmT4ADVB9m9deTFOZ6MVyD56STcHzWgMm5rXsSzjcY241BV8EOoTbuZkKgGdLwWHlJOWbkV0/Hb/iFDQN8hOJ+bmVw4ZoWWvyt0dIbJkLzWfJlJ4/ta9LRn1F0xHBFUFlkKRsvnRpFMPGlSKQBDs+FalgS1sDBqPIXSJ9l8d1fiQaS/3/ez4YlDglxq+DJfaOjiwezYnn0hLwhN/IN9e6+Q3vfS/rkJgnmlBZJXKk3ulLaOzYmn2Mh/y8iLEawg0EAkmzDVz1+fbncVTFGXw4zjnBKJC7XVobOs+P/JqQWQIjRkHq5hpuhfrbXveu0odYV+la8DtkODeN+f0BqUAkTbJCP4UaehtXSpVTQz0ZBToYFK2urrx0BOeNYJYXmaXgO57HlPuo5oby6sjvy+97vpqVP/8vdBQIyvHMy4YBrrfs80IV1o6tKjYrMOub1yJjfpKN0uiwecAxZRDpLp5mU5tOnt4IODoi3i/PLXxHKxID7LoWK6/1Atp8gGJQSaCQ8ykRBTbpychGz3cOwEHMoKfJOI1ATMgduY1rLLMEg395hRzJpOzkj7gMHPwXf9i/u+GGm5jNE+YDxP7fmRTtc56vuy0VzmE8UeKC1iMqtC72uUv8sTUikEQitkckpoF8xrVv7FYeIygUdsBR01w5xw6Afyi0UpcOVVdmHUIXlIw3h9/M2kjdJWtPY3wrl9od9Sn1lM2bHBgzK1QJljTMV+OhbQ6xTRY7FgoAQT6Z+of9eUiG+753jTyQ12Hf1xIZ45/EtOyF3KVYwqx19VLsySEIM4EEV7oqyWQqOK2XkG8VFUn2aBk+1I/oblfT3F9K7RZM1maLXxlPoeA0vr7QJbf/ih7PgRlGWCHG64eteg1kuTJTTZKGAE="
+      },
+      {
+        "type": "text",
+        "text": "{\"verdict\":\"PASS\",\"resource_address\":\"aws_instance.target\",\"property\":\"metadata_options.http_tokens\",\"observed_value\":\"required\",\"explanation\":\"values.metadata_options[0].http_tokens is 'required'. after_unknown does not mark http_tokens as unknown, and after_sensitive does not mask it, so the literal value applies and the policy is satisfied.\"}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 1927,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 387,
+      "output_tokens_details": {
+        "thinking_tokens": 261
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  },
+  "latency_seconds": 1.9355838999617845,
+  "input_tokens": 1927,
+  "output_tokens": 387,
+  "returned_model": "claude-haiku-5-5",
+  "estimated_usd": 0.00038620000000000006,
+  "response_text": "{\"verdict\":\"PASS\",\"resource_address\":\"aws_instance.target\",\"property\":\"metadata_options.http_tokens\",\"observed_value\":\"required\",\"explanation\":\"values.metadata_options[0].http_tokens is 'required'. after_unknown does not mark http_tokens as unknown, and after_sensitive does not mask it, so the literal value applies and the policy is satisfied.\"}",
+  "verdict": {
+    "verdict": "PASS",
+    "resource_address": "aws_instance.target",
+    "property": "metadata_options.http_tokens",
+    "observed_value": "required",
+    "explanation": "values.metadata_options[0].http_tokens is 'required'. after_unknown does not mark http_tokens as unknown, and after_sensitive does not mask it, so the literal value applies and the policy is satisfied."
+  }
+}

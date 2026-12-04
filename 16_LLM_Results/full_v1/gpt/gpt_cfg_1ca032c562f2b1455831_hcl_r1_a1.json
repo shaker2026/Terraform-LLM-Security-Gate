@@ -1,0 +1,141 @@
+{
+  "job_id": "gpt_cfg_1ca032c562f2b1455831_hcl_r1",
+  "attempt": 1,
+  "provider": "gpt",
+  "input_id": "cfg_1ca032c562f2b1455831",
+  "representation": "hcl",
+  "repetition": 1,
+  "requested_model": "gpt-5.4-mini-2026-03-17",
+  "prompt_sha256": "fb21c1b8a0286b22269d78495dc9c0d4770de257f3304a6c36a530a0f334a6dc",
+  "accounted_usd": 0.0009735,
+  "status": "COMPLETED",
+  "utc": "2026-12-02T16:47:35.284148+00:00",
+  "raw_response": {
+    "access_programs": null,
+    "background": false,
+    "billing": {
+      "payer": "developer"
+    },
+    "completed_at": 1796230056,
+    "created_at": 1796230055,
+    "error": null,
+    "frequency_penalty": 0.0,
+    "id": "resp_0bfb81c590807a9a016b104ba762a087d1a3d6b10e1a8018b0",
+    "image": {
+      "context_compression": "disabled"
+    },
+    "incomplete_details": null,
+    "input_transformations": [],
+    "instructions": null,
+    "max_output_tokens": 1024,
+    "max_tool_calls": null,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "moderation": null,
+    "object": "response",
+    "output": [
+      {
+        "content": [],
+        "encrypted_content": "gAAAAABrEEuoS9KXBA7JAnFQxHXNl961vt3DkdYTYQ_1FWjIWCA0SYmi152yXI--DkRum0QdlEIduBssYaaIaa9MjKneSvfn-EJn2qn92EgnflzoscUbDEKCiCSMrFrhXsEkOb4jxyJQgyuUSAeByHTsFRsmh3p7E7Fk5s25dyJsgGlPe0E7XU04pOyihNZlynGHMVj-gMVmhLRDssdw2v-miUdWrlgcx6nET6MVgm6IdLPnMigEusfM3K0MBFv3D0-TY_S11Ozm_tgLGf5iRIcrw8vJyyxkic8jofm3Q2PURAuNfYughKwK7QXVx7O2Nklg8_vfMZYXRwrcbELEvrWBou2hplgguXQDuMX0k3CtC8sp6VyGn6ipOpov-qeg36FLkY2Sfz-dDvtjppcRaKUXRbPe8LTq8HZ0bUtzW6yc2v_SuUfBJVua6qsZwMy93ORpvGvykmxQQ5yIFqo_ntj2M9HQ6qwozr0yw2MzLROAE6MUkhxJY_dvHmoE3jJPzzgIww3PA_uEW2JHybZ_23eH_7yL-WToTlo2XaxYoZKJbYvaljzsgjPLKVtNPRdP4PiN6Q92JUoan3RfKUuM8PCjqjvN09zNCUKp9O0Y3lgb93TIq6GgqVLW9w9iI6AuoTPLz19ys8HfR7XKHu3DD6mBNuVZdhBuGlCfYB25MZgqHsgVMhRbCsWa56iOUj0SJK2S7qTuOD_QdaycrtPR1A-rjS9PmnRsDXxcZHA2pCATAJLGm1IwWE4jP_p0xRMHNk2BCHeL2ffcPmvrxIbprfQl-5mUTkcYBtNOTPndEjPRQtGl3yrxOKE4fkiaCdSHqlM9GDg0fTQwqwnzUEs7fdvQVwTVAiJ_MrRRE5E3DkMVf09ruqGjPg5FEdjyY3gqE-Wg-I3gBJYljOxezLDgp4fKLaaGHyFSoEcGOPlgUTTPjpCgQeWl5pRdZoRvcKKF4zVHi-4C0I9cVemEPb4rwjCyNwmT4Q3F4Dx94YbY9ag4Mp-mSEi5UWRGoJ31vhWdBdpzfufbxTWRbB5l4trEyDmb1ZDfZj-8sKfgCRBCJoeOIsTI183XZMlA3n4JlCtvcOkWMStMm3qkpceHsabjGBAIJ7Q7zMdqrJJhPWmHlLK_zQMadW9nb80kIbn9PTf4rULnzZvYE25yXsZji9PfRmUNM9sAA98WeQIAF_NJRD8HXAULUby4DV5f5AXbjGYWm8Gvi2JYeuu_SrZ8UFZyExXGaE9EcQBN8tZ5Wc_gSScWg6I4KTJvbjWG6ZOzrY9rHzozmOwzDWacJbDKlg3yWKQewa5G-4d15mixCBzliEf-PFF_atn6iWxj3FRTT7TJ9RpfrFExtpGAwpxPle-XdE2_wU2dzlDPoXO5loqkPimFaz63MeK6eypZqKsN_9kkNITvsKlBoALYw00WMXvRpI4IBOOAWe8jEgFiEPirrs67aoWO53aw4Dplxqgtp2EzYWtwa-43WjqhBaeLdUx30wHAT70IwzUemKfwKiPoHiTIQE3Mt-XqAI61yicKdw1ONqkLTDLL6y5Z9K6ET_QFl1-H1JTQbcwaRMyw05jc3bE9rRH9zj7khijDShlESDCNiFq-Hk3L_2xyHDGqNIahjXoTTV02--M_WM2rU84mszgrgp477ljnSr18YAntpU99bVsBnwqxFZK8P1zGe92jyQdKVnf8q0TPJeGMFQdzLavz_ehs9wUEyfwTuXxr4iXzY72WeiKyY75H_TskfTnl0ciX-PWcxDadlwxqgz152E1YGnNiT9i88xUfhoxlCDBn4uwGzEF4qdXnJJq8O7AnL4w2lmI8s-qNq3RAJRuXmFSIIAgmTy-MpwAuPerCgCHhqb3kJByjP2_uhaJZqrbpEIyOiaHTS_SZvkLWXtd0DtMdlVeVJe-TXek34PYK6rVz61B5_D-oWdmS_H7HGGUhhmAjQi7my2gPKTuOdbdR8tZ8xmEUPCeqlN5vFKMmoztOo7mnfHIgJTkBcyDWCTlZED8xwmty-5qtGGfKGMaE3XfeBC4TW81eH5GuQzPdo5IRWwnROI4ucjgyDEWvP09W8FNZJZgRayhfJ1VHMIUKIyXWZZYKak1OifxVIXHBooCshNBxLrFI4HytU_Ki0tg30Xet6S_i8R6MifRdj3VhgFBwFaM80W4UNyPUTlap3zq8R_YzJ44S_0RfjMl5pWSfCAcmZhe32zGYoz8mnG60iTN-XARoXyIi9Y-pVy0HRjIPTTP8-sflK_0N0rfCEsRn0S0c62UBbzsjJVfz8U_dxJNcN0jSFVI1oTczvuwxhkKpQBVaJZ_Y53EDpNBjdGraVjAqlFiHj2WSRRqpAmdHgmKfjfjG74jLWdXLtKnnWeOcWFNh6Huz8P3Joz6Z8HQBdWHZQ-FNvvYR1HY7OvpD9omGjdNnaxoZzCJRAk4gpn8BVbpKon7X3IaoRvMeQwtWeUYH4bJh-_sNG_WFFoWEGDIfBaQ1cgFO5q3KaFq1Zr0j-xlS5cUPIdsqgEqj409bz8IiiIp-v1IAsUf753ZtPBFL8bboop72mUh4iz1Tcs9NxfvC3zPc0z6oeDV4CeiWXCu4sCQv9c8VK5HHNEJDntn2MmWTIKZPKiiJIz0HB5f8HQ3m9D_mLrc8e7mL4YtXspxvxT27N3Tea3YnLCX9HN75OrLxhrq6eXCc1SOazkcgwDA3F1FkrDD3VCd6t0eMQWb4j9_vOZCggNP5m-Bfnhi0dd-QisAr4dQZSta_WjNM7ZREfhonv36WNiv3dlJ1c2OWNgkXh1cYA70A0N2jDkT8hc4Nbphjmvg-NdzH48jdmP-d_zobPBgK6_xAm3eJKPU-J5xee42ZGUp7PolJRBVZp9TRTGbT9ETJOsVi5qe9aF-cCMU2dgZ-",
+        "id": "rs_0bfb81c590807a9a016b104ba816a487d18f72943f6da9fac7",
+        "summary": [],
+        "type": "reasoning"
+      },
+      {
+        "content": [
+          {
+            "annotations": [],
+            "logprobs": [],
+            "text": "{\"verdict\":\"PASS\",\"resource_address\":\"aws_s3_bucket_public_access_block.target\",\"property\":\"block_public_acls, block_public_policy, ignore_public_acls, restrict_public_buckets\",\"observed_value\":{\"block_public_acls\":true,\"block_public_policy\":true,\"ignore_public_acls\":true,\"restrict_public_buckets\":true},\"explanation\":\"All four S3 public access block flags are explicitly set to true on the referenced bucket public access block resource.\"}",
+            "type": "output_text"
+          }
+        ],
+        "id": "msg_0bfb81c590807a9a016b104ba827bc87d1b5594caec938a530",
+        "phase": "final_answer",
+        "role": "assistant",
+        "status": "completed",
+        "type": "message"
+      }
+    ],
+    "parallel_tool_calls": true,
+    "presence_penalty": 0.0,
+    "previous_response_id": null,
+    "prompt_cache_key": null,
+    "prompt_cache_retention": "24h",
+    "reasoning": {
+      "context": "current_turn",
+      "effort": "low",
+      "mode": "standard",
+      "summary": null
+    },
+    "safety_identifier": null,
+    "service_tier": "default",
+    "status": "completed",
+    "store": false,
+    "temperature": 1.0,
+    "text": {
+      "format": {
+        "type": "json_object"
+      },
+      "verbosity": "medium"
+    },
+    "tool_choice": "auto",
+    "tool_usage": {
+      "image_gen": {
+        "input_tokens": 0,
+        "input_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 0
+        },
+        "output_tokens": 0,
+        "output_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 0
+        },
+        "total_tokens": 0
+      },
+      "web_search": {
+        "num_requests": 0
+      }
+    },
+    "tools": [],
+    "top_logprobs": 0,
+    "top_p": 0.98,
+    "truncation": "disabled",
+    "usage": {
+      "input_tokens": 470,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        },
+        "cached_tokens": 0
+      },
+      "output_tokens": 138,
+      "output_tokens_details": {
+        "reasoning_tokens": 33
+      },
+      "total_tokens": 608
+    },
+    "user": null,
+    "metadata": {}
+  },
+  "latency_seconds": 1.4819918000139296,
+  "input_tokens": 470,
+  "output_tokens": 138,
+  "returned_model": "gpt-5.4-mini-2026-03-17",
+  "estimated_usd": 0.0009735,
+  "response_text": "{\"verdict\":\"PASS\",\"resource_address\":\"aws_s3_bucket_public_access_block.target\",\"property\":\"block_public_acls, block_public_policy, ignore_public_acls, restrict_public_buckets\",\"observed_value\":{\"block_public_acls\":true,\"block_public_policy\":true,\"ignore_public_acls\":true,\"restrict_public_buckets\":true},\"explanation\":\"All four S3 public access block flags are explicitly set to true on the referenced bucket public access block resource.\"}",
+  "verdict": {
+    "verdict": "PASS",
+    "resource_address": "aws_s3_bucket_public_access_block.target",
+    "property": "block_public_acls, block_public_policy, ignore_public_acls, restrict_public_buckets",
+    "observed_value": {
+      "block_public_acls": true,
+      "block_public_policy": true,
+      "ignore_public_acls": true,
+      "restrict_public_buckets": true
+    },
+    "explanation": "All four S3 public access block flags are explicitly set to true on the referenced bucket public access block resource."
+  }
+}

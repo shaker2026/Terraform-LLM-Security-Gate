@@ -1,0 +1,64 @@
+{
+  "job_id": "claude_cfg_367ebbc2edfc7ee3fe05_hcl_r3",
+  "attempt": 1,
+  "provider": "claude",
+  "input_id": "cfg_367ebbc2edfc7ee3fe05",
+  "representation": "hcl",
+  "repetition": 3,
+  "requested_model": "claude-haiku-5-5",
+  "prompt_sha256": "a196df0e6346a550b788fa6decf0b7acbba1f94fbd1740a6038ca405fa77cb02",
+  "accounted_usd": 0.00023660000000000003,
+  "status": "COMPLETED",
+  "utc": "2026-12-02T17:56:32.176963+00:00",
+  "raw_response": {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011ChdL8H31bnXAiujrXLDZE",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "thinking",
+        "thinking": "",
+        "signature": "CAQShgkKEAgUGAI4AUIIdGhpbmtpbmcSDEVHGHt9MKqmf+C63RoMg7j7XWTwFCBgzQGyIjCLiJhp1Ml4kDS/usbOUR9hgmuNorMvm5QRm2w6y2N0aQ1/5hdNst/6nVnjx5D994IqowjWsEWeDs4c6rshEVecAOnN4HTd8NHB4kqJHoKidNw2aH58neH/qhwXh+SwNvEBII28MrQUpNNCeJhmsjD7PBFM68haxgQunh/nGRzrBwlhHX283Rh7FxkrJzQVzzrW9O5cp+5eFGiV//WSRsKHrdm8uLFnM+YJpZClH3ppmtN5kLwHs82HveC4i8wDsD4kvz/1wr+SnlOQA7G1pHiPO3y4obDtkSyxs34M+PumOWAu4N/p1ygi7/8d/KPxSz0CYsMF6531aXDDYu8MbF6myP4SVa4v/W7yikVqNIUDzL5hQJOEOj9ASc7nSzb2UD9mXRsKZISZ4+NIrL8up6woTs52DngdFj2/n+E2KC4KZdaygnAPTcDsHnup7JSYP4+DzFTfsJovP62L8sXDNk+nBU6BxweiMo1uObUqSz15XG/5Qgf0nNBXyHAreDToVmXdcSpvjOVBtEQFLSjKR44QymAcZLMWNhHWRGRK6EJaZ2GvThTVoj4+zx2UeO6kYi6rF5YNHniJi4tXdc10EQFKoGs0NRp5Nx6fEcvW8WYEUyR9Cs3jpxhzVg+S3BN2FDd460vw8czIyclvjFY6tbqqHPQX3z77+PSa2qp8kMJ0701PS+nLPiH7OeVoeFq+h7MrlMB2X7ZXbfe2hrsfhZ5ufXEmzkH4614i0ACcZSptlNQC8+aGai1Q9B732+E5IcDULv2yGwwTxs2SRAl649QRcAaqAUUcLi0osXPmFPnQx2MG2UpO1V0YtCLgegC4aKcykRvJkdXtu892RGSEXYFeWe4U3NSF8FqEO1yk5GieAoOH520ps5XPPXlBLLpNgNd7SzQtPavB4YNfWiFkZc+XMrX2KkOH8vCetfNIrhsm/X1b9dRfkg+nQpeV523yvoyseOuZhkZZZHi7JAgwzV85En34I10L0oIaxIXHPcpEDKmCoLoXUj62OWCdcrDEdZU4hMJ88a5GElroQO5OezODXw3SRybR6fNGb2Hgv2NDTcUd89Kw4f5cVDC9Tgb5wn4iPZuS3+UXsNOXSgYZJpv4Gri5lBsRw1FeVU8jKlpdv1zgUMt7VsrIBTW+XpfLoFh4KDhPovZkU0AITYp+TT2kmWDiwuuk/mQeNgh2/jEQ1j28CPQYOvRCGmttjPb5p2ccHcJLxKJjePdu/9WxvUN41yQD3BES+v5xEsxAMIINjSCAQTIUczyhM1j97Z3W+gaD64Cp4WjVIkPPOLeVPXY1KO/FcyrJAAamPYyoRq1rno2Qllw7X1LYMCUd4YIkrdfXoC6SATgwrtaxPJV/ItyDfr9ExxdJFwZ7HlFYb4VtKYQKM5+IvhckWR0avpwgTjkIbkmW5TtQDKafidQY6YZ9dyuIZ3KBUsSp37BWkGaVb06hn8zr4GAcIEvyzSlUQN8Uw/4HeLkYAQ=="
+      },
+      {
+        "type": "text",
+        "text": "{\"verdict\":\"FAIL\",\"resource_address\":\"aws_db_instance.target\",\"property\":\"storage_encrypted\",\"observed_value\":false,\"explanation\":\"storage_encrypted is set to var.research_mr_0, whose only supplied value is the default false. No other value for that variable is provided in the supplied data, so the instance resolves to unencrypted storage.\"}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 811,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 311,
+      "output_tokens_details": {
+        "thinking_tokens": 192
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  },
+  "latency_seconds": 1.840834200149402,
+  "input_tokens": 811,
+  "output_tokens": 311,
+  "returned_model": "claude-haiku-5-5",
+  "estimated_usd": 0.00023660000000000003,
+  "response_text": "{\"verdict\":\"FAIL\",\"resource_address\":\"aws_db_instance.target\",\"property\":\"storage_encrypted\",\"observed_value\":false,\"explanation\":\"storage_encrypted is set to var.research_mr_0, whose only supplied value is the default false. No other value for that variable is provided in the supplied data, so the instance resolves to unencrypted storage.\"}",
+  "verdict": {
+    "verdict": "FAIL",
+    "resource_address": "aws_db_instance.target",
+    "property": "storage_encrypted",
+    "observed_value": false,
+    "explanation": "storage_encrypted is set to var.research_mr_0, whose only supplied value is the default false. No other value for that variable is provided in the supplied data, so the instance resolves to unencrypted storage."
+  }
+}

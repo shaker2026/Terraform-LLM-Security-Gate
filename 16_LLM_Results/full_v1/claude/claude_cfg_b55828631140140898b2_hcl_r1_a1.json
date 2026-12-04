@@ -1,0 +1,64 @@
+{
+  "job_id": "claude_cfg_b55828631140140898b2_hcl_r1",
+  "attempt": 1,
+  "provider": "claude",
+  "input_id": "cfg_b55828631140140898b2",
+  "representation": "hcl",
+  "repetition": 1,
+  "requested_model": "claude-haiku-5-5",
+  "prompt_sha256": "ab02799a9d669b73c2ff398d45e1a43b96c7f8a3cbb283c7a2f3017e36c4f806",
+  "accounted_usd": 0.0002197,
+  "status": "COMPLETED",
+  "utc": "2026-12-02T17:09:31.243690+00:00",
+  "raw_response": {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011ChdGYKzZLdowd9GzQusXt",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "thinking",
+        "thinking": "",
+        "signature": "CAQSrQgKEAgUGAI4AUIIdGhpbmtpbmcSDGN9FMxNieuJe3c/FhoMRXahHMJEJKepw62QIjAufwDHZtE3L+oDKVWQ9FqdIyqIaFrn3pZiFtXebNJkN7KUOIobf3t4mmmCNt9grTEqygeSMK2ownCfB/D8h/sRgsEZm7xRTWqJPgteSN3ukds2co48vEd+yJY8p/8geVY0RXs6OCQ1hElq+VNHWuCEaIAjCiOt4qH4xwMlSBaOOH3vzOYpljd4X+avUdGQ0QLYkn+4RT8OdnDzvfZNT+L/rOwjzHL8rJ0XxU7XXMzKy9JNli6etMuSWopaWoJjsAWDI+FDmAJ3jtTbhbhngvEFF/ypG/WT4QYtk1SoBHykRk0z7Nx6psRtGlHfsfQWAImGaHRtW+SD1libAp9QgAqHBYXV4TeiXTjkt80zotcV15/i2lk8yUOKoD0X3c8U+93PwsZYF58a0tFzmDghIuGbiN0w+FbDadYbusCOvhIS8b4jMyZfkZAJrxHdPQOqEKx1MqsxZqXwdsP9/f3Z7Zbh9zIkn9KQMJkTBUshLQvDgX3avoqUUfZ24SJ9757laMhxzjF/K7O9aT0f1RzdHEmLWsMujiqhBSlBHW/0B4B5VlmFGaeORnOXsK19p6gUWwDiCVYh8vXL1KIRIk788lOy6aSSeRt2oO1xRRy7bDWsABC+mTBs62sNJ11DxVyTzMjX4KC+4clhob7QpPwBjufXv7pk1eMxPyBSlHHm0GEfsQz4GAg+Q3mLNvlXCD4o3JKOB2/dKzLk9LdRdfdb8AwRc7WyXWO5l4pJ8haq/dDD2tnodO1+FSunhCTtDyArHKl1qUhFkbBEB3PR5j7K95Z1tyHKnaAfzPcinqWjwxloSbWeJ/MMn+TRyxPCOCBRRwYfUuokY4wQn2Z62xkjWqz7rUpnSQEnEekZuWNyzfoq14348Y6i5hngGWn7gy/IkgnnrhGk4oFeMYQpiLX5QZzhXnnLZEC3iSREsUipyR5RVkw3Rnj2t2u7M/I0MiuQFm0G2SjWKo1Rbk3jOowL/zPO4mFtR0ZFPFWUdoJ+mWYYcHLKKSibyyhmI2iMwq7h2dRufEWU+HNz1YFuxhkCI6q4TU0nXMVwvYCPAlMSm0W/g83vXLzK6lw/+BQkgPijHDsL5RhTvGEPuDPFlEzaP9/Pie4zFGhHNwulu6Pxqk66wUOzugSBZmr7P7GorFL6pCi310lagsucqCvA95d+M8uS5ghekhP3zqI51T4DTapXjUiNRg4hUaB/0VZZn3Rf8/+/oGxl4HMkaZo9goE9I5jkCjynmSOfCFLiQsAAfdqiAnNOr5/Kte/cf6XROpRz+UBzbWd/+kApl6pehEP5hHINQU6v06/u8GRwTwx0zC6dp7xqi8HARgaUSMMXDklGiykairuQrduedmryAE7fGAE="
+      },
+      {
+        "type": "text",
+        "text": "{\"verdict\":\"PASS\",\"resource_address\":\"aws_instance.target\",\"property\":\"metadata_options.http_tokens\",\"observed_value\":\"required\",\"explanation\":\"metadata_options.http_tokens references local.research_mr_0, which is defined in file_01.tf as \\\"required\\\". The reference resolves to \\\"required\\\", satisfying the policy. No masks or other overrides were present.\"}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 717,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 296,
+      "output_tokens_details": {
+        "thinking_tokens": 171
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  },
+  "latency_seconds": 1.7012626000214368,
+  "input_tokens": 717,
+  "output_tokens": 296,
+  "returned_model": "claude-haiku-5-5",
+  "estimated_usd": 0.0002197,
+  "response_text": "{\"verdict\":\"PASS\",\"resource_address\":\"aws_instance.target\",\"property\":\"metadata_options.http_tokens\",\"observed_value\":\"required\",\"explanation\":\"metadata_options.http_tokens references local.research_mr_0, which is defined in file_01.tf as \\\"required\\\". The reference resolves to \\\"required\\\", satisfying the policy. No masks or other overrides were present.\"}",
+  "verdict": {
+    "verdict": "PASS",
+    "resource_address": "aws_instance.target",
+    "property": "metadata_options.http_tokens",
+    "observed_value": "required",
+    "explanation": "metadata_options.http_tokens references local.research_mr_0, which is defined in file_01.tf as \"required\". The reference resolves to \"required\", satisfying the policy. No masks or other overrides were present."
+  }
+}

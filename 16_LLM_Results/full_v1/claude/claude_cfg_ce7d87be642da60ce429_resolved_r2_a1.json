@@ -1,0 +1,64 @@
+{
+  "job_id": "claude_cfg_ce7d87be642da60ce429_resolved_r2",
+  "attempt": 1,
+  "provider": "claude",
+  "input_id": "cfg_ce7d87be642da60ce429",
+  "representation": "resolved",
+  "repetition": 2,
+  "requested_model": "claude-haiku-5-5",
+  "prompt_sha256": "b1407a9ab78fee67b90725e8c47aad5246702cd4c38e75cc7a2038169b871fb6",
+  "accounted_usd": 0.00031089999999999997,
+  "status": "COMPLETED",
+  "utc": "2026-12-02T16:46:07.575818+00:00",
+  "raw_response": {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011ChdEkrx15nGeNpWpmcBAS",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "thinking",
+        "thinking": "",
+        "signature": "CAQS1QcKEAgUGAI4AUIIdGhpbmtpbmcSDDeioYWh+90W1mtySBoMBGQznDLDlSrfgfaRIjBTMdbKBlgvXy47BzO2ktFnKHC+tn4Ad57H4VUW6SZc7/3otv+/mrQg1dIvNWv9lWwq8gYN1MwKvU3ga8HnjGETWZnnOGOldmX99flDtgs+mIZnuEJQ3aSFqYX+OOY2xgNi+btCyTVtFSTBfpSEm8eO+vz2NV9ap1Hl3qUf3pMpudP3BBWeoyKAELTytT7MSHp82AmQMJ9zLOS108l8ZQjE1ffyuZ/X0hbeJ5X1vuQie4nGrOWa4bi9+EvhNQYr0sp82hen/yFQzmvtTJaKrABOia4/IipPBjFWROvnDeuleW+bP/l3XTzNABiL85i2X1ckcjMPeToHgShMxGOiKM7lgch87jKNuuHqeSzHm6MRI7QYfY00f2RukwYjJR2PcyWBXs1kzpcicdOadEuDDcwh/iBfuAcW+ZdQCjWYy393O8TW5OiefcVaeDVDTSWNCgt21nW/MnJ940POIg1Il5BnQx5/LYMwPKYoOUPlijm7QprSifwN63Bmm9NpIXiGIJSsAnNbJW7kPcweuBr9o6ydNW5JBFTQmF5CVAHtq1jSUavBh28stEyue81aqYe7AQJebhWws6UH97fc1vs1rpDbwP7RgGeA4Aqt5Eeb7u6CCwkucIU/OO7wis7r9msSNlp6gcd+9WSExkgHSbWxAaxUW3sbJ9cGt36ZXgKCRLmZrCrz+nUS28s1YEJvXWvmHGg1H1SzyCMMdszgP+BMFqOcq7e+qZrG0ULvKr7A+nzFiWdMulvgAGp0ZbfzvOQ4gw1kqsn8N7XfNujvueyZfdCM9S19rl1oc9CgwsvOGWk14piD3M5HmEPZT5HE2nmiKicAPMgAFa6cBhIYgX8/iFdWq3+8OXJ5fOx9hQzRnMz7ZiY+TXOGws5OnCChMO39ufl3SCZM1Y4343BzChu04oKqEAV5GtAfZx4POecyZoe3wsK5mzCbM309jrOV77Gp7MjhGZcKUczMBkQc8hK50LjLXG43TupmrmJo8m5qY9tbG00GPlFsVODCFG7SeCOGqUmzAucArq0i4mGBp6n3o1h4QiD4WhGYQqhYZeqMQfEApQPUXGuPzta+YKMb4Ae+VUcsTpLCWfCD1v4gtkjHsGOyomnce4QDGUZ+5vCn0nhysvyrVvfLoEqJdDWS44O3shEMM18+6Vl68DvJxEakEJKLpL+oCtjN/ghC2K8BZbCjc2v7CMyn0zf5gc8vjnMD8sFJChGIFCRe5JpKTd96Qkt7kDHibz0YAQ=="
+      },
+      {
+        "type": "text",
+        "text": "{\"verdict\":\"FAIL\",\"resource_address\":\"aws_cloudtrail.target\",\"property\":\"kms_key_id\",\"observed_value\":null,\"explanation\":\"The CloudTrail trail sets kms_key_id to null and has no resource_references entry for kms_key_id. The supplied infrastructure contains no planned ENCRYPT_DECRYPT KMS key to reference, so there is no explicit key reference and the policy is violated.\"}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 1614,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 299,
+      "output_tokens_details": {
+        "thinking_tokens": 153
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  },
+  "latency_seconds": 1.6387012000195682,
+  "input_tokens": 1614,
+  "output_tokens": 299,
+  "returned_model": "claude-haiku-5-5",
+  "estimated_usd": 0.00031089999999999997,
+  "response_text": "{\"verdict\":\"FAIL\",\"resource_address\":\"aws_cloudtrail.target\",\"property\":\"kms_key_id\",\"observed_value\":null,\"explanation\":\"The CloudTrail trail sets kms_key_id to null and has no resource_references entry for kms_key_id. The supplied infrastructure contains no planned ENCRYPT_DECRYPT KMS key to reference, so there is no explicit key reference and the policy is violated.\"}",
+  "verdict": {
+    "verdict": "FAIL",
+    "resource_address": "aws_cloudtrail.target",
+    "property": "kms_key_id",
+    "observed_value": null,
+    "explanation": "The CloudTrail trail sets kms_key_id to null and has no resource_references entry for kms_key_id. The supplied infrastructure contains no planned ENCRYPT_DECRYPT KMS key to reference, so there is no explicit key reference and the policy is violated."
+  }
+}

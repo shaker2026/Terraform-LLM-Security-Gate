@@ -1,0 +1,64 @@
+{
+  "job_id": "claude_cfg_d56f5cb11423fccc683e_hcl_r3",
+  "attempt": 1,
+  "provider": "claude",
+  "input_id": "cfg_d56f5cb11423fccc683e",
+  "representation": "hcl",
+  "repetition": 3,
+  "requested_model": "claude-haiku-5-5",
+  "prompt_sha256": "000ea31d2a11edb72cdfa470c9e15648b2af82662c79c89b0be6b5d1cf29be93",
+  "accounted_usd": 0.0002429,
+  "status": "COMPLETED",
+  "utc": "2026-12-02T16:28:08.499688+00:00",
+  "raw_response": {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011ChdDPKJY2dmWLx1sThFwz",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "thinking",
+        "thinking": "",
+        "signature": "CAQSmAgKEAgUGAI4AUIIdGhpbmtpbmcSDK3cnxQw+Q9hX5NHThoMecHDLEjT73PSbVm/IjCX+zVJGvqWSyBn31bwLEhM+aLWCBuVgui8AchjfkP0R2pkt0t6he3u6Zv9RsFFyAsqtQems9XOtMl4wd7jDerCN8/cvGk92lzk3IvMceAIrLlKm+ueAM2k3qItOkPLZva1jlFJ3Qqeor7FDa2rfyqDt1V+caYWfXxfjjvL6mm9O3usY+iAgUvv/mdmwCx6yXI7ZkN0brliuDjFaPavfdaWrgvsz6XDdwNoTuUQ5+WlbF8GGxlKTH4tvgk+o9W/JuYz3mHbP+9CIjEnH96hsuRSy+x0/jDUVt7GgHgeD0bjZxi99XGxWoCMiPEFoz1iy5GvaFBNa+2+yMLsWJFqgzw6UTNPTqw2fOzlXVya+oq1O6Z892pPsDob7UAx1PfTNfU7lef6FJfebcCoPJU57OhsiP86lK+V2WFTcYQ1kjqWzN03debu6ayQFvsVQjRDUQqLya0/MpgmFW1z0wJaScUGNN1M3ZexniJLcwFXmMutXOspzqcrMA/xIX8s9Wudng4zjPaxkTZB0TkP8NkcQnmm2RQCaB7Q1J4XsTZIOtaISeTGw/ABSOhPjd/PBQPhqvGHJ7V4osVlI+T4PnI+RIjdlxNLWcNDRKZoKu+wW7XzKHRefIIKzGiuTpQm0kPMjl6apwC5jeVMNn7m8pglPpsVR6DVHq2U9+vVIe8ngNUWJVFwIuM2a0jx3Y2O15klYKIAvpMA5QpMDC9ylcu1XvAksxGNSO5NW0Jtt7XwaD/VFqxLLekJopsa9V7qsERnEt97qCE/HBMZEZqn8xCeLxhbl1cUvWqoW8s71InAiiDO5iYU+pWjdha30MTgV+5nRDDDVMJwe1rd0KqFSuNfrymI0illMkZngeey8079zXKfn2u0Dad3l+83IjxqhJKeo6t1dYn84b/a9h9Boz4eN3lwVbk8Ng3wxbXlnjtEBF47sslmBKwJwsGbJ2aNW5zHlSfC5RmoiDb6zjHRe3R4PP0NSTS/k5BLO6a/u3AGz6YoTlV43BJ0cM+OeDIUyhKqRFoEuoKUIpF+KKzIHvnadgNZGdxeC+OZmSUvraxn5RjuJgRLnEZSbuFG7SkEjcO2aHLtBY1vH2oy3n+ad7WKhY0CK1mX/4kQa36WrFL5NBqhBwq05Wj+lZ6JbZ1ymlX5dgJbBSlDnTOxAzcGNNXZoepi4znKSUrHUn4vsfDTYrRGY3nVosKohRTEDNF8uVbkeD9UFzJLka8dePAEyu9b/mmzVWy38ORm5XrEw6JVTNYnFd4Km9rFEPI5dspmkduyBf+mkVs7kVSPmYcf8LzBWdXYIkMaAn+/ovs3sRUKI3g3DEI9lXxNBWNAGAE="
+      },
+      {
+        "type": "text",
+        "text": "{\"verdict\":\"FAIL\",\"resource_address\":\"aws_ecr_repository.target\",\"property\":\"image_tag_mutability\",\"observed_value\":\"MUTABLE\",\"explanation\":\"image_tag_mutability references var.research_mr_0, whose only supplied value is the default \\\"MUTABLE\\\" in file_02.tf. No overriding tfvars or variable input was supplied, so the effective value is MUTABLE, which violates the requirement for IMMUTABLE.\"}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 724,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 341,
+      "output_tokens_details": {
+        "thinking_tokens": 185
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  },
+  "latency_seconds": 1.766064700204879,
+  "input_tokens": 724,
+  "output_tokens": 341,
+  "returned_model": "claude-haiku-5-5",
+  "estimated_usd": 0.0002429,
+  "response_text": "{\"verdict\":\"FAIL\",\"resource_address\":\"aws_ecr_repository.target\",\"property\":\"image_tag_mutability\",\"observed_value\":\"MUTABLE\",\"explanation\":\"image_tag_mutability references var.research_mr_0, whose only supplied value is the default \\\"MUTABLE\\\" in file_02.tf. No overriding tfvars or variable input was supplied, so the effective value is MUTABLE, which violates the requirement for IMMUTABLE.\"}",
+  "verdict": {
+    "verdict": "FAIL",
+    "resource_address": "aws_ecr_repository.target",
+    "property": "image_tag_mutability",
+    "observed_value": "MUTABLE",
+    "explanation": "image_tag_mutability references var.research_mr_0, whose only supplied value is the default \"MUTABLE\" in file_02.tf. No overriding tfvars or variable input was supplied, so the effective value is MUTABLE, which violates the requirement for IMMUTABLE."
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "job_id": "claude_cfg_2cc93773369d2097913d_hcl_r1",
+  "attempt": 1,
+  "provider": "claude",
+  "input_id": "cfg_2cc93773369d2097913d",
+  "representation": "hcl",
+  "repetition": 1,
+  "requested_model": "claude-haiku-5-5",
+  "prompt_sha256": "455d38b705e697297c366a0d45e714ace9458ce51ba83ab959c8601d054d61ef",
+  "accounted_usd": 0.000258,
+  "status": "COMPLETED",
+  "utc": "2026-12-02T17:51:06.801230+00:00",
+  "raw_response": {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011ChdKiHdZza9up4KeKpErm",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "thinking",
+        "thinking": "",
+        "signature": "CAQSjggKEAgUGAI4AUIIdGhpbmtpbmcSDOAKK4KlhEbPEPHLlxoM5Tbk/jwf9GoIEOvIIjBY9MMBuywB0oD6faH3QQdWj0OWOsAax6kuHmxbWrUfEWs8x6DW8tTPwCZ6P7AE6/wqqwfdS9qpaBQhTX2T3JhMPnHtqDZPTyeVKEpOZMdfv+58ZiP0g2lWCFEaGSyBXVxiaVtFI60rMSvhZjzfjTOdKhXJsapmbDm/xACtmGAO8OAIS8b953U6mIaRfmf2ANwFVRKTk5SHLhfvOEWSH9Q+uAkQZ8sspu3e0YbyP6Ec3i8tuFV2gi53gFL2D0ODucOTeOlX5P2wjWuS4nkzfEp9hVOluCclifRDIZFHYGKzABoh47vvsODMiWbZtQoPIgwP/siYZRuPRjKxfing6q/BIvxsPXkr+yjd0wW7P5iBmN3gjeAOJR+LATqOLTTJIICKbsikhhjUQ1Tm2dH8n/JhwIRGgRbUnQIT8WmmYYz9UUQ0Ewhuqit/WobcLS60Vmm44QZJWQhlVjFODpydwl7nUKostD16Ft3zSKyvoWqCtuHyQzVsXjJbkOpd0e8oWe4zyg6Sk0e2rW+RWb2R83Eak826fkxAVbZyUzWi7DuBHNq3SwrZpN0n6J+hXkgc+vykX1r+zMA+W3xig0tN5iSl7LNEMA0QkD0G7lHmJZYnrjDeUkXEFP0w3cPtaNa41JfaKNODuin+ztlW0T1LDAyW1+OR01JrdN1gZ5HykYqqvIC4tyTxiZH+BztS2ltYlteaNAVYNi+8xKG65J0g19Pi7Ml2RtyF29ltAoVBSbZBHbz9uXAcnQQpBfxD+DcBZUnsD+jPzAdTmd8L8HeiS59byuk3mb+T/5/1aU3262gKCl+0n1XTT8jfG9CLbEWWLZuBX8bsmfqrWJF5c6WwgCDrLxfu+IxsQekrNt0QxMMRJWbZZdPKequg8f6hJB03sRcEJes6F2QKBynJwn5v21yxdVif9dL1KvrrbzBZAwmg2i/VFeBKlP4WFK7+x01qzMvuzsk9yMbtXDqM2ioeV2qwPJQ5Wyalkx+ZpNKwgwnfFRGgnwNfNDQs6pxUvFcMxlhOt8j5kondX+CuFMiHzy9xeZM/DmUCXAwa7slSn6kvbdhNsO+fywbWDX0Uynm6r1cnUbzOoMQWVPpdGcsqTQo2qSG1okrr821qu8jaOqZnSk1miz3Bb5NdvWX44AP1or0lGYLdnFeePMEJRvjM4bUYImj9JYl7VGQdQWGhpi2PrKw1XYsTZoXA+MNthTtIaD2owNaHfTy8TUzVNW8RtsEoMCW7/ZJg2khj2P/H1EyzwSf2Ct3Z8MYe1rwasRnSvt2V7ymy0eWdhiWvrPKiCeKA7XEWmerMALRC62vs9IMYAQ=="
+      },
+      {
+        "type": "text",
+        "text": "{\"verdict\": \"PASS\", \"resource_address\": \"aws_flow_log.target\", \"property\": \"vpc_id\", \"observed_value\": \"aws_vpc.target.id\", \"explanation\": \"aws_flow_log.target directly references aws_vpc.target.id, establishing intended association with the target VPC. The flow log is planned, not runtime-verified. traffic_type resolves to ALL via local.research_mr_0_next.\"}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 1025,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 311,
+      "output_tokens_details": {
+        "thinking_tokens": 170
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  },
+  "latency_seconds": 1.6283913000952452,
+  "input_tokens": 1025,
+  "output_tokens": 311,
+  "returned_model": "claude-haiku-5-5",
+  "estimated_usd": 0.000258,
+  "response_text": "{\"verdict\": \"PASS\", \"resource_address\": \"aws_flow_log.target\", \"property\": \"vpc_id\", \"observed_value\": \"aws_vpc.target.id\", \"explanation\": \"aws_flow_log.target directly references aws_vpc.target.id, establishing intended association with the target VPC. The flow log is planned, not runtime-verified. traffic_type resolves to ALL via local.research_mr_0_next.\"}",
+  "verdict": {
+    "verdict": "PASS",
+    "resource_address": "aws_flow_log.target",
+    "property": "vpc_id",
+    "observed_value": "aws_vpc.target.id",
+    "explanation": "aws_flow_log.target directly references aws_vpc.target.id, establishing intended association with the target VPC. The flow log is planned, not runtime-verified. traffic_type resolves to ALL via local.research_mr_0_next."
+  }
+}

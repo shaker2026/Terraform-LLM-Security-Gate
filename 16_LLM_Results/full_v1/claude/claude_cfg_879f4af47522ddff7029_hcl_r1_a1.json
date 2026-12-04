@@ -1,0 +1,64 @@
+{
+  "job_id": "claude_cfg_879f4af47522ddff7029_hcl_r1",
+  "attempt": 1,
+  "provider": "claude",
+  "input_id": "cfg_879f4af47522ddff7029",
+  "representation": "hcl",
+  "repetition": 1,
+  "requested_model": "claude-haiku-5-5",
+  "prompt_sha256": "d0584a509d1baf98516b6fd894d16b6c4d608d89f079d285f53fee62349c0921",
+  "accounted_usd": 0.0002799,
+  "status": "COMPLETED",
+  "utc": "2026-12-02T18:07:06.026049+00:00",
+  "raw_response": {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011ChdLvziZ8nMgw3fwzPgVJ",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "thinking",
+        "thinking": "",
+        "signature": "CAQSvAkKEAgUGAI4AUIIdGhpbmtpbmcSDIHY5UKGDqXJKjawjBoMVI2CuBet24sXbJChIjD0J3eUzNVHeWVFLmrlB8MoJF/ISPd+bTJEWoZ63/pzeeGNaDy2A/DP2j1qBGHyEvUq2Qi+ouof92/mPsi/cIhd21ghZhhmz7AZZLXBsXwi8r12PKvLzdZ4WGJSqbn7Pg0AhaiKXEsXeylg+IfNLSlj5w3loZ/h0Bk7+Aob8mw71mnxZV4DMX/hivD5t71/X5yLswuJ09rAKNeAeNHP+UTIm7GzmC7p9RU7JB4wkx7E+AtfKvhTbBIBnabFPtxZ8foPKTYXPXAD4MX0I6IAxLHwvOHtj/q01p3gH7t9XWEHuYSufw0BZxYyj0nYS64qpJ7zv6QuIIWeKwhnYzpEsVQ18nx7G9A2bIF4MYdV/WeR67W+wqjDImwOagt4pzh7szN1prA6YinmdnOLBlwvxVy4Y3a2vmapHdR2wjBqi2ElwXr6zzfct9Um80uFLONk1vwg1KKF1FBUUo+1BVMBoNgk9Qekj61JcKL6HaMQhsHJqptc9uUjePpKFUjaX3vKpq161Yaj2+uW/auc2SNcnDhRHnwYH5HU6PKlUq0t8sxesnNxboixiXQCaEGg8sFQ6+niCaZUDmdTlUgXfnMeaGUdm4u8BN5erSKYWoLexrZuv8Fi+QksrtsdIh5ejImdWxGDK3EiPEesBE5rlIQkCKiENuzDUbGJgBiDr+Z6L6R2sn0YFY12YrGjTntWfay6TWsg4qCtshjTGVGwy0vPfEPswiPSdgX+85TbVaR6wTJGh5R409+5BPnnfIuKB8igwRsNbcGCSnxSnLpQJSCcBn1dZ0D0Dledj6H0ilFSs4EDQu4Vi5qxZrPJORQjh3xUYbCEQZvrcQUG/9GFS7jiyAOrCHri1+U8WLK01bpCwrQhFs80GbYrmxTe9V1dyLlDR6Gk05Smvw3eebfqhcvht4BfnmeYRBP5bydbeaYaNjN9QhUZt4Dxz0sl380niBVheyR3SuQRQMPc2o8LE9S9VL3hvcMbWW9Xcl0zR5s2hVdos9dG1+2RqG7lDJEUzyr3hnD4BfLzyiRykLWJOLO31b+X5owKXiEBZsgX3VTsW7Zm2Fe1Qddhseq5rWuieItT+PXm9U3Y+DNoSYI0Fh8eW7fB2TbrohEc6mub1t2cipS3JGGJDgDwcfXDrMqawzmEBU+/Utmgz1I0uSK8h9FjWSvshP8kj7GuZBbnwAgpm75VAT6m6mau0Ou8273aOhCTZZiWUjbGaWNn5QQOlqPOgrSZt7J035PcQPZRwnnNQbtMfSt/1WKVXM/ep4wJUPcP2rPGY/LOfKuN3/sdSiI2IUrygWkC9SWrTXBB3XqV9+XJENKVCF8ytkDuVawkbUkObyCXu3PL5M6QS8hS744I1qcqKPvBP0i+AXxgDd/VrCK4zqhJdVYVgoeJlYITC1TrkxpK2wywkvCmvtwyeTpPvnCtZLqqq8MdzVWWXv7IQSoDMPk9iis5/uiLFoMyfYTiWdkS+Q49u8g+bypweFIMOY/UrmbL0jx7OLha+VUEuQw58rhIkHobv3qq2WjsmoSWBpaHKPLciCLmn8Ht2AYYAQ=="
+      },
+      {
+        "type": "text",
+        "text": "{\"verdict\":\"PASS\",\"resource_address\":\"aws_cloudfront_distribution.target\",\"property\":\"default_cache_behavior.viewer_protocol_policy\",\"observed_value\":\"redirect-to-https\",\"explanation\":\"viewer_protocol_policy references local.research_mr_0, which resolves in the same file to \\\"redirect-to-https\\\", satisfying the policy requirement rather than allow-all.\"}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 974,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 365,
+      "output_tokens_details": {
+        "thinking_tokens": 230
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  },
+  "latency_seconds": 1.748987200204283,
+  "input_tokens": 974,
+  "output_tokens": 365,
+  "returned_model": "claude-haiku-5-5",
+  "estimated_usd": 0.0002799,
+  "response_text": "{\"verdict\":\"PASS\",\"resource_address\":\"aws_cloudfront_distribution.target\",\"property\":\"default_cache_behavior.viewer_protocol_policy\",\"observed_value\":\"redirect-to-https\",\"explanation\":\"viewer_protocol_policy references local.research_mr_0, which resolves in the same file to \\\"redirect-to-https\\\", satisfying the policy requirement rather than allow-all.\"}",
+  "verdict": {
+    "verdict": "PASS",
+    "resource_address": "aws_cloudfront_distribution.target",
+    "property": "default_cache_behavior.viewer_protocol_policy",
+    "observed_value": "redirect-to-https",
+    "explanation": "viewer_protocol_policy references local.research_mr_0, which resolves in the same file to \"redirect-to-https\", satisfying the policy requirement rather than allow-all."
+  }
+}

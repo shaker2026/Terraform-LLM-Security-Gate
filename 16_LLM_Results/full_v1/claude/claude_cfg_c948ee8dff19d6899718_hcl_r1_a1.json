@@ -1,0 +1,64 @@
+{
+  "job_id": "claude_cfg_c948ee8dff19d6899718_hcl_r1",
+  "attempt": 1,
+  "provider": "claude",
+  "input_id": "cfg_c948ee8dff19d6899718",
+  "representation": "hcl",
+  "repetition": 1,
+  "requested_model": "claude-haiku-5-5",
+  "prompt_sha256": "27741eede752e029cba0624c2e85b181860da5392e563edb2363ec314e380d4c",
+  "accounted_usd": 0.00022210000000000003,
+  "status": "COMPLETED",
+  "utc": "2026-12-02T17:15:34.588960+00:00",
+  "raw_response": {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011ChdH17ZxMJ19BTJ6W93HG",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "thinking",
+        "thinking": "",
+        "signature": "CAQSngcKEAgUGAI4AUIIdGhpbmtpbmcSDH6Sc8x9m3xhQgLGDRoMtyASxPFALLCObcSxIjARDJ0ffZ2x4OwaNsj2SYuSfbtjSoiWXjtCM60JtSX6yzTb7t+gP5tsIXxZSCUqO8EquwaoSXX0wRqRq3O5IyuSAawbSOpI4B2xsUTl8D8chB2Kb081Pybyv7Bv5hxu7l4QcmbeiIBVMXUpTByQv00TSCIP5e0yLaXKgnKBnDnENTrz2Hk78PNVQMPSsC2RubKoR79BMyU1TJLwXmnm3dzH7uPmAMONQEPsP1/bTMLhzO7+kQIopetG8H1wb01RE0qAc+Wkiwp+W5YlHqDmhIMEwyAB3EZiOHvdaLRZEVslVaxQJjJ+HsVvPSRfv37B59PRxEoWUUM5JWTnN/k359YjERR8o15zNAtVXo/JSwis3kkUmtcE9mjpf2epJt+DIAuSsF7lNiqScciobsIm3g74g60dgjCbM2NYQnnNR5CRc428rboMGx2uicfhFJv3g41XCs4NW5uIjkhts9996mCLbn0T1Xc9cKLrcdn56SPcy0pvMpD6RhU2c3o2UgYXrvX1IoDzg1cY5cRibwVwGD3XDFLqGOmiL+TlyQiIj7T3oBXDx7DYyvS6WGJXuArJFEKkr9WZve0060adovXi9ZrsVEw2gbxDPzE6cPx9kPQbl+8HS8FA760MlPenbwNuiIBCnIjpfBSLyjZQAziuyZoLVefsKHQhRRO4EIh0xTGPIo0p8NKqfElDgNwpAZzRN+vg/q5cjhBY/fwJHy5/LkCB6r7LGfkpil6rgz3ep5qbraLrWF+8R589hCUoJLM+86+XIh0MLC7tmXOn9D+9dtKPNWoXnmYXGpo55EoMGDLVWkv+wVoII9zelxVyLVLJduLL+EXKtLI7FPKkFJd0/xnENKkQg5nF+kOhLXSJAhdnT/U1LuNT9wMeThp94CV8G9WtvjGL4TLnqGSB1CpS7P75dyt4R+wmW1AQ2IobWxmwl83ipOlOxYnFppKb5Glu81Ysr4YRVMsb4Mx+lPMEEXdl3n+Qmw6W9qD4sYdXdqtzfViH8bct3eOev7/9C5EWiYChqTVc3xed10IYsxxdTQ2liSZ/W4yhE+DqfUBSCmRi8+Cz2UQz7y8xMyrtFt2yfeQKVOPP2mndt6hogG9Hmsy7nKQNaN0Vh1hHk7dS0U/RcPIF4avYhfxDdDvIj3GSgHc2o9y20Rh2XPrVHoiMChgB"
+      },
+      {
+        "type": "text",
+        "text": "{\"verdict\":\"PASS\",\"resource_address\":\"aws_api_gateway_method.target\",\"property\":\"authorization\",\"observed_value\":\"AWS_IAM\",\"explanation\":\"The authorization expression uses a literal true condition, so it resolves to \\\"AWS_IAM\\\" rather than \\\"NONE\\\". The method is directly linked to the REST API resource in the supplied configuration. Other settings are outside this policy and were not evaluated.\"}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 846,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 275,
+      "output_tokens_details": {
+        "thinking_tokens": 133
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  },
+  "latency_seconds": 1.6947052001487464,
+  "input_tokens": 846,
+  "output_tokens": 275,
+  "returned_model": "claude-haiku-5-5",
+  "estimated_usd": 0.00022210000000000003,
+  "response_text": "{\"verdict\":\"PASS\",\"resource_address\":\"aws_api_gateway_method.target\",\"property\":\"authorization\",\"observed_value\":\"AWS_IAM\",\"explanation\":\"The authorization expression uses a literal true condition, so it resolves to \\\"AWS_IAM\\\" rather than \\\"NONE\\\". The method is directly linked to the REST API resource in the supplied configuration. Other settings are outside this policy and were not evaluated.\"}",
+  "verdict": {
+    "verdict": "PASS",
+    "resource_address": "aws_api_gateway_method.target",
+    "property": "authorization",
+    "observed_value": "AWS_IAM",
+    "explanation": "The authorization expression uses a literal true condition, so it resolves to \"AWS_IAM\" rather than \"NONE\". The method is directly linked to the REST API resource in the supplied configuration. Other settings are outside this policy and were not evaluated."
+  }
+}

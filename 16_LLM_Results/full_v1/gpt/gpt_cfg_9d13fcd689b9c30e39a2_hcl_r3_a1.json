@@ -1,0 +1,136 @@
+{
+  "job_id": "gpt_cfg_9d13fcd689b9c30e39a2_hcl_r3",
+  "attempt": 1,
+  "provider": "gpt",
+  "input_id": "cfg_9d13fcd689b9c30e39a2",
+  "representation": "hcl",
+  "repetition": 3,
+  "requested_model": "gpt-5.4-mini-2026-03-17",
+  "prompt_sha256": "ce163a9ff7e8e8e224939ffa7a271403a2b28cb83a6c93bdce78744e11f2619c",
+  "accounted_usd": 0.0007815,
+  "status": "COMPLETED",
+  "utc": "2026-12-02T16:31:14.980508+00:00",
+  "raw_response": {
+    "access_programs": null,
+    "background": false,
+    "billing": {
+      "payer": "developer"
+    },
+    "completed_at": 1796229076,
+    "created_at": 1796229075,
+    "error": null,
+    "frequency_penalty": 0.0,
+    "id": "resp_0711fc9702ef62aa016b1047d30e0887d1ba45973ea7e7efdf",
+    "image": {
+      "context_compression": "disabled"
+    },
+    "incomplete_details": null,
+    "input_transformations": [],
+    "instructions": null,
+    "max_output_tokens": 1024,
+    "max_tool_calls": null,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "moderation": null,
+    "object": "response",
+    "output": [
+      {
+        "content": [],
+        "encrypted_content": "gAAAAABrEEfTNK5RJPEHeO1_QfMakV-uypQdQiSJpxOEIyD3H0HGr_wCXssv_et9wmU3dK78LcCWzzR65BSJcVjDztgjU9qJAC3xQtJEKV__IDloSMDAHlKoIeBeNZ5omTpc4mp6FpwPX-oZWRBdPwPC4XqRIstyS7ApbaaAZgp0699nPiYHJLVOQpx5W3cz4mmGI41AXzaQF5LDh5uUFiDFMZGohJoBF6iuleT7q9P8NuSBde-y_rHr_tuMgDu2HHzwlgQdCPvPmJQI21K_164c4TiFkd1KmRn8AtFzkonOz5GXsCq81f_xWiXeLorC607_iarneVAD6R2LWt0Jh5TQxO5fttKmqjJw_BTaINzGJOksoKTPuTDJS2COXK2YrpgSHXsbTHBHQaS6_F0bPpdh8R1ze4P0mdtwA4iaGKkIe5WYmCuRL5AqiUFHatUCe7MdyHsjMaLAbM84ItHNow6KFQY91XlYe9rEleDxUmJQJO9yesrJdFNYAENljMqRo2SrMBeSBkOUHpwVJOWz8RNBjqdXxZTMdFlLbLtI1GGwYjQdFp-14lNBQ2WFnOdFo7tOk5Xyq6YnNV7DMspFEZySeB0ts7B9OwWHAbqdPPfzlRDJGI1945skgK1hdlSqmX_HgwKqZrMLF2221HRScbts5dLHiiBzGoExljF1A8qwdzFkjcOAnHPXVk_JvUonD1ob1h_ktS2493dzTsH9QszUydq8-89X_xTwzrfEw7KNRYPhPwMJgVY2eOcxnrMvgMotQI8OT9h7VCDTXWqwdJ_GgeCJuTSawM2Uk0U26KTdxUdewo2V54WH8QmB-H3sEVTo6Z1W_nqtTdBAJs4zIQIOemy2u3q2UNiApAGVUJVXJbxkyJKDCIojSJ6UE7phXKEPt8Oa-BKbbH831g_yAT_8hNpdL6_G2CTzU2RSRciqAJPdSwpgMv_a45f4BSOrh0yfAwNmwOF1ymVuVmQRqU9ug3Jqkgv636CJk-6ZVIxwvETJGqg6hO_kGxsn0twE7SwtFjZFn3hft8MMNvX4d7EbXUG2QOXm1gkACXRaH7etVyoEA-SFfN3AoKpG0pMnFRtypQWnMKllzQH8Y5B75ag6mDE_w_DuCcl017mJjfuYXlZu0_UBoczz_coefZNSF2-aLE0UjfdpISQ9zSIyeAu-emp2O3kiGhqY4bwPX4fMQwkSGq1D76s79TnaOd7Mh2eA4dDB3NaqSjFWEws8XDmNTUMfBcE8aYunyBOkmnEhxC9aP3NIkrjSxBSbLQb7qgOd7iIPNH7ikRe4BFBPlblYISp1NNu9KkEBf7JZO-4oxwHGtMHEMU6CfnU2eKUdfSKzcG-9TXRPnAspK-FE1FLysS0Y6z4S8EmTC2A4jmGmja8ZE584OTtFh2PKvypOhQCnBqVbrKFp5y65DCzJDQgQnKRBLm3tngedwM2g1AXCRkDj4-fElij4AAjB3UN-tbui6ISjtmVgZuuwXqE11ugtA_jgmxuvl6s1-9chaLVT9C5LWWPS4ZlykEEIpZCVLPHC_Q55tXKBl6Meogp3BVm9CLwLCdP9zkmw_uTRSgdcSWOxEXVMcbEMHrNCUuw_lJ44xuvPsEvZTS9PAWR4QoAFzu3h8Gg7zt-CPeYvVmuUeJ-VRj9iQUANXAPuMBBRtxwJnQ4c-cT9UQme8lSmiF7qKmbWlR9XDmg-rB8GnA6DK2319AQzG1iQshrJrB0dlyJ8aTauH-36f_0oB5TXr9RZL7vaqSzaoTtIhf7EVzyHq2dllMhQegIigiwPZPEUHezEmkNs40p1TtU6jMA86v78vUixo0DVzopkombvo9LguWUbWLklxstPX9jiNcNOUbqCnNT_xtIqVU2r8mo4iG1FNVSIKdfnpQQ8RoBjikNZPBrT6hkpZ0Ks9rSGeuHi23OYXQgOHrcwNR5ydrh3HvAkU68_tFTRyw8mXrLx4ZMwJUQxJc2RqmBLkGogpyIwoGKU7pWAxHeVXLl8NiLMPsUwc3xs4n7FAymHH6Tew0pzx9NrBjkc7CZWYoNfm916v3FpXfMcmepygbD-NJ7-K9LsFVDD-KEJj1vLFwmuE5-7S2vovHMQg7TAjKCYGZfD-gsKnPrgxzN-kSLi_cAX3z7SKJQdll102mT1z9bUyQVDdU4BSouZnAckm1ZfUWGUXGme2AAOM17c0LJ0GSpCTDbcZ3iNT7pzFoAJoLzoGXyLbG7sWC4jFCCmCUHrhlNMilzhTR8JYD__aZZqLdrYZxd43m9JxbdLmRSOQkwfBEpRbyq4AtXj51YYll9YkqhXh0lP9aiYTx1fqrlp5F7xaaOAWEjNRk8vZTYQJinZkAwpSerOSXBgO6ovUAMOu8hy0oqyvYbkKvfLmmiBvWsbeVyqE_MLaQtaN684fQw3-vpPix0CJuGFCWbe2F7TBvBxrVIrVB3WFy_3dLQkZAUaSC55m0Rzu0POrWswZ2yy0jmuTY6yCWvVGtk1CgauggZ3WTofxsGplIweyoYez4hSkazD5OF83VCtlmCzGDPvjeOEGrm4GtbR6I36rifnmmjy3blU0EnRCaf6DNMSpHv0ltoUo4INkkgVzl38e7Zcv87bJpXSRNixOk9keSGAhQeyPn8y4FBP0d7BUorsoLxRFXKnfv6sUsU2R5terRLNn-AJvypOVYz5l95GljhubFVk_N6ZsXXzt4wZYvDuQAoATUUhhNvRivBALQ==",
+        "id": "rs_0711fc9702ef62aa016b1047d3d34887d1b70ed43756e6c556",
+        "summary": [],
+        "type": "reasoning"
+      },
+      {
+        "content": [
+          {
+            "annotations": [],
+            "logprobs": [],
+            "text": "{\"verdict\":\"FAIL\",\"resource_address\":\"aws_api_gateway_method.target\",\"property\":\"authorization\",\"observed_value\":\"NONE\",\"explanation\":\"The API Gateway method authorization resolves to NONE via local.research_mr_0_next, but the policy requires AWS_IAM rather than NONE.\"}",
+            "type": "output_text"
+          }
+        ],
+        "id": "msg_0711fc9702ef62aa016b1047d3e74487d18b994e8de48877d9",
+        "phase": "final_answer",
+        "role": "assistant",
+        "status": "completed",
+        "type": "message"
+      }
+    ],
+    "parallel_tool_calls": true,
+    "presence_penalty": 0.0,
+    "previous_response_id": null,
+    "prompt_cache_key": null,
+    "prompt_cache_retention": "24h",
+    "reasoning": {
+      "context": "current_turn",
+      "effort": "low",
+      "mode": "standard",
+      "summary": null
+    },
+    "safety_identifier": null,
+    "service_tier": "default",
+    "status": "completed",
+    "store": false,
+    "temperature": 1.0,
+    "text": {
+      "format": {
+        "type": "json_object"
+      },
+      "verbosity": "medium"
+    },
+    "tool_choice": "auto",
+    "tool_usage": {
+      "image_gen": {
+        "input_tokens": 0,
+        "input_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 0
+        },
+        "output_tokens": 0,
+        "output_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 0
+        },
+        "total_tokens": 0
+      },
+      "web_search": {
+        "num_requests": 0
+      }
+    },
+    "tools": [],
+    "top_logprobs": 0,
+    "top_p": 0.98,
+    "truncation": "disabled",
+    "usage": {
+      "input_tokens": 520,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        },
+        "cached_tokens": 0
+      },
+      "output_tokens": 87,
+      "output_tokens_details": {
+        "reasoning_tokens": 20
+      },
+      "total_tokens": 607
+    },
+    "user": null,
+    "metadata": {}
+  },
+  "latency_seconds": 1.6585300997830927,
+  "input_tokens": 520,
+  "output_tokens": 87,
+  "returned_model": "gpt-5.4-mini-2026-03-17",
+  "estimated_usd": 0.0007815,
+  "response_text": "{\"verdict\":\"FAIL\",\"resource_address\":\"aws_api_gateway_method.target\",\"property\":\"authorization\",\"observed_value\":\"NONE\",\"explanation\":\"The API Gateway method authorization resolves to NONE via local.research_mr_0_next, but the policy requires AWS_IAM rather than NONE.\"}",
+  "verdict": {
+    "verdict": "FAIL",
+    "resource_address": "aws_api_gateway_method.target",
+    "property": "authorization",
+    "observed_value": "NONE",
+    "explanation": "The API Gateway method authorization resolves to NONE via local.research_mr_0_next, but the policy requires AWS_IAM rather than NONE."
+  }
+}

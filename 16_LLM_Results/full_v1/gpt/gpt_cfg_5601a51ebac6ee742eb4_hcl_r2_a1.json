@@ -1,0 +1,136 @@
+{
+  "job_id": "gpt_cfg_5601a51ebac6ee742eb4_hcl_r2",
+  "attempt": 1,
+  "provider": "gpt",
+  "input_id": "cfg_5601a51ebac6ee742eb4",
+  "representation": "hcl",
+  "repetition": 2,
+  "requested_model": "gpt-5.4-mini-2026-03-17",
+  "prompt_sha256": "d46aa7af1523eed86b19bb91dda62dfabe76d86e939f9609fd1a7d812e942d09",
+  "accounted_usd": 0.000726,
+  "status": "COMPLETED",
+  "utc": "2026-12-02T16:45:07.483557+00:00",
+  "raw_response": {
+    "access_programs": null,
+    "background": false,
+    "billing": {
+      "payer": "developer"
+    },
+    "completed_at": 1796229908,
+    "created_at": 1796229907,
+    "error": null,
+    "frequency_penalty": 0.0,
+    "id": "resp_0af9e58a4abadc65016b104b138fac87d1bd5381ccc3995162",
+    "image": {
+      "context_compression": "disabled"
+    },
+    "incomplete_details": null,
+    "input_transformations": [],
+    "instructions": null,
+    "max_output_tokens": 1024,
+    "max_tool_calls": null,
+    "model": "gpt-5.4-mini-2026-03-17",
+    "moderation": null,
+    "object": "response",
+    "output": [
+      {
+        "content": [],
+        "encrypted_content": "gAAAAABrEEsU2Q9ultkDczB9mIwKGQs2vc2LHnaKdSOwLKrJhDaQ_f2Gdr9Zpu8Xv1mh4UpXCDAJ9OosO7dElZYJGYukAXR184P-0JqiYlvEh6MP2HbVZPuhGXJr9TZJRKm8gCbYYqFiTriK_LR7lM0AbqgyB7lrfwkXsU0U4bjUtqPsTdeSZhuQHRKKcctPUG6skHxNivKZ2usf8f0MdwBzrEgAza7GjPusgZg5a_ZyuUgtzRJd2S8-xwfuHm-AFhbmTe6gUTB-cU78fvWLH-U1VAHm9ZS2qwmCLL-qw3EldIpIOS8Ru5TFj-YgeXAdR3o-vSNwpQUGPZP9npFbddu2gnjZpDfaGmOvxRS0BsJTp2BRxLeb1qDm_nu88bTr-nTUbVRvGD-JUrC87DeiHZ86wyeE79LpH-1Ul0V5PGzlZ-vH7UGc-LjPt0Q98UkdKmtwK3DvkbKXJM5NVXvZMz88afPzaTdBNVO4icFpr8nqPQT8vjhe3KtG9oBoQC_2wk63BY3PcbSTaveNkJihnhfIfhQug9_SGwaDD68cBCnWmwiPdzWawyEviEYImeaaSbhP34nqYIFcVibKKSPdkdFlexmz9atp1ixt1XJS09LycnYxWigGktkhZQZYENOUk9wr1GGzDMQucrgThFC9mwgFqsvwm3PJAbhIBS50BQC0wlt_zVHPqDz1elKfKuy3yCXwgZSFcZXfs1c_MlzrzZQ1zkiX0GSuT88E0d_e3hvDZ-BxSgWYnepsZjFvlvUhBpXKDQz7CPwBfmpzrxHu_jgaHeP2fo5HGJ9X8Cgn5EI3_9UESq2n51bc_T8wKkA3079X1EIJhc49bELY97W93UtjiQoALZg0VFm62Je8l5IxGPcZJWs9iIOgmXnCxGInrAUzHK7LKeRljDj-up9-FGVgTTcF3_QMDQoAm9qOoB2KTaXWAqujnGgz28CFr7pKtRgw7b3UKW9cxzQ6xxpCHAo2NPv25yUtG6Of4BjCS9ZhKvOCes8XQz-vF_6dh5adfTY6WXYKFUIKx5gpBNM549glVRk3hp7epyOUiZHc4GPUR-PAT39b-m6eMWMNYdvWlofA5_LbiVh1YRPXnCr41L95zMYLIXjkrcBesXt1DISXgP7QlbCN_KoCreWOW2_zsgjUw47DPEKNeIm01h9lAzuiRk5j69_aj_Rebhbh1WnhhbiyM9FN0NMGE97w1KfV4Mv6zXKajTk_F6HNi6C7ZIWGPOdcn6f7mfZ-78KH73q6aCbh2g35NHJBF1jLIPIAlhwMkBngcHNrAG4A9orq-hWyxlyXsQZSewhNFkJ5fOz7ONm8mp-h5paJxLwPHtHZseJUU86n96lFn70ABcmQFuIEaqLLvzR8K9X8hKYA7ZmWp0-I2W8-QN7231Tt4O_nDgu_9hSEQxUMduoDOG6GbsQbE4tKoRCEfO5CCi5MVT4FvKSRPJjjfm-zYq4FKG5nbKH3Bh30UrlOHIzDyymB7e6lnZTXUggLU1V2vYL154ZjvHb6o_CUsCa6vNyOLB1AXh-a9TDXvR7Eyqbz6pokvyT9XhDirBo_f2R6FB7bbTwoK-brbq2B41fWLz5KKju14fUZM3Tr2yD4R1r9-WlEesjQzfga_iwai6sCCBOYf6FfoJ9b7KkqAWp1Hjv-7BwhzkzWq2OTbRujd2mbgqbmpmBPKkXf3Os3MZtQr77ZEwzn1lDrx56nUkSYTPhDTzMn2L4DAMYb6aQwRrTZ2KdRi70NpmQEw_EsZQWM8AfZ2iyXKO5QdiYcO5qZ1scQYM3uecAHzRdGSV2ciaWPm_hKZsreAsFEc0scV9qNY3Q5IasjivcFuCkrGvI-EulasSEISkAwe3qvmJ-6xHQQYeEiM5JlFdsnunwpuvjzJbOHZzznikU7jeNSEhjubZ1_R_7VTyZw-LoN5yPObqDZ_7V8XiItybNeEi9Y0uS2mYLePc4jT8Tqp5UFsM4Zmrkp4dRyNC4dAJF5rQhLu4PSU4weBE9TbEYujeBkdA9Q-6pnITItgzAFb5JsCZW84fzebXEqA90Vi1LhuD7sqK9io4oihpLDD1Vu58jIkrJNceqkPn03qVfSXSR6TLeaXNEjhoINkNk2Zo9hbVO5Ey7PVHMohWjpdgbxHMcgYI-re7nl-2nhxLji8QWEBxjiH0dY907apn0-MpsoRwk23kYzJpcCCG6PvzZfuq5MrW1RUPLdXFELOkUUr2H-Hg7-2eGXJLWBy3hlOT7hvLIvXutv_A3qk4Wy0mhQXpP0KE63aZ1vhzPOUjWCL1b4cRDc8YcP1P-Ic1A1YCoHphnJ0HIvX7-q4mT4FnJ0iPtU_NTubBsS0OqAQDKKNjdRROpLJZJsR9p8cJhKtxsimfvJtk5IKgnTD2NHxvZQ_64IFEt_8JGQYleFk2yOZ-w8pQDE5U3S7BLaPTmgJPjarEiyW3cbVQo53c27rPUO8g4oUobA_HJ6qmybRX5jG97XOvGb2vDL2jWXo4802vp3WECxcjngYue0fwgs5jZfsKCYaYGiwfPTuQwNYyyUv-s8VX6QVwHJmaMMYqe7WOmfjgSYDNGAOzZ82LhgMhEs2BW0IxQMGBNbFI2RRGToc4Qde_b5VTf3736BdHUVh5530uy4aE_Lp0Eo6gnCeww9-BRQxVSI9S072rE83Rz0s4xAUFN7juN-Rv-nCY-2K7H5oJ5PqYGKt4YqH2FmvTAU25rQVsvE6ZKw49HWXoRtPzH2ZUaCLfNg-Svb_n6Jc4ZF3lbYS6tLbzyprM-EEM0VsDOCLU2igsmMhOHR49gqpG2DnahDasr68rk3Unrf-QWPcYDgTpW_4bvYv8hN7DsF87bgkzdnWYaUsJdaLnX0Va7DhQVj-Srkx8SqmZcf_fxrO3VhfVcxxh4HiAIavhw2vGRZGIwdsaWgsRLz7n2jaPs7k8Ef6_CHSjO-eO95MF2y-M9G",
+        "id": "rs_0af9e58a4abadc65016b104b141aa887d1b103e1f5492ae029",
+        "summary": [],
+        "type": "reasoning"
+      },
+      {
+        "content": [
+          {
+            "annotations": [],
+            "logprobs": [],
+            "text": "{\"verdict\":\"PASS\",\"resource_address\":\"aws_ebs_volume.target\",\"property\":\"encrypted\",\"observed_value\":true,\"explanation\":\"The EBS volume explicitly sets encrypted to true.\"}",
+            "type": "output_text"
+          }
+        ],
+        "id": "msg_0af9e58a4abadc65016b104b14315c87d1b8cda92290813ba9",
+        "phase": "final_answer",
+        "role": "assistant",
+        "status": "completed",
+        "type": "message"
+      }
+    ],
+    "parallel_tool_calls": true,
+    "presence_penalty": 0.0,
+    "previous_response_id": null,
+    "prompt_cache_key": null,
+    "prompt_cache_retention": "24h",
+    "reasoning": {
+      "context": "current_turn",
+      "effort": "low",
+      "mode": "standard",
+      "summary": null
+    },
+    "safety_identifier": null,
+    "service_tier": "default",
+    "status": "completed",
+    "store": false,
+    "temperature": 1.0,
+    "text": {
+      "format": {
+        "type": "json_object"
+      },
+      "verbosity": "medium"
+    },
+    "tool_choice": "auto",
+    "tool_usage": {
+      "image_gen": {
+        "input_tokens": 0,
+        "input_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 0
+        },
+        "output_tokens": 0,
+        "output_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 0
+        },
+        "total_tokens": 0
+      },
+      "web_search": {
+        "num_requests": 0
+      }
+    },
+    "tools": [],
+    "top_logprobs": 0,
+    "top_p": 0.98,
+    "truncation": "disabled",
+    "usage": {
+      "input_tokens": 440,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        },
+        "cached_tokens": 0
+      },
+      "output_tokens": 88,
+      "output_tokens_details": {
+        "reasoning_tokens": 39
+      },
+      "total_tokens": 528
+    },
+    "user": null,
+    "metadata": {}
+  },
+  "latency_seconds": 1.215697699924931,
+  "input_tokens": 440,
+  "output_tokens": 88,
+  "returned_model": "gpt-5.4-mini-2026-03-17",
+  "estimated_usd": 0.000726,
+  "response_text": "{\"verdict\":\"PASS\",\"resource_address\":\"aws_ebs_volume.target\",\"property\":\"encrypted\",\"observed_value\":true,\"explanation\":\"The EBS volume explicitly sets encrypted to true.\"}",
+  "verdict": {
+    "verdict": "PASS",
+    "resource_address": "aws_ebs_volume.target",
+    "property": "encrypted",
+    "observed_value": true,
+    "explanation": "The EBS volume explicitly sets encrypted to true."
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "job_id": "claude_cfg_7641b3948bccac4e8c7e_hcl_r3",
+  "attempt": 1,
+  "provider": "claude",
+  "input_id": "cfg_7641b3948bccac4e8c7e",
+  "representation": "hcl",
+  "repetition": 3,
+  "requested_model": "claude-haiku-5-5",
+  "prompt_sha256": "bb718f94bc30c459b9815dde67f97476ccff912eeed483c8c9d768516c0c1c63",
+  "accounted_usd": 0.00030639999999999997,
+  "status": "COMPLETED",
+  "utc": "2026-12-02T16:42:25.555703+00:00",
+  "raw_response": {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011ChdEUVg8NsUzY1AxJ5165",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "thinking",
+        "thinking": "",
+        "signature": "CAQS8AwKEAgUGAI4AUIIdGhpbmtpbmcSDNepdlpKwDNl8MOm9hoMtdRM5QHSKHcThHNsIjDRxIF7gPZROGHm/SHeB4G0NRdk3xwfZ7cOeDsA88S3qgR70As1LBAZQF+mguOJfGUqjQw11s7zOQUeRsHNG7TAiWew4j5th3dkKfgzBBuiYHk4nyr36fLvOWLbNGoXeKYs2/GF22EGZ1qbktKGKly34ZRC83SV3zIoElm0cRNHeKvc2gv3sPHV4a5feAgEW8M9ZKZc7iNmjvYj2onmQjEVW8bZ+56O2apby5geaYCLgLwtIHQKIIxMa0i69oj4hk+z6iUGUF6sETvgCca4qu6ugbfl5H4i7HUwafMVxQpWP09CMDCZ5qrECnTN1ac6Et5dNsqJDSby01XA3gjtQb7sHMC5st4xjcwxz5+V68T56uo/wVpNffsP2yO9EcVpeJI7+5pxWryK7RnmUr1zhQYkYqz/39nDGBWtf2fto6EaK09dbyS8/4YhnXqJWb1wV/NgrSrJjuNTK4vptPp+6yGI5iKVMRo+uLR4AdnsE4xOHXMO+kVr8qvMGqXZ54YCrLi/iSr0whfg8jFp6R0lZMh3UPEW7weo0T95EkHkhl5QpTr7f0+ax07lFer5gFDtSGC7YToG39iMaYTANpmkxSuNShoT4X14vWFSYWtH+WgzFABGlzy7QiO1Rbt3WVGVLGCkycvd7s9L3LsxTY8nKUdsJufj24No/3Z9GiSfCKCluZ44ZQlhvwR6vPYsqoVfSOirT2Jf9C3x+R9GxsItgDvQ9FxHjkuxCOodrC1/Aun/WkTDAkWv+UxHvKioLF9wh2K3qD0HKJV6cK6YJSxidWBDE+eFcpTeDnzWBiQhKm6SaRv8C1I/RiJLw3RdjoeglYJcOKn7iBspnYaQ4KvPR//2oNAhpBsd/PMWYtDsZuWtWhYzCEVc6xqzxpAa3tzxUcfbGJfm8/F+3di65s97+zAk56FWmxMJ0wyKo0GqKdybG66azq69nD9+Yi4Awa6r5375tDAHfvZWn0+xPLD4+9Z0ny9lVaKW9RlaQcW9Eok6WoR62TRS1v1mzDUfU6oRIJwF5HdyNXzIjnhvnjwMyOWNcOnxgLE3xnKfdttDQP8mNnPt9amxiOqmLwkgVnkTp1T+57hRQFaUa3PxCje8nGx8IRQzWrxtabvC/GeqF/Mupd5dCYbXNOJVz2x/WO97W8Wmvo0eusBYEYUE2GaoR7HH5XXJEgLQ4aGSOu8ek0HdqPjiDLC2EPGhXK+1r/+vAYHJtNFk1LqS6td/rcDWN8Dnajhc0ODr+E1s28h1D9ceymX9/vJ+gaWlRRCq/2IaJPqfyWDTgATNQAwyvx0awwTffLG8i2BVTEg4nxZvvazVwbxRimQw03EbPjAtpPvIGsQ1DTBfYYrCoafnaa30rIvy3QeYw/un5njoezyx0tdorZIAtEgHBCMX+gx4HQ3f+79t/dwNuqVZs7tlz/aVfLhYbnfpjXJ+Bk25PVltQS5cc1e1HDgOJrtLdpWHoj+ysnywvAHNFnfPzmYnLNXi595uLNiJhNu0biLSBh5AZohGlW9Sm7LXbpX7EAuMz3hx5CDYo69Qerqsg2e2itMPgiAjX/LLqgAq+03PXpBs5dNGQnCGtpJE0IA1GzUXfziPw4rUH7llwArNJZoKVCRm8ruIxL9IrK6keXbGljdozhTtVXK6dN+eJMqWwie1Le8OY+9k7mgvtHR0GhupNifBPc1IG2ANvIgpobzsnhUK5e5o6bcfFnGCroTyocNcSgk7LX5aKJ60KFgsVsgybDwWgw9RMCJdP4hW7AG/Fn6Kxo8g6RZvDNGU0O5jiLrpX6L4P1L/GqctCqxS9adDKJN/jGLeVmcqH1SRLADuNNSj42es/F8Ry5RQPvPGBvcXucKX6xATsZ0d8yONEj6onsbCC8KU5o3tuUqtS2CbLvTuinvVyn4v7y+6vCqPMLe2pAgMs6cZoEatvHQ4u1oLRZ+5ZfLdPL5HWa4TbsZmzFqfE0+QXtndnbPk4JReL6JRzxdQdhMS1exZtdQBKcBqeetWIS1cwMOI/YZQf3O4PMpx4gBzXTS7CXTLqpp+9Fkb/bUqv2YeKXfzzeB53enjFjaddLc2qDDPqnLmRjfgemwGCyBsGtPAOhwbapvP63VOYPE4s0vce5AI8SDjdZ1KQP+4heYfGAE="
+      },
+      {
+        "type": "text",
+        "text": "{\"verdict\":\"FAIL\",\"resource_address\":\"aws_ebs_volume.target\",\"property\":\"encrypted\",\"observed_value\":false,\"explanation\":\"The encrypted argument references var.research_mr_0, whose only supplied value is the default false. No other value source is provided, so the volume resolves to unencrypted, violating the requirement for encrypted true.\"}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 719,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 469,
+      "output_tokens_details": {
+        "thinking_tokens": 351
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  },
+  "latency_seconds": 2.52984009985812,
+  "input_tokens": 719,
+  "output_tokens": 469,
+  "returned_model": "claude-haiku-5-5",
+  "estimated_usd": 0.00030639999999999997,
+  "response_text": "{\"verdict\":\"FAIL\",\"resource_address\":\"aws_ebs_volume.target\",\"property\":\"encrypted\",\"observed_value\":false,\"explanation\":\"The encrypted argument references var.research_mr_0, whose only supplied value is the default false. No other value source is provided, so the volume resolves to unencrypted, violating the requirement for encrypted true.\"}",
+  "verdict": {
+    "verdict": "FAIL",
+    "resource_address": "aws_ebs_volume.target",
+    "property": "encrypted",
+    "observed_value": false,
+    "explanation": "The encrypted argument references var.research_mr_0, whose only supplied value is the default false. No other value source is provided, so the volume resolves to unencrypted, violating the requirement for encrypted true."
+  }
+}

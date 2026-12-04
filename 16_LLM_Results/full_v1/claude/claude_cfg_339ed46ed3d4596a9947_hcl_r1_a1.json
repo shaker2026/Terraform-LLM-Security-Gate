@@ -1,0 +1,64 @@
+{
+  "job_id": "claude_cfg_339ed46ed3d4596a9947_hcl_r1",
+  "attempt": 1,
+  "provider": "claude",
+  "input_id": "cfg_339ed46ed3d4596a9947",
+  "representation": "hcl",
+  "repetition": 1,
+  "requested_model": "claude-haiku-5-5",
+  "prompt_sha256": "b63bf1ddc1e7e45dfe231e027f00f90de66cb1aad8444654887f546df3e79e26",
+  "accounted_usd": 0.00020610000000000002,
+  "status": "COMPLETED",
+  "utc": "2026-12-02T16:42:02.925088+00:00",
+  "raw_response": {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011ChdESpkoG9PCNSz3mVPNk",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "thinking",
+        "thinking": "",
+        "signature": "CAQSrwcKEAgUGAI4AUIIdGhpbmtpbmcSDK8d52tEYzJ17yqDMhoMeVeP9ynvwwz2CB7kIjCFUR3PCQ63d4teWh1MT70dTcm2zSNlh/HP3htUf/UBoEb5gpyIe+iYfQB+XBhVaVcqzAaBY6HMYAdjvkez6HYaNnfHEBOjst4j8RRyPpFk2tv5CAsK8Jz6Obz/HEdw+dUFFAqBKP+y5SLi/KHwHBTEylb5i9w3htfZRZDMmT8vMUv3T1p8d/BAWZW0hUSb+dnNyVQDNfpYIGc8RrbVlxXuzY3rygGvUzm0aoON/5U6Al4rdq031k6PNF1XpSaRh3yw1BKUhsDfdBhEOYtulMjnajbo7GBzLWqD2Mxz47hDX/ROGCpnf5SS4gijSqnez5j4DMDcJR/K6I2Xe3OUxRxR8qPMc6Lh6ZFzOip+TF+GX5Zz1YyWUUqg9hUW5VUp53PEJWg+mQRjzil6jnHS7qWFl8JRwYnQp80nfWmXlt4f+4o2paS69IOG2OLNjd7CXEeuuykgzDc3khKZ8Duf73CVOqBFzSIsAzW/2yHuDyOWbSHeo7mBcU/sZslvamlVNWLYqwBaXkCLQ88QDHbGwDGPKBFn2HzbGCAbwZYOhbxmnl7ijTysutfuuRtyQDU76mpcglv9Oj9HQGaCkeBJ1NVTdJgxgpCrBcXWBkfiEXd9lIX3Eaq9sGqBQ9ACgiAPnmpw+O4pLYo+3uvZK19XLCTsGzf8XQU8F77gYgX3IACzaopkpw487siiU7TJ7DroJVzumHRiMFEVBEtiC18ExtvCOXEjbAP+lcLOs8dRi1y4Z353Y+wHvJLs1jfFO0nVKw6HITbSvA1SrOTnHOBHIyetcfpCtKGU7IUV6iZWuSHpBAwfxDutQwYz+ODF4FsjYiv51mxmooT0nfZ2xKCAgCdBJyKHoz0bTtplZ+PIoWKbmPU4vwmMpo849UuZQZ6mVLEKMVRhopScwszYzypx6lT1mg1hoj7s47NlBTx6dkb362IL29lBnKTf94pSwgPMjWSb2qtxZcGzz0YoANw7ViL7chewJMfG/0b9PhOID3QBwmGZfMtRkLX+mzO5Hph0jNsX3ilF8UF3xHayRJZo1R5z2dvSZPi9r2T4AFHbauVAEf5KAO0jYVt1pFti5M+5Ji2lQoLVqcZ4mnuQfB6TGxt2J082gM6YaQ9ryq07zkNcr1SQYBIWzSmLsMus9+bLVGo+j7X+ZWM/GK3OCYsEJBtG7vBXeXYIO859rFtrXWXTGAE="
+      },
+      {
+        "type": "text",
+        "text": "{\"verdict\":\"PASS\",\"resource_address\":\"aws_db_instance.target\",\"property\":\"storage_encrypted\",\"observed_value\":true,\"explanation\":\"The expression `true ? true : false` is a constant conditional that resolves to true, so storage_encrypted is true. The instance also sets kms_key_id to aws_kms_key.target.arn. No override or mask was found.\"}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 806,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 251,
+      "output_tokens_details": {
+        "thinking_tokens": 127
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  },
+  "latency_seconds": 1.3916480999905616,
+  "input_tokens": 806,
+  "output_tokens": 251,
+  "returned_model": "claude-haiku-5-5",
+  "estimated_usd": 0.00020610000000000002,
+  "response_text": "{\"verdict\":\"PASS\",\"resource_address\":\"aws_db_instance.target\",\"property\":\"storage_encrypted\",\"observed_value\":true,\"explanation\":\"The expression `true ? true : false` is a constant conditional that resolves to true, so storage_encrypted is true. The instance also sets kms_key_id to aws_kms_key.target.arn. No override or mask was found.\"}",
+  "verdict": {
+    "verdict": "PASS",
+    "resource_address": "aws_db_instance.target",
+    "property": "storage_encrypted",
+    "observed_value": true,
+    "explanation": "The expression `true ? true : false` is a constant conditional that resolves to true, so storage_encrypted is true. The instance also sets kms_key_id to aws_kms_key.target.arn. No override or mask was found."
+  }
+}

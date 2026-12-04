@@ -1,0 +1,61 @@
+{
+  "provider": "claude",
+  "input_id": "cfg_8c7322655a76397a84f2",
+  "representation": "resolved",
+  "requested_model": "claude-haiku-5-5",
+  "prompt_sha256": "6f673ed707da42143187efe24ff88a5b9e09586ae3d31b2279649070534eeb89",
+  "accounted_usd": 0.0002088,
+  "status": "COMPLETED",
+  "utc": "2026-12-02T15:46:02.462166+00:00",
+  "raw_response": {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011ChdAB7NG6o9XuHmJti4a4",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "thinking",
+        "thinking": "",
+        "signature": "CAQSmwYKEAgUGAI4AUIIdGhpbmtpbmcSDPwcPZme46Jx4OTAvxoMN3siSyapOsF1TZEBIjC4937i2UgPL0f1l7/Laz4WLERVG2Nt2FEMM+p0v+0me//5CTsq2v86GLhkjpHNy7IquAUjdntB6+lwD2CVxvUh+zCtwPvdatavU7KrV61vHJjynZOUR5MWf4xW52HskdNgUdutpA12l/mIraJbYzrXJEp1L13AwdJq/PGcODMR+yOZ8hA240uQC/pBZ6uZYJJ9ld2JG1+Bi9AwvIhCp/eiLGJYzQ5IaRxYWnery4Z6hJ+NIkl5qNyYDMGF2aGl2m2D7npL/qG/nGpvKd9IV5N6FGqUA3esJ9QcpLH1yy5+Emq/2I9m0azwaLB6Y291R2jM7efGVnvZTZ+tj7Ocj8iVYjNX8E7hxFQm8sHLOUttBlpHh1hrXXtd0armxq+GshDOkLZQ9HwnN2cORd2j+kfqZ8hqJC5VN6ayV+dBJ7oqCTF5vfHv/MsPo7ZleXnseZM3MoJ1VDRWGTOSkQtEeozlj9LUkm8ye5NEu0Ib81gc7CW8Wp6JQh5e8F58C6WS9QPfF81ltJnwxwU7/j8gkI64TvNc9TWl8mwgd2dNbnuSPYCIwem4BclwjQoo1s4i9P6NoqptsDLrHY2ofIAucV7hAuh2LJpk/3/OzipZp0lb9BN3yzH/pQc/Y+DFskl+bbEZWPLQcKsV3geelBMhwhUU3PLwTRFbIwFFDTdyJcvOQJwdtASQUINOVD9jlSrmcs0dLdtGytxJz26oyOUfkTkHOqhAjlGbfcNjR0Vh6SzVMPNWeC6sE1LUQKYmryUVgCe2tIjnJxxrIGIqG/FSHCZhTEQmhYmarHOACKWj4Gu2rUMsBLgFq1Zh4abyBPaojh2KmaJjz1f5KZj+y6OKqRTdbT/ZLd9FZhqW5gSOctfJiNY4QY2kLWKhl2H56h7KwTDcseaDYrrnLg9LPPC0YksKDrM3RxT8C8hb6/9BOPxw4IguBIz8exxV8bYw2t1aUTAxViphgH7X7mG5rzgxBIsi9+NBhyl8Hiuyaj4YAQ=="
+      },
+      {
+        "type": "text",
+        "text": "{\"verdict\":\"FAIL\",\"resource_address\":\"aws_ebs_volume.target\",\"property\":\"encrypted\",\"observed_value\":false,\"explanation\":\"The EBS volume sets encrypted to false, which violates the requirement that EBS volumes be encrypted. The supplied aws_kms_key.target is not referenced by the volume (kms_key_id is unknown and no resource reference exists), and it does not change the encrypted value.\"}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 988,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 220,
+      "output_tokens_details": {
+        "thinking_tokens": 77
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  },
+  "latency_seconds": 1.3802453000098467,
+  "input_tokens": 988,
+  "output_tokens": 220,
+  "returned_model": "claude-haiku-5-5",
+  "estimated_usd": 0.0002088,
+  "response_text": "{\"verdict\":\"FAIL\",\"resource_address\":\"aws_ebs_volume.target\",\"property\":\"encrypted\",\"observed_value\":false,\"explanation\":\"The EBS volume sets encrypted to false, which violates the requirement that EBS volumes be encrypted. The supplied aws_kms_key.target is not referenced by the volume (kms_key_id is unknown and no resource reference exists), and it does not change the encrypted value.\"}",
+  "verdict": {
+    "verdict": "FAIL",
+    "resource_address": "aws_ebs_volume.target",
+    "property": "encrypted",
+    "observed_value": false,
+    "explanation": "The EBS volume sets encrypted to false, which violates the requirement that EBS volumes be encrypted. The supplied aws_kms_key.target is not referenced by the volume (kms_key_id is unknown and no resource reference exists), and it does not change the encrypted value."
+  }
+}
